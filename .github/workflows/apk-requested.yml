@@ -1,0 +1,869 @@
+name: Build requested APKs
+
+# rev 122: peer conversation behaviour — role-split turns, enforced mission gate with a lesson scaffold, separated coverage/pronunciation/interaction scoring, real Iraqi course at every level, solo-room escape (layout unchanged)
+# rev 119: chat composer media tray, copy/edit menu, keyboard-safe message list
+# rev 120: flavour gate reports the exact failing check (annotation) and survives missing aapt
+# rev 121: eight-face rule kept, dependency-shipped fonts (media3 / image-cropper) reported instead of fatal
+# rev 118: level progress line reads the device first (no blank track on a slow network); «سنجش کوتاه» back to one tidy card with equal answer rows
+# rev 117: Pre-A1 English rewritten (80 graded sentences, real dialogues, aimed beginner checks) + card/SpeakCheck display fixes
+# rev 116: six local learning events + simpler Russian word flow (auto RU→FA→RU)
+# rev 115: retention loop — daily study reminder, medals at lesson end, today plan, 10-sentence chunks
+# rev 114: Russian vocabulary lab — forced spoken reverse recall + word-level spaced review
+# rev 113: per-device recorded-audio fallback + key-free release-hosted bundles
+# rev 76: page-targeted pop-ups (any number per page) with a redesigned card
+# rev 75: learner pop-ups checked on every launch and return (1-min quiet period)
+# rev 76: add a two-language (en, ru) learner APK WITH login (login.2update.apk).
+# rev 75: narration contract for de/ru; centred «سنجش کوتاه» page in all six languages.
+# rev 74: new English-only no-login APK (english.apk)
+# rev 73: drop stale chat deep links on relaunch; French card first
+# rev 72: launcher icon 2048px source, sharpened and colour-boosted
+# rev 71: French card beside English; resume never redirects on a warm return
+# rev 70: app lock engages only after 20 s away
+# rev 69: fix voice message playback on a released AudioPlayer
+# rev 68: emoji picker in chat; resilient voice recording start
+# rev 67: high-resolution learner launcher icon
+# rev 66: splash tagline one size smaller, single line
+# rev 65: white support button with black text; registered-state profile icon
+# rev 64: white raised chat buttons; single-line brand/version texts; launcher label MiloLang
+# rev 63: keep only the newest 5 releases
+# rev 62: learner APK asset names → 5update.apk / login.5update.apk / 2update.apk
+# rev 61: learner launcher icon = in-app globe mark; English card solo centred
+# rev 60: post-update what-changed sheet; English base card; Pre-A1 lesson 1 counts words
+# rev 59: home hero text + language cards mirrored right on Android
+# rev 58: home learning-path block mirrored right on Android
+# rev 57: update card shows server answer for diagnosis
+# rev 56: profile → account: version + in-app update card
+# rev 55: drop legacy pairing/barcode scanner (expo-camera); profile keyboard-aware
+# rev 54: admin app can never land on learner screens
+# rev 53: APK size breakdown in release notes (analysis only, no app change)
+# rev 52: arm64-v8a only APKs
+# rev 51: ARM-only APKs (under 50 MB) so admin upload to Supabase storage works
+# rev 50: home page compact + right-aligned; learner update check on every launch/resume
+# rev 49: app lock no longer trips on file picker / share sheet; screen state kept under lock
+# rev 48: learner builds ship without chat notifications
+# rev 47: admin — pop-ups module, bulk delete/download of chats, subscription infrastructure (off by default); learner pop-up prompt
+# rev 46: in-app updates — admin publishes APK releases (upload/link), learner apps download+install; CI versionCode = 100+run
+# rev 45: Admin panel v2 — modular architecture (features/admin), independent design, users/support/chats moderation, audit log, web build
+# rev 44: calmer chat alerts (no heads-up, one per conversation, 45s audible cooldown); brand logo/text swapped
+# rev 43: APK renames (MiloMultiLanguage.5-*, MiloMultiLanguage-NoLogin); five-language open app registers the device profile on the server (Admin App list, cloud sync, full profile)
+# rev 42: German Pre-A1 lesson 1 word swap; 3-line invite texts; device-local profile with app-generated access code for no-login builds
+# rev 41: rebuild (artifact upload failed on the GitHub side in run 43)
+# rev 40: chat alert opt-in persists across app exits (no JS-side service stop; crash guard via attempt marker)
+# rev 39: support chat recovers after the manager closes a conversation (no raw RLS error)
+# rev 38: bespoke profile icon; chat service no longer reports a transient "stopped" (stale backup config, keystore fallback, failure detail)
+# rev 37: detailed learner profile (tabs: overview, languages, achievements, account)
+# rev 36: learner profile screen (account, level, per-language progress, sync, sign-out)
+# rev 35: chat alert switch reports the real reason when enabling fails (Android foreground service)
+# rev 34: language-specific invitation message when sharing a contact code
+# rev 33: admin flavour renamed to "Admin App" (AdminApp.apk)
+# rev 32: rebuild all flavours from main merge cfb2900 (admin app requested)
+# rev 31: chat alert card simplified (switch + friendly copy; technical disclaimers removed); validator updated
+# rev 30: chat list keeps newest message visible above the keyboard/composer
+# rev 29: readable chat bubbles (light green mine / white theirs, dark text)
+# rev 28: conversation hub in de/fr/es bottom nav (same as en/tr/ru); Emma AI coach disabled in all languages
+# rev 27: speech check tolerant to short-word homophones (de "Tee"), best-of-5 alternatives, biasing strings
+# rev 26: more speaking checks (core sentences, vocabulary, dialogue, speaking test in review) + auto-read in Listening stage
+# rev 25: speaking practice (expo-speech-recognition 3.1.3 for Expo SDK 54) in the Shadowing stage of all six languages
+# rev 24: remove "شروع از صفر" label and equal-size language cards
+# rev 23: Persian digits in bold cut; mid-grey text colours forced dark (faded numbers/badges).
+# rev 22: Persian text bold + grey in every build (regular cut rendered faint).
+# rev 21: add five-language no-login flavour (MiloMultiLanguage.5-NoLogin.apk).
+# rev 20: new language introductions on dashboards and language registry.
+# rev 19: third copy-trimming pass across supplement, account, backup, lock, B2/C1 practice and dialogue screens.
+# rev 18: dashboards, libraries and review screens trimmed (no Latin eyebrows, no app-mechanics copy).
+# rev 17: lesson copy trimmed — one-sentence stage hints shown once, no app-mechanics text, no Latin subtitles.
+# rev 16: redesigned "Grammar Through Usage" stage (numbered, right-aligned pattern cards) in all languages.
+# rev 15: grammar stage back to classic 86% rendering; Persian grey, translations lighter grey (login app).
+# rev 14: lesson layout 78% with text kept at previous size; Persian smoky black in login app; translation pill reverted.
+# rev 13: login app Persian in Beiruti Bold; lesson translation styled as indigo accent pill.
+# rev 12: lesson pages back to normal scrolling layout, drawn at 86% scale on phones.
+# rev 11: Android hardware back returns to the previous page instead of closing the app.
+# rev 10: native light theme with black default text; admin phone-lock toggle.
+# rev 9: lesson content scales to fit any screen; chat composer +36dp above keyboard.
+# rev 8: re-run; the previous publish job never started on GitHub.
+# rev 7: lesson auto-scroll/spacing fix + self-measuring chat composer.
+# rev 6: bigger startup logo, black reading colour, bold Latin/Times text.
+# rev 5: podcast + header/chat fixes; branch pushes build all three flavours.
+# rev 4: rebuilds after every registered language gained a pronunciation
+# workshop (German, French, Spanish). Each flavour is built in its own clean runner. Building the three
+# variants sequentially on one runner let Metro reuse the first bundle, so every
+# APK shipped the admin JavaScript. A fresh job per flavour makes that
+# impossible, and every job now reports its applicationId and inlined language
+# scope so the artefact can be checked without opening it.
+
+on:
+  workflow_dispatch:
+    inputs:
+      retry_failed_run_id:
+        description: 'Optional: reuse an unpublished number from a failed run of this workflow on this branch'
+        required: false
+        type: string
+      learner_login:
+        description: 'Explicitly build an additional login-enabled learner APK'
+        type: boolean
+        default: false
+      language_scope_login:
+        description: 'Languages for the learner build WITH login'
+        required: false
+        default: 'en,de,fr,tr,es,ar,iq'
+      language_scope_nologin:
+        description: 'Languages for the learner build WITHOUT login'
+        required: false
+        default: 'en,ru'
+      language_scope_five_nologin:
+        description: 'Languages for the six-language learner build WITHOUT login'
+        required: false
+        default: 'en,fr,tr,es,de,ar,iq'
+      abis:
+        description: 'CPU architectures (blank = 64-bit and 32-bit ARM phones)'
+        required: false
+        default: ''
+      publish_release:
+        description: 'Publish publicly, register in-app updates, and prune old releases (otherwise keep downloads private)'
+        type: boolean
+        required: false
+        default: false
+  # A push trigger keeps this usable from a feature branch, where the
+  # workflow_dispatch endpoint is not registered by GitHub.
+  push:
+    branches:
+      - arena/1d4c82b4-app3
+      - arena/0525d0d2-app3
+      - arena/9b089853-app3
+      - arena/a87fc501-app3
+      - arena/800d07a6-app3
+      - arena/35c34de5-app3
+    paths:
+      - '.github/workflows/apk-requested.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: requested-apks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  release-number:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: read
+    outputs:
+      sequence: ${{ steps.slot.outputs.sequence }}
+    steps:
+      - id: slot
+        name: Reserve an unused release number and create its private draft (never overwrite a release)
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RETRY_ID: ${{ inputs.retry_failed_run_id }}
+          SCOPE_LOGIN: ${{ inputs.language_scope_login || 'en,de,fr,tr,es,ar,iq' }}
+          SCOPE_FIVE: ${{ inputs.language_scope_five_nologin || 'en,fr,tr,es,de,ar,iq' }}
+          TAG_PREFIX: milo-requested-
+        run: |
+          set -euo pipefail
+          refs=$(gh api "repos/$GITHUB_REPOSITORY/git/matching-refs/tags/$TAG_PREFIX")
+          releases=$(gh api --paginate --slurp "repos/$GITHUB_REPOSITORY/releases?per_page=100")
+          if [[ -n "$RETRY_ID" ]]; then
+            [[ "$RETRY_ID" =~ ^[1-9][0-9]*$ ]]
+            info=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RETRY_ID")
+            sequence=$(jq -er --arg ref "$GITHUB_REF_NAME" 'select(.path == ".github/workflows/apk-requested.yml" and .head_branch == $ref and .conclusion == "failure") | .run_number' <<< "$info")
+            (( sequence > 0 && sequence < GITHUB_RUN_NUMBER ))
+          else
+            sequence=$GITHUB_RUN_NUMBER
+            max_tag=$(jq -n --argjson refs "$refs" --argjson releases "$releases" --arg prefix "$TAG_PREFIX" '
+              [
+                ($refs[]?.ref // empty | capture("^refs/tags/" + $prefix + "(?<n>[0-9]+)$").n | tonumber),
+                ($releases[][]?.tag_name // empty | capture("^" + $prefix + "(?<n>[0-9]+)$").n | tonumber)
+              ] | max // 0')
+            if (( sequence <= max_tag )); then sequence=$((max_tag + 1)); fi
+          fi
+          jq -e --argjson n "$sequence" 'all(.[] | .ref | capture("^refs/tags/milo-requested-(?<n>[0-9]+)$").n | tonumber; . < $n)' <<< "$refs" >/dev/null
+          version_code=$((100 + sequence))
+          tag="${TAG_PREFIX}${sequence}"
+          echo "sequence=$sequence" >> "$GITHUB_OUTPUT"
+          notes=$(sed 's/^[[:space:]]*//' <<EOF
+          Installable Android APKs, each built on its own clean runner and uploaded to a private draft; the release is exposed only after signature, package, ABI, and in-place-upgrade checks pass.
+
+          **versionCode: $version_code** · version name \`1.0.$version_code\` (use these in Admin App → به‌روزرسانی اپ‌ها)
+
+          - \`AdminApp.apk\` — manager app, package \`com.devicecontrol.miloadmin\`, languages en, tr
+          - \`AdminApp-web.zip\` — the same management panel as a static website (unzip and serve the folder)
+          - \`login.MiloLang.apk\` — MiloMultiLanguage WITH login, package \`com.devicecontrol.milomultilang\`, languages $SCOPE_LOGIN
+          - \`MiloLang.3.apk\` — three-section MiloLang WITHOUT login, package \`com.devicecontrol.companion\`, languages en, ru
+          - \`login.MiloLang.3.apk\` — three-section MiloLang WITH login, package \`com.devicecontrol.milolang2\`, languages en, ru
+          - \`MiloLang.apk\` — seven-language MiloMultiLanguage WITHOUT login, package \`com.devicecontrol.milofive\`, languages $SCOPE_FIVE
+          - \`english.apk\` — English-only MiloLang WITHOUT login, package \`com.devicecontrol.miloenglish\`, language en
+          EOF
+          )
+          gh release create "$tag" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+            --title "Milo APKs #$sequence" --draft --prerelease --notes "$notes"
+          echo "Reserved Android build $version_code in draft $tag; no existing tag or release was overwritten."
+
+  # ------------------------------------------------------------------ admin
+  admin:
+    needs: release-number
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      CI: '1'
+      EXPO_NO_TELEMETRY: '1'
+      NODE_OPTIONS: '--max-old-space-size=8192'
+      EAS_PROJECT_ID: ${{ vars.EAS_PROJECT_ID || 'be0e368c-0d94-4e95-b4f4-d757fa7beb42' }}
+      MILO_ANDROID_ABIS: ${{ inputs.abis || 'arm64-v8a,armeabi-v7a' }}
+      MILO_ADMIN_APP: 'true'
+      EXPO_PUBLIC_MILO_ADMIN_APP: 'true'
+      EXPO_PUBLIC_ENABLE_EDUCATION_ADMIN: 'true'
+      EXPO_PUBLIC_LEARNER_LOGIN: 'false'
+      EXPO_PUBLIC_LANGUAGE_SCOPE: 'en,tr'
+      EXPECTED_PACKAGE: 'com.devicecontrol.miloadmin'
+      EXPECTED_SCOPE: 'en,tr'
+      APK_NAME: 'AdminApp.apk'
+    steps:
+      - &checkout
+        name: Check out repository
+        uses: actions/checkout@v5
+      - &node
+        name: Set up Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - &install
+        name: Install dependencies
+        run: npm ci --ignore-scripts
+      - &settings
+        name: Read the public app settings into the build environment
+        env:
+          RELEASE_SEQUENCE: ${{ needs.release-number.outputs.sequence }}
+        shell: bash
+        run: |
+          node <<'NODE'
+          const fs = require('node:fs');
+          const config = JSON.parse(fs.readFileSync('config/supabase.public.json', 'utf8'));
+          const url = String(config.EXPO_PUBLIC_SUPABASE_URL || '').trim();
+          const key = String(config.EXPO_PUBLIC_SUPABASE_ANON_KEY || '').trim();
+          if (!/^https:\/\//.test(url)) throw new Error('The public app URL is missing.');
+          if (!key) throw new Error('The public app key is missing.');
+          if (key.startsWith('sb_secret_')) throw new Error('A secret key cannot be bundled.');
+          fs.appendFileSync(process.env.GITHUB_ENV,
+            `EXPO_PUBLIC_SUPABASE_URL=${url}\nEXPO_PUBLIC_SUPABASE_ANON_KEY=${key}\n`);
+          NODE
+          echo "MILO_VERSION_CODE=$((100 + RELEASE_SEQUENCE))" >> "$GITHUB_ENV"
+      - &java
+        name: Set up Java
+        uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '17'
+      - &sdk
+        name: Prepare the Android SDK
+        shell: bash
+        run: |
+          SDK_ROOT="${ANDROID_SDK_ROOT:-${ANDROID_HOME:-/usr/local/lib/android/sdk}}"
+          if [[ ! -d "$SDK_ROOT" ]]; then
+            echo "Android SDK directory was not found at $SDK_ROOT."
+            exit 1
+          fi
+          echo "ANDROID_HOME=$SDK_ROOT" >> "$GITHUB_ENV"
+          echo "ANDROID_SDK_ROOT=$SDK_ROOT" >> "$GITHUB_ENV"
+          SDKMANAGER="$(find "$SDK_ROOT" -type f -name sdkmanager -print -quit 2>/dev/null || true)"
+          if [[ ! -d "$SDK_ROOT/platforms/android-36" || ! -d "$SDK_ROOT/build-tools/36.0.0" ]]; then
+            if [[ -z "$SDKMANAGER" ]]; then
+              echo "Android SDK 36 is missing and sdkmanager was not found."
+              exit 1
+            fi
+            yes | "$SDKMANAGER" --sdk_root="$SDK_ROOT" --licenses >/dev/null || true
+            "$SDKMANAGER" --sdk_root="$SDK_ROOT" --install "platform-tools" "platforms;android-36" "build-tools;36.0.0"
+          fi
+      - &prebuild
+        name: Generate the native Android project
+        run: |
+          node scripts/prepare-russian-travel-source.cjs
+          rm -rf android
+          npx expo prebuild --platform android --no-install --non-interactive
+          # Both phone ABIs in one APK; JNI libraries are compressed for extraction at install.
+          echo "architectures: $(grep reactNativeArchitectures android/gradle.properties)"
+          grep -n abiFilters android/app/build.gradle || true
+          grep -n enableBundleCompression android/app/build.gradle || true
+          echo "applicationId: $(grep -m1 applicationId android/app/build.gradle)"
+      - &validate
+        name: Verify the Firebase-free chat alert path
+        # Regression tests exercise all authoring stores, not this APK's scope.
+        env:
+          MILO_ADMIN_APP: 'false'
+          EXPO_PUBLIC_MILO_ADMIN_APP: 'false'
+          EXPO_PUBLIC_ENABLE_EDUCATION_ADMIN: 'false'
+          EXPO_PUBLIC_RUSSIAN_ONLY: 'false'
+          EXPO_PUBLIC_LANGUAGE_SCOPE: 'en,ru,tr,de,fr,es,ar,iq'
+        run: |
+          set -euo pipefail
+          run_check() {
+            local label="$1"; shift
+            echo "::group::$label"
+            if "$@" 2>&1 | tee "$RUNNER_TEMP/validation.log"; then
+              echo "::endgroup::"
+              return 0
+            else
+              local status=${PIPESTATUS[0]}
+              local detail
+              detail=$(tail -n 12 "$RUNNER_TEMP/validation.log" | tr '\n' ' ' | cut -c1-1200)
+              detail=${detail//'%'/'%25'}
+              detail=${detail//$'\r'/'%0D'}
+              detail=${detail//$'\n'/'%0A'}
+              echo "::endgroup::"
+              printf '::error title=APK validation failed (%s)::exit %s — %s\n' "$label" "$status" "$detail"
+              return "$status"
+            fi
+          }
+          run_check "Build scope" node scripts/verify-build-scope.cjs
+          run_check "APK download" npm run validate:apk-download
+          run_check "APK filenames" npm run validate:apk-filenames
+          run_check "Learning home" npm run validate:learning-home
+          run_check "Russian travel" npm run validate:russian-travel
+          run_check "Russian travel book" npm run validate:russian-travel-book
+          run_check "Background notifications" npm run validate:background-notifications
+          run_check "Narration" npm run validate:narration
+          run_check "Assessment" npm run validate:assessment
+          run_check "Progress" npm run validate:progress
+          run_check "Learner controls" npm run validate:learner-controls
+          run_check "Level resume" npm run validate:level-resume
+          run_check "Study reminder" npm run validate:study-reminder
+          run_check "App guide" npm run validate:app-guide
+          run_check "Pre-A1 balance" npm run validate:prea1-balance
+          run_check "Lesson assessment" npm run validate:lesson-assessment
+          run_check "Vocabulary stage removal" npm run validate:vocabulary-stage-removed
+          run_check "Word choice parity" npm run validate:word-choice-parity
+          run_check "Sentence lab" npm run validate:sentence-lab
+          run_check "Operator speech" npm run validate:operator-speech
+          run_check "Dialogue room" npm run validate:dialogue-room
+          run_check "Conversation home" npm run validate:conversation-home
+          run_check "Turn conversation" npm run validate:turn-conversation
+          run_check "Shared level" npm run validate:shared-level
+          run_check "Level review" npm run validate:level-review
+          run_check "Conversation behavior" npm run validate:conversation-behavior
+          run_check "Conversation rooms" npm run validate:conversation-rooms
+          run_check "Conversation rooms preview" npm run validate:conversation-rooms-preview
+          run_check "Restart/reset" npm run validate:restart-reset
+          run_check "Shortcut parity" npm run validate:shortcut-parity
+          run_check "Chat media" npm run validate:chat-media
+          run_check "Chat notifications" npm run validate:chat-notifications
+          run_check "Chat recorder release" npm run validate:chat-recorder-release
+          run_check "Arabic validation suite" npm run validate:arabic
+      - &build
+        name: Build the release APK
+        shell: bash
+        run: |
+          rm -rf "$TMPDIR/metro-cache" "$TMPDIR/react-native-packager-cache" node_modules/.cache
+          if ! ( cd android && chmod +x gradlew && ./gradlew assembleRelease --no-daemon --console=plain ) 2>&1 | tee "$RUNNER_TEMP/apk-gradle.log"; then
+            # Report a short compiler/configuration diagnostic even when archived job logs can't be opened.
+            python3 - <<'PY'
+          import os, pathlib, re
+          log = pathlib.Path(os.environ['RUNNER_TEMP'], 'apk-gradle.log').read_text(errors='replace')
+          detail = log.split('* What went wrong:')[-1].split('* Try:')[0].strip()[:1000]
+          errors = [line for line in log.splitlines() if line.startswith('e: ') or ' error:' in line.lower()]
+          msg = re.sub(r'https?://\S+', '[URL]', '\n'.join(errors[-4:] + [detail]))[:1800]
+          print('::error title=Android assembly::' + msg.replace('%', '%25').replace('\n', '%0A').replace('\r', '%0D'))
+          PY
+            exit 1
+          fi
+          cp android/app/build/outputs/apk/release/app-release.apk "$APK_NAME"
+      - &verify
+        name: Verify this APK is the right flavour
+        shell: bash
+        run: |
+          check() {
+            local title="$1"; shift
+            if ! "$@" 2>&1 | tee /tmp/flavour-check.log; then
+              local msg
+              msg=$(tail -n 6 /tmp/flavour-check.log | tr '\n' ' ' | cut -c1-1200)
+              msg=${msg//'%'/'%25'}
+              msg=${msg//$'\r'/}
+              printf '::error title=%s::%s\n' "$title" "$msg"
+              exit 1
+            fi
+          }
+          check "Flavour header" python3 scripts/verify-apk-flavour.py "$APK_NAME"
+          check "Scoped payload" python3 scripts/verify-scoped-apk.py "$APK_NAME"
+          ls -lh "$APK_NAME"
+          sha256sum "$APK_NAME" | tee "$APK_NAME.sha256"
+      - &upload
+        name: Upload verified APK to the release draft (no Actions artifact storage)
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_SEQUENCE: ${{ needs.release-number.outputs.sequence }}
+        run: |
+          set -euo pipefail
+          test -s "$APK_NAME" && test -s "$APK_NAME.sha256"
+          gh release upload "milo-requested-$RELEASE_SEQUENCE" "$APK_NAME" "$APK_NAME.sha256" --repo "$GITHUB_REPOSITORY"
+      - &private-apk-artifact
+        name: Upload verified APK as a private Actions artifact
+        if: ${{ github.event_name == 'workflow_dispatch' && !inputs.publish_release }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: private-${{ env.APK_NAME }}
+          path: |
+            ${{ env.APK_NAME }}
+            ${{ env.APK_NAME }}.sha256
+          if-no-files-found: error
+          retention-days: 30
+
+  # -------------------------------------------------- learner WITH login
+  learner-login:
+    needs: release-number
+    # Branch pushes (where workflow_dispatch is unavailable) build all three
+    # requested flavours; manual runs still opt in explicitly.
+    if: ${{ github.event_name == 'push' || inputs.learner_login }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      CI: '1'
+      EXPO_NO_TELEMETRY: '1'
+      NODE_OPTIONS: '--max-old-space-size=8192'
+      EAS_PROJECT_ID: ${{ vars.EAS_PROJECT_ID || 'be0e368c-0d94-4e95-b4f4-d757fa7beb42' }}
+      MILO_ANDROID_ABIS: ${{ inputs.abis || 'arm64-v8a,armeabi-v7a' }}
+      EXPO_PUBLIC_MILO_ADMIN_APP: 'false'
+      EXPO_PUBLIC_ENABLE_EDUCATION_ADMIN: 'false'
+      EXPO_PUBLIC_LEARNER_LOGIN: 'true'
+      EXPO_PUBLIC_LANGUAGE_SCOPE: ${{ inputs.language_scope_login || 'en,de,fr,tr,es,ar,iq' }}
+      EXPECTED_PACKAGE: 'com.devicecontrol.milomultilang'
+      EXPECTED_SCOPE: ${{ inputs.language_scope_login || 'en,de,fr,tr,es,ar,iq' }}
+      APK_NAME: 'login.MiloLang.apk'
+    steps:
+      - *checkout
+      - *node
+      - *install
+      - *settings
+      - *java
+      - *sdk
+      - *prebuild
+      - *validate
+      - *build
+      - *verify
+      - *upload
+      - *private-apk-artifact
+
+  # --------------------------------- two-language (en, ru) learner WITH login
+  learner-login-two:
+    needs: release-number
+    if: ${{ github.event_name == 'push' || inputs.learner_login }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      CI: '1'
+      EXPO_NO_TELEMETRY: '1'
+      NODE_OPTIONS: '--max-old-space-size=8192'
+      EAS_PROJECT_ID: ${{ vars.EAS_PROJECT_ID || 'be0e368c-0d94-4e95-b4f4-d757fa7beb42' }}
+      MILO_ANDROID_ABIS: ${{ inputs.abis || 'arm64-v8a,armeabi-v7a' }}
+      EXPO_PUBLIC_MILO_ADMIN_APP: 'false'
+      EXPO_PUBLIC_ENABLE_EDUCATION_ADMIN: 'false'
+      EXPO_PUBLIC_LEARNER_LOGIN: 'true'
+      EXPO_PUBLIC_LEARNER_TWO_LOGIN: 'true'
+      EXPO_PUBLIC_LANGUAGE_SCOPE: 'en,ru'
+      EXPECTED_PACKAGE: 'com.devicecontrol.milolang2'
+      EXPECTED_SCOPE: 'en,ru'
+      APK_NAME: 'login.MiloLang.3.apk'
+    steps:
+      - *checkout
+      - *node
+      - *install
+      - *settings
+      - *java
+      - *sdk
+      - *prebuild
+      - *validate
+      - *build
+      - *verify
+      - *upload
+      - *private-apk-artifact
+
+  # ----------------------------------------------- learner WITHOUT login
+  learner-nologin:
+    needs: release-number
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      CI: '1'
+      EXPO_NO_TELEMETRY: '1'
+      NODE_OPTIONS: '--max-old-space-size=8192'
+      EAS_PROJECT_ID: ${{ vars.EAS_PROJECT_ID || 'be0e368c-0d94-4e95-b4f4-d757fa7beb42' }}
+      MILO_ANDROID_ABIS: ${{ inputs.abis || 'arm64-v8a,armeabi-v7a' }}
+      EXPO_PUBLIC_MILO_ADMIN_APP: 'false'
+      EXPO_PUBLIC_ENABLE_EDUCATION_ADMIN: 'false'
+      EXPO_PUBLIC_LEARNER_LOGIN: 'false'
+      EXPO_PUBLIC_LANGUAGE_SCOPE: ${{ inputs.language_scope_nologin || 'en,ru' }}
+      MILO_APP_DISPLAY_NAME: "MiloLang ${{ inputs.language_scope_nologin || 'en,ru' }}"
+      EXPECTED_PACKAGE: 'com.devicecontrol.companion'
+      EXPECTED_SCOPE: ${{ inputs.language_scope_nologin || 'en,ru' }}
+      APK_NAME: 'MiloLang.3.apk'
+    steps:
+      - *checkout
+      - *node
+      - *install
+      - *settings
+      - *java
+      - *sdk
+      - *prebuild
+      - *validate
+      - *build
+      - *verify
+      - *upload
+      - *private-apk-artifact
+
+  # ------------------------------------ six-language learner WITHOUT login
+  learner-five-nologin:
+    needs: release-number
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      CI: '1'
+      EXPO_NO_TELEMETRY: '1'
+      NODE_OPTIONS: '--max-old-space-size=8192'
+      EAS_PROJECT_ID: ${{ vars.EAS_PROJECT_ID || 'be0e368c-0d94-4e95-b4f4-d757fa7beb42' }}
+      MILO_ANDROID_ABIS: ${{ inputs.abis || 'arm64-v8a,armeabi-v7a' }}
+      EXPO_PUBLIC_MILO_ADMIN_APP: 'false'
+      EXPO_PUBLIC_ENABLE_EDUCATION_ADMIN: 'false'
+      EXPO_PUBLIC_LEARNER_LOGIN: 'false'
+      EXPO_PUBLIC_LEARNER_FIVE_NOLOGIN: 'true'
+      EXPO_PUBLIC_LANGUAGE_SCOPE: ${{ inputs.language_scope_five_nologin || 'en,fr,tr,es,de,ar,iq' }}
+      EXPECTED_PACKAGE: 'com.devicecontrol.milofive'
+      EXPECTED_SCOPE: ${{ inputs.language_scope_five_nologin || 'en,fr,tr,es,de,ar,iq' }}
+      APK_NAME: 'MiloLang.apk'
+    steps:
+      - *checkout
+      - *node
+      - *install
+      - *settings
+      - *java
+      - *sdk
+      - *prebuild
+      - *validate
+      - *build
+      - *verify
+      - *upload
+      - *private-apk-artifact
+
+  learner-english-nologin:
+    needs: release-number
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      CI: '1'
+      EXPO_NO_TELEMETRY: '1'
+      NODE_OPTIONS: '--max-old-space-size=8192'
+      EAS_PROJECT_ID: ${{ vars.EAS_PROJECT_ID || 'be0e368c-0d94-4e95-b4f4-d757fa7beb42' }}
+      MILO_ANDROID_ABIS: ${{ inputs.abis || 'arm64-v8a,armeabi-v7a' }}
+      EXPO_PUBLIC_MILO_ADMIN_APP: 'false'
+      EXPO_PUBLIC_ENABLE_EDUCATION_ADMIN: 'false'
+      EXPO_PUBLIC_LEARNER_LOGIN: 'false'
+      EXPO_PUBLIC_LEARNER_ENGLISH_NOLOGIN: 'true'
+      EXPO_PUBLIC_LANGUAGE_SCOPE: 'en'
+      MILO_APP_DISPLAY_NAME: 'MiloLang English'
+      EXPECTED_PACKAGE: 'com.devicecontrol.miloenglish'
+      EXPECTED_SCOPE: 'en'
+      APK_NAME: 'english.apk'
+    steps:
+      - *checkout
+      - *node
+      - *install
+      - *settings
+      - *java
+      - *sdk
+      - *prebuild
+      - *validate
+      - *build
+      - *verify
+      - *upload
+      - *private-apk-artifact
+
+  # --------------------------------------------------- admin panel (web)
+  admin-web:
+    needs: release-number
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      CI: '1'
+      EXPO_NO_TELEMETRY: '1'
+      NODE_OPTIONS: '--max-old-space-size=8192'
+      EXPO_PUBLIC_MILO_ADMIN_APP: 'true'
+      EXPO_PUBLIC_ENABLE_EDUCATION_ADMIN: 'true'
+      EXPO_PUBLIC_LEARNER_LOGIN: 'false'
+      EXPO_PUBLIC_LANGUAGE_SCOPE: 'en,tr'
+    steps:
+      - *checkout
+      - *node
+      - *install
+      - *settings
+      - name: Export the static web build of the admin panel
+        run: |
+          npx expo export --platform web --output-dir dist-admin-web
+          test -f dist-admin-web/index.html
+          test -f dist-admin-web/admin.html || test -f dist-admin-web/admin/index.html || true
+          ( cd dist-admin-web && zip -qr ../AdminApp-web.zip . )
+          sha256sum AdminApp-web.zip | tee AdminApp-web.zip.sha256
+          ls -lh AdminApp-web.zip
+      - name: Upload verified admin web export to the release draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_SEQUENCE: ${{ needs.release-number.outputs.sequence }}
+        run: gh release upload "milo-requested-$RELEASE_SEQUENCE" AdminApp-web.zip AdminApp-web.zip.sha256 --repo "$GITHUB_REPOSITORY"
+      - name: Upload admin web export as a private Actions artifact
+        if: ${{ github.event_name == 'workflow_dispatch' && !inputs.publish_release }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: private-AdminApp-web
+          path: |
+            AdminApp-web.zip
+            AdminApp-web.zip.sha256
+          if-no-files-found: error
+          retention-days: 30
+
+  # Validate the distributed binaries, not the Gradle inputs or an emulator-only rebuild.
+  verify-upgrades:
+    needs: [release-number, admin, learner-login, learner-login-two, learner-nologin, learner-five-nologin, learner-english-nologin]
+    if: ${{ always() && needs.admin.result == 'success' && needs.learner-nologin.result == 'success' && needs.learner-five-nologin.result == 'success' && needs.learner-english-nologin.result == 'success' && (needs.learner-login.result == 'success' || needs.learner-login.result == 'skipped') && (needs.learner-login-two.result == 'success' || needs.learner-login-two.result == 'skipped') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - *checkout
+      - *java
+      - *sdk
+      - name: Download exact APKs from the private draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_SEQUENCE: ${{ needs.release-number.outputs.sequence }}
+          INCLUDE_LOGIN: ${{ (github.event_name == 'push' || inputs.learner_login) && 'true' || 'false' }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          tag="milo-requested-$RELEASE_SEQUENCE"
+          while IFS= read -r name; do
+            [[ "$name" == login.* && "$INCLUDE_LOGIN" != true ]] && continue
+            mkdir -p "out/$name"
+            gh release download "$tag" --repo "$GITHUB_REPOSITORY" --pattern "$name" --dir "out/$name"
+            gh release download "$tag" --repo "$GITHUB_REPOSITORY" --pattern "$name.sha256" --dir "out/$name"
+          done <<'NAMES'
+          AdminApp.apk
+          login.MiloLang.apk
+          MiloLang.3.apk
+          login.MiloLang.3.apk
+          MiloLang.apk
+          english.apk
+          NAMES
+      - name: Verify manifests, ABIs, alignment and signatures against the published APKs
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MILO_ANDROID_ABIS: ${{ inputs.abis || 'arm64-v8a,armeabi-v7a' }}
+          RELEASE_SEQUENCE: ${{ needs.release-number.outputs.sequence }}
+          INCLUDE_LOGIN: ${{ (github.event_name == 'push' || inputs.learner_login) && 'true' || 'false' }}
+        run: python3 .github/scripts/verify-apk-upgrades.py prepare
+      - name: Enable KVM for the disposable emulator
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Test in-place updates with a marker in private app data
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          # The Google APIs image includes ARM translation; use the real phone APKs.
+          api-level: 30
+          target: google_apis
+          arch: x86_64
+          emulator-boot-timeout: 600
+          disable-animations: true
+          script: python3 .github/scripts/verify-apk-upgrades.py install
+      - name: Upload emulator upgrade evidence to the draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_SEQUENCE: ${{ needs.release-number.outputs.sequence }}
+        run: gh release upload "milo-requested-$RELEASE_SEQUENCE" upgrade-checks.md --repo "$GITHUB_REPOSITORY"
+
+  # ----------------------------------------------------------- publish
+  publish:
+    needs: [release-number, admin, admin-web, learner-login, learner-login-two, learner-nologin, learner-five-nologin, learner-english-nologin, verify-upgrades]
+    if: ${{ (github.event_name == 'push' || inputs.publish_release) && always() && needs.verify-upgrades.result == 'success' && needs.admin-web.result == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      RELEASE_SEQUENCE: ${{ needs.release-number.outputs.sequence }}
+    steps:
+      - name: Read only the public connection config for release registration
+        uses: actions/checkout@v5
+        with:
+          sparse-checkout: config
+          persist-credentials: false
+      - name: Download only assets uploaded to this private draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: milo-requested-${{ env.RELEASE_SEQUENCE }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json assets --jq '.assets[].name' > release-assets.txt
+          while IFS= read -r name; do
+            case "$name" in
+              AdminApp.apk|login.MiloLang.apk|MiloLang.3.apk|login.MiloLang.3.apk|MiloLang.apk|english.apk|AdminApp-web.zip)
+                dir="out/$name" ;;
+              AdminApp.apk.sha256|login.MiloLang.apk.sha256|MiloLang.3.apk.sha256|login.MiloLang.3.apk.sha256|MiloLang.apk.sha256|english.apk.sha256|AdminApp-web.zip.sha256)
+                dir="out/${name%.sha256}" ;;
+              upgrade-checks.md) dir=out/upgrade-checks ;;
+              *) echo "Unexpected draft asset: $name"; exit 1 ;;
+            esac
+            mkdir -p "$dir"
+            gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --pattern "$name" --dir "$dir"
+          done < release-assets.txt
+
+      - name: Show verified files and publish the draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: milo-requested-${{ env.RELEASE_SEQUENCE }}
+        run: |
+          set -euo pipefail
+          find out -type f | sort
+          du -h out/*/*.apk
+          echo "MILO_VERSION_CODE=$((100 + RELEASE_SEQUENCE))" >> "$GITHUB_ENV"
+          # Only reached after every required build, artifact check, signature check,
+          # and emulator in-place upgrade has succeeded.
+          gh release edit "$TAG" --repo "$GITHUB_REPOSITORY" --draft=false --prerelease
+
+      # Zero-click in-app updates: when the repository has a SUPABASE_SERVICE_ROLE_KEY
+      # secret, every APK of this run is upserted into public.app_releases (same rows
+      # the Admin App → به‌روزرسانی اپ‌ها form writes), so learner apps see the update
+      # as soon as the release exists. Without the secret this step is skipped.
+      - name: Publish release records to Supabase (in-app updates)
+        id: register_updates
+        shell: bash
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          TAG: milo-requested-${{ env.RELEASE_SEQUENCE }}
+          NOTES: ${{ github.event.head_commit.message }}
+        run: |
+          if [ -z "$SUPABASE_SERVICE_ROLE_KEY" ]; then echo "SUPABASE_SERVICE_ROLE_KEY secret not set; skipping in-app update publish."; exit 0; fi
+          URL="${SUPABASE_URL:-$(node -p "require('./config/supabase.public.json').EXPO_PUBLIC_SUPABASE_URL")}"
+          CODE=$((100 + RELEASE_SEQUENCE))
+          FIRST_LINE="$(printf '%s' "$NOTES" | head -n 1 | cut -c1-300)"
+          FIRST_LINE="${FIRST_LINE:-سازگاری نصب روی نسخهٔ قبلی بررسی شده است. برنامهٔ فعلی را حذف نکنید.}"
+          rows=""
+          while IFS='|' read -r pkg apk; do
+            f="out/$apk/$apk"
+            if [[ "$apk" == login.* && ! -f "$f" ]]; then continue; fi
+            size=$(stat -c %s "$f")
+            sha=$(cut -d' ' -f1 "out/$apk/$apk.sha256" 2>/dev/null || sha256sum "$f" | cut -d' ' -f1)
+            row=$(jq -n --arg pkg "$pkg" --arg vn "1.0.$CODE" --argjson vc "$CODE" \
+              --arg url "https://github.com/$GITHUB_REPOSITORY/releases/download/$TAG/$apk" \
+              --argjson size "$size" --arg sha "$sha" --arg notes "$FIRST_LINE" \
+              '{package_name:$pkg, platform:"android", version_name:$vn, version_code:$vc, download_url:$url, file_size:$size, sha256:$sha, release_notes:$notes, mandatory:false, published:true}')
+            rows="$rows$row,"
+          done <<'LIST'
+          com.devicecontrol.milofive|MiloLang.apk
+          com.devicecontrol.milomultilang|login.MiloLang.apk
+          com.devicecontrol.miloenglish|english.apk
+          com.devicecontrol.companion|MiloLang.3.apk
+          com.devicecontrol.milolang2|login.MiloLang.3.apk
+          com.devicecontrol.miloadmin|AdminApp.apk
+          LIST
+          body="[${rows%,}]"
+          echo "$body" | jq '.[] | {package_name, version_code, download_url}'
+          status=$(curl -sS -o resp.json -w '%{http_code}' -X POST "$URL/rest/v1/app_releases?on_conflict=package_name,platform,version_code" \
+            -H "apikey: $SUPABASE_SERVICE_ROLE_KEY" -H "Authorization: Bearer $SUPABASE_SERVICE_ROLE_KEY" \
+            -H "Content-Type: application/json" -H "Prefer: resolution=merge-duplicates,return=minimal" \
+            --data "$body")
+          echo "Supabase responded $status"; cat resp.json || true
+          [ "$status" = "201" ] || [ "$status" = "200" ] || [ "$status" = "204" ]
+          echo "registered=true" >> "$GITHUB_OUTPUT"
+
+      # Read-only size breakdown of one learner APK, appended to the release
+      # notes so the composition can be inspected without downloading anything.
+      - name: Append compatibility evidence and APK size breakdown to the release notes
+        if: ${{ needs.learner-five-nologin.result == 'success' }}
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: milo-requested-${{ env.RELEASE_SEQUENCE }}
+        run: |
+          python3 - <<'PY' > breakdown.md
+          import zipfile, collections, os
+          apk = 'out/MiloLang.apk/MiloLang.apk'
+          groups = collections.Counter(); raw = collections.Counter(); files = []
+          with zipfile.ZipFile(apk) as z:
+              for i in z.infolist():
+                  n = i.filename
+                  if n.startswith('lib/'): g = 'lib/' + n.split('/')[1]
+                  elif n == 'assets/index.android.bundle': g = 'JS bundle'
+                  elif n.startswith('assets/'): g = 'assets (fonts/images/audio)'
+                  elif n.endswith('.dex'): g = 'classes.dex (Java/Kotlin)'
+                  elif n.startswith('res/'): g = 'res (Android resources)'
+                  elif n == 'resources.arsc': g = 'resources.arsc'
+                  else: g = 'other'
+                  groups[g] += i.compress_size; raw[g] += i.file_size
+                  files.append((i.compress_size, n))
+          total = os.path.getsize(apk)
+          print(f'### APK size breakdown — MiloLang.apk ({total/1048576:.1f} MB)\n')
+          print('| part | compressed in APK | uncompressed |\n|---|---:|---:|')
+          for g, c in groups.most_common():
+              print(f'| {g} | {c/1048576:.1f} MB | {raw[g]/1048576:.1f} MB |')
+          print('\n<details><summary>25 largest files</summary>\n\n| file | compressed |\n|---|---:|')
+          for c, n in sorted(files, reverse=True)[:25]:
+              print(f'| `{n}` | {c/1048576:.2f} MB |')
+          print('\n</details>')
+          PY
+          cat breakdown.md
+          gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json body -q .body > body.md
+          printf '\n\n' >> body.md
+          cat out/upgrade-checks/upgrade-checks.md >> body.md
+          if [[ '${{ steps.register_updates.outputs.registered }}' == true ]]; then
+            printf '\nIn-app release records: registered.\n\n' >> body.md
+          else
+            printf '\nIn-app release records: not registered automatically. Use the matching direct APK, or publish its URL and actual build number from the Admin App.\n\n' >> body.md
+          fi
+          cat breakdown.md >> body.md
+          gh release edit "$TAG" --repo "$GITHUB_REPOSITORY" --notes-file body.md
+
+      # Content packs: the files under content-packs/ (manifest + <lang>/<band>.vN.json
+      # + audio/) are mirrored into the public Storage bucket `content-packs`, so the
+      # apps download new sentences without a new APK. Skipped without the secret.
+      - name: Publish content packs to Supabase Storage
+        shell: bash
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: |
+          if [ -z "$SUPABASE_SERVICE_ROLE_KEY" ]; then echo "SUPABASE_SERVICE_ROLE_KEY secret not set; skipping content pack publish."; exit 0; fi
+          [ -f content-packs/manifest.json ] || { echo "no content-packs/manifest.json; nothing to publish"; exit 0; }
+          URL="${SUPABASE_URL:-$(node -p "require('./config/supabase.public.json').EXPO_PUBLIC_SUPABASE_URL")}"
+          AUTH=(-H "apikey: $SUPABASE_SERVICE_ROLE_KEY" -H "Authorization: Bearer $SUPABASE_SERVICE_ROLE_KEY")
+          # Ensure the public bucket exists (409 = already there).
+          code=$(curl -sS -o /dev/null -w '%{http_code}' -X POST "$URL/storage/v1/bucket" "${AUTH[@]}" -H "Content-Type: application/json" --data '{"id":"content-packs","name":"content-packs","public":true}')
+          echo "bucket: $code"
+          fail=0
+          while IFS= read -r f; do
+            rel="${f#content-packs/}"
+            case "$f" in *.json) ct="application/json";; *.mp3) ct="audio/mpeg";; *.ogg) ct="audio/ogg";; *) ct="application/octet-stream";; esac
+            code=$(curl -sS -o /dev/null -w '%{http_code}' -X POST "$URL/storage/v1/object/content-packs/$rel" "${AUTH[@]}" -H "Content-Type: $ct" -H "x-upsert: true" -H "cache-control: max-age=300" --data-binary "@$f")
+            echo "$code  $rel"
+            case "$code" in 200|201) ;; *) fail=1;; esac
+          done < <(find content-packs -type f | sort)
+          [ "$fail" = 0 ]
+
+      # Retention: keep only the newest 5 "milo-requested-*" releases (and their
+      # tags); older APKs are removed so the Releases page stays short.
+      - name: Prune old releases (keep the newest 5)
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          KEEP=5
+          gh api --paginate "repos/$GITHUB_REPOSITORY/releases?per_page=100" \
+            -q '.[] | select(.tag_name | startswith("milo-requested-")) | "\(.tag_name | sub("milo-requested-"; "") | tonumber) \(.tag_name)"' \
+            | sort -rn | awk -v keep="$KEEP" 'NR > keep { print $2 }' > old-tags.txt
+          echo "Deleting $(wc -l < old-tags.txt) old release(s)"
+          while read -r tag; do
+            [ -n "$tag" ] || continue
+            gh release delete "$tag" --repo "$GITHUB_REPOSITORY" --yes --cleanup-tag || echo "could not delete $tag"
+          done < old-tags.txt

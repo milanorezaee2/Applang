@@ -1,0 +1,79 @@
+# dependencies
+node_modules/
+
+# expo
+.expo/
+dist/
+dist-web-*/
+dist-v2-*/
+design-previews/
+web-build/
+expo-env.d.ts
+android/
+ios/
+# Unlike the generated root android/ project, this is source code for a local
+# Expo module and must be included in Git/EAS builds.
+!modules/milo-chat-foreground/android/
+!modules/milo-chat-foreground/android/**
+!modules/milo-apk-verifier/android/
+modules/milo-apk-verifier/android/build/
+!modules/milo-study-reminder/android/
+!modules/milo-study-reminder/android/**
+modules/milo-study-reminder/android/build/
+
+# native
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# metro
+.metro-health-check*
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macos
+.DS_Store
+*.pem
+
+# local env files
+.env*.local
+.env
+
+# typescript
+*.tsbuildinfo
+
+# Local preview exports
+dist-final-*/
+dist-preview-focused-home/
+dist-focused-coach-dark-home/
+
+# Generated podcast audio (large; host externally)
+dist-podcast/
+scripts/content/.stubs/
+
+# Offline-rendered pack audio (large binaries; published as GitHub release assets, not Git)
+content-packs/audio/
+content-packs/audio-bundles/
+content-packs/packs-all.json
+content-packs/core-audio/
+content-packs/core-bundles/
+content-packs/core-audio-index.json
+
+# Web-only speech engine, copied from the pinned npm dependency at export time
+/public/narration/engine/
+
+# Isolated per-distribution build inputs; never authoring sources or release artifacts
+.milo-build/
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Local Google Drive export artifacts (large; not part of the app or CI)
+google_drive/

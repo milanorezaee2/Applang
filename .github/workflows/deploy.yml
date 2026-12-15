@@ -1,0 +1,67 @@
+name: Deploy web to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      EXPO_PUBLIC_LEARNER_LOGIN: 'false'
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - name: Install dependencies
+        run: npm ci
+      - name: Check TypeScript and web shell
+        run: |
+          npm run typecheck
+          npm run validate:hygiene
+          npm run validate:web-shell
+          npm run validate:registration-admin
+          npm run validate:language-entry
+          npm run validate:personal-sync
+          node scripts/verify-app-resume.cjs
+          npm run validate:a11y
+          npm run validate:requested-updates
+      - name: Load public Supabase credentials
+        run: |
+          URL=$(node -e "const c=require('./config/supabase.public.json');process.stdout.write(c.EXPO_PUBLIC_SUPABASE_URL||'')")
+          KEY=$(node -e "const c=require('./config/supabase.public.json');process.stdout.write(c.EXPO_PUBLIC_SUPABASE_ANON_KEY||'')")
+          echo "EXPO_PUBLIC_SUPABASE_URL=${URL}" >> $GITHUB_ENV
+          echo "EXPO_PUBLIC_SUPABASE_ANON_KEY=${KEY}" >> $GITHUB_ENV
+      - name: Export website and web app
+        env:
+          EXPO_PUBLIC_WEB_BASE_URL: /App/app
+        run: npm run build:site
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist/site
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
