@@ -1,0 +1,275 @@
+{
+  "lesson": {
+    "id": "ru-pre-12-verbs",
+    "title": "کلاس و وسایل",
+    "situation": "هدف: بتوانم واژه‌های کلاس و نوشت‌افزار را یاد بگیرم.\nموقعیت: اسم‌های مستقل مربوط به کلاس و نوشتن را می‌بینی.\nپرسش‌وپاسخ: Что э́то? — Э́то кни́га.",
+    "teachingFa": "این جایگاه واژگانِ اسم‌محور است؛ فعل‌ها از بانک واژگان این درس حذف شده‌اند.\nتمرین بیشتر، اختیاری: واژه‌ها یا عبارت‌های همین درس را یک بار با متن و بار دیگر از حافظه مرور کن.\nپرسش‌وپاسخ‌های پایانی را با هم تمرین کن؛ فعلاً آن‌ها را مثل عبارت‌های آماده یاد بگیر.",
+    "durationMinutes": 6,
+    "sentences": [
+      {
+        "id": "ru-pre-12-verbs-01",
+        "text": "Книга.",
+        "fa": "کتاب.",
+        "pronunciation": "کْنیگا.",
+        "vocabulary": [
+          {
+            "word": "Книга",
+            "meaning": "کتاب"
+          }
+        ]
+      },
+      {
+        "id": "ru-pre-12-verbs-02",
+        "text": "Доска́.",
+        "fa": "تخته.",
+        "pronunciation": "داسْکا.",
+        "vocabulary": [
+          {
+            "word": "Доска́",
+            "meaning": "تخته"
+          }
+        ]
+      },
+      {
+        "id": "ru-pre-12-verbs-03",
+        "text": "Па́рта.",
+        "fa": "نیمکت.",
+        "pronunciation": "پارتا.",
+        "vocabulary": [
+          {
+            "word": "Па́рта",
+            "meaning": "نیمکت"
+          }
+        ]
+      },
+      {
+        "id": "ru-pre-12-verbs-04",
+        "text": "Ру́чка.",
+        "fa": "خودکار.",
+        "pronunciation": "روچکا.",
+        "vocabulary": [
+          {
+            "word": "Ру́чка",
+            "meaning": "خودکار"
+          }
+        ]
+      },
+      {
+        "id": "ru-pre-12-verbs-05",
+        "text": "Тетра́дь.",
+        "fa": "دفتر.",
+        "pronunciation": "تِتْراد.",
+        "vocabulary": [
+          {
+            "word": "Тетра́дь",
+            "meaning": "دفتر"
+          }
+        ]
+      },
+      {
+        "id": "ru-pre-12-verbs-06",
+        "text": "Мел.",
+        "fa": "گچ.",
+        "pronunciation": "مِل.",
+        "vocabulary": [
+          {
+            "word": "Мел",
+            "meaning": "گچ"
+          }
+        ]
+      },
+      {
+        "id": "ru-pre-12-verbs-07",
+        "text": "Лине́йка.",
+        "fa": "خط‌کش.",
+        "pronunciation": "لینیِیکا.",
+        "vocabulary": [
+          {
+            "word": "Лине́йка",
+            "meaning": "خط‌کش"
+          }
+        ]
+      },
+      {
+        "id": "ru-pre-12-verbs-08",
+        "text": "Слова́рь.",
+        "fa": "فرهنگ واژه.",
+        "pronunciation": "سْلاوار.",
+        "vocabulary": [
+          {
+            "word": "Слова́рь",
+            "meaning": "فرهنگ واژه"
+          }
+        ]
+      },
+      {
+        "id": "ru-pre-12-verbs-09",
+        "text": "Что э́то?",
+        "fa": "این چیست؟",
+        "pronunciation": "شتو اِتا؟",
+        "vocabulary": []
+      },
+      {
+        "id": "ru-pre-12-verbs-10",
+        "text": "Э́то кни́га.",
+        "fa": "این یک کتاب است.",
+        "pronunciation": "اِتا کْنیگا.",
+        "vocabulary": []
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "هم‌صحبت",
+        "role": "partner",
+        "text": "Книга и текст.",
+        "fa": "کتاب و متن.",
+        "pronunciation": "کْنیگا ای تِکْست."
+      },
+      {
+        "speaker": "زبان‌آموز",
+        "role": "learner",
+        "text": "Карандаш и ручка.",
+        "fa": "مداد و خودکار.",
+        "pronunciation": "کاراندَش ای روچکا."
+      },
+      {
+        "speaker": "هم‌صحبت",
+        "role": "partner",
+        "text": "Тетрадь, пожалуйста.",
+        "fa": "دفتر، لطفاً.",
+        "pronunciation": "تِتْراد، پاژالُیْسْتا."
+      },
+      {
+        "speaker": "زبان‌آموز",
+        "role": "learner",
+        "text": "Класс.",
+        "fa": "کلاس.",
+        "pronunciation": "کْلاس."
+      },
+      {
+        "speaker": "هم‌صحبت",
+        "role": "partner",
+        "text": "Что э́то?",
+        "fa": "این چیست؟",
+        "pronunciation": "شتو اِتا؟"
+      },
+      {
+        "speaker": "زبان‌آموز",
+        "role": "learner",
+        "text": "Э́то кни́га.",
+        "fa": "این یک کتاب است.",
+        "pronunciation": "اِتا کْنیگا."
+      }
+    ],
+    "checks": [
+      {
+        "promptFa": "واژهٔ «Книга» چه معنی دارد؟",
+        "choices": [
+          "کتاب",
+          "تخته",
+          "نیمکت",
+          "خودکار"
+        ],
+        "correctIndex": 0,
+        "explanationFa": "«Книга» یعنی «کتاب»."
+      },
+      {
+        "promptFa": "واژهٔ «Тетра́дь» چه معنی دارد؟",
+        "choices": [
+          "تخته",
+          "نیمکت",
+          "خودکار",
+          "دفتر"
+        ],
+        "correctIndex": 3,
+        "explanationFa": "«Тетра́дь» یعنی «دفتر»."
+      },
+      {
+        "promptFa": "واژهٔ «Слова́рь» چه معنی دارد؟",
+        "choices": [
+          "خودکار",
+          "دفتر",
+          "فرهنگ واژه",
+          "نیمکت"
+        ],
+        "correctIndex": 2,
+        "explanationFa": "«Слова́рь» یعنی «فرهنگ واژه»."
+      },
+      {
+        "promptFa": "پاسخ مناسب به «Что э́то?» کدام است؟",
+        "choices": [
+          "Это сын.",
+          "Э́то кни́га.",
+          "Здесь класс.",
+          "Это ма́ма."
+        ],
+        "correctIndex": 1,
+        "explanationFa": "«Что э́то?» — «Э́то кни́га.» (این یک کتاب است.)"
+      }
+    ],
+    "levelId": 0,
+    "module": "بخش ۲: کلمات پایه",
+    "subtitle": "واژه‌های کلاس و نوشت‌افزار",
+    "order": 15
+  },
+  "protected": {
+    "en": "06f541791b119f518294891dc8c2f7df15c58ccfa7a3b59e3c8860890d186a63",
+    "ru": "2642b3377d6c79172b117a24cf59ec48c6ce365c9838ccfa98eed4bf9f780609",
+    "tr": "2775f2e311071a3d1fe3dab6f784d152f643547569b72bdcae410365e42d6857",
+    "ar": "ba32229457e6fe4d1da7b5c61276cdaab86534e7db962f142ded6cf56f4db57d",
+    "de": "440d5f1530dd4d02a8c9ba312c9760ce02a97a68673d69c6e86eb4de4df9cf69",
+    "fr": "739ae50dcde4a532f0a4b01d48e38f006a745d0043334d22aba8127e7791609f",
+    "es": "b330853b1357e31413bf6016c0153170bb94327671a9bab4620f37d862953097"
+  },
+  "wordLab": {
+    "ru": {
+      "core": "8369d68a3ee0bf7b853177ba834a83a0407f601a1e9f8acc6d8456afd4a88488",
+      "cards": "fdf86aa3f3a045b19f97ffc40bb76fbd9fb90b0ba0da34e23ae0daf3554bba4d",
+      "unresolved": "d0683158ade2e5d1c11e41e04931cc9468e67269dfe00910acc8f56b855ea012",
+      "coreIds": "8ccb685dd884ee690b4733c14bf0027886ef467c7dbef2ba5b238faf7c8155d8",
+      "cardIds": "c5a2728d5fc0b45df4c33ed2ec3b77e8d2ede38aa67225b8fdd1be7eccf066a6"
+    },
+    "en": {
+      "core": "e46a8302422088e963f6c1ac8a18ca264bf42700788c49d6493f1126bb4b3088",
+      "cards": "3d64ad1a84635c1bb39bda48ddecef7dfc1b4f34950fa818fc31758e0d87cbf9",
+      "unresolved": "7419c843966ceaff9084c5ea646e0b2cc68a63cefefd088144d2f8017652874c",
+      "coreIds": "51d4faa24a95a08ba4d7d9d9f0179e069520b7980f007ea54e33bc70cf00ba57",
+      "cardIds": "1896a134655183420ef5bda7e4820e48a23e78485811a00d23da07e3bf5e95c5"
+    },
+    "de": {
+      "core": "1bedb7127f5d1d29e10fc07663d6beecc643b1bf789cce94faa6e90f41db8ae6",
+      "cards": "cda6fa5fe690ddf02e2782b2df652e1afdaa2422f968a6e64fb7152fe1b1103d",
+      "unresolved": "7fa8ee176f8822a46b345eaef19eae6220ad28a41e551d9cda213b3e2b5a25de",
+      "coreIds": "1cf157276c95a1f4d1e7089be0e1ead0ccefdb71c127c885c7f52f720345a0e6",
+      "cardIds": "393eadfc2bb3a7c3e121625d93ed024c7c52b2950ca7fe34a5780fb0bef059e1"
+    }
+  },
+  "genderCard": {
+    "kind": "common",
+    "focus": "برای همه",
+    "note": "اسم نوشیدنی ثابت بماند؛ با تغییر مخاطب فقط فعل را عوض کن: «Я хочу́» و «Ты хо́чешь». تکیهٔ این دو شکل در جای متفاوت است.",
+    "shared": [
+      "Ты хо́чешь чай?",
+      "چای می‌خواهی؟"
+    ]
+  },
+  "wordLabRebaseline": {
+    "date": "2026-12-12",
+    "reason": "Release 141 (\"Align Pre-A1 lesson chains across eight languages\") realigned the Pre-A1 chains, rewrote lessons 22 and 31, bumped all room/practical revisions and expanded the lab; the 2026-11/12 approved pins no longer describe the released course. The released bytes are now the reference; app content was not edited.",
+    "changed": [
+      "ru.core",
+      "ru.cards",
+      "ru.coreIds",
+      "ru.cardIds",
+      "ru.unresolved",
+      "en.core",
+      "en.cards",
+      "en.coreIds",
+      "en.cardIds",
+      "de.core",
+      "de.cards",
+      "de.coreIds",
+      "de.cardIds"
+    ]
+  }
+}

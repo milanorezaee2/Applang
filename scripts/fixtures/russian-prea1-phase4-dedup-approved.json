@@ -1,0 +1,12 @@
+{
+  "note": "Re-baselined 2026-12-12 to release 141 (15acf99). The released Russian Pre-A1 course is the approved reference; the 2026-12-03 de-duplication deltas no longer apply (Pre-A1 chain realigned; question/answer expansion shipped). Historical record: 22 delta contexts, preHash 13fe787e17b49dd1fc459b1c37557e933823ee73a0d49b269938ec6907e80991, rawPreHash a0add3d3e6ef1ac32c541e2fe8f306d7936ad89a5e64a284d4abd0427785a89a — see reports/prea1-rebaseline-audit.json.",
+  "preHash": "8ac791ca250d3e0192318a86fd21d2b390496542b3b1ee44115f47ba7f7609ae",
+  "rawPreHash": "268e8745dd29f458ead1f48d415cc955c7c5573c6834c5e4cdb118a164737e82",
+  "contexts": [],
+  "rebaseline": {
+    "date": "2026-12-12",
+    "baseCommit": "15acf9911539f320440795290b1569ee3c86e6e1",
+    "reason": "Release 141 (\"Align Pre-A1 lesson chains across eight languages\") realigned the Pre-A1 chains, rewrote lessons 22 and 31, bumped all room/practical revisions and expanded the lab; the 2026-11/12 approved pins no longer describe the released course. The released bytes are now the reference; app content was not edited.",
+    "changedBy": "owner-authorized re-baseline (2026-12-12)"
+  }
+}

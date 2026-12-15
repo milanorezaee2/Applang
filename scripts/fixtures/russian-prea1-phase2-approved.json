@@ -1,0 +1,38 @@
+{
+  "preHash": "ca591f3c8584cc249a16919aaf4207ec07cdabc25e2b74702bbfd5bcc775db67",
+  "rawPreHash": "6b8001e8788719bb584da75eab2f545ee0f793cd7db3634a7bb123f241fab412",
+  "wordLab": {
+    "core": "8369d68a3ee0bf7b853177ba834a83a0407f601a1e9f8acc6d8456afd4a88488",
+    "cards": "fdf86aa3f3a045b19f97ffc40bb76fbd9fb90b0ba0da34e23ae0daf3554bba4d",
+    "unresolved": "d0683158ade2e5d1c11e41e04931cc9468e67269dfe00910acc8f56b855ea012"
+  },
+  "genderCard": {
+    "kind": "common",
+    "focus": "برای همه",
+    "note": "این جایگاه واژگانِ اسم‌محور است؛ فعل‌ها از بانک واژگان این درس حذف شده‌اند.",
+    "shared": [
+      "Книга.",
+      "کتاب."
+    ]
+  },
+  "genderCardRebaseline": {
+    "date": "2026-12-03",
+    "previous": {
+      "kind": "common",
+      "focus": "برای همه",
+      "note": "سه گام کوتاه داریم: اول خواستنِ چای یا قهوه و پرسیدن از دوست؛ سپس خواندن/نوشتن فقط با «من»؛ در پایان دو عبارت برای بلدی؟/متوجه می‌شوم. بین گام‌ها مکث کن. هدف اصلی «Я хочу́» و «Ты хо́чешь» است؛ جدول صرف حفظ نکن.",
+      "shared": [
+        "Я хочу́ чай.",
+        "من چای می‌خواهم."
+      ]
+    },
+    "reason": "Phase 2 rewrote ru-pre-12 from light verbs to eight standalone classroom nouns, and the gender-card note now reads the reviewed copy instead of the pre-neutralization draft tip (which still told the learner to conjugate «Я хочу́»). The card is not rendered on word-track lessons; this pins the exported data so it cannot contradict the shipped lesson. russian-prea1-phase2-before.genderCard keeps the true historical card.",
+    "baseCommit": "5b99e6cb6e0f0099c054029fe4f23e31879029e8"
+  },
+  "rebaseline": {
+    "date": "2026-12-12",
+    "baseCommit": "15acf9911539f320440795290b1569ee3c86e6e1",
+    "reason": "Release 141 (\"Align Pre-A1 lesson chains across eight languages\") realigned the Pre-A1 chains, rewrote lessons 22 and 31, bumped all room/practical revisions and expanded the lab; the 2026-11/12 approved pins no longer describe the released course. The released bytes are now the reference; app content was not edited.",
+    "changedBy": "owner-authorized re-baseline (2026-12-12)"
+  }
+}
