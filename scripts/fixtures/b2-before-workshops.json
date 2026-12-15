@@ -1,0 +1,272 @@
+{
+  "fr": {
+    "lessons": {
+      "fr-b2-complex-narrative": {
+        "lesson": "c90d60b1be0c5e94406b11ef559fb92141763a135f49f074c24e0bbd1de1297f",
+        "skills": "1ff0fc789bb58fc10e32d2a4a9f01127af369d3e3ecd5f8f0a67c610463f227a",
+        "patterns": "3207c8cf62412c51d23d67aae942667abdc08cbc41744f47718146b93384d735"
+      },
+      "fr-b2-counterfactual-regret": {
+        "lesson": "5a6a4fe0c72567f459f7f7ea2237c959a9cbff1b05d94ba06f685c020c80fcf7",
+        "skills": "28b520d42d3c180686fa25375982603c18251c551d85571a82db0db0ae4ddbe0",
+        "patterns": "e0fab8aa3b0715800481aeed5172abc92ad85b68e72e9365e2a5f8bf45298eeb"
+      },
+      "fr-b2-evidence-inference": {
+        "lesson": "916b4f33133976a81d9415108a8d68c37f435c30d537f5ad5f3e65ddba07daf1",
+        "skills": "e1eee204dd7fd48cf946a7d938b5c5d5e19dc79a2778f13802784e62a2aa70bc",
+        "patterns": "ea515d363299ebed4dd4e682c4b515ba8b84b338e57f6af81182434adcbd442f"
+      },
+      "fr-b2-reported-questions": {
+        "lesson": "429d99b0ea799de50cfe35915e3bdfe6d786be6ed1056cee181bcaed46b854a0",
+        "skills": "fb1385482025738472aff05d4caa289e6b2e1beede92f14772cd0f23a7fc0eb2",
+        "patterns": "82ac7f99447669082da4871d2f894de9f6e1805151c25d6e971239dc1be7a9bd"
+      },
+      "fr-b2-passive-causative": {
+        "lesson": "b361db46e10586420d4a4dcd48042cca9204d85504567934123dca760dac5d88",
+        "skills": "7b94fe2e6e802d654366cfcb16c61ffaaff1fe7a32fed828af133a8a5f2d12d5",
+        "patterns": "0a15f2e2493ca24a05d199ebc4a675ee44ffea0ce0f4043107edde2924c469a7"
+      },
+      "fr-b2-relative-process": {
+        "lesson": "20b1e8d4b474973901f40b646a1725bad55bcbfe386c31571775ca8a1ea44bb9",
+        "skills": "c0077c718f4258b0f22fa3ae1d74febbee2ee54da16e8f2881bf4688c6d1f325",
+        "patterns": "50e5fc4eeaabf4d6e3cada7124b312f58dc14094f3278f8cc10d31c5dc8f0941"
+      },
+      "fr-b2-structured-argument": {
+        "lesson": "cdd736a052fe50c023142781514c9446388b59bcc4cbf9b26e45ad39e06cf692",
+        "skills": "45b26cb15a1ab79d638134edbd87e69ec0bbd624dbc417dafc0a0ec46be0cfa9",
+        "patterns": "6d343c4a3663049a618dcb90027034f394bae169e4a535e996878655fd236b66"
+      },
+      "fr-b2-negotiation-feedback": {
+        "lesson": "7be97697e45bce87d4ca9926e2fc2a0e1b02f1f06ceb8d20e82f4edbbc62be9f",
+        "skills": "0dd591c70d1b94be7df789133070c131c3f67b985f1e661df848e7d1630fe510",
+        "patterns": "09a0322110f7ddda74830dcd572ae43f9fe54694383f3129b48105576a777d89"
+      },
+      "fr-b2-formal-complaint": {
+        "lesson": "8eda0e2031d3643314e9345acc91d5b964cf9d10374857dbbabca726ce148323",
+        "skills": "c39ef30e76aaa6c76ab2c09d2ca078c574509fbe0105043ab1265f3cf9983186",
+        "patterns": "881f09368c48afa4df52ef94478b60e006dfc20a1e038d2f4c2fc88a251b09cf"
+      },
+      "fr-b2-source-synthesis": {
+        "lesson": "3bf907ba3910639155a1a8f32dfde9489e1ce219904343eab6a175ea6b83f95a",
+        "skills": "c40e2616316eae8cec85af84d8c56f4327597f1c4e5949485799cf41ae264c46",
+        "patterns": "f330a554605576d33c3edac2f96a617aa07ef762779a7d2dc98e8ad9afda8df2"
+      },
+      "fr-b2-project-risk": {
+        "lesson": "d005693778539f87da55c89d439c9f5bd32373d3029f82666d15f4d836151999",
+        "skills": "41657c1c1e9cb149d875d8c084a971595ed05eeb927ed7b90916617e86659cc9",
+        "patterns": "f116288aabc1df2c680d2d0f8d16ce4e9137149e184ff1c388425d4ef4b6702a"
+      },
+      "fr-b2-interview-expertise": {
+        "lesson": "cd2833793878e431562a296c1208b99bd5c049a2345e1c5a1be73cc1744fa4bc",
+        "skills": "536a9672f36e08553071644bf076d510206640d96d3adb5b3605b72d3ea4c86b",
+        "patterns": "55e4d58e438db601e068a47b20e5ea5e911ed4692c22570255819282bd881785"
+      },
+      "fr-b2-media-analysis": {
+        "lesson": "5e0a1b6b7c7ac0e078cff46508b0aeb7ee0062fe3026b7e743111cd4344f4f3b",
+        "skills": "4149c86537a90b31345b5633ec1073894816b78c9be448d99ef71dab02f9e998",
+        "patterns": "1286337f8c98983accfef21220133b3c36b640badb35f6c2dba7f2bf3519319a"
+      },
+      "fr-b2-mixed-conditions": {
+        "lesson": "3bcdf3f5b94d82c18f6e3d0eb1cc19fcee049b7ff725bb4d4f635a3356516028",
+        "skills": "a2d051995d08d3d29511688528dc9a3f5b589437ba51f93414cd57ff494dbf26",
+        "patterns": "8aae300bb74acec20460076af30704b0f36540cc148a5c61455c31624f1a878b"
+      },
+      "fr-b2-professional-phrases": {
+        "lesson": "c5d602233f50131ee1308163b7a947dd9a69b49b5c22fc83bf873b3f756f491f",
+        "skills": "13474f3a6585aa89f7dd1bec44958ca1eba6ce42ce6ce78299a6725ba31b88ec",
+        "patterns": "93bb0c167229dbd79650c01a9721c3d289719a2acb3ea8c3106dd5a73701a46d"
+      },
+      "fr-b2-housing-economy": {
+        "lesson": "4fc908c01ed7f164235e6a2ae17882f8a360d70fb17ef1667100479fbcade2cb",
+        "skills": "3c97b80f082cabcfb334f3493d640043b8b7f8d5ed4c2fa7aae7ca3ecf12cef8",
+        "patterns": "8be05a66a4e59b9a50111deeb9d71d07cabcdfad93401a826d3c062072ecf40d"
+      },
+      "fr-b2-multi-party-discussion": {
+        "lesson": "a7d59236a0d03355d0c74f914751bf52c00229fb12a5a4adad27fd2482b3c144",
+        "skills": "e8f8351a794012b0e14da03f867fa33786f9146dcf0fe293c24da4d6060503fb",
+        "patterns": "7608be464ec009348e61efad72f1f4687e343855a900f10e9199dec6aa1e8609"
+      }
+    },
+    "checkpoint": "b6c70b40860fa0e0c8773b3e20a079d92419b7789be9b7f7ba43f195adfec3ee"
+  },
+  "de": {
+    "lessons": {
+      "de-b2-complex-narrative": {
+        "lesson": "f9c6457d5050b41a1fb8430f9ba66d94247e039bf8e0025b9c3bb846c4e89b94",
+        "skills": "28927c37ca79047f2c17d90c7dbcc798b37836343bbca075b7318f187a614e44",
+        "patterns": "76ffa2a80ba631bfe0fb28c7a87ed774e6cec81db2e4ef21e86ac732ed7f75f2"
+      },
+      "de-b2-counterfactual-regret": {
+        "lesson": "9ad89ba617eb0b23ce3912f32f7fe7199dc2ac8206e3583d1f16d5046c5fdd2a",
+        "skills": "53e3cc123804aa84fb0d6fbb9ba2e70bac39a34cb2845f197d790dd85a97954a",
+        "patterns": "2dc7d6d8bebaa95f4afee2b2df4b60a2a0c58a03ae90ab80652a95df2a07ca5f"
+      },
+      "de-b2-evidence-inference": {
+        "lesson": "e861966d767b70edaa20486b5fb3aebeb33fb211f108e1fbd2b65ef567bcdeb4",
+        "skills": "e8d1c5a9db571d7f6d63191b670df01d14b4fe3737a3831c0b1ebb754a065b01",
+        "patterns": "626e917a0efdac5c5e8e284188a9d75a8ce2cdcf683be0c3053ca0bdc75b7386"
+      },
+      "de-b2-reported-questions": {
+        "lesson": "cccb7128c3acb140feac86a16c1cd9be52df670ce8f68ed9d07feadb13cb1f76",
+        "skills": "95284ad8e33c2b10e8ad1ed787cb2fbfe53997a1bd059360acb19c4fe3780f6e",
+        "patterns": "0cbca65588175960072938ec2c3a7f3c7bd09b188075974468e3a755ca07237f"
+      },
+      "de-b2-passive-causative": {
+        "lesson": "f262f468fa33e3a23bad55bc4d21b837f4fb503a716bc294601935068d07abeb",
+        "skills": "9f2b9b6881f2fd6fb30e03d642f78fbfebbd59a6513a085a18f358cf6ae1718c",
+        "patterns": "c0bde24d3691466131fe66b054776c83697a56e965515e66dced885b538d19c7"
+      },
+      "de-b2-relative-process": {
+        "lesson": "702f82393f16cd3703c7b9ef878b9b596294671bb8e25609bf3644fdc8bf3f65",
+        "skills": "885e1f4d47a437d9d083f942d21e60f2adc254e936be4bf748406ae3bf939f36",
+        "patterns": "6193c19fc52abd06ab28f14667554511868713bf6c6c545cc1e08e2b0eca1380"
+      },
+      "de-b2-structured-argument": {
+        "lesson": "284a77e88d1ebfcfa9d4f20ee43aeec3c7b0cc95b79c2f14defb19830f08c7a4",
+        "skills": "eeb58ce8c2b3ffce46f1ef2f2d6d402f7983507eaa58b16a9e73a8882107b988",
+        "patterns": "e2baa48a350754d6ee38de6972406d58dff74e549021fa31f1acb45b00d5a5c9"
+      },
+      "de-b2-negotiation-feedback": {
+        "lesson": "d7dc32170da32b2c0ae81edcb522706a0ab550c67116f2f9b5e5866c898cfc53",
+        "skills": "a40fdcc3dc8f2a8e31062faa81953105df0c93be7054f84169f13f17e6458ced",
+        "patterns": "06fc1fc1b0c96c807f6e1a6b46ef6c91a96383432ba3b64c3ab73cd2fc499597"
+      },
+      "de-b2-formal-complaint": {
+        "lesson": "2b7347dc3bcf467d3adf25ae6d6dff6cdab4d676a473fdc7bfece1db904f07fe",
+        "skills": "4961dbc2d3481dac5974bbb96e05c7c2ca7b46053ff2611acbd69bb58e2e92fc",
+        "patterns": "bf0e74634657fc2414de9c6126d284d77853c3f31f66d8ee16652689a1322635"
+      },
+      "de-b2-source-synthesis": {
+        "lesson": "ce49fb477aae27e9aca0854961ea6ff1b0fa1f9aec62f4e1cea0e557c34ad8e5",
+        "skills": "8e6a1e15f624b0d2425d1c96b7de5d768c8330c978c3ea99ac17d12d41d927ff",
+        "patterns": "2f0f47d915d60488377301105cdfc8ea581e8f562fb9f2c2a53ad468d05064cc"
+      },
+      "de-b2-project-risk": {
+        "lesson": "1e211388d14feb4c0a69e6d985831a6c6fe2b2e62e41e37f51e12d18b6eb73c9",
+        "skills": "d31c7d55c0d32eec8e60f4d4aad2f42aa9ceb821d3fcc92efa56890ad8c6b691",
+        "patterns": "73ae6a50b443d21869f9e407fba4cb0a59e9d7efe97fc21a3ba83b3524ed7feb"
+      },
+      "de-b2-interview-expertise": {
+        "lesson": "e1e1e449502360506fe1823b434adcf36e9adbdfd6c32b61218ebe634f649738",
+        "skills": "332cf83df06f86ef44f55c8831eb598bf50ec2e158f04cc029a33ee3ccc5dba5",
+        "patterns": "2390ade84a6804ff57787f588539b381573efe69a6c163838f76e0cf1b38f9cf"
+      },
+      "de-b2-media-analysis": {
+        "lesson": "20fbc630b2fb3d3f4b1224113ea7937ce66484d7bbd09570119d88562d4a69b1",
+        "skills": "594429494f67698bb198e8c41c562ad9c6552cb048076c0bdc73eff29f750423",
+        "patterns": "8a5f882008634c3567d4a2c1e9cc460b8015e4d6986ec2f4c6c7942aa7b2ca1c"
+      },
+      "de-b2-mixed-conditions": {
+        "lesson": "7e8a11811d88093548e84cbe2761da29f4b1e41d4cba3c9562ab857c6cef3113",
+        "skills": "c7d3cc6483519132bd400223bcf6da17b24ced65bb6bbe20a31fa114c1957262",
+        "patterns": "894a4e756d89432f3b9fafd93c3ef8b317467caa081075d4ebdbb1797699bb10"
+      },
+      "de-b2-professional-phrases": {
+        "lesson": "aff8517bf6d47a6ae76969a5cd21e113a2064399e2114a46fdc50b36cf98c486",
+        "skills": "9ddc24b23582a074695aa1fdaa1adac35c79dd140004fe892a2ce86719b03282",
+        "patterns": "767be5815973d0b09c57c27b8d2cf0166f0c4169c630e499e1a04006f0e1409c"
+      },
+      "de-b2-housing-economy": {
+        "lesson": "6a1836e18d1666ff6d4331d23912382f4179e0151e6adb49f6c1bb6e85108ee9",
+        "skills": "bdad207f03bafa5984cc40a6f22b9f238f4c1e7b1e2a0e66622a7a88a8c03aeb",
+        "patterns": "41ccf0aac5b3a37f3138a6d80e40816adfa386f9a82bdc6abda718a32462b5ba"
+      },
+      "de-b2-multi-party-discussion": {
+        "lesson": "4c6fa4db7a6631bca23b265cc248569f67cd37261bfa98a6705310bea4b271bc",
+        "skills": "79c86d948c64039dde0b841e5e5dd5f7ffebf5f894b21d9da6e71ce8c72c80d1",
+        "patterns": "4d254250b25dd121b18606ffd574ea471a38116f93ead38b1750b44de39b6c92"
+      }
+    },
+    "checkpoint": "2e28aaba81f54bbd8b8c9e7d562c923ad391b25052500f67582c7b196dfb788b"
+  },
+  "es": {
+    "lessons": {
+      "es-b2-complex-narrative": {
+        "lesson": "0ecf4b949cad4534738ed29617e86fba93fa119e78e2ef0fc3bf51b4dcdd906a",
+        "skills": "2328410c42aab4f31adeafb30174ae30969c00e80f87968043b6a411a5d9d1e7",
+        "patterns": "08cc8f7eb5d33084c2441ecd0a3288f9e1a597aae46528fe9a44e42f3de01591"
+      },
+      "es-b2-counterfactual-regret": {
+        "lesson": "8100e476507134edf64b0edd7d43869d4ac16270d0e46ff7542b334a84ec6a22",
+        "skills": "bb36cf768b018405c17e38d32f3665ab55ffe597375e1c2801003ff5854e4066",
+        "patterns": "d8dfa359da7e5007c4153055703e7a697be5f52a140a272edb0d4ee792700735"
+      },
+      "es-b2-evidence-inference": {
+        "lesson": "5a19870a0347c6a8485e6771ba380c3236938d26f1deb95525e4d8025e3108e2",
+        "skills": "6873b4110d3ffef71902008d431c7dbdb2827d5db486e3acbed0831cd49ab321",
+        "patterns": "ed2e2c712ad82e1dc6b5e046c9276df79033790f304eba1baca06baf123f092c"
+      },
+      "es-b2-reported-questions": {
+        "lesson": "d3a949c7a839430d22e655cb6cc7ff6cfac6830e4a257aedbb13d858cead38da",
+        "skills": "413eee5e017a1fd3551add0e4edd959499b97f06d1047a319201dae9628cb211",
+        "patterns": "520f13eb48156c9266ecdc959a62d22e675b8afb3f409cb1a21d2a333226d6b6"
+      },
+      "es-b2-passive-causative": {
+        "lesson": "c7f6801bc366c49ddae1f8a41872c6ad8663a751122724f909356b885676cbae",
+        "skills": "4a6186fe668930780d53f3e6fb1eaf1fcd79a69175f2741da01b1c4a3a4bf2da",
+        "patterns": "edfebad64397e20d6284560fdaeec0b6c2bf8b5ee06ceea7f842c7bf55d42116"
+      },
+      "es-b2-relative-process": {
+        "lesson": "ab258ea3fde6e9731a1c6cb971b81774d7eedbe9a1cbff94dd236bca246fb277",
+        "skills": "9011ee70fc2fde65c2d917f647afa80cac992d33d5c238662176e0971d63df54",
+        "patterns": "28ac393e168de3b3c47efbab14690708e8177773b576746067d7bd3836de69cb"
+      },
+      "es-b2-structured-argument": {
+        "lesson": "b015bd9cd8b3902d6e4d20cc0bda272a3110fd0c44ea7640c98b30cf035217d4",
+        "skills": "7c3b6a2db443371eb31832c0932f6340014a11ddbafec75eda0516aea7a89cbf",
+        "patterns": "7f9f8c11bcbb7d6b84bd22341a4757041db3ad369cd6c743af177e46fb280d8b"
+      },
+      "es-b2-negotiation-feedback": {
+        "lesson": "fd159c645e110a0f6e4ead4a3402aaa58b1224475ca3f3dae157c3362e8f0e2d",
+        "skills": "0a4863b1f18866d1e495fbe3060d945d0e859f972db04fccf2f410594c06c571",
+        "patterns": "e448342a2c95e253dff1e9e63aa02c7a81b3089230a36d7052eca8b777b1b5ed"
+      },
+      "es-b2-formal-complaint": {
+        "lesson": "b909e19d6db38ad09ea815a5df91b189410c59f646b41a6dd7bf6cc1a56a4f6f",
+        "skills": "161f07c93193cad1f0472b26b64a6cca0c9905dca2770adb1912499ef2bfc1ad",
+        "patterns": "d16e5785baf46ddc75e13ffafccf025de3b30261494abd47ce3ae9d2083f8baa"
+      },
+      "es-b2-source-synthesis": {
+        "lesson": "4fc7483bb356601e135ff9e7e6805316d53ac37bd2202ae02b9afdaf7b85cc77",
+        "skills": "413681e5a0c41f25f3bb9991935f244851ec5419e5a9e553fd81faf560cb9e82",
+        "patterns": "26f0ceb3ed6717346637a524b3550936fea1c0dac6feeec89fb28ea8c34da6c5"
+      },
+      "es-b2-project-risk": {
+        "lesson": "d17adf370c067e3a6df877a0f2b8184c8f550d1196d0f8b79d4c2f22123efc93",
+        "skills": "3916169b479057c6e79f219da9557a90950931600cbde0d9c26cc3adb67513df",
+        "patterns": "62f1b7f0f79c04a4161995eea203f055ac5d8ddca1b49bdff9a17a2efe89ae30"
+      },
+      "es-b2-interview-expertise": {
+        "lesson": "5367736e2aba7591046b1cb7592f1c2743c9f1719ae7c0ef762127bdd10349cb",
+        "skills": "920f9719c57b06970cb1ff431ebe08dd86f736f0a546687654a7cd7c3455d92e",
+        "patterns": "285eae1bccbb551c01d0dbc616c705db50fca777534379af54047d26133f3e8f"
+      },
+      "es-b2-media-analysis": {
+        "lesson": "98b5d5015fec8200c279d6ff895c082c1bd289cf6cbbccfdc5df80262f4d0359",
+        "skills": "0f849fe6d88df6462b3dcb548ddd86970c38fba9a0298a93921cc039c9840f99",
+        "patterns": "e3b6a9cab7be814e4ef4162d73e88fe8d17668558442488d368ab1b22ab91141"
+      },
+      "es-b2-mixed-conditions": {
+        "lesson": "6a3d390af228404c9457580e49ae8194394b5f1a5e83b7af02bc06b137e0284d",
+        "skills": "d3114df9c5453e768a54354259b42f60bacf26a97b0f3a879f3f4127eca7c29c",
+        "patterns": "ff387297eb0da8d45da1f378ac1c3f489bb9d2c15c709e94a485d376e4795418"
+      },
+      "es-b2-professional-phrases": {
+        "lesson": "68dc0d7c728367387730849656616da13116156ec4178305ce85e74a757a69b3",
+        "skills": "ab4a08532fff0053146755f326c43ec834a93637e37aff93e1f6bc84b9494572",
+        "patterns": "107854e600a0709c91ad6ce218b5012a119024a6efd7b4da5187ce8be54d75db"
+      },
+      "es-b2-housing-economy": {
+        "lesson": "b091c2f03aa480688f3d020fa0a29aeeaea9cd82bc9fc1699123d532d3cb0071",
+        "skills": "1ae2898a2fa69246c451b90ca0ed3f353a0bc4815da4013c5cc2ffc098b4be7f",
+        "patterns": "b5bf7c1699d7d22a8512c714b552ee0913f0db23717c678402ca581c5c8114d8"
+      },
+      "es-b2-multi-party-discussion": {
+        "lesson": "1f442eb569e011818a578ea99fd973ede36a953e5d8e698d544e83f6d5e62430",
+        "skills": "8ddd2bdbc70f7c0bf69ca47803c160a57f99a6b062198229a08e4a163839e584",
+        "patterns": "20f556d37e5ea0177609d0265a8de86482bb5df9be15d63a14e5d7e6417e9ac2"
+      }
+    },
+    "checkpoint": "7afe02c34e5bff5dcb26a708729ffcac3e8cf40e98f8f87c56741791b3abcd72"
+  }
+}

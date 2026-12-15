@@ -1,0 +1,1418 @@
+{
+  "de": {
+    "de-foundation-sounds-1": {
+      "lesson": "d45ab3f1c2bfd32a655e5fd05671b8fd1c2f8513c94e461fe5c1c5befc8b2eb9"
+    },
+    "de-foundation-sounds-2": {
+      "lesson": "a9af839e4add07b511ff0e25680e8aeba95fbac7911ef3fb59e1334eb2ca1d52"
+    },
+    "de-foundation-words-1": {
+      "lesson": "214d78cb223300ea3ca30573b231793b04703ecded6abc688cf885ee859c7f66"
+    },
+    "de-foundation-words-2": {
+      "lesson": "2b95ca6e209336d6a271eb9ecf9190c74e4049784d5f5bdedfc783bf78cbfc04"
+    },
+    "de-foundation-chunks-1": {
+      "lesson": "0d9f3a48cf57159eda0b4049e5a1d00110961678e18a07117507d502edf056af"
+    },
+    "de-foundation-chunks-2": {
+      "lesson": "00a8e8b2157d04ca522a2133703fba36bc263530d211840d324693e510dc8864"
+    },
+    "de-pre-11": {
+      "lesson": "471dd2f321e1889e44073416991247f530d4b8a53f38eb26d15551ad326b995b"
+    },
+    "de-pre-1": {
+      "lesson": "2f0764e8c85aec3908216a30fd1b6414604ab49c83a609fa87053075c78e5943"
+    },
+    "de-pre-3": {
+      "lesson": "674a5dfb2f94b786c1f96d69939c971c5af0af4b5c2b58cf927227d445bc72a4"
+    },
+    "de-pre-4": {
+      "lesson": "98d2054d8b30e197e76419c32141dc9aaadf39d2a17c93b30c9c5f7950318b2b"
+    },
+    "de-pre-5": {
+      "lesson": "5b06ad32b8a052c9d7aedec1b0cdadee9d62cf0f7c40e84f8f66a1aa3dc96759"
+    },
+    "de-pre-2": {
+      "lesson": "2f548fe7faea166a0c5c891c585a061e804958662c92bd2336a963f33cf26bbe"
+    },
+    "de-pre-7": {
+      "lesson": "19f8279f784bcfd1b90b05808a2527965c6fe34e8ffe6c5365bdd8418932c07a"
+    },
+    "de-pre-6": {
+      "lesson": "fcfcb1d18e0730155c3ed72ce1887e88a0b56a5c6c2df2c539db30a202c07e62"
+    },
+    "de-pre-8": {
+      "lesson": "c386cc0012bade46c004bfc72d398be8220f552c55c63ecc40d5e1d5eaebcfea"
+    },
+    "de-pre-9": {
+      "lesson": "458ae40ce4f8fdf23f23a21fc6aa4345ae26d8873dcded4c888e6cbd75b6d6f6"
+    },
+    "de-pre-10": {
+      "lesson": "db1556b6334df38408be512e333c19243a00f99b37a98cf9e1fce74ca9b9acf7"
+    },
+    "de-pre-12": {
+      "lesson": "aa4cfbc3cc76059c41824d850e623758dbd0f2614d2096c5f3f874409350b517"
+    },
+    "de-pre-13": {
+      "lesson": "11f3619d5ce610c3b2e1b3f53384f12b2e75112dca310f69acef28c0c7528109"
+    },
+    "de-pre-14": {
+      "lesson": "570003af89b6f17baca012dbc914175442055671007a0d6030a4d39ab14ada2c"
+    },
+    "de-pre-15": {
+      "lesson": "5a3332cd0e25b7d67000f1bf90883972e7fa722ce552d47045444499948c8129"
+    },
+    "de-pre-16": {
+      "lesson": "84b7fbb0d4551318ef4c48bf5397b851ed36ff0c19673f8c44e9ef98d1899133"
+    },
+    "de-pre-17": {
+      "lesson": "093d54319495fa5c4dc21e79905d3d91dbfb770922ee4ef67245b1f45d23d99c"
+    },
+    "de-pre-18": {
+      "lesson": "ccb2c835462587323ba47dc470b98348463d1aa9a24683f4907ecee1a95bf414"
+    },
+    "de-pre-19": {
+      "lesson": "a2d4ba088dcdf7bb1e3a5404493bdfb229d8eaa86c9144ee78c2f7409db2ba12"
+    },
+    "de-pre-20": {
+      "lesson": "3e095f55d77e0060effacf8c92e3d534906388bc109a28e868cbb4ab1fb38a2c"
+    },
+    "de-pre-21": {
+      "lesson": "eee9639e68e2eaa0e16a003549e73d6799fedfa96abf9376e8b7a40e22be7d7d"
+    },
+    "de-a1-greetings": {
+      "lesson": "a0daf9af1080bf66400499f4979030046b69baf68d9242e89002200d6c661c4c"
+    },
+    "de-a1-profile": {
+      "lesson": "4305ff388a226b479783c9e3ad1cf2042ca232778c036e76f140484fcb9a646c"
+    },
+    "de-a1-subject-pronouns": {
+      "lesson": "d25def40a8cfb172d9d6216f5cdb56b7fd48a4264c6a6fc6685f69bdbd68686a"
+    },
+    "de-a1-verb-to-be": {
+      "lesson": "71ea37ceb4eb742df84301afe2836778dd586cdfb398a510cb1ab249681bb5bb"
+    },
+    "de-a1-nationalities": {
+      "lesson": "1080d009540070301b8336c07c7f0b73b04933e3a0b6bdef65cf053143659b96"
+    },
+    "de-a1-numbers-age": {
+      "lesson": "1651d3087ea05a4877a6e1025eae6f2b521394a16ada4cacefdbe99db88c0e8e"
+    },
+    "de-a1-family": {
+      "lesson": "5c915f1a4b8d52df89b8fc898788a5d62bb834d1148b18cee745ac8d665ed002"
+    },
+    "de-a1-possessives": {
+      "lesson": "f267aa5654d5792af84f6b0deb6a7fd74e6b5769df1378841bf82a08f5f61678"
+    },
+    "de-a1-nouns-gender-plural": {
+      "lesson": "bfe569bb28fc0460d217f4fde5b862ae795c13303006cd293ce414fca0887aa1"
+    },
+    "de-a1-demonstratives": {
+      "lesson": "fb6bfe9772f1d66978baf7fef6846c94dcb655e7ae98a8f3fbc740426bf00c9c"
+    },
+    "de-a1-descriptions": {
+      "lesson": "d8cc0a142133d188f30e0b8fd726bab95e4e094c70cbea53b39a20842b72e3c1"
+    },
+    "de-a1-colors": {
+      "lesson": "51c220e77bf492298a51a8b551c20b74c68e33bf9da889a7a511640877700d07"
+    },
+    "de-a1-articles": {
+      "lesson": "b71f01de5991ab70bf5b8c4660e29c528dd6bcfa1cc74d8bd0ff189d54c1d8eb"
+    },
+    "de-a1-simple-verbs": {
+      "lesson": "ce92f0875c0f864fc7ef31dbc40c9d99a1b8e654d037f8fb2a81ee11ee7eb35d"
+    },
+    "de-a1-present-tense": {
+      "lesson": "a9b35799131d8291c803bb30a56a4d5b2348effd993a3a0631cd9385d1e2dfc1"
+    },
+    "de-a1-verb-conjugation": {
+      "lesson": "8e647fd4cbefce585a2779a1e447bcb7656ef0b073abac00fa3b08f31ff286bd"
+    },
+    "de-a1-positive-negative-questions": {
+      "lesson": "737e3e366e7d6d5643478ab76f8d6566e4158b7683665cb8137f8e89bedc76b6"
+    },
+    "de-a1-question-words": {
+      "lesson": "9ad1a8b8865e02ea1ee0fe2e7004347d84c039da6c2e6cf1c9ce8c6c773b2812"
+    },
+    "de-a1-dates-and-time": {
+      "lesson": "330571e71700b3d404b0d2ed0290ec6d0e3a3de8b53b65cfec76344d22674f3f"
+    },
+    "de-a1-location": {
+      "lesson": "1e445e84ea121b606b86d84ba07ed1026708b4044ef5c04f774643396b016406"
+    },
+    "de-a1-wants-needs": {
+      "lesson": "53a69c1166d11f60ab41d7d184201ceb2cc0a7b8d549ce55d60c0bf7e7fa3ba8"
+    },
+    "de-a1-ability": {
+      "lesson": "3302835778bcf17ccd07ad5463fd6615970ed314ebd8bcdc487a3b9c68275f00"
+    },
+    "de-a1-prepositions": {
+      "lesson": "5693528659efc93cf1926bcbc134b87cd9a604fa99628fa71a9972216e1ebde5"
+    },
+    "de-a1-daily-routine": {
+      "lesson": "873c3a7c47397b200af284c14713be63be220c22997c6deecce950efa6fdfc7c"
+    },
+    "de-a1-connectors": {
+      "lesson": "037547f718c45264a8befa9acaf0322c7a2da9e3cd9f68fd863c84e3d6d6c6b6"
+    },
+    "de-a1-social-chat": {
+      "lesson": "627cfb557bbd82b4676bc66e992637f3d2e1564be301448e91a84b9ae9f14a42"
+    },
+    "de-a1-shopping-payment": {
+      "lesson": "ca5521a5071a4fb292b1bd9aff18db9f1c5925acce6f8db016e1890dcb822f88"
+    },
+    "de-a1-ordering-food": {
+      "lesson": "27c6f1bbdc011204c9bf5a2e6b2180eee2f8c5ed584239a2e0d60220b2296493"
+    },
+    "de-a1-cafe": {
+      "lesson": "c1be1f6389b18c4cab85052670dd1e304f943f4c928ce94e07fabce38011f6c8"
+    },
+    "de-a1-directions": {
+      "lesson": "ac00958272f96214018deb2e0271ceed95aebcb2545d953958435f9e37f56306"
+    },
+    "de-a1-public-transport": {
+      "lesson": "e5ea783914af3f6d7ef420b43e828a1ff4c1dd08f958f2cc373fec6e45241845"
+    },
+    "de-a1-travel-tickets": {
+      "lesson": "9e9283c7163baead23df44f69c23401045bc4bd7203a1cbe942d805435ed04c6"
+    },
+    "de-a1-hotel-stay": {
+      "lesson": "5639e6cc36587eb4e912679e2e4074ab97f9503c4a418239fd80d2287a4fdc2c"
+    },
+    "de-a1-asking-help": {
+      "lesson": "33b7eedc6ca7b42a8729695eec5a9fc79a9e5b0bf30439191a1032d8f18af834"
+    },
+    "de-a1-doctor-symptoms": {
+      "lesson": "8f79a2145a7b071aa1ecbf01307ee0ec6bbe8f661fc755a16a7bcaba73a0cf64"
+    },
+    "de-a1-work-study": {
+      "lesson": "a2c9729cfcf55cd616a8b29fe42b4fb8fdc8f64bd60cbc11295a1d7031845480"
+    },
+    "de-a1-weather": {
+      "lesson": "45a856e02d38a6f215850b6c3130eec530e2937bd2caa809f2f5691b070cb1df"
+    },
+    "de-a1-phone-messages": {
+      "lesson": "661e996b180c1fad38d62c2c78576b274902f877041aed3ace1bfb5d37f40dc2"
+    },
+    "de-a1-invitations": {
+      "lesson": "07bf9945aa2be53b0e8991ea1cfe2ff31e17e569edf857f9a6621c94f94ec597"
+    },
+    "de-a1-polite-requests": {
+      "lesson": "d1940d18d3ea52cc48bb347682c0ef5cf1b7a8df63ea082df9531c47f14c6ba2"
+    },
+    "de-a1-instructions": {
+      "lesson": "1bc24e886d503c9ea22d9078a88e7610fb9556c2ab4387e6c3483566871810b1"
+    },
+    "de-a1-suggestions": {
+      "lesson": "b43b8e7afd9e7e52891589e3023c4bf56a995ffd7bea0d11ed3f098de7af7149"
+    },
+    "de-a1-past-events": {
+      "lesson": "de09f6758c374c973cc731990d47d6c8f4ab1d3858b98fc61526f845cc12993d"
+    },
+    "de-a1-future-plans": {
+      "lesson": "c480ef9d2a65db821b459a4378e54a77506f8ad7fcc219667961b50ca58f383a"
+    },
+    "de-a1-feelings": {
+      "lesson": "173b0cfbff93c9592616ce8040f5ab1fee8d46252183b0e18d72d2d2885752a1"
+    },
+    "de-a1-forms-information": {
+      "lesson": "c77e32c8f0974ab3f0b0a25d2689063ccf2bcf226cb49ed66e1bfa118460e974"
+    },
+    "de-a1-supermarket": {
+      "lesson": "7a7c84569323d6245868f9be3bf68214a5e69181b894c95c71e47a4731487dc0"
+    },
+    "de-a1-clothes-shopping": {
+      "lesson": "f36531255f0b96821046b11895208c0c6c26cd7d67e959fc586d48371e6da2ab"
+    },
+    "de-a1-room-search": {
+      "lesson": "b75d2a15843425a1f0104f6a056ebe1df7f9246658f3770d99fdd9dcfd306032"
+    },
+    "de-a1-home-furniture": {
+      "lesson": "2e14c8afb9c19caff3343abdc3fdce757819c126acfc6e2068ad2dc5ca2b66fb"
+    },
+    "de-a1-leisure": {
+      "lesson": "802910bcfdf2533c451b8df20419b57a6cfe16a0eb71d00ad325b3527e9f6db2"
+    },
+    "de-a1-weekly-schedule": {
+      "lesson": "0da1bd26556d0dcabd033d49cc88986cbfb61ab8526568ef209dbf368bd6ba4e"
+    },
+    "de-a1-preferences": {
+      "lesson": "fec8a3bfc92bec45468228a4e7e0b25a91c9de06fec26ca3330ffe6cdab8d161"
+    },
+    "de-a1-comparisons": {
+      "lesson": "960ff8a9e3f7a5cbb52bb4949cc49f732b4b7046b2db97e1912920a41719040e"
+    },
+    "de-a1-reasons": {
+      "lesson": "4aa64ca1bb5c8547463a5d7727afa705c59de486e020bc62f19a3068e05ef0fe"
+    },
+    "de-a1-connected-conversation": {
+      "lesson": "cc8ded65e86ab62a1732459dd664c4eadcda54d9df70277525532569426626b5"
+    },
+    "de-a2-present": {
+      "lesson": "e59cce2db36fe0e8d6adccd7154bd7051f4711e0be791b858f1e6ca2a819bc99"
+    },
+    "de-a2-routine-now": {
+      "lesson": "2032350bb4c60e98898200349b7ddd8ef30b86bac3518b84c756f0bac774893d"
+    },
+    "de-a2-past-activities": {
+      "lesson": "84338049d15aaa3023d0cc57b1a5b7843aa2ab0cde1b86bdcf05735f0e4dd91e"
+    },
+    "de-a2-experiences": {
+      "lesson": "656eb4f627728e47342846cf8564d1fea6d9dbf34a2a4b1b8f3d93d63cb81b3a"
+    },
+    "de-a2-future-arrangements": {
+      "lesson": "07af5dca686799ebee62f1e798f92a212749f850ba7c237a306d657b4866870f"
+    },
+    "de-a2-shopping-return": {
+      "lesson": "8f9a0e573fc7d94cc6883dfc622b45b2ae73e96743e4c8dbdae99def992ceef5"
+    },
+    "de-a2-comparison-quantity": {
+      "lesson": "4c06d423f02de19bc0b0fe06493f9c7ec9f8b922c59f72fc5f6f86cbfdbc5043"
+    },
+    "de-a2-necessity-advice": {
+      "lesson": "057a97aece03979adb64efed3de424a6f1f5fff07273c9e7d32876b697a3a7ae"
+    },
+    "de-a2-hotel-change": {
+      "lesson": "39eb84b70d33dcf641819835fba5c7c464866f1254fa0304326f3aed06c015bc"
+    },
+    "de-a2-health-symptoms": {
+      "lesson": "a603f3ef546e0fdf804873410f7f866ec6f9fadacae9065ffcde8eeac88f27d0"
+    },
+    "de-a2-reasons-conditions": {
+      "lesson": "fb6c4bddc42703cd82f2fd38e12af056b40a7326a90034ff7cbdc28319d91e95"
+    },
+    "de-a2-food-preferences": {
+      "lesson": "a187b332a28c400db506d4f077ee654e8026107e03b895c54b5c84937a2ebc40"
+    },
+    "de-a2-housing-problems": {
+      "lesson": "c89ac04646b5c2aea299b01eb4b83dd09f57f099837da5ed94fe9ef5dbc154c0"
+    },
+    "de-a2-objects-and-place": {
+      "lesson": "9653b8d7fa61cdfd66be0115e67a09ec8f79ae2fd674ffdd8d186b0c345ab1dc"
+    },
+    "de-a2-belonging-relations": {
+      "lesson": "76939dfc37c872932d29a862c4c33dff151f6c93dbab477cb30bb99a95e9d414"
+    },
+    "de-a2-story-sequence": {
+      "lesson": "ba1050f8a3648b2709dcc10cf0f981dbd090dc5cc4684f687b8a63c93a623450"
+    },
+    "de-a2-inviting-arranging": {
+      "lesson": "3806d0f056344b72faa1dfda0a78e5a5a83741990f1e4bcff01a27bba737ca74"
+    },
+    "de-a2-tourism-directions": {
+      "lesson": "9d886a19e8522aa3440ed89af009d27679be72cc1189f0ecc9db3db25a52e86c"
+    },
+    "de-a2-work-duties": {
+      "lesson": "173accf7da5bb8497da53f3b61542b127614e00b7be5bb7fe8090c30cad4a28e"
+    },
+    "de-a2-study-plans": {
+      "lesson": "15acd573ca6dbf74c1c8201dc3b69a1037edaf2fc39a9c8341379c7fe439154f"
+    },
+    "de-a2-opinions-agreement": {
+      "lesson": "061f0418ad23d1107534886ee20ae643135a03b2551223d9c9b3001be47cef00"
+    },
+    "de-a2-leisure-new-experiences": {
+      "lesson": "a685d6c73d9ad14aebebab04034f7903c50242987c48e94c0736a492f00fdb5b"
+    },
+    "de-a2-life-changes": {
+      "lesson": "39ac19e5bd2cfbf9ab7e67b36528d970a3390334e429aa91b9156e4165f7c48c"
+    },
+    "de-a2-feelings-worries": {
+      "lesson": "6c1bd0344a440f70e142c90a95f646d6e25fc21320a4610c8b4082eb49501bdd"
+    },
+    "de-a2-reporting-messages": {
+      "lesson": "f3aa6c1e68de2b39aa132b97f4ea5d3a4f72474ff063e1a8a9f6c079ebd4a31b"
+    },
+    "de-a2-ability-permission": {
+      "lesson": "f491940f03fc8b20b65a8d7d42330e5cbf3704851bbff46d5977829c7f838b7b"
+    },
+    "de-a2-future-simple-extension": {
+      "lesson": "6955a1ab261f0057d8f94c9448c76997b5894db45e8f30a6050458c8f5bdad68"
+    },
+    "de-b1-past-story": {
+      "lesson": "4c637c5763b3dce5a61c7bcc065e0a59d2b8a69fde13c2bb684715fe4c7e1352",
+      "skills": "df86e4371d4d38bc20f4eb6851c882855715440ac90ea60f5cd3e8c7f0e575a6",
+      "patterns": "afa27aaf441bd0c8316fc4701f1dd2be1462e3758f323864560469deae8fb7a9"
+    },
+    "de-b1-past-contrast": {
+      "lesson": "76192ff6eae32dbcaca97b6baeb4c32453cddc4a042c50ed978c0db6a4b37497",
+      "skills": "0f7ed5dec69631955d75cb0693ad99a1531c3f219b0a58ec25e23dce6f7a4d88",
+      "patterns": "608524be81294e7eedc71ec9bb13ed70c2a6ecceed38fa292cddd6ceadf17dbc"
+    },
+    "de-b1-future-plans": {
+      "lesson": "e8a54ee059f45b4556cf14f03123e12b98e09c11d1e866b66e8df0aaae558d2d",
+      "skills": "a383c6e656739c93455e68a05821d4945161fc04b3a69cbd5025c6f18956e48c",
+      "patterns": "788974ca644466be7f1d10c32e317d0393dbc8d6a3b5010a7dbd2a13d7d94c2b"
+    },
+    "de-b1-real-conditions": {
+      "lesson": "979f41ed5b6b12ddcc15841fa4c34338410cba0bb6c24248ad3e36e9aef05f13",
+      "skills": "93765987739c0e80aa52c5def1c4dff74003f753668a4e15fa00de348cb99f12",
+      "patterns": "e52677c21025a889e6d091fae9a003d487bd791bab887614066b90125bc3797c"
+    },
+    "de-b1-hypothetical": {
+      "lesson": "02511a231f837847b84e4ce70d6a9e5b207026aabd525392139130f72d500481",
+      "skills": "64481dcf1976c3426e8c8ac0b5984eef898b3355df5fa9ff21c1a686ec1b72bd",
+      "patterns": "78e729415612c504d303a897ddccf1ee0a3e9bef2a0a0458f0c2094d0326657a"
+    },
+    "de-b1-opinions": {
+      "lesson": "681e79700c9326e1b60017a81f741d0c447e659926f9150b553ee0711a4417eb",
+      "skills": "ccec7fe1edb1bf5e72223b8658ed886a96ee4ff530064acc7495e6da58a64214",
+      "patterns": "dbf6edf5d82248e2594411f624cbdca35efc101d6267a6a19096e92e1a9f8fb9"
+    },
+    "de-b1-compare-options": {
+      "lesson": "917e2e07c526b41b38d2aaaf50c9031af99f9545beb167138705eeecf540ffb1",
+      "skills": "df1dc00e9adb67e15405c627661347fc859fc74f786ef71f77ec53ea8599b543",
+      "patterns": "36aea0611afbd687259bcba25d834a48fae077396ffb9de299ec591331316644"
+    },
+    "de-b1-work-interview": {
+      "lesson": "6d9fab04363e1e0f6c3139cb2df15d0db6d7d89ed435dfdb262b74e8bcf0819b",
+      "skills": "1f7c15a984713f05d6a97a16e9f2de7e241ea6f4dfbf1e6c328635e50fb38985",
+      "patterns": "650a5902b914591b58b3683b7bbec85cd13428aea19ee44bad288816c87e3f7a"
+    },
+    "de-b1-study-goals": {
+      "lesson": "2d2c7196cf3686ca83f4fdfd2e9691d7966e3aff5e913be9ea52dfba60fef70e",
+      "skills": "bf8159950d0d050d6f851c1ac356581edd019510aace13cc3ab77dbfe6a80890",
+      "patterns": "2e170cfd1786a2d738fecbd24a03499b943f28665caf2332fecadd4744c041b8"
+    },
+    "de-b1-travel-problem": {
+      "lesson": "1c737bc9e734f403816a8d8db098ed48a492d3fa89f66e09bdccc0708d1a968c",
+      "skills": "3f1cbfde2d5c38a4fbbc12e82bbbc8db652f09a5f048d470b901523978b0fc4f",
+      "patterns": "a55761557f231ce3306e323a994f41423f2b255cd85cc350a590a65bb4ebb3d6"
+    },
+    "de-b1-health-advice": {
+      "lesson": "6f4fa83d96dabd7ab5a735a6d62e10eb644101028095ab5cabdc95608c3e77a1",
+      "skills": "f99700c1e2fb8a95108b8a82d9c6030a986a8a2ebb77fc74c7ac5ba267ead8f0",
+      "patterns": "66647693507f73ec80e4dcb0fcb0e60630edfb9740932d95cbbcc92d84b82a5d"
+    },
+    "de-b1-digital-life": {
+      "lesson": "ce365efd1eebe47ec4432d2a962dceb08d6457fff1b5e42a7f7d7de9cd3204fd",
+      "skills": "49b34b06437117fbf5eb5cb103630fb154fba0d938380dc93dd8fb01ed7ca95d",
+      "patterns": "c1912e0164be65d99ff5194dbb8fc11d4a4be70c0e50f5693af372b4119fbd07"
+    },
+    "de-b1-report-summary": {
+      "lesson": "0b70e4c4cb1677b774953c93a13aaa682a8180834ca52b0b187d9439bd8ff860",
+      "skills": "9a70cb0cbb072a4481f73b8c8d08cceb626637b95d69375df94488bcd2f60a6f",
+      "patterns": "d76db21dcbf40e4d089889c1a856ccff86c2802c99fc04feddc837c16d5ffab5"
+    },
+    "de-b1-relative-clauses": {
+      "lesson": "f1b481b1f6ea11c6c199d816f318affa30b2a61316958bfecc5cb651370361de",
+      "skills": "8c290005f1a698ec7134ef473c368e2088fae07a715eabf9bbdd11211e611a8c",
+      "patterns": "d0844a05832a5176311662b14070be0870ea5bc909f32a86fbb2be51ad1b40c3"
+    },
+    "de-b1-process-passive": {
+      "lesson": "eb4abe7242886e9a31197cbb185aa4bc8956b88dc0bb7ebca624fe0fdf1ebab5",
+      "skills": "64d380cc71b3881e678fe14d65b726f641dd26cf8312379e443353fdb215a249",
+      "patterns": "7486e9ebd4abd6fbc8a3710f18efd485ed64e13e8fd8b878b67e378ec83ffe02"
+    },
+    "de-b1-inference-past-modals": {
+      "lesson": "96dbcbc44a2fe851771631b2c52c88e613ec1487d99ac113a39b79f9ccfa1390",
+      "skills": "0660497ef3a5b5d17dfb2c5b607b3e0e50760eba17970cf3b9e1094b26e17404",
+      "patterns": "3745d5d453efe865a279d611ccd532fe33e262ffa46dfc82da3c658e1473f584"
+    },
+    "de-b1-news-events": {
+      "lesson": "661615aba0650d70eefedb58d68253655d21358512f3fd21ebb7deafca47fb31",
+      "skills": "67d8d55528b92ca3673b713fdcb834a911efff4993bc7789d4dd15b7f6f5945f",
+      "patterns": "6ddf58589b6f41174435acbbf6c92462210bf8ef59137d0e1ffea259a260db0e"
+    },
+    "de-b1-culture-exchange": {
+      "lesson": "2b48ca5de81fc779ef47fd9b838b0bf51c2c0279345ac2d869130520f98c9649",
+      "skills": "18b6bcbdfca27e5dfca9b26ba48b065470cc0cdd3b8bef0fca412bd322e424c3",
+      "patterns": "e4ec77814bfb146af86af5c3276b71d9d73a61ec3a45604c5cf5281cc5de2246"
+    },
+    "de-b1-complaint-followup": {
+      "lesson": "8ce5fff1f0ac6fc4013f939264b8f7561967beb9bd72260709b0f824b3991998",
+      "skills": "85d01a7cccc131ae337a56e370163437526c34b6fbcfdc1f8ecffc6a12f3a609",
+      "patterns": "51207e22bc44c7ec1ea43ab1a7e0b3ce6f860dfa54ca1fc683eaf7d9cc5d4d89"
+    },
+    "de-b1-work-coordination": {
+      "lesson": "f126db75a8e438e74df71e639d03c9ab99e84443f5453e3aae15349301755695",
+      "skills": "ab14f2b4b38dc5b7c51a365117c72108fdfff21b9d51661981fa0e50e47419e5",
+      "patterns": "d3e5200184f3b8b01e8622d69d90c5c653a58cb87a30e401a42cc160e7e147a4"
+    },
+    "de-b1-negotiating": {
+      "lesson": "e5f4a5a4d6dcc784fd8248ff2781e495cfabec2e0d0109bcfe6b70225147f732",
+      "skills": "ddaf761548a31a6a99204bf100b15b06dd7a5a9b6697c85923d6d815179eb5f5",
+      "patterns": "7c94d34c18023fc02ad438a3c88566fb3b0aa29f68dc7afc64b9a0ff89a206b7"
+    },
+    "de-b1-purpose-consequences": {
+      "lesson": "8efbc365dd7b5ec29bd0823712f88f2b0264a945c0c882c68ffe2dfd8450aa9d",
+      "skills": "4ec20b17ecf0e75a541cc6d9a73939867ecb0ecafbec4eec83d31eab6db428e2",
+      "patterns": "a53f28e0a2b6e16da988ea4084d2d7f4a5fd69b65c7fc3f240bef8fa785b1b49"
+    },
+    "de-b1-relatives-prepositions": {
+      "lesson": "dd72efa894ad77cfff8794b3f8a12900d99bad3fb2dd5192b3f29a03a81e87f4",
+      "skills": "7bd28a40c11a7379373363958c4190d4a3886495134a35739ea476d03b6cdcd1",
+      "patterns": "e7de0fd17a2bd746e5b8b1fe0ce6b45a6a97c13e4816457548cf120b7b62a8b4"
+    },
+    "de-b1-sequence-incident": {
+      "lesson": "6882e0220eca31383dfac7d9a0300ef6ef7381c6b05f6a74ae3797e7c75ceae6",
+      "skills": "c0a416574f377e32b4e2be69025448471b6ca1edc005548caef1f0b885a5561f",
+      "patterns": "d9e08a54e82cb4e0057ed652783ab75aa792594d55add8eb7c96ffe1f7c94ad2"
+    },
+    "de-b1-short-presentation": {
+      "lesson": "1df0d007adbc1b000e57bd5e1a7fb136b16c727b09f8d3576595fce997127b7c",
+      "skills": "ecbb00913dafdfab39b4fd6b9494ea742c506073667f59051b51d9705d75eaca",
+      "patterns": "b7c368c2c9af2d63d03c3f2be233ab3fa81bcc970b280c986f9ff0ba02d60886"
+    },
+    "de-b1-conversation-repair": {
+      "lesson": "56694b18a790b91a8231f012ab7aa09b2327115302f1f1b9b8c81fcb7ef97839",
+      "skills": "2e8592a76a61d256008b4dbec566481ed89738bf2219c91ddbba9657af856ddf",
+      "patterns": "949817af1fe1ded59bce97c1ac677b29ad8c8aed2dd1f2547972b9c504fd9697"
+    },
+    "de-b1-emotions-reactions": {
+      "lesson": "73f6a5315e1695d197de70ef84ef719edf1a39b402bbb8bc1eda5d40eda0ee00",
+      "skills": "390498e81fa6b548f0ad61823887ec9f4ae58b401165765a35954a0b08551f38",
+      "patterns": "a1070a7c17784247f51ba64dc4841b281a37fcc1c6dd45ef9c7fd944f6617b4c"
+    },
+    "de-b1-advice-rules": {
+      "lesson": "e73c3c354bdf4493b1c345415da27fc9b4fbbc6eaff6275669b56b7abdd69ffb",
+      "skills": "59c5164ea24a1774b6b276c4ab46060f07e052c775d3bd68a87430647199c083",
+      "patterns": "a2b5420e98cb5f7d07850979f44343030c7fa5f64e5da0ced16a17568664397e"
+    }
+  },
+  "fr": {
+    "fr-foundation-sounds-1": {
+      "lesson": "a9806d6da2c7f35eae66b895a1e1e59f2262a159f5ee94903102cdf940dfdda7"
+    },
+    "fr-foundation-sounds-2": {
+      "lesson": "8e8ca915b064b99bd5df51cdf14ad3b9d0ecaf353e1feeb732cf16abfd155509"
+    },
+    "fr-foundation-words-1": {
+      "lesson": "f24e928c04c210eb1147481ba9d1c0a39de1e85dd6fe68af9290b9a909411c86"
+    },
+    "fr-foundation-words-2": {
+      "lesson": "591dc44cac221b418afc3d5397d34e1cec27886e82ce9576862822254763db26"
+    },
+    "fr-foundation-chunks-1": {
+      "lesson": "a56dd995ebb2d09ee8d07a8555b0837e4b9ab9215edac70d3b7f4a69f361263e"
+    },
+    "fr-foundation-chunks-2": {
+      "lesson": "2d0fa95278eaa6be3689cb696d36c00cf04e895de9b4fa882f4629341e7a8ced"
+    },
+    "fr-pre-11": {
+      "lesson": "ec01509688955b969e88f7a8734dbf2252b1e5433aa1ca20424225bd622e1aa9"
+    },
+    "fr-pre-1": {
+      "lesson": "f2ef20325ac4688c4e7d39805c65ac3e9ddcb73cc63b0154ab97e695dadc9a40"
+    },
+    "fr-pre-3": {
+      "lesson": "8a7bdba25c409cede68713f0e4f9c253f96fc749ec8cbe876c1dd0876d0df885"
+    },
+    "fr-pre-4": {
+      "lesson": "cff176dd67dba34abb40d9a5047d53dea13268347325ebb6774a63b9e1d3561b"
+    },
+    "fr-pre-5": {
+      "lesson": "36462f06cc80e0d59f9a09753539aa2f3e64c014b9836880962dc511ca466ccd"
+    },
+    "fr-pre-2": {
+      "lesson": "3ff7de1da0720fcceddb663a6863507afa84580fd28b003f7bd96f89c7c61633"
+    },
+    "fr-pre-7": {
+      "lesson": "ae539405144ed9d8bb33379cc721c036f1e4d7dde86d7b411bf09222f90a2064"
+    },
+    "fr-pre-6": {
+      "lesson": "c4bd1d29bbd36a775a170603046d51f1e8d9d98c3730eed485ac63c8d81a758a"
+    },
+    "fr-pre-8": {
+      "lesson": "dca9dfa89df54bf570a88059a012f80bcaf8168b847b34ee83336927777293e5"
+    },
+    "fr-pre-9": {
+      "lesson": "2443bfa5cd5a9e7d5bded23911587edf4f28c5b05b39f21e8c8a56a172f7ced0"
+    },
+    "fr-pre-10": {
+      "lesson": "ba5a951247890c4b4b88ee370c2be0a4b2d65bc4968b14ecd87771a1b2deb8a4"
+    },
+    "fr-pre-12": {
+      "lesson": "f50855758c9f02265f698e1e4fbc7fe46de9a6ca0857a68114b4e16d28c8c69d"
+    },
+    "fr-pre-13": {
+      "lesson": "ba56952b8c158aed8fb40eb156a05ac7bed83697c588db8160a542795ed918f1"
+    },
+    "fr-pre-14": {
+      "lesson": "24287f070570164291cb53f7c803f2290b1a65fab6b21bf0df7a4aeae59670cf"
+    },
+    "fr-pre-15": {
+      "lesson": "a2e8d20140d320369862b4b44d72299dba14ad02c3e08a428f7240c1ed597528"
+    },
+    "fr-pre-16": {
+      "lesson": "501ac493bdf826aa11c480c3eb28045074482bca78e8742ea1b76a4c231ce4e5"
+    },
+    "fr-pre-17": {
+      "lesson": "6efb8c2809cd231d042c1c5eae0e14678cd4504f87819c5679f4b61b87f39d3f"
+    },
+    "fr-pre-18": {
+      "lesson": "879b1aac01a4fd26b2f9d08ac085e889a3dffbe69adfe79351cdb6c6de9501ab"
+    },
+    "fr-pre-19": {
+      "lesson": "d1f02ac533ed522527dd1d70bd1a868f789cc24908cfa7557f74f4b6b252f979"
+    },
+    "fr-pre-20": {
+      "lesson": "7274055a7f94a887395fea23141037243135bae3ba2181d654be40d9fd9b6ed4"
+    },
+    "fr-pre-21": {
+      "lesson": "86b5f3886437391e0a31e0315194e651789259a039801b991fe499f360538cf6"
+    },
+    "fr-a1-greetings": {
+      "lesson": "a7c42b2ef77a65866a7347ad8d0f4874c22ea4c97396c55a1894862350c2d6c6"
+    },
+    "fr-a1-profile": {
+      "lesson": "537143bea5fa9564eef7afc145b225e8412754572da0fade17896cfd03f8ab74"
+    },
+    "fr-a1-subject-pronouns": {
+      "lesson": "c55b2c79b476161d91000f94e2ff37ec4f1e9bbccda45c3462e066efad87adc2"
+    },
+    "fr-a1-verb-to-be": {
+      "lesson": "80702ada839fdce5de39cef5e27a5dbc1b58660a6ad84113ca7add0b36ecac33"
+    },
+    "fr-a1-nationalities": {
+      "lesson": "5e893abbcd11dd7531a4de642020e171b08dd01840af2a19d796b646d6d6c328"
+    },
+    "fr-a1-numbers-age": {
+      "lesson": "0f35a74dc06bdb0c35f16bd4b8706bade6e1950d195b2039dca130841ea9575e"
+    },
+    "fr-a1-family": {
+      "lesson": "9b1b16c19e63d98635680d411ad60b82c04007d9367b7f5a26509bb3f0dbcf2e"
+    },
+    "fr-a1-possessives": {
+      "lesson": "617da83255431f755dbced1facdcc8a3c8628e3be1d45535f40c4db709972162"
+    },
+    "fr-a1-nouns-gender-plural": {
+      "lesson": "fafbd47bf62056f69fe9381447d67818f419f8be71d9ae5042cefbd2b554c276"
+    },
+    "fr-a1-demonstratives": {
+      "lesson": "fa49527540e5b5461c8c05fb145860067e44b85452a7419879b5a20062d47c73"
+    },
+    "fr-a1-descriptions": {
+      "lesson": "c0b394fed7a346deae9406ff21e1ebc857946c5cb42f04974db16b2303896094"
+    },
+    "fr-a1-colors": {
+      "lesson": "aa7379eb56e1c083b19f15c9b34710af43104ee242bdb045cf4503e0fd7b45af"
+    },
+    "fr-a1-articles": {
+      "lesson": "4764f71df9e129e7ff3a0f3587410db491ca4646b55c7f176ef56660e71fc044"
+    },
+    "fr-a1-simple-verbs": {
+      "lesson": "18856f6d585344bacce51ce04186d5f461c98ea6e805b7bb41764ea5c51d0e47"
+    },
+    "fr-a1-present-tense": {
+      "lesson": "be2f4804f186ab214ee228c11402fc776d9cb2dc318a99368ae2684d56f2ae31"
+    },
+    "fr-a1-verb-conjugation": {
+      "lesson": "99e547aabee612f73f6b09e44614425fefac3f3efef3eb412155c36e0694ccf6"
+    },
+    "fr-a1-positive-negative-questions": {
+      "lesson": "32d63403f8d1bff9257263f302527a1d1ddecf3142beaa40852dda7250da2b50"
+    },
+    "fr-a1-question-words": {
+      "lesson": "c6f06f3c63e10870bf29fdc55546d29d08dcde0415622552683c014079b25e31"
+    },
+    "fr-a1-appointment-time": {
+      "lesson": "1a2261c135538f3fe0acf344a6a12f12b7ee8b6ab533759d9b062add301acf61"
+    },
+    "fr-a1-dates-and-time": {
+      "lesson": "b7e725133bbb5a870496dd5b49c7e2b37857d88aeeb735d2e513167a9b67c03c"
+    },
+    "fr-a1-location": {
+      "lesson": "a05f36a0d9bbdc35f3cde5a4793847bfd3e06cb5d4fe694a567ded1a9b27ec64"
+    },
+    "fr-a1-wants-needs": {
+      "lesson": "86b1289569b75c14f42c5991f86353d96cc8504272eb8774c5862a813e6fea90"
+    },
+    "fr-a1-ability": {
+      "lesson": "091839339a4903abf0c2ce246d4e2f1a939579af395eaa7b6443144087f548bb"
+    },
+    "fr-a1-prepositions": {
+      "lesson": "514b7e80ad9791a21446fbf30246fa6fb2a882b96d416b79dcabf72574da6cac"
+    },
+    "fr-a1-daily-routine": {
+      "lesson": "bb609c1f5cf953c8feb4e852d53aed972fede1f7fe3878d9931e737de336f2f0"
+    },
+    "fr-a1-connectors": {
+      "lesson": "120607fe9a86244b2ad3ef95c91503c7530c5b6cf800e128bc376441f6a74f6a"
+    },
+    "fr-a1-social-chat": {
+      "lesson": "0504ebeeecf3d6ca578b41f64f6d68b735e77766f63b12e964517c3272031b85"
+    },
+    "fr-a1-shopping-payment": {
+      "lesson": "f740ad90479543cf48497943cb1a28692f96dfac87ba7252251ebeb461e5da3b"
+    },
+    "fr-a1-ordering-food": {
+      "lesson": "9349604b3b1052c902e96f6f9f3fc8340bcb9c955fb6aee674115e3fcc3afb97"
+    },
+    "fr-a1-cafe": {
+      "lesson": "29ea8077a041a052b3a635cc96d9dea51e1fe59bcf40ea8cababeee359cee3f7"
+    },
+    "fr-a1-directions": {
+      "lesson": "8659bcf1b09467b188d325ca684357e1379ee45b4f2093175b4186e2edf19b54"
+    },
+    "fr-a1-public-transport": {
+      "lesson": "90f2933c5377ec51d5c5eddefd1095992da6a4de54933124984bc001d20fb921"
+    },
+    "fr-a1-travel-tickets": {
+      "lesson": "15af3a0fe182cdbd2fb631d802876c31ae5def49b23c65c93e2e11208e5bfea1"
+    },
+    "fr-a1-hotel-stay": {
+      "lesson": "553dc6bb03399e1c095af1e44459ab575dd62cedcd6efe1b71bd8a7cd94e1f23"
+    },
+    "fr-a1-asking-help": {
+      "lesson": "3f3916fcb3b8040a7f0ae7779e4c32cd1808c18f6fe1ecbd33ff26f38e4af1c5"
+    },
+    "fr-a1-doctor-symptoms": {
+      "lesson": "1fbe05bd5844e78abd156257e68fa19fa504889b98adc63a1b74185d137d24b6"
+    },
+    "fr-a1-work-study": {
+      "lesson": "1773e4a1d649a6a00a0ffde228ec7e58d291c0732da3fe0400886e983dacb220"
+    },
+    "fr-a1-weather": {
+      "lesson": "043091479300078e12be668df6a663c664e3a79a25f9f5d1f52b06d911909c93"
+    },
+    "fr-a1-phone-messages": {
+      "lesson": "4939530c4735cabced3929cc651a8ef3776037a1bcb43f06d861e5d0274035f6"
+    },
+    "fr-a1-invitations": {
+      "lesson": "5bb2190908e67ae4c09d29f8640b1e0a37437afc9f11fdddbad6a5d663e07db4"
+    },
+    "fr-a1-polite-requests": {
+      "lesson": "451a743d5fac2ae002dd725af03cc0f6dc5421684bf1aa1a5cdb5fda98aa538c"
+    },
+    "fr-a1-instructions": {
+      "lesson": "36efe8dfafe2e5069f1cd1f81efcb72ac813208fea3dbc04a2766fc74d2ecc6e"
+    },
+    "fr-a1-suggestions": {
+      "lesson": "c89a1ba4aa0a6edbd56a81d3b6ce9708dd0608f2c528fbf24699de3591d491c7"
+    },
+    "fr-a1-past-events": {
+      "lesson": "23e119529e655a065ba53e472613c59d7657c25cc880de969307ebc3ff54eb7a"
+    },
+    "fr-a1-future-plans": {
+      "lesson": "ac3eeb10444d9f25f805c5ff90a8da3f0a59adb5c4e25395ad73dbc5432d1648"
+    },
+    "fr-a1-feelings": {
+      "lesson": "9c9960d5b6f040907d7c9cf0255d27d040f593ffcb252db10728ddc73b86c84b"
+    },
+    "fr-a1-forms-information": {
+      "lesson": "129926fbc45e486104addf397365e36db7925379c582159943296120a6f2e67f"
+    },
+    "fr-a1-supermarket": {
+      "lesson": "e2737e1203ec15af8833680b13f3f20089ca9654a4cdf7ca92276291d483e475"
+    },
+    "fr-a1-clothes-shopping": {
+      "lesson": "d1670f1d271ef42b7ab933b88d2c475b9c77cd57de7f58d27557a1b36b9fc895"
+    },
+    "fr-a1-home-furniture": {
+      "lesson": "6a143ec832a8daea43b6c50b65b0d5b4fce1d125b9df0248814ad555ec8c0a33"
+    },
+    "fr-a1-leisure": {
+      "lesson": "ae7ca859792ad12afbc141c40b0fcd04ed9ec91a2c65e280088cea118e8eb093"
+    },
+    "fr-a1-weekly-schedule": {
+      "lesson": "540e8c351dbcc1c0f836daffad71a6e53b2b21469eab6436b83daa5f71f0281b"
+    },
+    "fr-a1-preferences": {
+      "lesson": "6285a6514ab77576df5ec5f6867c4d2d4a4ec559bf1007bfe6cbc1107d549ca3"
+    },
+    "fr-a1-comparisons": {
+      "lesson": "9d88ad7a33c7c0d3f8669182a8738ca69b0a3a61358af151d4557feea48c592e"
+    },
+    "fr-a1-reasons": {
+      "lesson": "0a10ac6b78f7dbbd2b5b30e4dcdf2b5ac3d3c1016d5311716c64fff946425e22"
+    },
+    "fr-a1-connected-conversation": {
+      "lesson": "5fba69cf95216b23bf987edc386a0aa2591ac746ddfd5e5b6ce53ad665af2549"
+    },
+    "fr-a2-present": {
+      "lesson": "fc6efbe83bd8723f75bfdc5d791d852f7ae03483317fc9aaf780632bdb3b8894"
+    },
+    "fr-a2-routine-now": {
+      "lesson": "d7dc52fbe35619b995ff587a29665cf909817187d0f13e954ebe390e92a98085"
+    },
+    "fr-a2-past-activities": {
+      "lesson": "f9cedb47424718f2e425f1ab563b77f9a0ad0834dce3a72224daa312d9558a43"
+    },
+    "fr-a2-experiences": {
+      "lesson": "446f2de3003805a4a364afb7925a1382088b23a28bf94b23148d72363e04f400"
+    },
+    "fr-a2-future-arrangements": {
+      "lesson": "d63c13a01a9d8cbfdcf6d245e9a1fc185ad6adb6cd04a8c7572b9ca29adea594"
+    },
+    "fr-a2-shopping-return": {
+      "lesson": "fc8ea1d5cc0e889fb0523bb047da4e700b26611c75237eedddd4f2f10fae808d"
+    },
+    "fr-a2-comparison-quantity": {
+      "lesson": "79c5091c584a380e8f9f6ddecf07eb87909e55eaddf6ba64d7696e6b02a2961f"
+    },
+    "fr-a2-necessity-advice": {
+      "lesson": "eecc7ed19d5204bb509e36e889944329f4b6e9da96eb308720a04a557dbba0d1"
+    },
+    "fr-a2-hotel-change": {
+      "lesson": "c7135d588791f65e82b6b130be42e7c1068763a1e06e93cd58776f41ee3b906f"
+    },
+    "fr-a2-health-symptoms": {
+      "lesson": "7e8bfdfaaef9a21f7057fe6c4997ae1819a7115864cdbc26e4681b46cfa48fb3"
+    },
+    "fr-a2-reasons-conditions": {
+      "lesson": "3056dca8a090c290aa1d89897db2fd6913ea7eda0e3f93cd51d5ba267987e532"
+    },
+    "fr-a2-food-preferences": {
+      "lesson": "e899a3a674bb3f54e41133cc9f4caa90cb0d915ae3c7b522fbccba83ea8b6ef4"
+    },
+    "fr-a2-housing-problems": {
+      "lesson": "0f256b8334745df2ccd5e8224e496b1668feb01f3a80fcb600861bce3bc72475"
+    },
+    "fr-a2-objects-and-place": {
+      "lesson": "747545ed757cb8cf9052391585f607ef992a6e52d01d64c0b01f4901c267dcb8"
+    },
+    "fr-a2-belonging-relations": {
+      "lesson": "225101b39a0bb30cc8b28974c95715650220ad87f94362e71d54b3d931d76df0"
+    },
+    "fr-a2-story-sequence": {
+      "lesson": "7a9f7e5b52ac3db225d4427b22bf7e024e72df39a48462852c702b41b828b5a0"
+    },
+    "fr-a2-inviting-arranging": {
+      "lesson": "bc60f6b590bc055bc8daa4a2034ab5de8a36f77e33bed46d4d96f838fb6d84fa"
+    },
+    "fr-a2-tourism-directions": {
+      "lesson": "5280733ccbc8bc7b3d81f7d88017dfe920c5721cfbf14b2b2413f3679fb384c8"
+    },
+    "fr-a2-work-duties": {
+      "lesson": "489492b6331f65c876c9d8e00b1e409ebe2369ef0d9c46853194131cae9f5016"
+    },
+    "fr-a2-study-plans": {
+      "lesson": "5294f8bc6df994d90bba0ac51369ffaea8d4206911d5f4b76d31eb53e75d3b45"
+    },
+    "fr-a2-opinions-agreement": {
+      "lesson": "db89eb893fd7b7fb7c059a75fc6c2a650e156e3b3c9504e4534a6bb2880ff905"
+    },
+    "fr-a2-leisure-new-experiences": {
+      "lesson": "8cdd97f333508b592a8d0658e257c4811cd064b7a3439d9da128b68b96014df1"
+    },
+    "fr-a2-life-changes": {
+      "lesson": "8b35239aba43f3739a244f8a6f349e046ca485a942cbea3e14bd07766f38af8a"
+    },
+    "fr-a2-feelings-worries": {
+      "lesson": "d6723ff4079ea9aece923911ca1c4362f011b755dbf1909bc79994d6135f3638"
+    },
+    "fr-a2-reporting-messages": {
+      "lesson": "7b82c3d6e1fc932e7b9b9713e9bbc203fd610120a8a6968fbdc769f1bfaa2075"
+    },
+    "fr-a2-ability-permission": {
+      "lesson": "77d75217dd758f62da82fdded69803391ab8f362161a6f37b587571d72933cb5"
+    },
+    "fr-a2-future-simple-extension": {
+      "lesson": "723d97498133057a08882327803abc2c4ff8afd4b43fc69da7276e8240e12fa0"
+    },
+    "fr-b1-past-story": {
+      "lesson": "cea465d031142d2ae620ee02403621f4b4ba1a2004b984b1db1b8c4e49ec40e9",
+      "skills": "9aac74e1082a3e0f823c1a5a2e6e2ff62f1078a161b1de7e26706f3da7817b80",
+      "patterns": "522a460d1544c2e51d2db71fc781a265e106deb35c9a6f7ddce3a851d0e61fb6"
+    },
+    "fr-b1-past-contrast": {
+      "lesson": "b8077d92391c1e85257df764626f6f45c790cf947fd0803789708199fbb696a5",
+      "skills": "b63369d3bff54850bd5e3d320baa356c84e596a7f9b5b653fad9bfdf78845748",
+      "patterns": "4518055679bb9fb1b14c429716a797e33eecb5c0337974065d7b67a2d93b4fc8"
+    },
+    "fr-b1-future-plans": {
+      "lesson": "dee429601bafdd63712867658ac2a3fc6fb943ad14b67218357f67edeba57e83",
+      "skills": "ffac18df9a7bc238abfa1eb8836d9b80c145b3171242ed12cc6c9e80bf90b46f",
+      "patterns": "0041f9a222892fbe12d395ee216a953bd5c008d7156895a5401c6cd4dbe57190"
+    },
+    "fr-b1-real-conditions": {
+      "lesson": "52c0f2bf51118b70e937c64ea4a58f002e59f4a801639d279b0254eddc937f44",
+      "skills": "ee3ce507220af20254ed064e8da22df74b9728effe80854ffb9e82e3a21bbdb4",
+      "patterns": "684faa9ae9a6b2436692e04ba46cac12f7a39a04626f92ca8c54c28f499e1773"
+    },
+    "fr-b1-hypothetical": {
+      "lesson": "1df9f599ef55076182e1c543243b94519ddaa40846075d02eb992160961ccb39",
+      "skills": "c89c6c9386b8954404f6603163b33c42f3f0cc3aa8aa7c732964a97bdca31605",
+      "patterns": "dd1a867682ba8fd1c4d59232bec1c40f3076563d08f139b5b08a51b3cf5a0709"
+    },
+    "fr-b1-opinions": {
+      "lesson": "80ed0a668ae154f987d9ed8e64cd417076eda8c770a98aa30e6f8fbbb5b5f4df",
+      "skills": "c3d6a21332007d3943f2ee92e870401b21e6ccd7100bc130d2969a607bfaf7ef",
+      "patterns": "ae118cf06bf50f6ed7578688ba75da78f1f0325d9e86e4d2468baddfcd0dcc97"
+    },
+    "fr-b1-compare-options": {
+      "lesson": "9891b83f57770c8b2f3b0eec8b3fdd0cc46e035b3b6b173aac3eb525357d1ad3",
+      "skills": "9df376cd98b1443bc69dc612b448338f9a892fe1d05760c64ae8130d1cd79855",
+      "patterns": "776f55734bcd79069ad94a073bb05cc6dea86ac10b4ec06bbe12f2eb6cddbba5"
+    },
+    "fr-b1-work-interview": {
+      "lesson": "7e33341e573bdadc80221c3431c7c32dc5a4e4b8add4f118d2f8dc60a7030a74",
+      "skills": "f1e355308d75ceae3ab74518f659485ef0d0d6097b547b623c0b93dc83097fdc",
+      "patterns": "b98fddf5fb665c676315b29421d494b6c210b201573ab1556a57e3c2104e9ddb"
+    },
+    "fr-b1-study-goals": {
+      "lesson": "704a90de7ab3ebe90df534465511af0a54962fe1b0d6b5e8580eb53e18baa7ec",
+      "skills": "946ff26ce4b2f0cccbc60cee6d375dd4f8762f5e6398ed330f6f13ce129bc650",
+      "patterns": "951bf8b3d065992bcb4b1ff69c50284e818aa6784cfc87a2c09a56c3f5a34b34"
+    },
+    "fr-b1-travel-problem": {
+      "lesson": "6aea10324486750bad2a2ca2a091ed8c97a94cc4e8a48bf6d7931235e6456d4c",
+      "skills": "289778f8787be875313956c2c2228bd1b8485258318d8d8c462b46a8e9245b52",
+      "patterns": "6699597c781b10c007dae4aad46353c5bfd6fa5beea8432a2c56b07954ce9540"
+    },
+    "fr-b1-health-advice": {
+      "lesson": "436f7dc8e014d591ab31a84ae58ce02a0a1f769919107f13cb9333bb7e628875",
+      "skills": "07ca99c7966c1b5bae4699f8c08e45b86e7e9beb2b838ae5bfc1e4e4941c2a15",
+      "patterns": "6fb7e8d0063976de4e84da82979effb00ae131e4349c84ff15b4f1bd763986fe"
+    },
+    "fr-b1-digital-life": {
+      "lesson": "15395f4171094db05d989139e2e3a6224a4cf7d235b8ae30eefaac10945de58a",
+      "skills": "37b2c8f290f676c02b9ddce2e954a6b9393f44c77cc17fc82f52145541632703",
+      "patterns": "098bb134415cbe7d628a016147fad48b96b96f96a24ca20505731e3c2471e349"
+    },
+    "fr-b1-report-summary": {
+      "lesson": "ae1510c4df1b807888e07fbbbf072f5d6c673a073c8a992df0d2bfdb7ca2b5a4",
+      "skills": "d3d24d550d636b1eb921a6ac17e2d087cd52cfea3162fc997ebeda957153ae1c",
+      "patterns": "c43eba79394d281a0e57007c2a3046ad90d9a646bbc620ce5a96942d2dff6e10"
+    },
+    "fr-b1-relative-clauses": {
+      "lesson": "afa2b2d4f678e20300bbf86958acab1c12f3d19df2f6d9a5d4cea6d6ac5239c4",
+      "skills": "2938915b3dff9a239dc54bfab5200683e33203211bf9a058a0ffe3a030b9b9ba",
+      "patterns": "eed8f701cdff1cfbdede4cf66a8b297ac35048ad4ac53d2820a3f9d7946955ad"
+    },
+    "fr-b1-process-passive": {
+      "lesson": "222d02988fdb69b5a561db265041c1b01a0a6873bd7c49a9007740fcee112d23",
+      "skills": "fb6b804e56d3b5d4ee77f9e5817420522648062fc6ea92ec4886183e8f3607f1",
+      "patterns": "7647dddb1a15c53db78dfafd072e638cec35f0898a25ad5a0799c08dfa486610"
+    },
+    "fr-b1-inference-past-modals": {
+      "lesson": "3175ca315f12f6166ce9e64a73ab7fdcba2dd57d35020eaf6e2a5cb2c6240594",
+      "skills": "86a5d53bb2dbe9d3a658e5fd9197ccdf4b5464b436e104ed89ecebd05cad304f",
+      "patterns": "888e4c6da5cb96c93320543aeaf1d8bcd42b0ecafd965f061d74d6f349ed11e3"
+    },
+    "fr-b1-news-events": {
+      "lesson": "a0fe8400f96ee1a4bcd6fc8f29bf4a1a518768467e6277742927e133a31b578f",
+      "skills": "fe6e22b7bf6880c205c2d86666e6ed7179e3784f4d1353597704d8b6516856be",
+      "patterns": "381586c014adc710d585b5483c6df811ae3c7679ac278247199d1d402e686322"
+    },
+    "fr-b1-culture-exchange": {
+      "lesson": "c85c430de6b4d3a895b5bffdd54a46da8dd3475f7dc59ac607658164d8c0e2bc",
+      "skills": "5b97ffcf1b4056a2dcac0440223f8b190aba5da0f0755e4dee70f0c8745e8390",
+      "patterns": "fa063a01417b7b82cf4673c701325edfc04dfa0153d66f6b989635cc965a2519"
+    },
+    "fr-b1-complaint-followup": {
+      "lesson": "289fd92859edd8ec524d9975a7c75579043c54fd70d1119348dc0840edc3b577",
+      "skills": "4722216fde32656934d46ee16dd4f436e58ec8cddf3d77c4cc556ffe0ac87785",
+      "patterns": "ca1b286cf29a65d627c83c787d66d6c0d751c591abb7d8f3bd3cf455dc1c00cc"
+    },
+    "fr-b1-work-coordination": {
+      "lesson": "d4a7feb8575f7e7c1c4e45d55457605bbc6a550c83cf19fc8a438c86962d84fd",
+      "skills": "50438a55dcc6616772588da316abf1aec36d2d3dd617a5fa1bcafe0d4c042166",
+      "patterns": "d8ebb332c4d949d2134fae0a19b02df5adf0d4ad8d49657bbc2b1aa66af7be72"
+    },
+    "fr-b1-negotiating": {
+      "lesson": "3cf4bfd46859085cb9a32a9d83a80a43747bde2fc809efe2b1f453bf457667b2",
+      "skills": "859b0aefffb2453b632cd3eec5b6281f5aab841321ec3411558ae8fac569ae61",
+      "patterns": "2894f86a7f401f612cf844d0c8c2e148af208e996f7c69e00d9322c503c2c1c5"
+    },
+    "fr-b1-purpose-consequences": {
+      "lesson": "7d4fea1723724b8228ad466ab4312d6914a1a94e45a373b01c2258a7ab6f5047",
+      "skills": "c13a2539d6a8a0e252f6aa5994f67be5245be2ed742749e237327fd055d99efa",
+      "patterns": "d2c92f97b69ee7c9708ce00234cf13615171a545d0cdd055182208a82f269c43"
+    },
+    "fr-b1-relatives-prepositions": {
+      "lesson": "7027efac201849a4c5cb000792387404aacef30fc2081bfeb1ec0bac7788f2dd",
+      "skills": "ba2f1974a01e1e71454d81ace8734cfa5ba9062ad6bc75eb2f7341d09d0825ff",
+      "patterns": "c52eb51237453e8f6e650846a2752845408acd59e449fa627bc598a9bbf33be8"
+    },
+    "fr-b1-sequence-incident": {
+      "lesson": "78e00b33f6d1f2ee3ce2b382c97763b38ed7bab1432b71ac109ba62d5b1ab3d0",
+      "skills": "bb3fcb734175e93000c69b5eef50c5762550eb40b022ef0dfc2bce927d58a4b4",
+      "patterns": "241871e63ad55c72ebe3a31b696239b1bb4d80738418e930a453c665e1045893"
+    },
+    "fr-b1-short-presentation": {
+      "lesson": "622e39c25ef1090d9139241efc74145b653b83840c30e10f954d3c5b62d9a638",
+      "skills": "70a40d0162e5ea60298414ea374b2cb5b7b49cfb12c863b1e547af3fd80f13e1",
+      "patterns": "be06e0d579ea9154a848e28b42c21604e64bcfa0ab7349b5346eccc34e1ac131"
+    },
+    "fr-b1-conversation-repair": {
+      "lesson": "9a87b2b2e98b39d9819498f6be054777150e1cf9f23d6aa274544d3bac520166",
+      "skills": "02c9057fa4125ebc0ab8465dfab0d6c79a24eb9409bda5b5f8cbcc4008a7cc5f",
+      "patterns": "18346455a541942f95fb93e060c51b0bd60b10b98af9adbe964a631212738963"
+    },
+    "fr-b1-emotions-reactions": {
+      "lesson": "8d8d6cabc1f3aa18156b0d53e9f36e8d5638b085a788fcaea8a01c6d84d4191e",
+      "skills": "981473655b7c1b9bc60e8c4c3b2e9fc0f3f76880d5018951c00abd2650fb107d",
+      "patterns": "c04cd4d5bb85ed1f28ca5a095df47f688c94d141ee8e8f9230f5696cd497e66a"
+    },
+    "fr-b1-advice-rules": {
+      "lesson": "f500e82906fa51d6ada923d6844a16383e65a4200cc8b6e85144c1e27604d805",
+      "skills": "9509616a39953f7e1e41370d560d1dbf54cbba61d321b61efa4cc857c138ae14",
+      "patterns": "dec5295970ca8ad411f3f36cbd57320c156ade87e914c0ff7861cdd6dfb210a8"
+    }
+  },
+  "es": {
+    "es-foundation-sounds-1": {
+      "lesson": "19e66ffae863e4037d9d4086f063951a3efc9dcaf4abfad0a03dca59ff960e33"
+    },
+    "es-foundation-sounds-2": {
+      "lesson": "34ac7ac3a6724f36b6357d9ff9f71a8a79986f64168533e64fe30b005316b9b4"
+    },
+    "es-foundation-words-1": {
+      "lesson": "c8554470a7d5dad6228dbb8b4cbcac7043cfefcfae925b7f9f35473cc6d3aa44"
+    },
+    "es-foundation-words-2": {
+      "lesson": "36f2dc71c2b6e238008e6f83cd6108149e7dd18fc51f2db476a535974d542383"
+    },
+    "es-foundation-chunks-1": {
+      "lesson": "2c0f9381466f8c36d72b643c64a7188b29630b34d306a82f7c7184f5d4cfe99f"
+    },
+    "es-foundation-chunks-2": {
+      "lesson": "d53ee2147cfcda043806ba1961a48a05f8814a2fdf220d39c849c597f7c316dd"
+    },
+    "es-pre-11": {
+      "lesson": "60044ef490089d892df7a16d3ddab2e4b5529c93c8f0574a752ec4786a238982"
+    },
+    "es-pre-1": {
+      "lesson": "57529737b91a0c5c7ac4cee40eb3f9d9637425a8cc52d92a3bc30ab9b5d19174"
+    },
+    "es-pre-3": {
+      "lesson": "9baba67e88e737330bafc19dfb36ec7cf7a970a9041ab5f2d2ca75d313df1cd9"
+    },
+    "es-pre-4": {
+      "lesson": "bbc49de4b3ad8b121095bb6f4e95a0f3a0e33a2a49a07300f30f108e5aa45fee"
+    },
+    "es-pre-5": {
+      "lesson": "e9ebdfa15cff7635420d2e5bb61ab53a6fad13a0a2e535b894db06a33181bcb1"
+    },
+    "es-pre-2": {
+      "lesson": "4e8d48c53187781d1d17d209f2f383efbacccb1613d873de713c3ffe8d349f17"
+    },
+    "es-pre-7": {
+      "lesson": "57fefc14aac15e4ffe73db7af1ee212370a424055adde51b3faab9da100b4835"
+    },
+    "es-pre-6": {
+      "lesson": "09ef2ce672067762076916d1df3643c45a6ef29d3d8bfccf8273203a70047085"
+    },
+    "es-pre-8": {
+      "lesson": "31acf5210cf2493bec366a973632a357a0cfb162bb42d89ddd41c57df35579e7"
+    },
+    "es-pre-9": {
+      "lesson": "3b2bc42fcc9e6ea7dc503260e6abe6b77fdd698f849e97a610344df67b3599d8"
+    },
+    "es-pre-10": {
+      "lesson": "297e891e5f27381646355182952c6759a54c80dfb0e6a9e740a8be1060befc4e"
+    },
+    "es-pre-12": {
+      "lesson": "9702f7bfafe48ba140672b7062b63a19d80a6c106b571613378f67e34b23447e"
+    },
+    "es-pre-13": {
+      "lesson": "590d6ad8209c5e27f4a040f745bdac0c2ef60e3091e834b5968fb82c32fe7882"
+    },
+    "es-pre-14": {
+      "lesson": "df7260d6caaa3979980fcdbb996d401a6bbf0172eff054f1a438dbdf336a6c27"
+    },
+    "es-pre-15": {
+      "lesson": "f276db6cb3f6f79ce5a5c56287c5aac153550cf0cd845f879cb7c8c655620ce8"
+    },
+    "es-pre-16": {
+      "lesson": "b2544150b4dbf2a1456c16467b5da8d4e992a34f8170c0a301eccc2d8fcffeae"
+    },
+    "es-pre-17": {
+      "lesson": "aef4537d3eaeef73defc8a3972a9743f62cba5797bb09fde77b091f4808ee839"
+    },
+    "es-pre-18": {
+      "lesson": "67d07e7860d15bc252fbfc9d5684a8a8a2332973289151a37ce1291fa32b9868"
+    },
+    "es-pre-19": {
+      "lesson": "5a65dff4d0d7ab420e9314af953fb4263c74e41d13181f4ef70aece81cb1cf79"
+    },
+    "es-pre-20": {
+      "lesson": "c51cf273cd2185a44a81a411e70b663b02500e2f7878bcee96df58efa8d43871"
+    },
+    "es-pre-21": {
+      "lesson": "caaace36e0365e65e98209fbbeecc2fe5a5116fb1a1e0c4fe14accad10924cad"
+    },
+    "es-a1-greetings": {
+      "lesson": "e1aaf6a668cc5a3ace77f2863d9988ac8d761553fc76e594748086c10b459b86"
+    },
+    "es-a1-profile": {
+      "lesson": "bd3d1363bbbd91c390367271c56da760cd18913dfa5863b49032c32e4a74ab71"
+    },
+    "es-a1-subject-pronouns": {
+      "lesson": "081ad9b8c8311a17885c8b1f985dd26fd91e749a6a33265759d165e6d9b87e25"
+    },
+    "es-a1-verb-to-be": {
+      "lesson": "c5e5115cc39c188449036029ecaf54f1efdd0dd7f22e183daeaa13e74d94227d"
+    },
+    "es-a1-nationalities": {
+      "lesson": "735594f9856159670c6524d9037eee97eaaadfb69bc294fa261e0c72539c1285"
+    },
+    "es-a1-numbers-age": {
+      "lesson": "58a51a33c0c93c6e4a76dbd54746637bd33a73a9b9bc627ccf018c43a62d7edf"
+    },
+    "es-a1-family": {
+      "lesson": "84ea6d3922a828a8f647dca6b6dde6ba1502937ec57759440e8b9579b982a2f1"
+    },
+    "es-a1-possessives": {
+      "lesson": "bcda7f36600d5c5add969169469da04e4dd7d7a169188985e0fab7fa2edae8bd"
+    },
+    "es-a1-nouns-gender-plural": {
+      "lesson": "9e3c4d88eaac0196aef74037c0956dacf44f4210bbab29c23c553ce5879c440d"
+    },
+    "es-a1-demonstratives": {
+      "lesson": "7894ccab6e4b5675d3700d5250bcf530a0b98792917c39329be01c1800fc8045"
+    },
+    "es-a1-descriptions": {
+      "lesson": "f33cfc38dee36df3c60401daf502d7a6348fe138289a9f6bc368a12ddc869021"
+    },
+    "es-a1-colors": {
+      "lesson": "9e14d62d2d2f83b12096a6a72321ffe15556a978bf3fec11bc479bbf9b3ce556"
+    },
+    "es-a1-articles": {
+      "lesson": "fb1418f2eebd6d7093439e919b0072343d2c73acc47a656001f9b93efabcd870"
+    },
+    "es-a1-simple-verbs": {
+      "lesson": "7ec8aceb1f398801ac687c44f754ec8a891c8d888e83f88c0f436a0cc92f790b"
+    },
+    "es-a1-present-tense": {
+      "lesson": "78821364f3245ac203d04b37fc01a9b643dde6bea4321ed7a86f9398383c8aea"
+    },
+    "es-a1-verb-conjugation": {
+      "lesson": "813d83a4f0553fafc0fc2971e6286375ad43949150dbf486b9b9d099f728b229"
+    },
+    "es-a1-positive-negative-questions": {
+      "lesson": "6a080781d790c808489b7c5748745bc5ae8f598d0a4463bac2714c4226609fe0"
+    },
+    "es-a1-question-words": {
+      "lesson": "2edeeb4a389ce2b5e4b5161e6358cadf6919ee2d6db57b3859cc04903f64954e"
+    },
+    "es-a1-dates-and-time": {
+      "lesson": "1ddaa99ee4b5cbd7f09196b793bcce6194af84c703e0df7a01b8036f0e7a6399"
+    },
+    "es-a1-location": {
+      "lesson": "eb7e9bc8f551f8d48a4ce08a0955bbb748bb76c61123984fad315de862725b69"
+    },
+    "es-a1-wants-needs": {
+      "lesson": "4cadf76d96f7e0d9fa60722f0b9e59c2c2b7a1f7340524eac3668c089789364b"
+    },
+    "es-a1-ability": {
+      "lesson": "d1071a478a3d44ebb9979cd008a28efe247bb26fa6fdc417ce44f83cd097a3a1"
+    },
+    "es-a1-prepositions": {
+      "lesson": "1a4ab4515ebeb4980be2181e85f1bc29fd1e89f9080f772a8c00a212b39f9891"
+    },
+    "es-a1-daily-routine": {
+      "lesson": "d1e47777ce44d13313e23acc76b77a48dfaf407f367e770ac7a56a99ffc22f0f"
+    },
+    "es-a1-connectors": {
+      "lesson": "64807e9c73024884e59d770109a6db4920c4214702696c1da4df8f06aa800a0b"
+    },
+    "es-a1-social-chat": {
+      "lesson": "680bd3d93e29129773f3eec55b05d9fe8759536c4cec6563088a14e74770eda7"
+    },
+    "es-a1-shopping-payment": {
+      "lesson": "79645cb3e3b3f7cc1a95ac8faad829f0486bba167dfed182b996d8a7e0e4e31d"
+    },
+    "es-a1-ordering-food": {
+      "lesson": "370dfd8ac042a3c4653bc55042a01583169813020c392a3561117c0f13f29d46"
+    },
+    "es-a1-cafe": {
+      "lesson": "784dccaccceeb0fc589da8b88fa9fa89c345542bc94d0cd0966419c97235a1ea"
+    },
+    "es-a1-directions": {
+      "lesson": "7eb8624607ecc7e4cba2c746cea55aebfead9cf87665d6b21983bee159e264aa"
+    },
+    "es-a1-metro-directions": {
+      "lesson": "69be55bf052f1e4691998944955f1a306b5af90ac7e31bbd69bd82b060aad9cf"
+    },
+    "es-a1-public-transport": {
+      "lesson": "1b3713035ccf6789f6145323040036b8a59849ca894547252ef33b4fbab1820d"
+    },
+    "es-a1-travel-tickets": {
+      "lesson": "f3153e31cbda39459ba0c70554e53d095b1645056822a76fbbd07fbb0436e230"
+    },
+    "es-a1-hotel-stay": {
+      "lesson": "ab4dc3f8c95744f78bd6058c831f702b6af84bbba3a2bcf00b310d6f6d3a614b"
+    },
+    "es-a1-asking-help": {
+      "lesson": "09c917bd9913db4195194b85d854cb20f3f76c68e2518180d4fc95ac35eaf6a8"
+    },
+    "es-a1-doctor-symptoms": {
+      "lesson": "31336ad76898ca9495eb2481416aa6a32a24b54edf139d14ace0fd8bc84dc418"
+    },
+    "es-a1-work-study": {
+      "lesson": "9c698a738c239726379aba8d36dc1541bfb5c7d62cb946796b27dd85601223a3"
+    },
+    "es-a1-weather": {
+      "lesson": "2bd98bc8be6526b65c28f6ebfe4d6f471bdfa90b2e026e2eee9ba5d75497c4d2"
+    },
+    "es-a1-phone-messages": {
+      "lesson": "734dcfb2219adb08d092c343fe0c34e6053e39657210eb2a4691755dd25e94e4"
+    },
+    "es-a1-invitations": {
+      "lesson": "4367638530ec141253e68a9b5fcde8000880a0368dbc8ba98d059b67c9f6b45b"
+    },
+    "es-a1-polite-requests": {
+      "lesson": "95af6e38e5d9fca98c057e0dade270ed3b7397dd284cb77def6534a7a71451fb"
+    },
+    "es-a1-instructions": {
+      "lesson": "60349dec9f6bf4f0c6000b12e95d4d2e07bc713fdfef38afc96514ce3dd6358d"
+    },
+    "es-a1-suggestions": {
+      "lesson": "03a64483c2b48bd3613d460b03e01d9a2d3b6feae42c7886c69e439a7bbf7226"
+    },
+    "es-a1-past-events": {
+      "lesson": "91249138ba192eab0650e794f45a71750f12e625c16c42a64b15d98675199019"
+    },
+    "es-a1-future-plans": {
+      "lesson": "2e3d36bd0bb0d56b4d25ea106d2b0355e537dcdbde4c61a0cf444ec40ba3deeb"
+    },
+    "es-a1-feelings": {
+      "lesson": "f81c17668455002e553067346acb2b518178e7cffdad0b4f0ac218bdef09ae1b"
+    },
+    "es-a1-forms-information": {
+      "lesson": "5c41e92f1108e26d26c2df6c63ddf10ecbab78aa330eda101d6f101718171036"
+    },
+    "es-a1-supermarket": {
+      "lesson": "a6c8bb777f15b1f97c15271ff3a0efc6312b37e9ff9273b2733fad6a11db4ad3"
+    },
+    "es-a1-clothes-shopping": {
+      "lesson": "5f5247695f9d681252320870e66cdc8fed2ffdf072d0849beb7d62e9b247eda4"
+    },
+    "es-a1-home-furniture": {
+      "lesson": "7a47ecb5ce70d712b68d0d1409d54e9b678871892880de1db6e937bceacd8939"
+    },
+    "es-a1-leisure": {
+      "lesson": "89e22c0f81af3c3f5adb6484e6531362a03b4e0cdc6d41c522fb5bea5401bffc"
+    },
+    "es-a1-weekly-schedule": {
+      "lesson": "7f1e599ba1d4f07e39bbd1330a0c9ff467471bb7ef2e6f4b60a25f652cae2279"
+    },
+    "es-a1-preferences": {
+      "lesson": "b969e9bb99cbc596bffd740a94a62b021139fc56f7d870508206b981506b20eb"
+    },
+    "es-a1-comparisons": {
+      "lesson": "414fc4b145aae4b73bb70c4dae075904e7c72d6995932e89c6799f3456e751e3"
+    },
+    "es-a1-reasons": {
+      "lesson": "2b7f6c84fa662543cd45920a996769540f3570033a868b705c9c8664d30f8e6e"
+    },
+    "es-a1-connected-conversation": {
+      "lesson": "bd4feb0ca5c37821d55ba4cdf8539ac2a2317f9c9c666db5f54da0d982de25e6"
+    },
+    "es-a2-present": {
+      "lesson": "e1ec3fb90e63adfca8cfaf5946fccc59cfea9b7b709b6c2a30e33a8be7afc816"
+    },
+    "es-a2-routine-now": {
+      "lesson": "bd89322634b91b5e408e090990d036dec524b47af99f19582668d7f825a220dd"
+    },
+    "es-a2-past-activities": {
+      "lesson": "b4e5d203d3486ae33a45ca8e3ec55971cd6ca098472efc2ef6d813fd89f0995b"
+    },
+    "es-a2-experiences": {
+      "lesson": "cc823771ebf57cea4b2e655f2cb90ed761354e85df195fa9af6dbc939b1f56a2"
+    },
+    "es-a2-future-arrangements": {
+      "lesson": "a7017c9150cf6b4e2a10f7dea0d87638f999d5c2ed48ec22e6c21e0c78ab668f"
+    },
+    "es-a2-shopping-return": {
+      "lesson": "85674522c9eb0a98330941e13d523defdf7941d3f1fdaf25e99c67fd0e68c2ad"
+    },
+    "es-a2-comparison-quantity": {
+      "lesson": "d9fce07d95fc507f608dba6281bedcd82db05f7ebd1b67c0702af2aca551b563"
+    },
+    "es-a2-necessity-advice": {
+      "lesson": "4a872c611923cd287e18804028b16afaecf25e001ef81d62f70b0b6dbf5bc0aa"
+    },
+    "es-a2-hotel-change": {
+      "lesson": "ca3bc033f7a6a053eec65624f374674cf625c347e831bda2020fa93110a184d7"
+    },
+    "es-a2-health-symptoms": {
+      "lesson": "24bbd63c8d66f0d0d519f39e21562583b7dee492f7e9a972f9470de146d3e3f6"
+    },
+    "es-a2-reasons-conditions": {
+      "lesson": "05a7658aaa8e9d1231fa00136233d844761f9bc5c593d389f192a6d2e947cc74"
+    },
+    "es-a2-food-preferences": {
+      "lesson": "90c273e7822c97db0e5286cd3b8e01179747def5a5dfd12b3b2f5ad468ce19fb"
+    },
+    "es-a2-housing-problems": {
+      "lesson": "4c79d383dfe76833ab3a19af4ff4041e0d4ca92d8143cdd712e91a98c2d0fd4f"
+    },
+    "es-a2-objects-and-place": {
+      "lesson": "0d04fa85e4cda092f3709b2480e04b46b4c7cc366cd2ef39c03330022bb3a017"
+    },
+    "es-a2-belonging-relations": {
+      "lesson": "9451e4eb9d58242783ad14574cf96f2e126e2b033bce7f2fad34b5be1be3cf2a"
+    },
+    "es-a2-story-sequence": {
+      "lesson": "d490cdfcbd9a4141610f1bc2ba553c8f52e3ff77480b3b7cedb16048d5a3a311"
+    },
+    "es-a2-inviting-arranging": {
+      "lesson": "5b7f4c7172c29645f82802412b2923d82ef87b2fccd7df3ef1ac997a2ebaab20"
+    },
+    "es-a2-tourism-directions": {
+      "lesson": "ee998f54b9a3ea73091818718d456bae9eb8fc7993a48a084138b9a29576b91f"
+    },
+    "es-a2-work-duties": {
+      "lesson": "b0da8a70db158710fb8c186ed20114788c9001cb94e2a5fd7e96460e1e81651f"
+    },
+    "es-a2-study-plans": {
+      "lesson": "e1418530ae71187f20afdd1a90ec03223294d3534bd10258d01753cf3621dca3"
+    },
+    "es-a2-opinions-agreement": {
+      "lesson": "7bd10f1e27464cac4fc1fe971e42fe1e483876235a30aaa7807b5923b4fe1103"
+    },
+    "es-a2-leisure-new-experiences": {
+      "lesson": "cb963cc948efb53cad045f6bb940fdcb18c875f76125c23dabaa1399cde5b1ca"
+    },
+    "es-a2-life-changes": {
+      "lesson": "b37b7a9add023703d976fa3dbc0756a7fcc52b18f4068b74ba81f0c65a3a8879"
+    },
+    "es-a2-feelings-worries": {
+      "lesson": "1b7077136c4daeea24b0fdd84c02cb24845d31801ddb23a7caf32879a47ff00e"
+    },
+    "es-a2-reporting-messages": {
+      "lesson": "29291aaf3a941a92ce715df3bac6fc18403ccb32f1350d2e6c0e93962604b46b"
+    },
+    "es-a2-ability-permission": {
+      "lesson": "aa6bed3929c356963d07eaaf590a4d758ef7d902085e095d1a86fef7232cd1da"
+    },
+    "es-a2-future-simple-extension": {
+      "lesson": "568eca7bee726319e951d973f78c3067b1edda319b8473e83b795b16e0bdda2e"
+    },
+    "es-b1-past-story": {
+      "lesson": "af40a9058c0e995150df40a1d209a3de4d7a95e5c7f661ff317465c87d7e2b7d",
+      "skills": "a4ce0508584589341a10c1caaa044b58615ea9896b5a994b427b97f5c7b1ebcd",
+      "patterns": "8ef20af779d61ed8463468618542df3ad88a5bcbb17ef055d4bf892f1d413d5f"
+    },
+    "es-b1-past-contrast": {
+      "lesson": "f29d670ddfd0c7c64c588524fa8d92edd12d59c3f30dfb35a1c38e7384349573",
+      "skills": "a98dcf523b69cdb0426019121b5aacc8e8fdf3fb3066517b837c40c7618259b6",
+      "patterns": "a6aa5ebf46c7ccaa83a4907cf3fffd4c13b6bc73d2f645c1a17e23297038e0fd"
+    },
+    "es-b1-future-plans": {
+      "lesson": "3b5f662ed570ff02ff6f077c77ab6f7cfe668e4e1a8e882d3092e7d126e33ae4",
+      "skills": "cde858377425e45fb2ea23a4986e68d8503437ad446845a92552bb8fa9ca06fd",
+      "patterns": "211df0c085aa6f978ab93bbc9a8b276c8d713dfee41e226328bbc5b64b62d534"
+    },
+    "es-b1-real-conditions": {
+      "lesson": "7a5ffcca7346bdc5f3b4e9801874727c03a6fc2a20c9ae855ab30fe161fb088f",
+      "skills": "2245e83382938ef18fe497e1d1c83bb600e9ddf806b359ef102e59937cdb96d5",
+      "patterns": "07617af93dcdd18e4979b6c2df66205fc0c044ac31f3d05fc7b0abccf6beab95"
+    },
+    "es-b1-hypothetical": {
+      "lesson": "d988e43777f96104e1161d7363d5e88e86c703ad4ac36ebb7c5723e8e6b61db9",
+      "skills": "78736306153a81cba693b66e7e7d14515e45d7931f4304b4b7e5a247ef2c1637",
+      "patterns": "e8e80fd072d76438aa1b6a515799f732509bafb689f82df8a9137c16d9682b80"
+    },
+    "es-b1-opinions": {
+      "lesson": "66762c78a3395559d570a355bcff055cb1577f39b0e4800cf02e3a81e7dbf4b7",
+      "skills": "dd107c5c9790babfcd5bcc7c702a7b78bca6514d8e84b9164c0c4fc0589a5912",
+      "patterns": "41a7f54f109bbce40fd940fe9d88b6bcf6599cb0c7841c092a3c2e45355a3d2f"
+    },
+    "es-b1-compare-options": {
+      "lesson": "83fa44554b1d5e1e9d2fe72abbec994c72e70d46cd336e7120c0e689d3a14b0b",
+      "skills": "b7d8ebcf832509f365a85d709a6c417c2426929c2a57dc91ebb78cb931ff8292",
+      "patterns": "3afd016529b7915b1b5b7a0a3d47466876c6eb76bac539ccea9dc9ca61d7f1ce"
+    },
+    "es-b1-work-interview": {
+      "lesson": "69217e0418ad4adca231df7f98100ad3e318a75d68c989b50f814195328b9b43",
+      "skills": "b4395ffafad11f670ff33f36fa003e8c678bd10662c527a6a7b2da4190a8345c",
+      "patterns": "a4ef985a59171a37082f64fea2c2efe17a0daf9ff9fe49b48779decb398b36b5"
+    },
+    "es-b1-study-goals": {
+      "lesson": "03ac61588f09f8020ab35312c65203f3d201694e7c9ab04a092c9c6e5b141887",
+      "skills": "e083215e45fa91459098d2787e2ac0eace5ec3c782dded8d161331010287446b",
+      "patterns": "a19a9139596d93f34d9641c4e5f6ac7bffda377b24d5fbbf749f0a5055c7fe6d"
+    },
+    "es-b1-travel-problem": {
+      "lesson": "e144e7386c2c4394a2c47c4ce40d7f55e21cca7a6c1b4ccb7750e246de9e16df",
+      "skills": "1aab786dde4da25c4e176ebbc4fa15e281114517398354fa2a92d8b6eee5e482",
+      "patterns": "542ec5e95749c43291eaa7edaacef5c9c7e5ceba8ba088ce2b71cbea064a7fd3"
+    },
+    "es-b1-health-advice": {
+      "lesson": "adaf4ad4743db99990f49f81c6b0f7acfd4c1e71387a88191567ab928c98a766",
+      "skills": "10a3906f62ab1471b6310924c73111b97b0edbcb8e2ce7c7b2f77acff5621240",
+      "patterns": "c9a1ecbb84f8924a71cbe251ad6d76d07a1a176dafa9402edf85af9c86a2bb4d"
+    },
+    "es-b1-digital-life": {
+      "lesson": "c0162d0a8d32034131491308acff2159c5811277a4430cae4067c321aac6845d",
+      "skills": "a6580e0a4f43b71f4958fd7baaf47e5ae68325d5a9477ffa649addada5d39092",
+      "patterns": "5ec1824c53441f9f01db27b04b7fb7f61abbf04f50afbd3d8c36e1440d452f33"
+    },
+    "es-b1-report-summary": {
+      "lesson": "e7ae530eb21f9a599ddb33cfe011b6c16e65f7c6cdb1341412e71edf2f042952",
+      "skills": "23afe8bd03b842fd0c44ccf6de0048ff825fe34535725bf961170af73674cef3",
+      "patterns": "e3233709bf0a7f332f53cc4f9d5e3c2587899e439ab5f6ec3d757c8bee8a87c4"
+    },
+    "es-b1-relative-clauses": {
+      "lesson": "faef15be489966042922b209f054eb12c94f1bcb5ca60e6d4d5e5beb7fd39632",
+      "skills": "44f58c28caf8e997b007e965708f106e50c039711d2611075f9cb43b2871b971",
+      "patterns": "d75f648ff82651f8b65912cd320dbaa044a0f54c863be5714fe0ce23469cbc93"
+    },
+    "es-b1-process-passive": {
+      "lesson": "1cb0b18afa1ae76a5e78bb615815b038f6fce83052314b7addadfe75d353d6a4",
+      "skills": "896dd61dafcc8d533e4ae3da0c9b8245df9c0a91781e948ad9943125dc7954af",
+      "patterns": "68e34d9b38e73e2867fcab2bf65a271d76b6cca3fe6b1785636b35678d3f0ef4"
+    },
+    "es-b1-inference-past-modals": {
+      "lesson": "6612a496dd80e6433b1373491cbc2fe7190d18630ff47aa8de0cf8aedef20761",
+      "skills": "301f99b3e90af8ebfb27251186b7c2cd82548ee6874a15da7beca7c7a1edd56f",
+      "patterns": "dba29020510f44d9eead077ca214b5d8c6814e5b75d0ac7e57246b1ba6ec53e8"
+    },
+    "es-b1-news-events": {
+      "lesson": "1b0694362e84e37c8e5daacd54f39766add4e4a15739f40c33b441ba17eb9736",
+      "skills": "51b77a6d6bba1994924e7190ad3d0fb057a36ff84570268a3dd7d65187e1fe66",
+      "patterns": "7c565f096af02afce4388585e84a3a7d571d11924e74817d1f332ba1fa0ebc09"
+    },
+    "es-b1-culture-exchange": {
+      "lesson": "70d9033d36b80ec7f7869c820bf918c8753a504fd64faac4704fa57de620b6d1",
+      "skills": "43fc2cf617ae84fd1870c5d2218e50dfb180fe5ac29ae5891b0ca3d82d0dea7a",
+      "patterns": "8d54abc1450ba48f0f8496dab9aebdac1526cdfab8495bc0b28395afe109be2b"
+    },
+    "es-b1-complaint-followup": {
+      "lesson": "1144c567d7262655d039ac03a891a13136ca1c5f94224b12db68ae81caa81592",
+      "skills": "abfdeddf3b8faac603582b2e28529af3f2f0c00ce67d62ebf44dffcb009661a1",
+      "patterns": "8182f8b270252761df1281509ab2380d7c18c0a929e9647831e6ab52b380ea07"
+    },
+    "es-b1-work-coordination": {
+      "lesson": "5e4934e24f4b766ee6e7c7c65f318270850581bd2a89fc9e0ae4b0fd5042bb73",
+      "skills": "cc0228feb706faccdff0691819c6210e14190cf5795cfc8d3c6487de38e5d930",
+      "patterns": "8d64ab5d6b2817a8161072d779a3551d7b736f6ed25bc38d22b1b2fc5a0c814f"
+    },
+    "es-b1-negotiating": {
+      "lesson": "f8d624f4f09b28144aed9e03c12d0ab33afe6be839c0863e1c06896b73335049",
+      "skills": "74c56d4edf6ebf496cfe617c6a52c3ff8acd88a5b94c8c61be8ae2d2829d79b1",
+      "patterns": "13d7ba1decd625e99618e54f5ed0458596c3ec30eff679c6d6e77bc2530f1220"
+    },
+    "es-b1-purpose-consequences": {
+      "lesson": "5a811d485208379070c633b1d85a9488dbde4eb1382b076c77242b4786745b85",
+      "skills": "5363fe8f5a3ea9c17883b66b16a548c3bfb9799c4b1bf5d5ccc135b9da5b3a87",
+      "patterns": "309933c223cf711bda8a339a5d44481204357b662926d8ce7490648fd14b2eae"
+    },
+    "es-b1-relatives-prepositions": {
+      "lesson": "f92ec44c1446db932479040f75fcaae306009417b77fcb7860bd2cf61c29ceb6",
+      "skills": "f393b48faa5931ddd6f728e04d85920015c01d64166895b0f2a1ba412f088024",
+      "patterns": "7d43a2e741dd5004cc61e953d757f03a351fdbf92a0c37b4806751c10c76b3ee"
+    },
+    "es-b1-sequence-incident": {
+      "lesson": "8d888c2db1426a591634e062d195e79ef9f65d0142b9d0b99816881307fcd55d",
+      "skills": "44da04f7bb8d16fa360f85aa5f4a4fa5d2c2c88c0a9cb45e69ca5f4d2f6bceb2",
+      "patterns": "668fa16654ec5599aa169dd1e573a99c35ff77ba5fc02f03860247db70b3d282"
+    },
+    "es-b1-short-presentation": {
+      "lesson": "971f5a3415e611bcacb7a73f280d2e1f404d26d45fbbcdea47d119a95451d18b",
+      "skills": "894892c236d7514a334b939b5c3a51e8bef1f7ad371c108ff0ba8e17e94fca0a",
+      "patterns": "19dc8a12282773317b7b9a92ba1b5ad919f8c1772e1ee1e25229aa1efb4935e3"
+    },
+    "es-b1-conversation-repair": {
+      "lesson": "f6afe0a361985626d6f2f66553dd9d76cf3a9d13e88b99a55d9f496701643acd",
+      "skills": "126b9cd403c6a6fec542d53ed9d3db7f852a1d72aa81d6324a2ef475df5a5edc",
+      "patterns": "fc9d947d1f13c0666084ca721c843f0bb3d994629ec1007790d8ebd7aa6ada7c"
+    },
+    "es-b1-emotions-reactions": {
+      "lesson": "ab298ba10addab566fdd92fbcd3ba403d557d5e6c01c63f49754918c415784b6",
+      "skills": "b98404ca9098bf94e1a5a5fe7cea866ebd5db802185220dd27759bb9a8cdcb16",
+      "patterns": "846145806b38ef64326879d7a218d3d3c9edf047384b6f435229da27bb24a1b5"
+    },
+    "es-b1-advice-rules": {
+      "lesson": "ac444b8199ed9f40233d1cf734e0cd263b46665110b63e341c84b82b0af11bf8",
+      "skills": "7c7b41fbdde2e452683a65e3b7891d733ae7bb971eb6803131d652dc76af6a5b",
+      "patterns": "e85f7b65ea6d8422820a27a3282175a91a8a433b6a3aabb7b9e977033e454fc2"
+    }
+  }
+}

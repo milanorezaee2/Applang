@@ -1,0 +1,181 @@
+{
+  "description": "Separately authorized Russian/English word-lab repair, after German repair and English A1 phase 3, 2026-11-26.",
+  "inventories": {
+    "en": "e807b7669247711fdfa5fbba913b332ec661d6fe65b2378325308fd9df31b662",
+    "ru": "0f047cf58c903ba0b3560381f612338c1c6069c672c206d400a11a5d49476ac5",
+    "tr": "435b62be982acda6790b3af403773ed39d019915950cc04488b97f8e1e939bc3",
+    "ar": "51a58254cbcdd85eed579511a1c551ae1b394e6df301364ae5654eead103ad96",
+    "de": "ac763711d24834355f99a776e6b020641c72eaca26dca03b83b8ec928f81e6a7",
+    "fr": "abc14ad3e7d62d461f4dbf23744d456ea1bc919e83934875ed1c6c6bde79a801",
+    "es": "99ea447c9a26b41391960d14caf4af6ebfc69327709ae1e0023ad46e39699bd6"
+  },
+  "german": {
+    "core": "1bedb7127f5d1d29e10fc07663d6beecc643b1bf789cce94faa6e90f41db8ae6",
+    "cards": "cda6fa5fe690ddf02e2782b2df652e1afdaa2422f968a6e64fb7152fe1b1103d",
+    "unresolved": "7fa8ee176f8822a46b345eaef19eae6220ad28a41e551d9cda213b3e2b5a25de"
+  },
+  "languages": {
+    "ru": {
+      "before": {
+        "coreCount": 105,
+        "cardCount": 1453,
+        "coreIdsHash": "6189d0372b0051f76baa24b4ad6ad5ecaa84ff25e794db94c11cf6bb2d98ad78",
+        "cardIdsHash": "24b38a5f6348d9ea324131af0dbe7677f44eed163d5d747568a7139be5ff2568",
+        "core": "6bedf6c25949ef9115fab3526fc367c94acba60ff12e7f065850d1afea38543a",
+        "cards": "3934798caf2ade83522c6f02df6e55ae7fce33e1a50aca6de24e2e66fd5e0360",
+        "unresolved": "05e73ee1435a7ebde479b1ab2b9ba1e37bffef77f12d80611fc7ab6a8ae84f0c"
+      },
+      "after": {
+        "core": "8369d68a3ee0bf7b853177ba834a83a0407f601a1e9f8acc6d8456afd4a88488",
+        "cards": "fdf86aa3f3a045b19f97ffc40bb76fbd9fb90b0ba0da34e23ae0daf3554bba4d",
+        "unresolved": "d0683158ade2e5d1c11e41e04931cc9468e67269dfe00910acc8f56b855ea012"
+      },
+      "addedCoreTargets": [
+        "два",
+        "четы́ре",
+        "шесть",
+        "во́семь",
+        "мя́со",
+        "сын",
+        "воскресе́нье",
+        "час",
+        "по́езд",
+        "до́рого",
+        "о́чень"
+      ],
+      "addedCardIds": [
+        "ru-word-мясо",
+        "ru-word-сын",
+        "ru-word-воскресенье",
+        "ru-word-час",
+        "ru-word-поезд",
+        "ru-word-дорого",
+        "ru-word-очень"
+      ]
+    },
+    "en": {
+      "before": {
+        "coreCount": 119,
+        "cardCount": 4279,
+        "coreIdsHash": "d96a8ed62d6bee79436323700d3008786471ac6be57c82e9237ec319bd2fb336",
+        "cardIdsHash": "5e29411d1ca837f3e1e86f53f32e29621e6f51bebe2ef2858e3fff586402bd6c",
+        "core": "11b7910c6fe845db65a82562360431bff1f51ed2f9a6a2ea573fa67d84435400",
+        "cards": "8dea6fb2dfcbaacc0834fcce2d2fb09de551c788ee350f9cd8fb12e20844b41d",
+        "unresolved": "3976d41c53d7ff7d2674ae91fdd1b42c1fc7131fba1111bfa1c4db014ae01f37"
+      },
+      "after": {
+        "core": "e46a8302422088e963f6c1ac8a18ca264bf42700788c49d6493f1126bb4b3088",
+        "cards": "3d64ad1a84635c1bb39bda48ddecef7dfc1b4f34950fa818fc31758e0d87cbf9",
+        "unresolved": "7419c843966ceaff9084c5ea646e0b2cc68a63cefefd088144d2f8017652874c"
+      },
+      "addedCoreTargets": [
+        "first name",
+        "last name",
+        "spell",
+        "address",
+        "eleven",
+        "twelve",
+        "sandwich",
+        "sugar",
+        "month",
+        "turn left",
+        "turn right",
+        "card"
+      ],
+      "addedCardIds": [
+        "en-word-month",
+        "en-word-card"
+      ]
+    }
+  },
+  "rebaseline": {
+    "date": "2026-12-12",
+    "reason": "The ru/en follow-up repair snapshot (RU 105 -> 116, EN 119 -> 131) was already stale at base commit 5b99e6cb, where ru shipped 108 curated and en 128. Course inventories also changed deliberately under the approved Pre-A1 neutralization (EN 04/05/07, DE 02/19, RU contexts). Re-measured 2026-12-12 at release 141 state (post-5b99e6c Pre-A1 refinement + chain alignment + lab insertion): all seven inventories and the German payload drifted wholesale with the releases (de curated 136 -> 138 is recorded in the German repair rebaseline); ru curated 108 -> 111 (priorCoreCount 97 -> 100), ru unresolved 15 -> 12, ru cards 1459 -> 1461; en 156 curated / 19 unresolved (unchanged counts; cardIds re-pinned 4753 -> 4780), en priorCoreIdsHash unchanged. missingAddedTargets stay empty; surviving additions identical (ru 11/11, en 12/12). Any FURTHER loss still fails this guard.",
+    "baseCommit": "5b99e6cb6e0f0099c054029fe4f23e31879029e8",
+    "measuredAtBaseCommit": {
+      "ru": {
+        "curated": 108,
+        "unresolved": 15,
+        "cards": 1406
+      },
+      "en": {
+        "curated": 128,
+        "unresolved": 47,
+        "cards": 4309
+      }
+    },
+    "inventories": {
+      "en": "06f541791b119f518294891dc8c2f7df15c58ccfa7a3b59e3c8860890d186a63",
+      "ru": "dc80930a406d6dd33da1a1959cbbb2f32801470c56414cfce2868206e54470bb",
+      "tr": "2775f2e311071a3d1fe3dab6f784d152f643547569b72bdcae410365e42d6857",
+      "ar": "ba32229457e6fe4d1da7b5c61276cdaab86534e7db962f142ded6cf56f4db57d",
+      "de": "440d5f1530dd4d02a8c9ba312c9760ce02a97a68673d69c6e86eb4de4df9cf69",
+      "fr": "739ae50dcde4a532f0a4b01d48e38f006a745d0043334d22aba8127e7791609f",
+      "es": "b330853b1357e31413bf6016c0153170bb94327671a9bab4620f37d862953097"
+    },
+    "german": {
+      "core": "1bedb7127f5d1d29e10fc07663d6beecc643b1bf789cce94faa6e90f41db8ae6",
+      "cards": "cda6fa5fe690ddf02e2782b2df652e1afdaa2422f968a6e64fb7152fe1b1103d",
+      "unresolved": "7fa8ee176f8822a46b345eaef19eae6220ad28a41e551d9cda213b3e2b5a25de"
+    },
+    "languages": {
+      "ru": {
+        "coreCount": 111,
+        "unresolvedCount": 12,
+        "cardCount": 1461,
+        "priorCoreCount": 100,
+        "priorCoreIdsHash": "09838d50be912a569cb18f2acc758b752e4a82aefeec129c2abcae47a11d1b59",
+        "priorCardCount": 1454,
+        "priorCardIdsHash": "fe3276bc31c89aef0cb4c3b9b1363d4abe9abffb88780770aab283b9ca909f33",
+        "missingAddedTargets": [],
+        "survivingAddedTargets": [
+          "два",
+          "четы́ре",
+          "шесть",
+          "во́семь",
+          "мя́со",
+          "сын",
+          "воскресе́нье",
+          "час",
+          "по́езд",
+          "до́рого",
+          "о́чень"
+        ]
+      },
+      "en": {
+        "coreCount": 156,
+        "unresolvedCount": 19,
+        "cardCount": 4780,
+        "priorCoreCount": 144,
+        "priorCoreIdsHash": "de73ece8573ed07d739d71c411283833513c19d7f2a4af3b4ef4cb6c08ec92f8",
+        "priorCardCount": 4778,
+        "priorCardIdsHash": "cf79aa67a47d9f2a5469625129877105f2c128f07fafab0264096a08962f6dc4",
+        "missingAddedTargets": [],
+        "survivingAddedTargets": [
+          "first name",
+          "last name",
+          "spell",
+          "address",
+          "eleven",
+          "twelve",
+          "sandwich",
+          "sugar",
+          "month",
+          "turn left",
+          "turn right",
+          "card"
+        ]
+      }
+    },
+    "floor": {
+      "de": 136,
+      "ru": 108,
+      "en": 129
+    },
+    "measuredAtRelease141": {
+      "date": "2026-12-12",
+      "note": "Follow-up snapshot (RU/EN/DE payloads) re-pinned to the release-141 lab; release 141 rewrote lessons 22/31 and realigned the Pre-A1 chains.",
+      "inventoryRu": "dc80930a406d6dd33da1a1959cbbb2f32801470c56414cfce2868206e54470bb (was 90c8f63883f7f107c87164948b5920fa05a5fbf1752ac4dbe6a52710e5b61d9b)"
+    }
+  }
+}

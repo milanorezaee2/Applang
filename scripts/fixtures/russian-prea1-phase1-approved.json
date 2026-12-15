@@ -1,0 +1,10 @@
+{
+  "preHash": "ca591f3c8584cc249a16919aaf4207ec07cdabc25e2b74702bbfd5bcc775db67",
+  "rawPreHash": "6b8001e8788719bb584da75eab2f545ee0f793cd7db3634a7bb123f241fab412",
+  "rebaseline": {
+    "date": "2026-12-12",
+    "baseCommit": "15acf9911539f320440795290b1569ee3c86e6e1",
+    "reason": "Release 141 (\"Align Pre-A1 lesson chains across eight languages\") realigned the Pre-A1 chains, rewrote lessons 22 and 31, bumped all room/practical revisions and expanded the lab; the 2026-11/12 approved pins no longer describe the released course. The released bytes are now the reference; app content was not edited.",
+    "changedBy": "owner-authorized re-baseline (2026-12-12)"
+  }
+}

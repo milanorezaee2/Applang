@@ -1,0 +1,102 @@
+{
+ "description": "Before the narrowly authorized German word-lab repair, 2026-11-26; after English A1 phase 3.",
+ "coreCount": 138,
+ "coreIdsHash": "1228bf49fbe54f59769afcf8c8457edbae3c3306ce6b6f08479165e157ac1fcd",
+ "cardCount": 795,
+ "cardIdsHash": "40e63a4f28350673f103d0f75a7bf28d3485740c058faaca716d6855c98b1dfd",
+ "germanCourseHash": "d4371f63d0cda399dfc67eb7176d28e63047b0060697b9075e4bdfea98d611a7",
+ "protected": {
+  "ru": {
+   "core": "6bedf6c25949ef9115fab3526fc367c94acba60ff12e7f065850d1afea38543a",
+   "cards": "3934798caf2ade83522c6f02df6e55ae7fce33e1a50aca6de24e2e66fd5e0360",
+   "unresolved": "05e73ee1435a7ebde479b1ab2b9ba1e37bffef77f12d80611fc7ab6a8ae84f0c"
+  },
+  "en": {
+   "core": "11b7910c6fe845db65a82562360431bff1f51ed2f9a6a2ea573fa67d84435400",
+   "cards": "8dea6fb2dfcbaacc0834fcce2d2fb09de551c788ee350f9cd8fb12e20844b41d",
+   "unresolved": "3976d41c53d7ff7d2674ae91fdd1b42c1fc7131fba1111bfa1c4db014ae01f37"
+  }
+ },
+ "addedCoreTargets": [
+  "bin",
+  "neun",
+  "elf",
+  "Kuchen",
+  "Tochter",
+  "Bruder",
+  "Telefon",
+  "Abend",
+  "Wochenende",
+  "nah",
+  "links",
+  "rechts",
+  "Platz",
+  "Zug",
+  "lernen",
+  "heiß"
+ ],
+ "addedCardIds": [
+  "de-word-bin",
+  "de-word-kuchen",
+  "de-word-telefon",
+  "de-word-abend",
+  "de-word-wochenende",
+  "de-word-nah",
+  "de-word-platz",
+  "de-word-zug"
+ ],
+ "rebaseline": {
+  "date": "2026-12-12",
+  "reason": "The historical German repair snapshot (138 -> 154 curated, 795 cards) no longer matches the shipped course. Verified at base commit 5b99e6cb: de curated was ALREADY 136 with 35 unresolved, so the shrink predates the Pre-A1 neutralization work. Re-measured 2026-12-12 at release 141 state (post-5b99e6c refinement + Pre-A1 chain alignment + lab-unit insertion): de curated grew 136 -> 138 (two new curated targets came with the released content realignment; previousCoreCount 124 -> 126), unresolved dropped 35 -> 33, cards 817 -> 820. The four documented missing targets stay identical (Kuchen, Telefon, Tochter, heiß); 12 of 16 previously-added targets still survive. Any FURTHER loss still fails this guard.",
+  "baseCommit": "5b99e6cb6e0f0099c054029fe4f23e31879029e8",
+  "measuredAtBaseCommit": {
+   "de": {
+    "curated": 136,
+    "unresolved": 35,
+    "cards": 814
+   }
+  },
+  "coreCount": 138,
+  "unresolvedCount": 33,
+  "cardCount": 820,
+  "previousCoreCount": 126,
+  "previousCoreIdsHash": "cc36f35ad299a37853c3dc7dcf3144bc31ee32c8fe639e00e3d983c286324f6d",
+  "previousCardCount": 812,
+  "previousCardIdsHash": "56d3f519de24fb0e6fe5f973d6e2c0241483aad8c83d687ae77ab2d5f84ea88e",
+  "missingAddedTargets": [
+   "Kuchen",
+   "Telefon",
+   "Tochter",
+   "heiß"
+  ],
+  "survivingAddedTargets": [
+   "Abend",
+   "Bruder",
+   "Platz",
+   "Wochenende",
+   "Zug",
+   "bin",
+   "elf",
+   "lernen",
+   "links",
+   "nah",
+   "neun",
+   "rechts"
+  ],
+  "germanCourseHash": "1f1d0b9b47ceb939534f258aeb76fad3415f6cdaa2adedb032d6f6f83362b61f",
+  "germanCourseHashReason": "release 141 (15acf99) re-aligned the Pre-A1 lesson chains across eight languages and inserted the lab units at 111-120; German course payload changed with the release; pinned 2026-12-12 (lab units excluded from this hash as before).",
+  "floor": {
+   "de": 136,
+   "ru": 108,
+   "en": 129
+  },
+  "measuredAtRelease141": {
+   "de": {
+    "curated": 138,
+    "unresolved": 33,
+    "cards": 820
+   },
+   "note": "release 141 (15acf99) \"Align Pre-A1 lesson chains across eight languages\" and its 5b99e6c refinement, pinned at 2026-12-12"
+  }
+ }
+}
