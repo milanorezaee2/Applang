@@ -1,0 +1,6722 @@
+{
+  "de-a1-nouns-gender-plural": {
+    "sentences": [
+      "ed423e69a9bd473a48594b06832ddd153b9663c48f1d244fd73d702d7025ecaf",
+      "04d223dfbe5ba835d9833c300629a45e0f81d45a5b0c4c6f225234b63c398ccd",
+      "fe34d5a920d3e7c098503e1d9138bd3cf25a08e1467a84b34101e74870aa7008",
+      "1661dbc77d0e7ad81f382a6025eec06e2146d436917f716597ac7e6c444c6b08",
+      "cf714f768b0febaa1989da00771d1f938436f85a03c9fd85d06bae06874f142d",
+      "f1563f3b4cd901fa98554f556bf575b4dfac0516ac6b23be5363384239b7fdb5",
+      "015f8fb89bf2ec036fa83d6cbeeab389acb52939e7b7eed531048ed97a58d78c",
+      "6d297c44293ffbfc7db73f8fefdd5088cd25835b063348203b72d2c44c4138c3"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "de-a1-articles": {
+    "sentences": [
+      "5633ef112e7bc1acf2b5aa516fcbf126c8695289626456b19b06c88dbe53aef3",
+      "836818c10090392a98a96fd78727ab5b0ce9eb56a7cffe7c327bb0c40c2cf3a6",
+      "9fb99628c49cbdf4bbee67c52c755186d33db496fa8163955db35db3331e7cc6",
+      "dcf2ce180f3b3bb2316a4ce0c5760c1ce143a0bc53de452e862eef1d7b9b20e8",
+      "57c7ec8b8852366dc9ea6c9cee69c0c5e44a945b37f021631857e3f74122bb67",
+      "5de8493fbd93f95d9c134d666283b4cf137db0523eaae534a8536d8f3ad1292b",
+      "02e792dbe65d10eeee75eda6a043a811bd65e948f855bb37004e5e542007d417",
+      "cf90561fb0d7994f04818fc5149daf402cf8a978e8debe636beb4f753fa78d3c"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          1,
+          -1,
+          0
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "de-a1-demonstratives": {
+    "sentences": [
+      "2ceb93664ede2a9498d76030a5cc098a12adbcc8590ff3e27f6232dff45d4f3a",
+      "50220459425557652d4123690d9515622da97df3d5a3987403028af8f6cd3fdf",
+      "b9a7f9d8e1fb400c32f4206da3a18098a944234a88570e393377ddc690d77b30",
+      "6ef2b0e7f0c52938e81c114fa0640a402b3266497bd32f516dbd3771172b2605",
+      "c105ac2b45542eaa6fb84e69905068507f547dfa86387cbed26b60a9f4bd9069",
+      "ad90bac693901243b496720b7e941da91066d67d4eb8439bc0514fe6dee6ae1d",
+      "55d271ba5bea8e0b0341bcfa6124d19c89ee6bbcf56c94e0f1be1a99981b78d0",
+      "0dd5d5c999a6f89072f1c9c7c58cb745aaecfca124d96324f64d4caf13e8f601"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "de-a1-descriptions": {
+    "sentences": [
+      "0032f12fc1fee51ac0b29ff77810a8255a8e2bd0ae1da9c129e0eda5f6620bc1",
+      "637031307fb70b3a1c2d6150557c7b99d93c0b6a089cd6d4ac1bb29894dc3017",
+      "aa3f0f28fb6fb31d46526e3a7a05082f34726d034d2e7d8fe27cb4a0f85a3a18",
+      "a9e175a4abd6faa406b02dfac626b09ada48c67080890f0e0d218a7cc4576349",
+      "61cec2fdbfce65ab1b104091a277598791699441b3862f6682216cbf7d539acc",
+      "961d22d67a94841a7a6983476d6072718bf003c8b8770708bc473155ae155ead",
+      "b8ed9c7732e6fb1ed8b10b0791910112442130124a13ee006652c2d63adc5a50",
+      "57cac4138bea3234d1a7842ac3baf4f9dd9c07872b7b828e7fbc279b8f56815d"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          1,
+          -1,
+          0
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "de-a1-colors": {
+    "sentences": [
+      "1183f17352e9dfda8492a85faff286011623dbb10c8ee25504f64fdf9838fed6",
+      "bb16d64187e0825d14e63223ff25510d4c94ca3fbddb9f405ddfc08680a58c46",
+      "cf648848218262a556e43010db07a787bac1f1fed7a177b520930964ecc409a3",
+      "b238403045ddc10de9f73aac801a82a6d99d6fd57155295d97c4b72ff07413fd",
+      "dc0d7e747e6ccfb21bd53ee8ee3252bc1b4bc07c2273f547fc1a8bfa0dc837d9",
+      "5a5e2754bab3578c4dde6ba6e3d6ca528a10b9cf25d68a75547c1bdb36a7458c",
+      "0890443752ea61d36eca41e5fae8b065ce138603cc56731e8b9a459fd8953683",
+      "2dc3c701ef4bac39b77f0f52cbfdbc9615c480180451be91ec89532b6e9e118f"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          0,
+          1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  "de-a1-feelings": {
+    "sentences": [
+      "c06897fae7234d7323c5c65157b05823d4698b6a4fa6dc622076e69abd7c7729",
+      "661889bf507f9d8478971270dfbd9b7ace638246839ea81cb49283885ddc542f",
+      "57a483870213ced01328bc293d35bc3391026e79ab52e8bf8d02d3134ba1d16a",
+      "f3768777139125f72219ef0e03648b8c667634a1250a8252d0499484318c0385",
+      "9d30688fc72c7380d66bf4b4dd98758bc31b30bcad207a2449fdb3d5fc8118af",
+      "a5556f777ab225edf653c53f57d94df4dc3b76eb0b7d575227e6dfdeb0c25a7d",
+      "0d97d0646c6243be60f404cbbec1c1a5c6f780bdbd0225f719782c99915b8b3c",
+      "852eab8d56308e5199f44298b633d072041e5a012bfb4c837e795a8084b5cc57"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "de-a1-simple-verbs": {
+    "sentences": [
+      "2cd4635ed7580c59999639d0873394b9cc8abb1bf2602c2b5b695e0687c611c8",
+      "f2a66ec45efd7a65f847f82c48f0a5297cb5cb849a17e672f39ffbc191890d63",
+      "fb9f47762a5e9f5272f033bbc8170f4a1fc454c27ef57660f5ca81f0b30fdb53",
+      "1d78c4980dd6fcb69b79142ca2bc3018dace585861ea72737ee73c86ec855998",
+      "48263de903f6247f969f57544f75d6a4fac733083e2a508ed4b5002a86824fd7",
+      "1a52613e2f9bbe11ef178dcecf1cb005dacdb80ba73a53fd7854f4bf55c97687",
+      "aaf5ef9eb5b911d6b0496b1f9a4a05ab4c7caa85bb46d9ba1c46f3dfbe04af3c",
+      "430733c6b1ade5635e621a4730ad8b5be7dbe88197cab277c1d6893169e31fb1"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          1,
+          -1,
+          0
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "de-a1-verb-conjugation": {
+    "sentences": [
+      "ee279d7d0570bd341658f285eed8c084ea00731bd140f1d6d11509fa28660e8a",
+      "5c757fb0256a825569abadeffa218ed2e9b574cf2c58641764376a980e24e7d5",
+      "effa6c78065aad1df6431d52548daedd76cbc8e7bdde782fa36f1a2eb592488e",
+      "faac4a5872d0374502257d04e8b515ee57733ed1f02719b04d6d39590bcf14dd",
+      "6a04fd853b6a23b61e18c0ac8cf1be95950d75791c224c687a3424d46fd9996f",
+      "9e10b77712d68f0556340ef1e0a98ff5409413e9450200339db032316e953876",
+      "a23dc53af2367d711aed4716d9f392822188b1728d5f860e475821868205994d",
+      "ff5f006413d4b790d4a7dc0db0312315274e37fbad20bd751aa454deaa20ffaa"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          0,
+          1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  "de-a1-present-tense": {
+    "sentences": [
+      "5fc11751c45a091e8c4c25c0782e972a34f44276dac9b17803e18187d2a0e2dd",
+      "80f39f909a9bbff65689aa342f562d6a5f033443c25b2ffd46070348d2d02fe0",
+      "7f61ffaa269c16a3a031ff086062bfa4c3d859d3824b28076c101516a8051835",
+      "5f428352a3fb173ffca11a3bef7c42dda3b0aacd545535672b035b12191ab193",
+      "72664fbb893f786f34c082b9515e067a3fc2b52562c59eb78830a2d4e900722a",
+      "c81ce667b434f0168b0d76dfbd7155482de75ea1e89fb42939c27236ca15cf81",
+      "f9e010e87bba61cc507fccbbdd308676670823fcbf22ca092f89e02bd9d52f45",
+      "48cc6b0855914d160f2d92aed86a0efdf90e541945ca27290f17a0fea622e6c7"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "de-a1-positive-negative-questions": {
+    "sentences": [
+      "cab9005e473b55482d2fe8bd71a8f96089a5a8be733f7c7053ee339bf537bacf",
+      "02cc952ba022fc78d8816c179e0614cf7ee936f9986673c9c21f143b178b9a56",
+      "68b5634972a8b54d572435bce93ba1b59698f586176da332184b4eebebbb27a6",
+      "fd09a0f57f80e1c82f2f0e9d3543f3c836caff315d8893654a96034d3b22f6c9",
+      "80385b0edf446801343d562055fa0d66072685367c68ba71c7e9ad9e9dc3ea63",
+      "b95ab51bcb8c2382b61c17b689b0d67e662074c232a628e460917455580b491c",
+      "591f70eb5f1a0a661b746ba6799e337f54139e848c31eb40f35b1e71fbac780a",
+      "da78aecad18877832b23fdca10348e32e3cd530dcf7dcf309b0f82469f8e9c4e"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          1,
+          -1,
+          0
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "de-a1-question-words": {
+    "sentences": [
+      "e4efbeebb3d91537f446585b8b283ab174e70af6f23e9c12e3ba6f825e5b8a69",
+      "c2b91118daee1eabb32ea371cc0ab8cf43687026cfb36a9092a5ee2f7830641b",
+      "943b18ffd10b0c796f6c994722ab8ccaae9b4555e8c03275dce0f3451c17eb56",
+      "9f92b45a25f5540b25dd26f91baccd6139079f759c28bed96fa54d90bdac15af",
+      "4271ae3f160d6e58be7de68ee94127f10099e4903bf95dfb08067f932d320294",
+      "40f86a606b1a5f49414347a8127e3eae803a76d0742021be8405f8001f89213b",
+      "0d01f4c3858bb9992acd7afa0cb544642ea8bc27e3af6b78d80825844fe630f5",
+      "622db4b17b0a21d968d416ee864cad3cd03392b64e3c88e9af9a5a22f7c0183a"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          0,
+          1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  "de-a1-wants-needs": {
+    "sentences": [
+      "57d90c24d097da386bc37b5a35a0892f63b934147625ec24d98f05ce7a409342",
+      "d2d96c1009eaf7493bbcaba2613b1be8f636fd074ab25b3326ed690ef219b1a6",
+      "bdbc8b4e9b53854b92bcb2e529378bb7920e6554504a0d83b2181759ea43cb88",
+      "141c51b213d29f6b1727141725b31484dfaf37b9c7e6b6f30acb1b26535564b6",
+      "f4d28b581381d265e92182182bd657f377158f2140bc4bf5cc5ae592e9c98b6a",
+      "ed05828280b28a7831ddf136617654ddfa95b5ca8c5f0019b41950597a458916",
+      "814ef9926480344cb0cb050ef7e254fcd18fdb21c850d92271259f5342745518",
+      "66483e5cda255a7154b8a93f02a72f819db04b4cb7d3696d89537e50ce0974eb"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "de-a1-ability": {
+    "sentences": [
+      "c1ef05c0b0bc4571edfb67fcaf207e1d2d91b69a7774aed442d14fd2c51790c9",
+      "71ee81d122a78fc6a4105a5bb7f992ddfb9704db579b6b9d12e0492ac3d8ada4",
+      "afe9fc49bf826d94db8143c1c5b0c0bf3d57a0483b0550c9f722881d4c30601c",
+      "8cc03e15e51def91a5f45de5562e1c64c1dfa3ad4b88083e2be513a8b385dd25",
+      "bbcd7abfd7abe25b4b9c64858a1ad10e8d77ceea88678125cc840b1c59446061",
+      "0095711de1dc0a0b07a62c9786a6dc51cafbab98042beca598ef9be8bad45b2f",
+      "db1f7133328af05bf978a8728b20c0587a524e68ee0023cee1f0cad4b3a28278",
+      "984f18fbe8fe6d1ff23557d831352a16d218849aa8de7b5f5dd8d6d978b4384b"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          1,
+          -1,
+          0
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "de-a1-dates-and-time": {
+    "sentences": [
+      "c0b1b9bd44b21e2022cf6b629474a451b4d4938ee04d5ac6903ae6bc162d7983",
+      "25c665214eefcf32d7ce5bd513d58685cceb8319923ca4a08cf4443b15cedff6",
+      "622bfc4350f002062b4cef5dec8d8bb941a30962de272e6cfe36f963227d344a",
+      "3ebcf2dd0628387a9b21aae66238827bd793e28bd66103122b913328cf21d441",
+      "4697c651d73fc172053c1c71df22cb8c2fe649da95fe054a24cf311b3b16e385",
+      "2f611393f4e45cf303ee55df8942fe03ac3bbc82a71c529d277d5deb3f59cdc3",
+      "12871a22804e8641b3b73b191d508c1fa99cdefa3628b45d986a0d6f729cd001",
+      "660ab4627d72079dabdd78a54a09ee9052658537a919f6ba9adaec3778ff13e9"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          0,
+          1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  "de-a1-forms-information": {
+    "sentences": [
+      "0b8c78e71782701446f35f89c690b1264985940c20841b6981e568ade9f421c1",
+      "a5472a28696ae3542edddbdb50f3472524e79ea7291215a191098d513be49575",
+      "4c53b3f8ffb9c9028e1b195f8ae6e87ede4fa26bb0bd5db2eb95d767d10dd1cc",
+      "308eab6215381fb3459bd573540e6474063133a68730d95769a60dc0ee3b7f05",
+      "23a0fc4d5f2b3b75027e937b8d256346e3fc42d045f93f3d0cb57ac4a08cbdde",
+      "457c5b846da57974c98cb86b144f1e2620d742db7205d82d914c23f6958d0be3",
+      "75b511a3330a5577f25dfeca847943c580c733b2312441b4187d25ed73098ace",
+      "6c06f6f11926d9348d07aa22309550cd24493cee6f126916da411e123ff6259b"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "de-a1-daily-routine": {
+    "sentences": [
+      "354c10a115740818b4a890ad83f939bfd51a9c4eb3fbb322b2923cd05c02b968",
+      "d7c33bcf35e163224419a19d0e4d3279ecc9f04399e5a2c01fd4d228c88eeb01",
+      "dc23469dbc63015413c4f148b8fcd9bdb43a93c26f497bf46b0fd073571e1c3e",
+      "c48643a848bcfb945fbfbe6db05d5d02d9c8a2da0bfb602d12f1180f7dec9409",
+      "6951bd2048b85a42d36b461f6fd0974c342eace537b6dbe3ac412e7dbbe2ecb8",
+      "128e1d15f2e2f33abf7ff609ef1dadece8d647bcad6a893202a6331a6973ebae",
+      "6598311f1806502712b095d149f6dfc777de15614d7d49aec4063903fcfc33e3",
+      "bd9146c2a1baae12d96b23d19c002556cc2b5ae58557527a721bc7e17858b190"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          1,
+          -1,
+          0
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "de-a1-weekly-schedule": {
+    "sentences": [
+      "bf17811a43ade40581a9101ad178aa0a72145789894e9a3c9a73aeb0aa96209f",
+      "979c2777f94f5eb270a78105536e1df0d10441ef4a83bc8e84a2fcceda37056e",
+      "cec9766a66d67ade6d39384fa18ac3d5f8a96962891e4500d48d873a62bbdbcc",
+      "2475b6da35c5b11256ff0ada6d30df3e2632f11ef9d4f84be3a733abeab49eb6",
+      "b2c9ff9e0659d08487024b335b691851daa839df7e5ce82d5a68315edcd3a28a",
+      "560fcd192a6bba130457a4f0ff1d1b75f42aedf70621b6b147b979871e986cb3",
+      "f69c08e26f4b81630579e67ae714c34837b296f5ea10766acecb7b9ad80306e0",
+      "009ec1f8f95f72e7055bb07d2b9037100fa2a81ea4dd8c06f8e712630956b230"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          0,
+          1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  "de-a1-work-study": {
+    "sentences": [
+      "38398778cef152c9133eec3a6803ea20e43feef51ea9ed298e94a95c4f7d1900",
+      "bd4288aab853c3518c1ce6dff8bfb71430f43632bcd86e92213df06a29c784da",
+      "0a3be12f1774e992612590e9eeb538e73e65f2604bc5b941344da4e04e305f26",
+      "506eab9df9af1b3632a937f91e87d6d1aac41f2ec8060a97246b76936d82bec4",
+      "eaabebeec6bfef810b5d7e13eb365b1f9ebb34af7024294c3629b409e6636b25",
+      "78a002b67f4d0842e0826faf180252aad7f0141f6443273e97ec8080d8b20fd6",
+      "189ea7f848530c62f641d2bbd5338e773eb4dc97edc8a951026b4379e69b0413",
+      "5fb012bb657310f7ff5b4ccff3b956cd572dc955103c5aeb4723a3e50a8cea4c"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "de-a1-instructions": {
+    "sentences": [
+      "28d0c8c5d3558027c21d8d83a28111b8aa91f184ecd5dae1b78a3067a9b6a5d6",
+      "30b5c5d4ddf8d0188ce6f82000c34f287f6a1b072b497d6c6142d79bdd6f7516",
+      "f3755374517265f1046ddba9ff5476a50dbf9472cbf7ffe3b210563627d6d600",
+      "84682e4a5fc008ebbf8a5930f8f102a70dd5c1e2d02b67ba2d6d3f2ac21c0163",
+      "745e27a1541951955720706f11d2b40d20cf379d79b51ec876ed36ff0ed77156",
+      "f67666d316e8329c12be7da68828e19f1675076150446453812c960f1144e5e9",
+      "6fcde9075fcbea8163e0d3a674647f7493672e2480cb28f3cb5cae029b440bd6",
+      "466d023d1beab40ff938b413c54b7f56ce71b86ab02c819dad284c22e740dd61"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          0,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          1,
+          -1,
+          0
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "de-a1-location": {
+    "sentences": [
+      "9a6c17ac3933be7ef9f5ac61bf37166baa640d18e70e434b654ec9715bac4b36",
+      "5f2955e08b4957bf3de9f4f1e6d088b896abf0a3e60adbcb017042583e2104ba",
+      "9543c9794c567905e1b5dd70acc219d3b7bfe1263f0183caba006f1305a27aaa",
+      "1d5030e6db93df13682be60e03d7de2e8c16e7fb4a1f8cc268438c83f495cc4c",
+      "4d037df6b731a4234fa89b24a2ddc50d1ff9f2aa797a505cec14dea975e4b5c5",
+      "f8a9baadf07ff0d813d146750106a51ecfdb71102575dff090b91fece68cff8e",
+      "e19b5b94e1ffce91c077fcecdfd3dd8c64b6b6981ab56bee0e94d223742462c4",
+      "ef2aca80868d394e666ff429ddb461221d2819fdf7d54e46f9871b5069210721"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          0,
+          1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  "de-a1-prepositions": {
+    "sentences": [
+      "7b462c0b5f39073d1eb6ebb4b77b1b21c425d40d88274ee180743ac7b013a0c9",
+      "34d148336948956a9e50278f628fb7a37c2e1c792a36e7c68723cfc2cc8e914f",
+      "088f7511fcebdd32a78e8755f26e9658be7b9c0c442fc9e3b4d4117decb93c66",
+      "4707464b1a7380da506f81fd03528d88cfafa97c0f2a8940a91d93933886461e",
+      "c7d83a6444a6d404faef14c5c3f64216438df395989a6622e3b4acc74eb3ded1",
+      "e3448060331f60e1f97f3b63192b43b8a5d173033d1fe65f67054dbfa7cbe078",
+      "f523edb191cee9ed4fb067e44116628c7ee38297c8b13b221c423727f7dbcb3b",
+      "ab8e62909a0c4a3b5eac7d6db18c3a6d2527430d9382429ba520b9cf2211ff44"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "de-a1-home-furniture": {
+    "sentences": [
+      "6c3eee60784902c63c45698863ec7752b56d79b43805ad113425d092715b2542",
+      "f32dbe8565ebcc83bfe32f98cec008736f26f67d53f48278a4969c346fa7f48e",
+      "5bf854a6130ab0e1b2ed3538938ef421f2b20d3dea4badb3667e34a367bbf9ec",
+      "e2b78cd1723a79e55d01cb1c94a5c2131c74558ea2f8912d07e59f665926a2d4",
+      "ebb28325c29069ad60f21acea26cc5dff16e3fcedccf8c301dad9454cb50366d",
+      "5cfeb70ba6be0c522594332f1d086d9b245fba69b2f479854c2c7983f1f922e4",
+      "c140e7dcfb50d84cbdd1b3c6e79aae2a981d8672c55a2e755d87cdbe32a5a234",
+      "46762c1166959c9b803cfa9e87883b554ff96ce8126cd66dc9db5d4c21a0cf0c"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          1,
+          -1,
+          0
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "de-a1-ordering-food": {
+    "sentences": [
+      "eec1d4394dcb114d0fe5fa0104352c6c251744ae25cc6caee9f644908adf0735",
+      "5045856b2d6bb1be08b61fe329e943af763db4c1f95a9cf4873176b7aec61cb1",
+      "81b1763348b52a9145a4cb4d7d3353ba65444726130fea48c82f864a3b291b63",
+      "3629b44e716f41d403e76c2dcb32574bcf78aa370f71c41891fb553ff47e2b5b",
+      "4ac22d9f6c418dc250b18813e08e0481f0681557eed4ea9ed6e350c7f6850aef",
+      "33d94606f1674dffc57e9c7d922324d4aed20f40ba872042859b11c7292e39a0",
+      "3d283c4dde57774fc8f8a2a082d9d0e77cddfd1a730b7bb4212f1100cbb697cf",
+      "2d29b2ec53c83922729b2b78d8f2f05b0c4124fbf282b8c633ecd7566f255bbe"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "de-a1-supermarket": {
+    "sentences": [
+      "3b79cbd3378c4c4fa2ae3c086e2b242f2ee6531f1ea14b36949e888ef13f54ed",
+      "e8f62f10bcf2cb6b7eea6f2c74a4e471897fb4f9accd71627669e56412bffb71",
+      "c269b13f012b2e104793aa28f26256c56ab319e5ed2dd22c3153e7373b5e6696",
+      "094bab1c000e980ea7ccacbca8aa706ab45a5fcf119630c831141d62f427c0f2",
+      "f9b09328df6b067ec1c9503f7fb18cc1260c60c702c4ae83f5be767a3b0bde36",
+      "6def4883e22fffffb7bb79f1735083a255baa4130f7576fff669304b56cf14c2",
+      "b215029e1b4b4a8ea98cb0be5cf83957bf577fdd0528d8193fafdc00eeaf4777",
+      "28667fd33cdba56ecf5ad8ef94c70ac0373d13fdf911db210e1114f8c6f4e9e9"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "de-a1-clothes-shopping": {
+    "sentences": [
+      "247ba0af94790ba8e09b1717a8df77f18e5f82583cd80cd8f755524eb54e0b9d",
+      "29b5aa77d8beba93c0d0b44d68499f3aeb8d5b2af9103a977e038619f2a5e0a5",
+      "7ed3e6a30567d9419d076f5dbdb13b3030031950c4bd04999c52e792b73ab642",
+      "469c6b6fa3d22666d4dbac3e6298cc64d518bd9ac105bdd27815131674a3027a",
+      "1a5417a0080a7c1f67db67bc1d686d8bc121a6d4ed6530c422df8a69a3fe4379",
+      "a7e881bdee15ab4a97bcfd89f143b65bbb7baf7b3f96840abe17d9377bedcfd2",
+      "d64ced0b28eb68a809af6544478b132672f901dc9d98d536571e1d2230a19328",
+      "ab34f1e73caced9ff33284b31a0898edff62431f6567f8addc6e5f95354f9a3d"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          1,
+          -1,
+          0
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "de-a1-preferences": {
+    "sentences": [
+      "9768f724295144a4b8e21ef01db881f60051566a02d619e0c6554d5a0d99a025",
+      "1c887810c4bfa885026cd8d3cf0b0b1dcc3348a291aaad7efdce377fd037fc32",
+      "cc1bf3a2fe65c4950ed44980e1feca07937427bd99d7b087fed35d126befdb47",
+      "74cd56c5cbfc7a15c10f4105ba86c0a1503a0427d00a6bc4ce53736e4fc6cda9",
+      "8e1adfcd1e6532d76acfdd929c62b23f5752dd12efd456a4b5560e88f617102a",
+      "1bac5d94bbb55439f0b8cae3ed84ddfa4b6003d23f460d4ab4b746dd867b3019",
+      "3c9dc716d818dacd0fe682fa459a0034f23fe821a5fb080a2a040c1d76902b70",
+      "25b00b5808b9ac6936c7543120c332787d004709fb215397812aea50ab6645b5"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          0,
+          1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  "de-a1-comparisons": {
+    "sentences": [
+      "f34534c705215b3ee41b57071b11522992ce5c9b88bd6618b6110758e192012e",
+      "f64cdcbc628842b15ad8755d1459f2e0993f09546d51c88b07c92b99c4c45e15",
+      "e91d54f26e5ba2d140d6d355c9f6d401761484fbf520abe3e0907f8bb2262913",
+      "8260bc034f122b69659ca676568ea81562d2212bcaee264c2524f08f7d56147e",
+      "063e3171d4adb9d800f1b78f08082884dcf5843714bfd41849e007a97bb89e01",
+      "8c4817ecfd0adea3e6bb60aac6318776975b72d5d71dd295986811bb0c7bf3ac",
+      "5d1a5370bf1dc7b0425dd67b782c4b1a4a16d995a657ce4378defe1f52ee6367",
+      "c5932b4fe256ff16d9f6d753941802089e6837e36b0ed15a5b7454c620005f78"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "de-a1-leisure": {
+    "sentences": [
+      "ea07fc80f929fedb9468b2990d9dff6332c11780c31ab6ae1f27695cd31f1b44",
+      "9951bcd904d79dea5ea9d6504e8bd4e701458f84cc088223c9ab47a0b7141147",
+      "9334f46e435956cb1c47c01f3b2584ab71c1cbb603cfd7bdf7415a3434b9f394",
+      "d872a61e91ea3fb643843c437a3403062d39f4fb7180851727ce385a5dad5d28",
+      "70c78fb4298710c7519b53ae7cd23aae243383587d20071c1c563aa1f8ae6ccd",
+      "6a21a060257ad9c6c1e0e724028e4c682e491a6fcc36c1769dceaf7a164310e3",
+      "08c5965a748b6a295e92f0a9c58d04641b5851826c20971292e1648518a6047b",
+      "8a1e35fed7096592375536d2026fbf6398eb73cd9642eef13f24e64715ba4a7d"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          1,
+          -1,
+          0
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "de-a1-weather": {
+    "sentences": [
+      "e5bf6e75013ffefc9e38a3f9d8c834783e9443d63f81ae3328a836b0a06bc2d5",
+      "8e15f8636c18a31eef229c428607acea9c53b455f406c8fd3ac36db4884087eb",
+      "5e7f777d61a67a64831774b3057bb43a7ca5750fbe121cad134ed0d66d088ff5",
+      "42db723deb4e36d42145932c2c123d1ad0a44a06c2ce4929bf3d5d40f7ac1b55",
+      "a09aa570452137c46088a271311d6c5a776425e9633ae0c7fecbd7fa8fc102f8",
+      "79b582961e1e6830aad5fe3a0a5ef45dd0f27384650b4cdd9c3928c6770ea16d",
+      "3a1d38a541d232c69b517cd5da69f2aee2cde6832d9310cb66ac78c84dbfe461",
+      "77b27e9a4c689378b87ae9fb0cecb92320f5e000ec69565efb07a350b67da657"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          0,
+          1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  "de-a1-connectors": {
+    "sentences": [
+      "a9c608dc1ff146cfcb7ede150fc41ef5cbcb010b0e336bb6501ca546f27d4f2c",
+      "a74832de582b14148f6b82dca2d61fe57af0a825a209ec88cf2f0ad8217b6598",
+      "7bb9fb1204f9897c7615018cce2bc20b51f95ccce77d5c48a300de7a218a52ed",
+      "d4b1dbe1c2e89fa6962da0927a759aa21ba7afbdda676a400f926fbd7e4d1ae6",
+      "5377ae5b8791116186d1511c2b23fd8be4a1f9360f2f823362f7c0b356cd714b",
+      "f6b57fae3d7ea2fb8c9ee238ab77e3551de909fbf43ae8b1164aa3f3e2cda4dd",
+      "e76a4f0c65a2b1dd187a449899b2d36098b3599edbd2bd3617098577731a3b64",
+      "52568fcb861c4ae79d25fd6c6cbadc79cfae098639153240f96a7b8ee5109479"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "de-a1-future-plans": {
+    "sentences": [
+      "685c496fbe3ffa2e221a9f4b5f2d0d47569ea83dfe6663d541c786a272a5ec7a",
+      "fe315191e9a183810faf0b3af57d2125625a8251dceb5eae1fe39e4713782c70",
+      "a16471132425973dc35909a8e1f8ff0e964716ee47eadd4dbb6406d950796339",
+      "448f7b5ef60f253305ee7e020540bfe99197039865454d676b4e06594c6c1ad0",
+      "29d358ddfb01ab5aa49aee6f9e673c2d19900f172f2ab2868a002eb6340da6e2",
+      "ce3fd755ed63309299146a36d346c0c3eef7d4c373258258fd4429822cc71296",
+      "a51d61ce3328de116b59bf14a9d30a37d6ae08ce930e71203d084e9643a6340d",
+      "41c13ed8c1df7d515a085a17647f14f262635b912aba39e0e5d5b24bd0799a33"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          1,
+          -1,
+          0
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "de-a1-invitations": {
+    "sentences": [
+      "3eddf6b06c08d8fbd8cf2af3f4feb23413f76531c8b19f1f696b43c2121b6431",
+      "d3cc9e90264c6c1fb0527615d4ddb312d6eccb4dcd8c956b8a3bdd58ca28505b",
+      "f3568e93b15f79e0c7ca049d780f0df2ca9a72560f6af19dc3971bfd158b083e",
+      "0959bbf75cb0505a01008787db15a504446e58330313affada9bf80c72e52cfb",
+      "01e2b12be9b7d6ac8a13017aa812c2ad1b74394c408de1ec587bf1ba1744e71e",
+      "4855232f6bc9ff9f88f42b5670d84fa16b656e0225c5357bc8dbbe8b52af5071",
+      "29440d9469b040992e3b64186abf94361fc23787dad4d8d74e758004949c16bb",
+      "b42b35625d1e889f9847b4128eac3238f5270ec5c148dc501c7ec7910e229cae"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          0,
+          1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  "de-a1-suggestions": {
+    "sentences": [
+      "bb9c1ad0b423c075f2e0fc897974668daa570fd49a7f2798af4201d67a8341f7",
+      "35e9d1ab66b62ee2759944d6e4752f62ff323c11c90d7f513dc377bf0dcaa2c7",
+      "9d8ab17e2f570d6a0815144f62bec6abf1de2a528c7d1572e0389de8f9a97548",
+      "7b7ad6fca06009fcc2f61fd1f1b5a571a8f1aeaebf9c07910c340c6f4f1cd43b",
+      "65e0962bf76e20b541508f6ce6b6fe102bdf7bcc59c0b42ccc1fe1ab60227d00",
+      "3ccd718b7935075d5b2f19fa6a67117ae3917f4b386f58af9bf778dfe9f8f8d0",
+      "11353bb6a3620820132ed8fa81f0cf4d96fd5e1808eaf61ff97ebccf6c95a4b2",
+      "3c500e6be76dbb836802885f1d7f85ae4b2763d06e6fd3424c96071854509be1"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "de-a1-social-chat": {
+    "sentences": [
+      "3166596a82e1dc48b3b6b9ea8817021c5cb5929d8247f4dd07929a1f18f99116",
+      "6c3e44c9ab52457bf24908efdf4c4dd73b8161a812dcb2113e65fd5da0ea9302",
+      "83ce056cdf2d03e56f284bba8be80da6df46c116519f04c418179fa44e033102",
+      "15be799cafd30940ae82bdfe3d1c6a72a305af929d78ee3ff00fb5fc93b9b6d3",
+      "265d20cf6bf7249c8cc7c3ac851407e6625ba65c21389d913240a66692b41696",
+      "6769a9043b0428fa6377d1909424f5fea5d851dc9320f6c53a56efa55b29e3f8",
+      "7210253b90107c32c3fc7878d1bffb7edd8d3cb2c515ae59d525454492e9114d",
+      "1d0b95b57fd1aeb6e75579ca198f6e4b2bed1d8258ed347226f39d79c9956139"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          1,
+          -1,
+          0
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "de-a1-public-transport": {
+    "sentences": [
+      "82bb14df667c751e0b65ac7070c4d5a9bddb4f93b4b732ef37e9b59d7654a9cc",
+      "457f1615cb38fb710a5967071c02c2ec7c13c3a8b2a51babcc9855d08e4793ad",
+      "2f7861022ac99addf70202ac3b0df9f010d8dce8f27f4f74694d8c743521e321",
+      "69879ec56321ab14ce543dcc9588bb8af5a4be3882201628b812e06f2fa2c06e",
+      "0057e7e462e73df7d2de5e0ac446b3a0fd6f2ea4dda9cf797c68ba3cadfbc6d2",
+      "48b268c13878565e33c0e7f1580ac631a921af5b2cffa8574b1434111b36d89f",
+      "808c52610ca4c17e392e163ef060a6a2f61af446cdaca502dd3c76fc7170b356",
+      "3dd9c6588dd4434da55b5a82709c0f409df1f7f006ea0ef5519cde80b11231af"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "de-a1-travel-tickets": {
+    "sentences": [
+      "78c65340a62d83cba275969d03bdaee546fde2271e80bc3547781e2dd6948982",
+      "0f6ccc65e1c137f2e1cdde4ff4e2e0c22f3fa312fd6cde3f130041ceaf9b8297",
+      "2105291886cf1554d7b5d225633f4bf809513cf314f376827728fd4cb9eeeeec",
+      "6fbdcf33b593623d8ac968c3e2d087d47a202fdf3d877c19c5ecdb6812354f77",
+      "afd00165d5e409b568d31dc347caa22737b66211050a91083f23d03e8c4e35b8",
+      "25b92a0db4962d1cb72ebb92ca7474b6e1929bfb2adcda2ae2b9f47c7239c6c3",
+      "3d3fc791607e69dbad1dd97d9534fd6efb768136c15b673c55ee944d586ca69d",
+      "d16ac9c8c1a2591b693c3ad38788f0b1f13303e4748b2a1a1b0643c87f9d8a1f"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          1,
+          -1,
+          0
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "de-a1-hotel-stay": {
+    "sentences": [
+      "ed33d958356fc4f5ba11c2a05b697a6899a9f4c5e9e43efe2d3b3224ca581f5e",
+      "29de9b441aa7c46a4155034f7dc2d5678bc6e8a03037632067d7c368661e208e",
+      "e25b32ba167663da28c46e7d08f31e17118d656b2101ae8d3527c66366771e9c",
+      "73206a39c4f63ec7acba57e197a5f738cc97cbbc8ca0147daaf847cabd740abe",
+      "6b1eee392882d5821c13d90e9f1a68722c44e4e3679def400147a1cfb5b3e57a",
+      "ef6d7507600d1c9959caf3a260a81a56404ba3af3676f96f668cbc7f6ee394dd",
+      "75e566097e9de3844c525551c4299569bb1a1664da74ee120aca3fedd3d5b19b",
+      "daaafda1ef82c578668fcf42062fbf469faa6dbc1a7694058882771094e09b92"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          0,
+          1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  "de-a1-polite-requests": {
+    "sentences": [
+      "074c0deac99fedc149b8cfc580572aa8567a9a139172edb77b57109cda2f48c5",
+      "2ef8b84acea32a41f123ea667b3dfb1e1ffe4ea82f1d65be14a250fca817bb5c",
+      "86b002ed3c55611ea7232c0b760d92d90f1e2399ab4d725a13116c8a06c7badf",
+      "7d3faff8aebd1d0708ab671e2d1fd83b2b8675ebd47ed0bf3f0f3018206a751e",
+      "ee64690453bfe53e979a2517eff0a1f34b896331434e3dd22c18408be05e9813",
+      "cd6cd65ea21596df652beef93b3de916007129c877f0a7d3019d1ce352bb61df",
+      "28297cdb669ae1f0439b41c19db5b66ac13fe837dd7baa7262aa03450facfa14",
+      "3714fd868ea44edcb386fbdb16b035dd7eec856fdc7d08462716e296c19311a4"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "de-a1-phone-messages": {
+    "sentences": [
+      "2a782fc36c381af2d362b90f45f0079d7844d23e3a627486fb8a1e98ca7553ec",
+      "169f4b63531a9b345c23f64c8ce1a75795ed99f7e683904cbd32570c8e517ad9",
+      "c68e07ac3145973b447202349b515cd4cd45f26923993b58fbe3f33123a6acbb",
+      "29b6c95c5154ed3829988516db6fdd0b9258053dd4250a9c1430ada5cacf64a3",
+      "7b971f2afa4bda35fc94e1efc671fbcd51d65dc8c95222a70291a36b01408bbd",
+      "c0a55b0a8db000fdecddc34a0e594e192336f7f7565ea6f868ba734ba9432357",
+      "a366c4d19a510ac2fdf45a6b514bce25e5e7e3281b5f54fa370980015b983a11",
+      "73e0a8a3c5e6e8c68292939e5e37b7fef5ff518803fd93096aa3cfd3f92845f7"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          1,
+          -1,
+          0
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "de-a1-doctor-symptoms": {
+    "sentences": [
+      "93823b9924828be7523a482ccc4654baf0d19b7a741fd18021e2a5fc1b65e494",
+      "6fc2ce8b134c1f96e6607c73424189376225b85b6f6bd07d38609dd96a18ae40",
+      "d987263b988cf5d15f9aa99fc0229760edef1c4d1ffe5e1f6dd41ce07b95f923",
+      "7e47226aac9309876ae4633ef74ee5c739fc9ed161378ccb1482cb04e886adbb",
+      "33949e4323f8b6188128159e8d231bc7013cb5b85eaff883c0747719b986c2f0",
+      "5a3948d992311850a3ea382e292c2fb3880777ddae0be4abd168dfa3968c20fe",
+      "d48e6c862ba46445fc68e04f8e7a06627199b997c49cff6e9119111a350e5c6d",
+      "058316371ca21c9878736fe8c567c8b7c2db4e9926e44316c44cb7db1e86216b"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          0,
+          1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  "de-a1-past-events": {
+    "sentences": [
+      "7ac686b4b4d93ee5faa6bd3480f8ad4ae187edd2b46a8374399cbe54582537c2",
+      "84e0b057f1a7da4ef178437ff6a1a29ff035f6f87beacc46a93e2f32444b68d9",
+      "eaaee184ecef3d2c0ef26f7e0f1b53c21590328a06535433e16d5bbd673de03a",
+      "07e0c094cf57b6183e57a428b2cd8b8e3bfc3f5086a5da06430ea4e3955cb5d1",
+      "a12fb557d7a0f7cd83cb76156fd68d6d27d66fd06fb4c2a8c75af9ecbb0046b7",
+      "2e52c3390c224b5c7722b8528c6a672319c9880c2218121da8071c09920d9d88",
+      "fa27940d616337d0388abb16570c195c7391400d75e1eb5603a3ecdd2aef9a10",
+      "15f4816c34f8a40a125f0897729f77e1785952fc5361ff38a5646137ff561428"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "de-a1-reasons": {
+    "sentences": [
+      "d3825d422486f56969c103289bc939b006f2744bfab9aee7e6a15875daacb667",
+      "cdc29f6ff719c3bfd219557eea1ba88d25e00e312a186ea315de56ee2f86a414",
+      "18dfd8a720103f2d73c28515f54edaee7f5db729f660b980a03032770a0083e8",
+      "62a9949e03d3b2dc2b5b683f4ccf8359910d878ab96ce8782dbcc7d12af53ece",
+      "3c73801965cf7df1227509faf3e63b420131c59b8ef600df3790614c530a7fdc",
+      "92f90d58aab3496121fdd0f7ffea62c6f533dd9979a4ddfe50ef1ff2f914685b",
+      "397dba8889c73195bc3d28b5d22d2f5b02dad224aa57ed679f8a294a3af32be6",
+      "b2c58252d62d1d18e1a4a2a7299ad81928a5744ce50068184a8135ff25d9ddfc"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          1,
+          -1,
+          0
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "de-a1-connected-conversation": {
+    "sentences": [
+      "b62b67da80ef1e3060875d2fd7f4aa1c74c8879c12a37ffa44a2f223079a70d3",
+      "b1668901d5f98cb6085217ae8fd908e263903181654aff2babc53af39f8a6ca2",
+      "a0c827cf2b77d4cd7f5465a7e92a011ca888f79743ed4ea4b27805d0dac188bc",
+      "740cf7e61addf71322b3046d1ab5190820a7353a0374dbfae1b6d240d6944ad8",
+      "1d0692ff994b18521298b71d5ed11ea55adf6c72bd7493008681fe7e5d09115d",
+      "7bdcce17fa174f87385ec5ae4ba5fb30efb739bd7a72f97eab47608de18c783e",
+      "eddf0b644d34b413e9f5645b37117ca4f55481d49bf57187c29da6e9ffc421a2",
+      "72affb8ad1e0e9a92bc18047607a9c7483377b628a826db5e217992b0d6fc42a"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          0,
+          1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  "fr-a1-nouns-gender-plural": {
+    "sentences": [
+      "b128726482561a3982ad387be1be5a3ebe0e88ab38086c9b7d61cb390bbabffd",
+      "94a85140de50289d207d6595d9235681a14ab5ae52b7d848a6e7153701245247",
+      "cdcfb2a096119cd03beb528d1235ee05ef7aa81c21de23c5fe9bf2aad4339fae",
+      "2357e9fcb568600f7a73e19d73f541c4317f9a55988f24729a57f41b95d744b9",
+      "b49493db3608f038ff297c7378ff3f622fc4535136b2777e337fb182b3442062",
+      "3d1bfacecd58a5e0661f7363575a73923701da5e1c5fbcb863ffec5a0c399449",
+      "3a10b8270261d91dc669fafda85583a5530bdeb4abad7683b67da593bf451930",
+      "19826cc243e476a199ff965bc3941c58b4e7a8606902ad4d896638bd5c7e0158"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "fr-a1-articles": {
+    "sentences": [
+      "ec0218f852a0464a9eb4af682d23eb100ccd07dc1065ad6486009c6d8ae76e04",
+      "043c26dfd054c24ebb84bbe64c5a09967ed678c3e6bf50f095e2ae3846affa92",
+      "2302f41d5fbd3ca0f8e21dfb69b7341df11406537de98f04b2959dc054710b01",
+      "78fd5a7d49c04f6c2b38c503afdb6917847d4433ad5144f263f1a4ce6113d966",
+      "d5a85eb304e0b4c44a846328c267a807c8ac3b93773095942fe729b185a992c6",
+      "a46ef488deb1d8322c269dce8d7d89154ba1b555670688b9c83c1abd0034e500",
+      "fb58fd98bd9cb14a0f3e09c2c6baa7d7a0d26889c3dcd9ceb9cb619654a20383",
+      "525b60349d96cd8ff0c9517318e6f26e2be88f41076633b08a4c9e3ab9698df9"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          1,
+          -1,
+          0
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "fr-a1-demonstratives": {
+    "sentences": [
+      "b27f401f4027e62f1acd0edbe5b765654679eefced65869285e49efa2053277c",
+      "cad9950ddfac994a01a66fe3c26a32f804db5f101a3b4df35f6e90ae26585fdb",
+      "0ed494d415641dad215743a2f54f0c3782236bcf2d98cb59b61e96bf132141a4",
+      "2181764afd4c1d5a3a99b0944ce07478d4c8170ef954aae52a58cefee0804567",
+      "ae3c98b2f3b774df1be08460f1f73e7c8a3acdd4335af2dd69e56d6b25b91427",
+      "9454c3370543b79cf4849e809a2ebc37e0ed8689ada07f4e002b71a3b9f57ce9",
+      "cca8837160c64f5c3dd454212271fff3ea733116f4f854c714681772205fb4af",
+      "8215b4dc7e6a83bf0c011f87c1060ccfedac2b7eba4067f6d6b22ecf1280ef23"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "fr-a1-descriptions": {
+    "sentences": [
+      "4657df112ddd9ae2ea957c28820ec1b3d26740b6df8795aea52078de03262b22",
+      "1cd8c5435967f8a462d678c9784aad78df1975055e7562f87828259a34a65c16",
+      "cd8bde31ed3c32706ea1f6429431232f921412dd9f3065ef060e161d2e95c6c1",
+      "51d900bee6a4efde19af5d7a8471d2f5927c5b7e8ba59511575561cc48506a58",
+      "946386d689cf229d731078fbdde60a66c6821f0ebce808845e8c5a79c8073386",
+      "de7d3464f57a07688b6cf568f91564c8d0748f9597ea1cfd379eb31f071dba7a",
+      "28b2800cd8e4ec665febbd99775c088e988607c9dee364c46483a85a58f2a120",
+      "4fbe6a52e2ff9ad0124f87994d1c7f5dafd7432e25e7a4ea50a84b1ccf9ad76e"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          1,
+          -1,
+          0
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "fr-a1-colors": {
+    "sentences": [
+      "5c158face434d6dda1c18e7ae5cf574f031fbdd5b646495e176501b261d3e80a",
+      "f0edaf6d25aaea372fcac5c0b38c41b261dbfed725f493f1fa09d6e6622a3a82",
+      "6b506fcfc0e94a190057b70567b2bcc0a36cd55975089786a48b8e55e3d26758",
+      "f5315cd7524d87c79b448f51ef3c6fe587f68d0ddc1871db2a05fdbe7054833f",
+      "0e248384d05e2a5ff4cec2af1356c3c10a94f1f0098c0cc53fa7f53541655183",
+      "d247fa5598a104a77fd67501eb4c536066b3d8ae88898f90b27201a1ef253eee",
+      "3b058400a1e561848b39a2ba8a6eed26e171b579a82138a9d3419a4eed5b7503",
+      "1b4edb73482e034dba7f3cf7ac7df5dcf860c6b982437b9c63fdebe6971af8e9"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          0,
+          1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  "fr-a1-feelings": {
+    "sentences": [
+      "b9ab49203b495f28ffc580ce1584050eedb3105d1ae647c0fc46fa52f5307acc",
+      "540e2415f1d23415d09ec8238bc01182e131279eb10dbb3399b0800d223d816e",
+      "54a5f458623db305a64c3a0eb40f178b1b922bc922ea47cf938add42bf7123b3",
+      "72fa2f1ca6177569d5ad7b5112db1dd247d8ec65b51f4fe4dcd19de637b59b26",
+      "d57ebdd3b9194ebfd4b13cfffee89b08eed0874eb6c8e2bd4d83bb81708e8d06",
+      "b3f6047409325285486cfb52464d63b45d284b97fd4a067470683b4033d14c7f",
+      "53ad7fad865d85a01e26978ea6f988e0752e3661524134e3524e638ff96eabd0",
+      "cc886a3b2f9301f2559568a316cdb678106944838905cd432b0165f738877a1d"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "fr-a1-simple-verbs": {
+    "sentences": [
+      "c37368c3255d5499412c396bb3c1af772eae42b4785d54f6638d738409f71bb0",
+      "9f78c494fef81e19773fde681e8a985b20b0c73ea72fe1710f1dc867befd94ef",
+      "603cf85a9d2cf34e7dc73ad2d7296d1489c9ba8267dd37c5bc422dbd2a40ebde",
+      "40a3bae03562b53cc2aeec0a20033858076690b2ee47a56e79bcda373e814c21",
+      "a27cb360d49db1ed0973f496b7e0abe533effb9ba99a943c012851346e3685fd",
+      "fd21eaaec7458ec05ccff763f3233c03b815c1f39fefd8fe4031be215f77c6cd",
+      "e431e17b9614afdfe659ad963eab0723ac08ef653fe37bc8986d36dee65263c6",
+      "5499e0e788e66c33b85061dc3499a3c6cbaf923edfd451f223f1e0a10ce7d869"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          0,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          1,
+          -1,
+          0
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "fr-a1-verb-conjugation": {
+    "sentences": [
+      "74ebb75f236b2e63e31d8ad20544e9e2755ef294c5046b7d45bd554824ee6607",
+      "70504babff96c0e70ff05f5fbea13aacf6b85e04b4776f308786d1d63c1f734b",
+      "956b47661bc1b82ff9987454a2255dda31e396818b0bf21d98469fc561f78daf",
+      "5842e2fa2e8d485dbb1af663e866b4766b63a403d3233df6052a832f8262c1a7",
+      "559e2190939cbb744acd58ccf43c6a33d1c0c33113be21bf145c1406ddca049f",
+      "685d680b7b8b2acc5e120c0431a28b7ee0eb3ada13992dbe5ba897e0dbdcd0fe",
+      "82ac99f9ca524d5fc6a031c3cc482200edd645f5fcf5a52c8654eecdf90e5a0d",
+      "f5cc4072661b03834affdc5ad28866968854fef6ea6b0db0e7ba439a47987ee0"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          0,
+          1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  "fr-a1-present-tense": {
+    "sentences": [
+      "b516679c65853c4d9abaa29982627fb7826a69e75e6fef8903423e2f52b1cc06",
+      "620f30b200a5d920f85b363758ac91912df5d74dee3b4e265d57e025a3a6898d",
+      "382dd2c0567d14133b047b3d067dd1e7bc161bc92e6dd311c5685a736c5a41bc",
+      "83be0fa5c86746f2f342014e51694bac9548b91b2ae0e11242ef2e5dab2a4e25",
+      "66cf2f28b1bedbf317ca9e3917a9301997aebb2ecdbe0455ff6ee2b1969399bb",
+      "1b172da067c6714afbf2a9b09e829ba21a4d1ae464b07535a95a50ef29ba104d",
+      "182ed6c0c5bd44d90fac7bc89e0be0b13d9fb7d1bc005c626271995fa8c27b9e",
+      "dd3958efd469031f020ba12ae0789d9663cff86f39a7f4cb078078ef99308e88"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "fr-a1-positive-negative-questions": {
+    "sentences": [
+      "1b76984e66162140378e86bce8c47d5657d83df1dda0a5955bad2cc2142d0fa5",
+      "0272919c259a5f80f6973c1b250939529bf2d7109606e5c9029616bcd4043481",
+      "6219a78bae6932381078d293877e334497b5461c7b2ff8e2a584eede27f59cfa",
+      "43a6483f0f69da3d881b01d74eccd1f5974bf5594420a082346755510fdfe1bd",
+      "ac528ea1b94f839adccde2c6007d5200d9224e12ca72955d097e840b170a2c31",
+      "d402df01023d5e454bb824219736f994c9e74dc9f3efcbb2857d429c9d466103",
+      "d3d2cab249a5c171ad6bf43836eac991e405fc6a70b9a99bdb8df114fe9f965f",
+      "5196345e64969c6c1612e2f04d92a236c2514b2b0ecfa4fa4be2172946af9398"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          1,
+          -1,
+          0
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "fr-a1-question-words": {
+    "sentences": [
+      "07d7c58cf39fea3f533fff10091802fb10b31e6e8d0e806b875681e761b598f5",
+      "db0f970ea834850e370263d293cd344c4a1e09403b4e0a6859dcf053c1753eb5",
+      "4658fe09ed5cb70fc4f4458adc38aad8ce266dc92fda883842240706360c0bc7",
+      "751f06a228af139cbaa480b4646022d78714eab71e25c260daa0da0dc6be019d",
+      "e7514d4948494c1a12abc21215cfe734ec6bf3bf43b10cbb32943aca9177795b",
+      "aa58cd03d874fc68bb77706b618977681911acd0ce5b8239645e7eef784465eb",
+      "df8cabcae9cf75a37b37060845c3294b9d9278a40fa2e66ed8c7aaf38257696a",
+      "711d3cc94af1f9433b2b0982040da21b9824540d8f5cb65e9fffa5e0d68d2913"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          0,
+          1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  "fr-a1-wants-needs": {
+    "sentences": [
+      "d0c62a591276d396083d1c05fe7b8be436ce2b036398679a54d6eabca384c22a",
+      "9a76b4f925a0fc47f9c3f29e64fe8d9e3f7145ae4039a70d0c40c3ecb499e251",
+      "a53fad630bf5c0206b22742784e1ccffcadd53856837402d286d473d8a875dce",
+      "8553726f2da62c564a5eaf54cb5a27fca3f6afc70d29181022469f23d7eaf5cb",
+      "2a6ac92c3a20b19fe7af065909eb7fb3b7b242f3b08ec796dc0df5346fb79dd3",
+      "f38c40ff76b61b8f582207eba65d742e9d1f11b0c66055c9c2fce4d0eaae0832",
+      "190cd56520831a7ac6fdb370709860e17f656ad2efc729c1727b591bce39c9a9",
+      "5d4956e4282fdc09607eddf4c097c2fe50c9e16ed914e233f4a21b1ec3a2a027"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "fr-a1-ability": {
+    "sentences": [
+      "64bf105f604a6c781bc9070d1a9ef9753be1dc39aad47ff1787112d43a7070f5",
+      "da71a9f2e2b662a69ffae8a4e507d478eaa6690992b1901d9f1f37d8fd749206",
+      "f7e238d6d28f551d1a354cf929a80e790501667a7fb9f874e9da993439029464",
+      "9842c6e5ebadc957d453b829c1375c285f743854ab4885bbfdd570867ad6b644",
+      "3c309d88d97c420660e822e87d5bb9436d0274167a063b50cd0127a699205e0d",
+      "d7b16bbcc2ba1aaf3fe54a753047179b895d4e0eeef8776a8d76d0476bb1baff",
+      "a9a57e8506c218e95cd5e73b6837408d7ea8a66ff33dddbdb2e75d4c06ce05ea",
+      "191704964c80ea7e8fc33584587baf26d7c94cbdf62a70e4ab6576e1a34ee97b"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          1,
+          -1,
+          0
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "fr-a1-dates-and-time": {
+    "sentences": [
+      "39dbbaf9d4f3f2e82867efed0048ad882a279694df75e6f324824a27474334b9",
+      "1c2d8a6e6d6821e480844ceab716bfd0f467769a7d075e1f968e17db44d091df",
+      "6fa9d6d8f773dfa18af6693330a7daf616125117e7adf7ca5f9cdb4fdc25b496",
+      "cd78c08527954a6997ff93c1742c5f652a49b8b4d242cdc14bf29d0f798a7bcd",
+      "d65de3c7a314e1cf6c5084d38c0ff299c8b6b183b7973f1c63f276be313a229d",
+      "2a5798449ab70556de0f535ff3d5892a8a097e04c4bc58333456194e30a188d7",
+      "36fcc01c303ef47a5034bd5b7b12c13dcec0dc4a1d49f510184dac6da227738c",
+      "dedcd5a8bd1caf253263f3370b30a1bf37a8de7313a8a63dc2b22dd856fdc51e"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          0,
+          1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  "fr-a1-forms-information": {
+    "sentences": [
+      "89075752666b3a71b004a67816a6a4e60ee036f3f39989c6ffb986c32ab6c6cd",
+      "9aac0f29c567751c3c4e83c6c806e2c9820910503bba2b88260c9d1ad647a771",
+      "9266955cedee20ba75ef0abd9cb63074c882df3a0e8c058c7301865200237ac0",
+      "18b30eafabd79aa28b44801b2d1306e15f46fd6f3c568d4402d084251861db84",
+      "e64fdb86962ac2c38ec82d303cd4a578f693cc002bcd28ffedd08589f9fb0fff",
+      "1e07f4869cf6e52ac1ad613496e621084078e11a8c238c63a07adf6e7c262813",
+      "d1587ee3d7b9a49d5c4e5733ea26fe24b8a2769938d56a0501c63f44097c50f6",
+      "117f69110f44f9d679a2897b27b6153c0850b38e2ab37d38460b5d0e481af99c"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          0,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          1,
+          -1,
+          0
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "fr-a1-daily-routine": {
+    "sentences": [
+      "19b0bd02c481513f44946144eebcd63b8f0c00b7b6fcc25f7aa06fa2dbecfe19",
+      "3f236dc3dc7c277f668f1c00316a10cd6a12676509cbba156751d05d6c7cfc16",
+      "765b573e99f2a51db2bb3e2a8e6fc58bcca0ace45896e402ceed5fc7605f4470",
+      "f5a2874dd184029b2cc12b3ce069f9d39e8b798704ddaf9f9f32461e1e4988e1",
+      "68eb944514d1685b4770a7805c1adbebe39c1b9c2295c14e4eeec81127c7f85c",
+      "6f9b4875c4e6d8709577477b300330f704cdbf1a030b037fd973cc68994ce6c5",
+      "7b945b5215570ae7013d1dfe985ac8cd4e940671b591b32da154564a60c5e6a2",
+      "0833fa5b8f34f0e124681d38745284770a28d2708ed89e34d58e12cf0bffb722"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          0,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          0,
+          1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  "fr-a1-weekly-schedule": {
+    "sentences": [
+      "fed6a66f02e6341ee923f7d03548ecbebfe686f9e218cdd7320d8b1e76e9a05f",
+      "ea068d1b137734d005b865658e074099235d59fa64277380250c16150876eaeb",
+      "0f7a1835195e03b0e4fa107b74de161b326fdf52cd6f3bc4f5462dec654faa02",
+      "28f4ccadf11a9ad5e5f26f2e74374508505708f33d9287d37042a305b34265a1",
+      "38b235dd327def83997dba79eb49e332d335cb54803e8fdc934f36b7f66b4870",
+      "62e0741a3be88b72a8b8e1d02d8823f1cd2009e981d9356eec50b383d141c196",
+      "29c3a4c0775688f9fcf1a8e76971a17ed7018414bb8cff26fdd5d83332d16432",
+      "0e5d4753b0ad17f22d0f8ef523015346a074ff312357de96733c0f699f2853a6"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "fr-a1-work-study": {
+    "sentences": [
+      "fbb09b056689e561086fa65e08eba6d61de743085e84b257e8ddb684f22c79fc",
+      "b1001c6e5e3476b20042f428d6a7482af6e774f78537a9541b7420776d41487e",
+      "b8e5bb0fcf88c6c272da144a4c6d35606e8a315102037a3a7cd5e3f199daea60",
+      "8fe0233521989045096dc7a6bd63b6b139371c0ded047315ea3e40d2ca3b1156",
+      "c75478d29bdabef5dd82c9406da18feb877855c18c1ef23157f8af2c1e9ac5b5",
+      "8b2dbbee7aa779545f6e4b726c99e02965b4f4268e8af87a481e085975f6ed30",
+      "611b693faa95373714e644f077cefc668e5724ef34bbacdab1e9f69023c50c19",
+      "0676bf9cdd890344cb9c0a88ce5af55b131b0544b8d802db762dccfcf607896f"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          0,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          1,
+          -1,
+          0
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "fr-a1-instructions": {
+    "sentences": [
+      "e2882669e7d1ab7aa0409497ca2bc582c5b6f559abbee9244b2341bd670bb3c6",
+      "b685b28b3bd4707ce0253fbc6c20b7f917b8db277186d03d5feac40083445086",
+      "9a7dda91dbece886f9fba41dd877a114917326ca3f0035375f2abbf49ed1f794",
+      "ee16644805ddb47c5bec4420c12e40fc92188732c17d5b8bff2f35bb4317576c",
+      "f0a77ef62d2a2ac0ffa5dd5deb3164e595c242d75f53cf39c18100fa278542fc",
+      "5c4e3555b83842951faf3ada586f091518023fc3c8a38e47b44293c691f080ee",
+      "98a7f7713270aee20e031e3420a86c4a7b347460d1cf4f79b926c11512e3c0f0",
+      "525e5ebea68a94e485705cd95ec7df2d5bd62dba43363c9060edb43329b31063"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          0,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          0,
+          1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  "fr-a1-location": {
+    "sentences": [
+      "e99a86a44a4a4225f1a265a931cd9d64f8edcfc891c82f97472cbbc77ccbc079",
+      "2d732014897ca0be097e9946b790aae42f1593aecc92776682dc773d4f83ec18",
+      "dfa6f8d9caeb5de4d68256dc008bcd8164ea714b6264a1ab6c5906ba3bcd409d",
+      "fe10c6cd70124c922ad116a5d5c4c213f279060be2a1e495d3039cf2144c2eea",
+      "92372cb40a2095cfcd7334b4a012dc54b84461737dcf04b201c88b679d8f8e51",
+      "a74917031ada457ead3949d41074838f04c67a38196cd9927e626f6d907d58d5",
+      "1df22e92c19c0f365ff29a4ebe1360e034137fbaf20af37c989d6309f9d188f2",
+      "60a342af9eeb55cdd818248110f8254655125f92c327edfdc86f0fb5eaa7f783"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "fr-a1-prepositions": {
+    "sentences": [
+      "779511ec905578e8fda289eaead423f35b2b32ccbe2cf7648896995134d54c10",
+      "2f206ef41d386c0d843216022e677f287608883cfa462de42824e5816db3adb7",
+      "2c6c41ab5faabb9129743699b53f12b2f10b248870ab653ed66a1bdf8cdef6a8",
+      "2842dc7bb224e86d760941a82a19cd761fca68616016f4721fa6ce649cf84337",
+      "60ae011386e8fb6a235e43057fceda92a1fdb1a6f17ffd9f64e7e9e6b54acb98",
+      "3419f971ceb9b62746c242ee270f5208d87e90e3636a72d187926ed6a694c1a8",
+      "6ee41c110a90a5a07ddb8cee811e9c7903240a77344b4e90d51d6832bb94eb1e",
+      "6bb063594ba082969030de7d5f00c1d98f2c55290e2ae92119b93c433855b0f2"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          1,
+          -1,
+          0
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "fr-a1-home-furniture": {
+    "sentences": [
+      "c36d277d0b07b4130dddc1739e09372d677563adb5d74ac1e9ea51dae4c03d27",
+      "bbf546e563459590c66c16d02bcedf988f4cda87fba2b7a93c1d69215c0ca0dd",
+      "246dc34164cad26d65261d9c538dcd4503fd5f1c2f2a7f0edd6010c7903bc8b3",
+      "9e09f4f1f4bc665a35eb1552a506286ae07d88c46511222cf37b504b3656b507",
+      "89be94c2f4fc97dc0a0355184d6d67c6cbc1413243ad89ddd4efb08d7a7108ee",
+      "6fdca20ee0f15e0e55bccfe6619520e3b6a4e43636a80a1bdcb31e5068aa7184",
+      "5bd0172cb8f13d48d0ef3b1fb22f19226db284b917357b78397930efabee55d4",
+      "fa66361ebdf74ddb514d2aa879419568b1fe0efe2fa0dc73fbc3ce079c152e4b"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          0,
+          1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  "fr-a1-ordering-food": {
+    "sentences": [
+      "2dcc55baba875ad8060852bf8668e665d16b1d91032dea91500311b4666ae4d8",
+      "790899b30cab2151975ff63f13edcb581982438ccea120b42b1bc4fab9e3b6a0",
+      "032eb347605821ad2559e58dc9177a02eb4a072867bd637a6d477ceea0ed06ec",
+      "16278247a10c30c1765d11fde47ac88dfede63f048f198e95c60a75242ac5dfb",
+      "37133a59a33f2e13e18eaad78eb14d90fbb58f24274657d67f3586fa54e9ae39",
+      "fdfe2f6a2428d69b750646b0358a403c2254b3a319b26b349403dd7370acda35",
+      "dd1e8b5d633b3cd3d0c52c7cb797886a8d1d4f5bb7a2d1c738b8a039d5f18810",
+      "15a612bcd4a1b1ac436493116379f0a34babae4dbe8379d986d0720f5bad166e"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "fr-a1-supermarket": {
+    "sentences": [
+      "be686f9d273ef50370e81a54f62b845244115d8f450b52cff6e945aaaef42961",
+      "b2e01e438953c975aafe42f20a0d0c006177f7516e99582f01e699dd967d1f1b",
+      "6bdcd8d9e9e45a41f8cc7180df0cc0b4f15f75bf90a31de0986c3439efce8265",
+      "8faf87af268d755ea855b3fac590b9661b260b5a689bce72f5bedeaf624e074b",
+      "f185965bb4bf25b7281f19df412751840964c43582b2f107c61dd84febf7e76a",
+      "89895d0eed1d134e30a009b9d8d9a67859d1f02d9dfc15bac7ab4f2f726c3789",
+      "84e616d14225abb074439f3cf86560b148e176c6d817eb5093325f75e351e68f",
+      "6cca554c22fd522431bbb2495371efc438f6204de93fe97326dda74a9a1cfee5"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "fr-a1-clothes-shopping": {
+    "sentences": [
+      "d9527f93e0b4fc1e51f5c34ce58215ae303d96da9e5325ab42f4e969bf275c1f",
+      "1f77f3b44c3b547ea59e454d810b2ac6a4845f76e6aaefb456aaccab410d26fa",
+      "2c0c1ec849a507f494f6d5c37a137500165fda6ade88296d6f72f55d16485273",
+      "b523b91145babf1f1c73415ec8da411381a83f09e0ad1add291bd3dd27152254",
+      "7cb0a671e93c644d2d7bc4fbe396caf2b506a6c27ea51b12219af0568538558a",
+      "496f96a92e8cb5d36b5135a5056c3abe1a1abbf4e197e06a0543e3305919004f",
+      "eadc4df6541364f54ee05510ed738e3f81b2f3163caf8012e10980bf48b8e029",
+      "db8fbe706cb9226ccfd2ca00967d88ded6f29972b0539745edd04bfadc70460c"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          1,
+          -1,
+          0
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "fr-a1-preferences": {
+    "sentences": [
+      "6cbe29c91546323341687108e691b469f5ffd44fe10b09e6012fb412769b5df3",
+      "ba1cee41c031362c9f3f1b742ebfbf8d9df120deccef43b4ff025d3e302cd388",
+      "97c40e23ba2d6bf82a853937cc61fbf1f36631998d9d0e2dc660f05f7cb5f77f",
+      "a81785116803b77f101c5375abcb08bea94931a8a465e35ad0a1426baadec24a",
+      "330b9dff5f4326dc27a8932b3bf4da23f60349ec53076d0da415eafd6b164c5e",
+      "06f09460455c7150371a4f127e1089735fe8146cd2a1d820d2bd0c5edc1eb2da",
+      "881b22d45556cac2761651fbef2ed288a10175440ea3d38e1ec484e667d8c7d4",
+      "81029b2298cd980e416a8541f10a16b4b608033e3d7ce1e0c9800cfbc1be0121"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          0,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          0,
+          1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  "fr-a1-comparisons": {
+    "sentences": [
+      "8b48601b2b900db02084004b7c6bcf6f6187db430973458bb474e63aed174cd9",
+      "b8de95690cdab0bc2cf33d65a1c1ad81b5d53049af8e310f3c9f3d16b4831612",
+      "161a3b04c7b61fd7589e7fbf880a77136499353ac28efbca055e1bd7615a8c87",
+      "3f655ad988d9a399659863bf1224750f386862a1b30aff11250bbb2a18166e4c",
+      "828862235a0d742a19c428986cac98eaafe6a09d60b0b366a45643b4740a1a5e",
+      "d53f051f530d3301e045a7e46746fbeeeb73ec4f89b209a953b236439e343fd9",
+      "89eafe097ea2f6a354d580248cf34ac18a2d2c4d24bfa563b4077a6f646d05b1",
+      "c94c0fccf4a007e4f2313522e5878be9a2b2b90ffcf1c7103bc5936c861d3aa9"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "fr-a1-leisure": {
+    "sentences": [
+      "ed801df3aa78c07cc9f29299b206cfd81a7b3d790845a8c694f7b696383c9589",
+      "9940f0549a2fcf88bd870d360f67f6916b2b479aa6a5993985b0675b2e7a0f7d",
+      "e76a98712750cdb4597a455547745410b8607c2893550b63c2b7e84d0742bf0f",
+      "10fabdf6c4ab343d3dcd13d66c76f1c62722b70f2e1d223c0aeaf3545b72e80d",
+      "880086780baf5ce5217c30a6d24ac0e2b6e6d3699b7a1d6386dd92e63b5de79c",
+      "0438800de2ce3e02d6c872ad67b1d5b5e187d8642f12d05164293026c85b06a6",
+      "0d3a21f53e192a42eb7aab08f6aebf552d6f071648d58b94da9cc2754bd3071a",
+      "8dafae2bdfaa99d89471bfcf7e5fe9e319706fa123d0871cc07e1e1e325c6311"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          0,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          1,
+          -1,
+          0
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "fr-a1-weather": {
+    "sentences": [
+      "fd361d9aba686a057075acf105f06e0e2a51ea0eed2594466eb4b8078d0f215d",
+      "b0c1511f761dddbc8ba1b15bf3b8394b60ad687bb855cde5cc74da192530d212",
+      "2fc6bfd97c71b96be2a31a1fd35347f40441a60013b95dc9c52f77bd5b7d8696",
+      "baf57d0dd331755968e5aee317c1354625ed363cad60a8d2f2ec288d73b716b7",
+      "7bf0eed459afd8cab08e6701e04c3327641b88061fb5d46fae52fe7ebf7d9b81",
+      "8858efbf24429705c9283a1e0e0d71e1cfc26412fe8f599bf110f629cf89db87",
+      "b92a0bc32b52bb7c7d045a11b0d589c79aa66e9a8c8cb9b7178e9926b744e773",
+      "7281273fa97a921d154338da9c47e3702bc31f48722ea3720cc24c08eb04af34"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          0,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          0,
+          1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  "fr-a1-connectors": {
+    "sentences": [
+      "4a70b7759b98065718275d8356c7a1edaf2bf476b08e71a343e33ea1cc36e865",
+      "2a612d48c4b71344a9b29dc324336fbbe53a41bfac61a94c93ffcc2fb2533208",
+      "d6f717b693264f0e46c9ac62f0f6ead897b7e5d26e9b914d671227d919ace7b3",
+      "2047835a335b3ee17a9861b8c50824f2d19a208fc016f8766cb9c7aa73af94c0",
+      "d6a4c570415012eb2f278de1493c4f48a94102b630caccd2c011221dfc15c2a2",
+      "11f62eb05cf8d1f6941bfee7a84e1929601d3849d951bafe8b560961ed75093c",
+      "eaf228bb62cf5d62bf4ce0b619a07d9cbd9e48c63be266b86b7d2d558971266c",
+      "eca2a0b774247db38551c24a2185c358d03e11d7d5742de21e5943595f1be481"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "fr-a1-future-plans": {
+    "sentences": [
+      "6fd42f72afc697e2ac32d1b18077c7dda1e480eda268c77ca5c4892162f1f1f7",
+      "21590ce72ae39e919482104efa24f8de063d82b0585e429813e68f2ad164a844",
+      "ab9723a80c3e5257dae3cdd6f814b2655ee3a2a2f088bb2b93e5a975262e4bc0",
+      "c3e95e46db4cabb342fec1a8edeb0ffaff027a20a83bbf08226037014be6b369",
+      "fe39f8e71ef0d0f6f528c2a1e4affe3dac1ed79b6d062e56c3a214dec5b93ad2",
+      "536da2e71ddfde529d8c3ede089cf5c210b68787b0a81d140950d9418cd352f7",
+      "5f1137da1bfc01c5e65374aeb24413563269d885af76a31bf6da5e6fbbe34f54",
+      "a9368cf5233b3f0a27e21f23332ba98cc79b4410b6ffc502dfb2029e3905f3a4"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          1,
+          -1,
+          0
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "fr-a1-invitations": {
+    "sentences": [
+      "c43145525f4a6c16c67a4db8441d50941bbf5e66add337bf4e3d50e8398530fc",
+      "4ed7058325afdfd445154efbe4b8356b254aea849b7d4e5ad0f5b44f2aa0a52c",
+      "8bb41fa89992ec9ce393a3993b4360f44e27f7920ff9ba59399054f3a6879087",
+      "a59bfe288669664838526f0fec6c326cb074f49fb4cf98df1f84b80db3938881",
+      "439aa5b449a33e3f02a817d7d07b7facf04a700759c7813083ea7e7945b4d909",
+      "81aba7334218d33fa384ecf26872c289995d289caee77c5f185fcd63261ffa90",
+      "f4c7fa24cba281e6caf09715d91fe8203d7d89c06a4e4af52c0a9f0632f43d11",
+      "7b6c79776cede0e27b1628456ba1487a42bcabf7e781fa9fbe269bcf534b0d6f"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          0,
+          1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  "fr-a1-suggestions": {
+    "sentences": [
+      "e728116b9d95d885f1ec1898561639b04dfd244d559f3788334fdb5a3f5216b5",
+      "cda42e1aab199f647a697bd677628a684b6bc52a4d07957b863b338087af56d4",
+      "78a16f233868a3795350d30edb13148f7b0827d340641ed5f36a274e8a0c6bf2",
+      "eb96e6f40326ccde70944cefbdeff9e286dfeb1dabe9d7e1be37dc74c74d1ee2",
+      "d16450daaf70748e21b6c26239377eeb0e18b1269e208523e92c6a71e30e6a3c",
+      "7e6015ae731f78e0a62d165c0c2a0b6e509a5925f3e486f5d3c5d0ed4323ef09",
+      "e1b387eabba31b14e5e0f51ebc580e5fc1a755bb57da06b644f79c77b4ba9ccf",
+      "96dd86756113da168d2ac3fce259a437e017cd6f1cee7f3652ffffdb41c09177"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "fr-a1-social-chat": {
+    "sentences": [
+      "664c365805d5e7dc233facf1d24c5a5d47e2cfde881a36576e05e71856d1c91f",
+      "1bb9433ee7f5d55e81b85aff50d2839ae30ddf5d550a50e94841135df280fdfc",
+      "321f5e2aaa8565466b3cfd11b46f21f4c81fc13826cc5e2542bf8437c7d188f0",
+      "3ed72a35513a36a28408e199199534384a59c5b3bea8f61e58a6fdf2f1cd006a",
+      "2fb943c83f1928419dbbd669dc3c29556450d077f4326e6ca5966b97b2cea11f",
+      "6ada32e67c0b2196de89ca24a3415c47c68a244ddb7554a969a8040ef7e407b7",
+      "b8719faceac1bc54390f20025106ae285e34d3d7adcfc3c6ddf16c5c664446c6",
+      "b5889a1d5fc4a9f4777d9ecdd49b22bfd0c1ea23c4115ba6b66f20beee339d86"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          1,
+          -1,
+          0
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "fr-a1-public-transport": {
+    "sentences": [
+      "cb583da28e46d316d232003750be202459a7be91ac9064e747edd57d030a35fa",
+      "01aa5adcf3844d6bbf5ad473ca15cd0ee41dac4c75df670f323ad6384ec5576a",
+      "95c330f4a4595c3ffe7c77d98da972351d53274e89cf4ddd5bcb6b79174386db",
+      "17e43dd2950f2a37fa9d6594bb1088d2ca5558285405ca9d1373b31747ae4356",
+      "319d37311cb4454ba6d76abba465f8d4b9534e9f3c4eb1a0ac40bd05619a86f0",
+      "5c73f593a757c7e06a5ee774d7e5246d0c90c10f5f97556d97213dae142698f6",
+      "9a9d416484c5d465233c880571bb9613b9c689da0e0540b51cde2efe2e266e67",
+      "3c69bf3a56e379e320098c538de045d77fc050975aa94f731553b54c32187aaa"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "fr-a1-travel-tickets": {
+    "sentences": [
+      "50ef4ee89d4ce659b038fa2804dd7fa866678bd31664654cb429c7b87f4ea4a5",
+      "c0ce309df37bfc4d826d8277bdbc427295814db3d62197822c7d5f6c973cec2f",
+      "5eab6c935bd067747028538641226471700e6c97f2777b05bd7fe385006115e2",
+      "9bfbc0e8ad7fdbbc7296e4668affdfa40c1587552bfc420257dcda40c9b9eeaf",
+      "07bdd447114113868c9e4c39ebef0b99ea822241e272820d0d6c2ef5c122cc27",
+      "77a014569d4023376635b34c30a5745472f8980178e9716c4b8ffcb0b633084c",
+      "709ed3a4f29e6b00e955cce81e916affd0e6ae42328526c21353dbe71d203aa8",
+      "9b3cd113f1244b4c8906ac0e10725a5df4f3c01e0534a16df9615395697ab3db"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          0,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          1,
+          -1,
+          0
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "fr-a1-hotel-stay": {
+    "sentences": [
+      "adfe2aa96475109b9a9a9a3c9c6896ad53f78b894c6d83f140fba57ebd940c13",
+      "63f0b0fb6863a76db8a888b620b742d75686e8f0b19eecb8a1e63cb5bdae16e0",
+      "01a77222ced597cbbfb27c078ca6b7b5e51b2800013ad4a417cef8967e8cfddc",
+      "9072ff0f2a6ccf756c7f70e78227abc06e32555151250dd074f92f259d9e0f76",
+      "9a9f9e08ebb28bc0cfcbe4930d4af9be560fe857860a49d2834d2c9c34ef1267",
+      "32a6e8f46900a7e913be3357f158735c02357bb6cdfb20e00f08c4bb6271362b",
+      "08bb873b839f8b5b86150a04743c42384c4065806d70fa2a82e0c22428353bf3",
+      "bd357d07be6b2609d6ed48bbec29f9702e8a95c79254a9276be21a227c07dd05"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          0,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          0,
+          1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  "fr-a1-polite-requests": {
+    "sentences": [
+      "5da7c33f9be9e07d3c85b8f1be88b9bffa5c7b38f42916ed45aa3e460fb4072b",
+      "b38ebcfbd7c6de6843ed872d1755e0aa47107b6ad372582289db9a714b2e383b",
+      "c25dbee2f261d5ba7f37e6c096ee9409981ad6c87aebbf676b427de905dc2213",
+      "7c42ccfd14904aa5e7fc948cd1f309d165910f5dd9fa4243f54ab311648b95d3",
+      "183931ab494852e732b1541fc74dd0d9fe10bab19e1471a5e0860b05daa6cc88",
+      "58ca5ccc3c83ca1354674822d397cfd3d8720cee758070e26a673cd7382e956e",
+      "62d31cfceef0a581df7721330028f06a3acbdbbb63b6e1bb4a19bad0f1387d0a",
+      "6ad5b848c8e1fca74287e5b8df571d710e60f6b0fca65790fb7e1b90d4aa9885"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "fr-a1-phone-messages": {
+    "sentences": [
+      "3558b49085d6defd708343b1b5ead58bf339c82d4d8aa6e28419df1f3a932e21",
+      "4261d031e8b3ce50b34d2b25174955766e1d79ac455b0546b768cf70613cfea3",
+      "090cb180d107a6cd172c805941320aa9141bb492e50f33e11de8761879c5ebea",
+      "dd1bf905c226a3971ab934927354ddf4352b9a1f76e3088624a2c60a0695f9cc",
+      "b9fad7850c7a29da29be49366a47a1e7d800203f57c783f0b691867ffeb5d4a7",
+      "97093ee2a8253d4a4a672defa5f4ac9208841f722bd521c638c6469c13b56378",
+      "60c66cdaf3a4b5d7ae55f375ad4f396dd946589c938344ea160330239bb0689e",
+      "31e6254caf52113bdc2bff291bcd71034af39678fd32b34082d84ba198ad5f29"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          1,
+          -1,
+          0
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "fr-a1-doctor-symptoms": {
+    "sentences": [
+      "69ba3d88efc46627ccd3d9227c971376b668fd2db2fbf190c66276ac05dff83d",
+      "e1c3c23eafaedc34dda507f77b2f0f20123f7cb467bd6cdb84b82545eb20d7f6",
+      "0a3f5eca7383f093954478109a26a9de55782ff9cac179fdbf970476ed6bedea",
+      "534c5dbae96957ddd1326ccd08e1739e6227666caee22ebcd44e0da98d91917b",
+      "63a8faf60c8343841a5eb0a3ebb1b1c520d9ad485f31d649234c80d6f39057e1",
+      "d64a4737a6e2d7bfd78b4b490efe7b8ad4372f39fe0485b9d2cc90755474f23e",
+      "02e4f6de17edcc64f334427b4b04a187aad95cd3021fa9a3c106751a3ea026ff",
+      "e751a66bae4d208c7379609349b6efd98ad6be95d189f93b156ab4f231933fd5"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          0,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          0,
+          1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  "fr-a1-past-events": {
+    "sentences": [
+      "efd62b32c2d5abef48e249df68fc0ee61b9ad1d66c47c88a903aa562e0fd5e76",
+      "95e46c9eff66653f49013fe2295a89602ea198a046c8658a79e38daf303137f3",
+      "1c1dbc326b8dc8b01f587b9193d56312e5e00ceaba5e07098532ee334c544f71",
+      "9c67ac644639afe7ab5ad349374233775d0b74f6c0b7b7073050f7a6d87e35d9",
+      "ff25eabf1cf0d6798fa30bc6dd92d65fc2330b0def0cade29c7dc0b7881ff4d6",
+      "88fbd33ec88a48b53d09c5a4e8d58fe875520ff262abab5ce3e1b1bd85137cf3",
+      "b3690fa2655d969184b6125585e37fdcfc9a2719b479a1cc09b326650652796b",
+      "131bc4345e41128de40aa660fd0a63ff744d663d69282cda3d07db45b86a28d4"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "fr-a1-reasons": {
+    "sentences": [
+      "fc46d007a481e4662205d27532ee9ee8ceff47ac1d5266b7b7e0f412d3cb2ff4",
+      "e122f712b3346f3f0a0ac05f80b475cf458effd299425f3859a96a3ce05c645e",
+      "6a7f27354137cef21f6cd20c0300f681bf6de40d65daf16135b9714ee9bc9eeb",
+      "6754af5fea427d68c8cbc49ec322cf6b5cac691667b945687aa27a7a18aa844f",
+      "eefe38b1ce48e9140d8051257420ab8d983bea5543a454fd70a2e64b6fc3e52f",
+      "2e69934e051b97431ded6573e2efba3ceaabb5024f26aafd337a0ddfb53bf2a0",
+      "f93586227f04c5915bdbc69fce58e3922b6686cfa762a3b636b81d49336a791b",
+      "25d397698a8b5ab7ec1e7f2b90f42cadbbb56b59f7ba2016cdeee3e6cd2e1037"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          1,
+          -1,
+          0
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "fr-a1-connected-conversation": {
+    "sentences": [
+      "146440d8dde198a0fa7e6b04fe2f1adc8653cb184179331f92afcc9c736809a6",
+      "03329cf7e3a4501a539b1fb1e69fc2c6c118fae48d8cb2df5c7a6c18b9edb8c2",
+      "dc96ce70a5721aef3d9780ed716f163cbc0acc11b4446b38539a750497505d8d",
+      "593dbb162d2fe7b6ab3a264cf43d0d705ffc5eb7da5ee7899ede1209377f9e18",
+      "9bdff5fc5afa319225e794d7a2ec4abb40e5d25bc2fb213308bd45089ca49a31",
+      "2d11981fa09ed4338125a7c44460ac026d5cb383485c3d16bc61f200f04e952e",
+      "b6971a6985611e759d7f1c650b4959722ee131d615945903ace9e2ebe0767ad2",
+      "50ed5f1c517af277abaa816c98ec7489289d1d98e83df8a65eed322b37b6dc42"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          0,
+          1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  "es-a1-nouns-gender-plural": {
+    "sentences": [
+      "14a02e0ae6aae374e81d086370754596872242a05f29c073dce1f73e8db04c0c",
+      "11e926ab4724769287f2a4c6228e483d42aab6fc915c1352c10d84aed1573a6c",
+      "58aaeb47cbac4a19542278b828e88881c9bb99f4a8fe90fac8e80a121c270b45",
+      "955dbe8603e3f5f4a60c561db4661ae802504f4bd2e5348d621ec5610e22ee31",
+      "8a0f075e65140e0b57288a923594992c8f84016bc11921872fee57d4886516e4",
+      "200661b296727462130c704c18c55a335895145ff04b86df9580c56573537c25",
+      "968da439616dcbd1ca864b43e4193233839d31f1e5937baa58f76231be04be2b",
+      "32cd7dfcdcd49d5228b8f9f1b3ea225510e954ea1e374293b305262e98864ae3"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "es-a1-articles": {
+    "sentences": [
+      "58c56e505a87de395c127ba4088f1cbefad8092f999e9ebb1d26d38aff69927c",
+      "646296ab2bdd22156d5c4c707b08628658249b8f86b94b408d66ce06a9105478",
+      "ca1f4b216655c1db70eec57105536d528851b153a640771a24cc53a0d4791762",
+      "330afc66e3851abbf4e74e003f99a089aee57831b63ed9402b8a08664873bcbf",
+      "795f2b25a03dd339ca529b3990d4f962e006c0addbe758c9988c94c3cd668bc4",
+      "6d74f529c699c363875a1878356f1f766e7f416bcafc3d94bd87fb8d8d8c8593",
+      "6891d494235aab1042d4673b5782890c7cad624b7626bbbd64b3159526bf80d8",
+      "ce009cac9cc7bc69ef25c11dc64e51ba7f7c14863cfe49de4822e5ad8e04a5e5"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          1,
+          -1,
+          0
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "es-a1-demonstratives": {
+    "sentences": [
+      "7123ddbfb8adad0e38f0a98081edea99ac75da4722fd68bbf1a32523481a9930",
+      "ec1e4e992a80b0f8ab557a17c181c7c8f7f1922a4c9366bca2eb1eae6e55db61",
+      "4cfcb9d30ce240ce9adaaec9055c1b1ec34515723046addb7d09082e4783f3b9",
+      "24d4c429031b7eafebc1e1d0377b44e627fb093a3ff9d9a33e6a08c94e9071e7",
+      "6902bac28d39f97879a82ab5dad6d7447c672df816f09c8d7d8b5db44eb25a07",
+      "1f9e165b11a69a56a3b0d1b4d0139b26a9d592beb1bef224b79864c6d3bab6d1",
+      "5d615e3a7cc9a0e6cb2be474c8e05b930d9edde9c8c81e3882397d1dc6d6089c",
+      "2ebfe96cdf4fb67b6146c61b8d038255e32c81ec4c6b57ea844a5eb66e8abe7a"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "es-a1-descriptions": {
+    "sentences": [
+      "8f4da813e092105a376a8ca34d943cbf0041200367768393ec847576fe202e5a",
+      "f0cc7e46ca809b373826d9f0ffaf96fdcb0f4a2a196c0892fa33668a1a8a22fd",
+      "73574f369c5b650b647641822e9ff235b02d3938ebccb0f1cec6de257a8f689d",
+      "6507f571ae9bd50771c6d0a33b5245723adba6a678674ab46de2770687a9b2a1",
+      "fb007df1eec14d8d70f43a742882d9fb89ce6d0f9618fb1996538ea62e60bebd",
+      "a41fa893f9626c3c63bbd08b804e706987144282dedd1805f8f74319e32f3d16",
+      "f23858423de8529a0e146be0431041cdc4810fee3dd2ef9b2bb10d755cdf6a56",
+      "2ceb2c9df4537dc6d3d5e6e6cd177fcc247b5067ba6e608ea3c4a54a0d8b8e84"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          1,
+          -1,
+          0
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "es-a1-colors": {
+    "sentences": [
+      "61396fc3710334cf264294565d23718cd0c5eb64262ade50ec8a4588d17d3f46",
+      "d85618060df43c5c45e952d9c9cd50677e3bef0b362a48a593aa74efc7320801",
+      "2b4f3fdb1a0497cf505c86a037f086d7a115f52e5a981f80247cc1840f58cc16",
+      "1ac861c161c5af84072e9face08a4d5ef0c6aecd9cb57318e8cdaf909ebb57f6",
+      "bfc9961b0f7148fe9da7da9da886a746eeb718a881a5e9a0bc82ccbdf211e3bc",
+      "ad1a2ed132a243b5932017bc6224c8d08b490fdc780107ef2bbd11aa5783f8cd",
+      "339fc9857297b5eef483e09de7481491532423ed8ef72d28a7dde0a12245ad1b",
+      "0f8cb2f79338d56f9bbf3c6e48180083f404acab9becbd42bd4ad1c8d0f15d1a"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          0,
+          1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  "es-a1-feelings": {
+    "sentences": [
+      "e0193d527e4fc6abce11979ded4d32781396270c7e1b720708bd6b3b055172e8",
+      "d33cf4e115f8c552574d3091b17cac6133e16e3e592732c19dd8d4b560dea8cb",
+      "5b842adc204cce43bc5835d941554ababbaf9381b20d04d19a3a7250c2ee836b",
+      "68058a806e80dce67b9aba4da69b6e265d8f5e186fd92e8336c349ef63c1eea8",
+      "8d871e01b384ba3d04944581178b728b813088721f2bc4d71d3b00a82fe95c73",
+      "27acf7ad1c1bb08a2231c5bd0b990572dec2e3369d399057634871e2fee4a4c8",
+      "c2169e6ec4416df3e7364ca4b4da9d67034e582c1a5626782ed116fb9e055410",
+      "07d73f9e4475d31c5bf76cdb4c9a0a002424b6f9827b2fbbd3d6fe4e47bb05ee"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "es-a1-simple-verbs": {
+    "sentences": [
+      "73f697167aa7eedcc8b1a0cc1ff9df2c4bf7a71752e2785573664772c2b6b0bf",
+      "9af75cd7bb01565cf1440c467d95e996ecc9c979d4ef35cd8ea1aa293c586578",
+      "0140e48dbde4831fa7823047408fc7e96f04c783915fd2625c0da97e81683d3b",
+      "8e144b7f7ba1a147416353ccd419163719b333064de8913dabeddc337cdc3fcb",
+      "678167347d7526acc044f72fb54f55ba61c4a89839dcd8db4ee42d4c0c1ef65a",
+      "385f7fede8f7beca304a68716e3fee70b68a4abf1b6ff640a87c81bfa4aee6a3",
+      "71560a66bdc22fc489cffc2f09f27eceec38b99655f7b2446c773beb54f372ad",
+      "2aa0bdaf945f1b7db371080c895d8093a52b5d7724bf131d5ce10956e0fdf9c5"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          1,
+          -1,
+          0
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "es-a1-verb-conjugation": {
+    "sentences": [
+      "fa9e3cee5a076137afe56e6da02efbfa46c994bce25f073e3083d69dfc614832",
+      "03dd96475280d68fa257a747f1e46fbfa54e03b2a66203aaba7ec43a7f2e87da",
+      "cba1b54c1137b252b84cba119090e314940088ac9f9650d13bcb28856df0d792",
+      "47673a0627ac243c191274c1e144ac2039e42738a0f68f45b97267c5556fe4d3",
+      "85974ebe087bcfd2a75b300bbde9b252b14017c4cdbeed9ade5d4d160a5d18c6",
+      "bbc0dcd865dffc42d97e3efe8a7f10a629c84140979b6966ec4b2b67e4f2d677",
+      "c4132550fdb11656955cefeeaf117ac8aeedd3e05091db5b45e264e485361259",
+      "a4e8b8d466e39d29a7f98a2b2d0cca512a3b5fbdd1d757a9a5fa8866200fd0f3"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          0,
+          1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  "es-a1-present-tense": {
+    "sentences": [
+      "ddbc6937e80a194aa31810527f9a38bb20c563dc71b6195d0debef5c6d4bd7d4",
+      "58a3e3c99cdf1c8812e57a9a271da93203d11f14b70ec9dfa1708bd1c874471b",
+      "2392a335c5f160326df826da31a969ba7f889daee9b17eeb30d003b76d06b808",
+      "69c988dc1adabb2ad220518c9dbdcaf6c9764215743c7f37c58e68a103d84283",
+      "5cffc9bd57f925f48b1e232d2414135f4a310dc48b036704354d1a6131bf8132",
+      "aa79328e649414dd148f177d63a1c5f4b17df2dcf54004076d90c0298c900364",
+      "7f6d60fcc3c10937055709ba5e06f5caca0b3cbfe6ffc91e336d53ea5636e6fb",
+      "2b84abdddc894d74eab1bdbbadfc3cb16d4ec863ab6d927db750d614321a800b"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "es-a1-positive-negative-questions": {
+    "sentences": [
+      "55564b1cd4a7778dfbf7604abe8657e8ad3fa4a6755ed4abfdcfd08b5ed11238",
+      "9cb4edb52f6832e507b65588eea056d4a88ab91b4f367c2667129c86ae1bfb96",
+      "73dc9bd9407bd7748f47cd608046f11bcd6ec5f8ea43c0a1478ac91654576f36",
+      "67176bbb5b7aafaee5fce010f0bb5ce207187d265359066da4c8a1a3455c9ad4",
+      "82f623fc0d14b96b3c35d028f161b638e4123a0c50997f532c9a731ca0ae456f",
+      "02bb69bf8c906b6f9a81cb869dd6a5462932c56a905b62be15c37027820c818e",
+      "aebe07d4218a5f0695de007d22d79ddb31f12711f1abda7b2e703092b3d4960f",
+      "3ea240141b110b22294a90af0220159c0d568b71ec3389688f89e949cda111e2"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          1,
+          -1,
+          0
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "es-a1-question-words": {
+    "sentences": [
+      "9080973618442a9c6be6b6579ff186caf515046122312158c4423b38996f4c42",
+      "47ca489433cfeed1d8faa745891f64375d2a7d8cd7bb1be0571e8b2ce812dfe9",
+      "50a49142b8c1963b76e776b33c29fbc3ba9df8be4f8335bc28d17be9c5b769f6",
+      "fcc32c6dcbfe177971f379c13f875e7b3c9b687d2562f1ee7241c0035afb2684",
+      "b175df6abdf164f6fa0060243faddd48fa264b2afc9474ea88b78c43e1521b3d",
+      "de16aa2c1029d2e9d118eb7b478e28af62a5a223cce2af5f840a8414e417bc42",
+      "31205b43d6f094de8c464095374eb04d4bf060594a5808f700a0ab9847dcabdd",
+      "bedf4ff68a31f78303b63065b796f80b25115fba270230d8236025b6254d428c"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          0,
+          1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  "es-a1-wants-needs": {
+    "sentences": [
+      "481e71960b5c0431c358c3d13feb3c8cf1d6289950715b1d0aa64ba53810deb9",
+      "f383378096ff8b122fe2ca553667f615d6b6c80bbe8427488dde186e01d74265",
+      "a198db3340dc76174e677397d8c5bf86fe9d21778568ff919aee3ba4ab8997ba",
+      "a544c218ac712e393900ce10faa95f4323de7288561e69675d4801c10b89cda4",
+      "6ce6361ccff222f14db5d2c10783725f718468fe2beb97fe0bfd45244eb798bf",
+      "98c874a8035679e33407ff9943bdab40a66e1804615313257b97d593a62d318e",
+      "68b897f0732b432229bcc732c56c9bdea0e70afa56175b1f881bcbb603fa7a74",
+      "74a7716e564a2f5e4253ed6d88d3f4b8d8148068f3aaf57e176acfbe742e13bf"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "es-a1-ability": {
+    "sentences": [
+      "7102efd06503edd5d4214b1c349720ef8342eeddff7ddcc0823cbfc22523470e",
+      "490afc35d7613ba29ce3765e5c180d95bcef1fbc02643073c12f5fef17724086",
+      "bf064c4583e533199030172252fa9556fa578d43799a5cc4d925383e39419b92",
+      "b7aa73c4c7bb8b148fce3ebd7e52dcd345056eb0c331342528a01faa877ab4a2",
+      "205890dffafbc68af8034ea2df099b5641dfe18f285e046dbbd9041cd7a91d76",
+      "a9b4ce5c2433ed74d3c93f79ac8100e64df7077252b04f1b34a8def6bba8f325",
+      "e16f4d169807d6de470617797817638930c134644e994d450e6deedde71f2cc9",
+      "0abf58631c0285957fc07711dc4dffa5f10b124018f42a5ea116fca871e25555"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          1,
+          -1,
+          0
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "es-a1-dates-and-time": {
+    "sentences": [
+      "d06a5f37f02a152f2b8060fbd92affb9a084488e6cfb0f25cb04e8bc6c416ca4",
+      "3dc56435e5449081ece3c1d6281fdab3ae583898db0c5314e7d729a1b7c3709e",
+      "ec20731a62587e0946902359adfdbb1180b4083fc2a9c5a571bd3da2a40df065",
+      "a3bce32877ba116bc2fb73a7f4903def5cce55bf9d2b4ff853254bd786a7777d",
+      "9edbd78dcf2daddd6879c46cbc716f7bb51fd171e9c81d2f31b46a67c769c700",
+      "d3bf0bff6c7c8c5c7324b068a8398ed584b6903719e8e183ecc94aa46b3bb72c",
+      "1b8043b9008b50094902de9969f336cd3068082d3000f314096bca44bd82e435",
+      "a0d125d94c54e132588bc760597d9df20469d0d7b75873857c5445bc04d5c699"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          0,
+          1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  "es-a1-forms-information": {
+    "sentences": [
+      "9231694fde96a1bb66d5642defb2ae669db957248f3b483df71095b74dc0c9b7",
+      "540adbac039a9b79899159401bc63c7e4150a01f45145ac608d646f1e7899cad",
+      "1426c1447ff12e7d7ce785abbff055b7b2c7903c75f99dbe8dceadf2d21268d7",
+      "ab92e8c0cdf15d62c2f0df7f7de26ed2e4465afbaf4e4325b3ac85ff337d1a9f",
+      "ed4b3b391ec09483ea19345f9e140fe6d28c9b06102719e05429481d513388a0",
+      "3e80d901da21649a2febcd47430d7c16d00bcc8efcca6c031b847fe8705c3293",
+      "1528b50fe31b380103c538631a91d3e0c7e03951d835dd4fb8c9d2914ecf5d79",
+      "1ae63ce14ecc4b28fa676fe36fe91efdc0b679628cec4bd3f020658a5079ab1e"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "es-a1-daily-routine": {
+    "sentences": [
+      "ad09926f8c9443b8298ff4e43b68e7969f337618a41fde61edffc3f6788de02e",
+      "845d6dabd84cc2e6f999f95311fd25c41bd5f8c774494650b9f78ff0f1ae5ece",
+      "7888f8b1b3dfbd1e5ffb05f00531074ffd6ef174d57e5e1e3ed82e0244a1855b",
+      "1cb0e24a815e45bed9869d94a02ef8a8b4043543a1ecac09a198c8f5ba6ee07e",
+      "8535fff93fa5e73eed6ccb8f8c39d49dde78a22d6c2893695cf051415028eb3d",
+      "b5999d6f442c831fedb5b6d26d70849d69aa4c46940f336db62db19b7052795c",
+      "eb80fc3b41750dd2c4e65514ca71d626443566078bac1af7d8775cc56d2b2a80",
+      "fd21ece7309e6ca1e8e1c868121bccca892963eb9a8f5e3cf318f546971d629a"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          1,
+          -1,
+          0
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "es-a1-weekly-schedule": {
+    "sentences": [
+      "1ee789764075e13900fb06e69c1dfcbb926d64b1d464902d06de5453462ecd70",
+      "cacbbdfb73f2677e5ee93aee880f5441753365123ee2d25e12ac1a6ca4fe2fa4",
+      "d8d0c6018dad4bb793f759ce7261e0fcba43c6b9ee6b4edb022c5984325e0f47",
+      "fd196a343e665c14e24774a5ef62be9adf35f062b229e6f8885a4373401652fe",
+      "6d0f0e135710ab0c71a8c2e69d62951b19574f0b8f744da249edeb6acfa84999",
+      "8541a81b31dbd42d3974da5bebd7365c033bcffcbc5c27fe3218f41385a4cf64",
+      "dd8066c931a7e13ce79a774d49756033ffd051e22a6502318ad878d2e902763a",
+      "0ff98beafe21a67485cdf11faf029a65f5f7fbee37f5484e7688d70cf66c28f3"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          0,
+          1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  "es-a1-work-study": {
+    "sentences": [
+      "6af50ad9125b141a5a874e209ea7f3576a5b13464076aba6da03641cc31585a3",
+      "0667d42212088aab4f22ee853e5073194866beaae3ce1401912410efa6b6da78",
+      "cdfd0bdc98b21952f5089dfc669e7fb46817356afbc3dcdbb7746605ef751ecb",
+      "4f58d3ac2b78d1217a1f892c18eee00a4b9a7402775f1571470188a71909d505",
+      "bd896ff587a44709ae4b9f8a8cec7d9e20d906cf14ff7e98c0d3e0efc3f824da",
+      "6a673489ae48c21c63cf1577a4c9de9021f126b66479e6a9ecbc1cb8494c9ff1",
+      "f7b0540b49b73b065c0f42bae905d092395af05b2f6e77c58fba2d82af93ee9e",
+      "c892f40f8be8802f3c72e1f0ce05a4c4e025a641d3a6cda0447527d2010695e1"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "es-a1-past-events": {
+    "sentences": [
+      "ae65d32c31839a457db647799402c0c808664129c269015c2a784bf4a42774aa",
+      "bd5638632485cfa0f91dc811d4f69e8a1cc9bada243acb4beb7e1735d457ff8e",
+      "af131e5cae7411431be7d60790dcf6124b6f42bea4cab89c6c52b025cfbe2905",
+      "a0766ecaaf5f194ce363b351eb29b30488ed47fda724b2dbf35042e002c1bfda",
+      "39d1579a6fde204344952978732d3a89fa87d872ee820c7b0b0730063ad4554b",
+      "eb50a455d84225111bca79591b40159452104f24c0f696145a3b9974bf08310e",
+      "e99b7f3078d5d7f8d4ecca9fa1e058db774602e26753d87d65fe8967a608e324",
+      "cc964028e462d4d33bab9cc5eaad480f4758d012030f0f6fd564a02f53f57357"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          1,
+          -1,
+          0
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "es-a1-instructions": {
+    "sentences": [
+      "46b9c665df6dba5c69b79cf25d9d9fd2a8f5550c781ee4fd78e90155dfc8170d",
+      "d04373930d65aae79eac7a03b0d1f4fd9a97d75efa24a262441ecf8af81cc762",
+      "3cca1f3a6a96ba48207a9d77124c65e62abd95fe63fa170589cc82ea7672c2f4",
+      "626cb6f19a1e71c56e0d0f3e3b5968fff4f8b9761a2af89f850fc870b0219c01",
+      "fd06d4e2f0877618102b754d414cda289685786dfb52f4c4a5e2e85d34fc7f1c",
+      "7a6d704372a9359a47712ffc6284c2392627f8de1be4128aed27a3cd9731ae26",
+      "e5abfd39d1f5d7225bda6c05e7b740306823c60ffa185e6f6ce4315ae3eca31b",
+      "809d8e4ecac18880f6a82b3d7b25749b9a7ea74ab84c66c5fb2177ffdd92e448"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          0,
+          1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  "es-a1-location": {
+    "sentences": [
+      "638a8992abc65690e5e6836af786541f5a51de54be130deee9acf0bb5d9cd12d",
+      "90caa765e1d5d12328b9bc02a700ad178205e03aaa6bddcc4702fc79013ec862",
+      "04a52f1da7b831f4f1796b362fed1164c7111fd2fd4718d5e0582b8fe55993f3",
+      "9e86a32398e73f5928dd6ade969675b0767c77375fe34ba7dd2a84f9a0a30f52",
+      "5d5cee3e2040c39201d625338e40db85a32acdfaaafbb57dd6edf04450758d50",
+      "f19e874003e8908d9195f4ddcde5a81956c2dc515c59045fda844762d990d57b",
+      "c40e2c10775198fb65beb816e8c44cd20162f7c586546ad6f776949dca9ab121",
+      "eed0dbaf4951be20e99016ef652fa7b52cd72e9300ca3765810408d6dbfafeee"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "es-a1-prepositions": {
+    "sentences": [
+      "19137f9d56732bf7e9303d027921331085a698b8b32f4898049fd6f5ad5644d8",
+      "15886c18d147605eac4f64af8fa3098345659970ec519a689ae8e75f4aba9592",
+      "ec20765faa8f80d73e38138aacbc862b90a73dd53449e6c54951afe44524f962",
+      "ec5bd9defd1204287195b4027c5450d704892360ec789c500fc7c8e4fd88fbcf",
+      "0ad5b230bca70946d3eee77a536beb7e35d9cfc01313c79630c73d444387b7c7",
+      "44a4d206f6c9761ef6e8f7756496c8184dbcf589f98d0acbf3460e70561735d1",
+      "4b9aa343d297c1102c12d46c09cb129119fef730954a7c5a42c44ed93d201639",
+      "9eecae9558e11c281a099ea1cb1bd198759b3500d4a20ab7ab410b8ddeeb2be5"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          1,
+          -1,
+          0
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "es-a1-home-furniture": {
+    "sentences": [
+      "7340e7aadfd8304f05a46f438c0d658531d28656e8b8e9facc8c9c49ee42edcd",
+      "26422b95e0830a86c9ca3630428b332df52fb988f9861a7104a4f38d2f004d1a",
+      "13efe57bfb3ddbddd9c6eb3fa6a44d42878ef049b747a265735da7190bc7d546",
+      "54c936fce6b9e2fbe98333cfe97e5abffa129d590755e45fdfd21ac71734105f",
+      "779447005355cb2a3c93a224f4b81da9f3b341313f3c798d6f12591036427279",
+      "d6e647f3bee2f74f220877d7d95237f3c783a2d115957ffecd0cdc1dd803230c",
+      "4b51f20e2f93e4ae8ea91e0acd4817383ed0e8ed5bd496c9bc4ae382ae0e9e69",
+      "156403a83c4484d84c8db59c6a568a97a97aa87b4362496417559cd21a3177bf"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          0,
+          1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  "es-a1-ordering-food": {
+    "sentences": [
+      "d214223bbe33fd3c06141556c36751b4668e2e373924cb9cec5c32785afadb18",
+      "f255df20da3cde4dbb482670aae5f7420af3e87455879c7efde0d5c7dd0bbe12",
+      "e6ee594c5b5635c0b1723d01ef64d41f2df3b11cea72f2ed1bf1f4f34c0c8d03",
+      "90b3c0a3efa9220517aab9bde3d61c709fc185e9b1deb367890dc3db3503a1ad",
+      "794e5fa90e837e5ddb3d03dbffdbc24f537db2e84565d047293d2ac660bdcd49",
+      "13e6056bd82ec1258112bd6163e37462770551242c3f9e636643cdc7ee623f05",
+      "243b62520fd6ebaa86af63ac8d2bb9d4ed198ef636accd01b12e906ca0f4c811",
+      "af189ed5bc3bf9e681efaacab7a9b8571a5eec9dd8ef352cb816a4f64b054d76"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "es-a1-supermarket": {
+    "sentences": [
+      "4ef96ffbdc57b877403e9cb0fba4366bb07e45771014b3a13984d6cc9b8d16aa",
+      "d6f908deb492cb7197bcda65407c54c988a6fa89b2af6edf618304079174d451",
+      "34303eb0f3d4ad3876988ee2701995cc01d62c3ef89fddaccfba9997e0fdfb94",
+      "11ee1a704eb90cf26b5d0cdb7b9620cf794b0267a590c43ea06e441d0c64521b",
+      "b1f619786d86dda4be967c7f3f9a6cf206f83dd8793bb2e53d215b46f7d7d56a",
+      "897717ab25c51fa919db254353f314d4ddb860eeca575cac710eb5d3917d7eb8",
+      "b8c82b065f03514037f95b287e16c021206ab9277d55814173402ab88707039d",
+      "88fa7e9236f3728efccf9d49d361531c25f0e2cb3267f7b1ff0714e9b5274146"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "es-a1-clothes-shopping": {
+    "sentences": [
+      "63cf431e0c34aeb1b1d2a4e31665ff363506393ee8f2a77a740b31bf61195892",
+      "21b5c5635cb9c8c98155c3f098fad0203e08c316d7069a05dea243cb12f76f75",
+      "ee4d6ab64c3d0feafa08603b71445bd6364c7b180de1c63db5738286575dd937",
+      "3eff55dc92d7d3bbd69415fca398da83721af3ab022fed75760723deb06b07cb",
+      "8c4f6e685e957b646e20db401e73d135da2efd732324d5435c0cc746fdf0ab4f",
+      "db56e1f2f8fe059fd8a910878c17a3881312676c18bb46d323f5b6b29cca2be0",
+      "f0621bcf697f3156054622cf4a87e0012353e272b2ca3786876fd0248494e8ad",
+      "c9429df4e2cabbd8e913e9aabe51dc4223056d72c700542d1f89ad6ba686f97a"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          1,
+          -1,
+          0
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "es-a1-preferences": {
+    "sentences": [
+      "04b4c9479795a152ab15d83bc4b893a910769823e44c4e96c8b816c38ae9fd75",
+      "472a2eea0e73f0655ebc891980b385f732b8569fd0c0a7d8c6d57eb9ba3119b9",
+      "0a796a1b7a3a0ef07a485f32ecc17c04920de3521056897e0a1f0d366d71107c",
+      "d4793b208497d1c10c830b19dfc8a14db5226f12615dcc4ab2247e6b0ea1ef62",
+      "7134d37c6942f651450ffa61a58c73f4f20d4e74dedb479c336bb5d28f16324e",
+      "0c37a6f356ce09c4236fef9d5cb96b171ad08e5eca37b8bfb107ca0bddfe6903",
+      "c0e509411a3061be41c2830798ba712a3c8b62c08148bacf0ecd11728f806db8",
+      "8ab75760b26424318c328d39026e051d40d0daba5e2b80c48a85e3bb349647bc"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          0,
+          1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  "es-a1-comparisons": {
+    "sentences": [
+      "aa5058031154cf0199cdd8bd3c08ce8db8c49b98fa07973c07667b6a3ac4c38c",
+      "fb2d9128d7b889bef58e7cbb5b33fe54bdd5d6f909ad4e056ef607ff2025bfe1",
+      "7cc9ce48dccb0534fa1fa56efbf9d4f1f54296678a8c95230f805d04448de06a",
+      "b493ebcf6a1fac2a22d4c2a9980315a2d57fe5d0f23e3d35600ae1f89bea1a14",
+      "5fe19f5f5a7066a1826e61c8750a80869c2d1af0d0576f4466984f0a0e35fa55",
+      "463faddf066d09ad0628fed270ba783c448a8a2bfd64af6f9ed3faa2240eec2e",
+      "bbb5b70961b2df662db017124787172b1c29ee671e309b84c2a73a041a7101ed",
+      "4d6f2088f54e2367056720e1d5cbd5bc0a263eff39e57ba79b0b0dead45729d2"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "es-a1-leisure": {
+    "sentences": [
+      "54e4d280225bddd3a6d1d39acac56523361567d17efd2cfbe3dc8e4e988b208d",
+      "a9ba5dc11a50e766e1aa6a1b2b5df2d6e117e575bbda002d6ad96de24c1839af",
+      "61b89d2fc49f5b364e88817c805a3aa263e555d19aa7bfa8c8d7b83aedd3571b",
+      "c364e831d563a2c29da6966c029a09617c027d9c043dd45450be451c3ed1e675",
+      "13dd04bc305f4d54ef92189bb093aa19e0ada0e96fccd21f3c100fb091997c75",
+      "2e5c192f7f42b1c5c4c709ea774c3dd1b05079f433a23f3b93beb374fe4d5100",
+      "c2a73f3f226899625de426ebdeaafb55d5b1c5e9fcd89e82e64ea6a6df91c976",
+      "f08d577c556ed4621769c0d2615e4c34be220dd723b9cc749bd46b742b307da8"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          1,
+          -1,
+          0
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "es-a1-weather": {
+    "sentences": [
+      "497c0602355ac598d7ec4e3312393a04afdaa061ccf8522e654b97370ea33cf6",
+      "08b448bdb967ae36344de9d1ad163bbc4c8c8501d461479737cfbf84a3a61ced",
+      "09878580ff17a38bdb5beb65373eae11e35603cb0377fc051de797de9d32d119",
+      "923c1be118774a87ce5234512989e7745a22a95b60438d3011bf1a6728a623b9",
+      "4cf0e59c317a4c8eb2349b7e631ab990398b649098d6a8355cefd9a30ff6f59b",
+      "63a7bc83ef715bce795cb0d9ed3fd538964a61e8efd0ad8614321ccb61b65d29",
+      "5068b95d91a5fcee9305c0ac093dead779ec617dee60191134c50b84c7fe41f8",
+      "3e268a8a8734f02150086f8527364ed5f316ee78f023ec3296d16f4161d27968"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          0,
+          1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  "es-a1-connectors": {
+    "sentences": [
+      "d33a95eb03c4a856cb7e88a66cd52d565df1955ff8ed563a1a705f3af600e5bb",
+      "b5a25e9538039f0651d217bd1860da823c918f0c12574c6cede43a3ee65fd4f9",
+      "54b607446d5db9edcf1dd89576e3ba19c0d7a492c0e7e03e2c51e51478086170",
+      "6de088a8988597a56c91570446e8953e0f6dc33aca830f7d6930829b4aa68a02",
+      "9d0a423c5217fc08e54201522d5ba64c8e202ccb8e2e403c075e67710eee9ab7",
+      "817dae2cfa4bb13e71f10a1c5627f9b546c96171c91cb781c43aeebc821c8628",
+      "e69344bce661612e85a83ea2ebd64fb22b8b4395f393365af1808daa4df77425",
+      "1b4a801883e01ed2f06b3dbbd3b0ac6599baa04de6865a6b74ab4d759d7e2c6b"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "es-a1-future-plans": {
+    "sentences": [
+      "6805ef4bc1e64a203aa9e85c8d050f8830598bf865ff8376b6ec62a832631781",
+      "0a3c7cea8bc8d72fdb785225c89c300e38f40f59521ebaf98eaa6ca42ae52e7b",
+      "f43fa5fb92ab2e18c5ef5539d126c7a966260bc532dac79a28c5363ab831bdeb",
+      "4e386bf17ee2addd2366747fac2219e777facbe39b0829436192ea5861f2bf29",
+      "9b61af83bacb3be010a450087ba0513a591808009cc9b7ea5f55f19089cc3cb2",
+      "37e67b3f151f23e7d5a639ace327623c0e52e893a981322826dcc73cb6496c45",
+      "b64e1b80d76a167171839c1d81133e56001b50efc543ebbca420feae17c30156",
+      "c9d9edd45a3a8f2b2852f7485e9ba278bcea637fb30cb062dfdf41eae716ef27"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          1,
+          -1,
+          0
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "es-a1-invitations": {
+    "sentences": [
+      "d673a36eaa70a295f7511d12284af2af444bcfdc498a3a7e249842870c16c2dc",
+      "eb576b518e771693191f8e17cc0d060fecbf707b7a512f5682261c2606e43a73",
+      "aed96baad60ab5842b73e012d7d4ee57a0a8e8ed2bc26ead2319d68af829e3e7",
+      "4d48a8d07425aa98b0cc6ee7d77f39a530e2abf9399d1e114dc3bd828a830bd7",
+      "8a9a02de2d371758485747c8e0a5705ade01b217ab78ce4f418b78407126d5bb",
+      "78a6f9a297342eb024e3e9e88d798622a33ab48bbd307990389a4f65f17cd610",
+      "86cffd66804f0f5d9ec7bc5fe0ef2883cc475c5d6b68e73ab73de6812f016ab3",
+      "201ce4cb82b828744d607e5252dc00317bb2d6e6f542649570688c0a5f0210bb"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          6,
+          5,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          0,
+          1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  "es-a1-suggestions": {
+    "sentences": [
+      "2b723d29f52e0d06a836ba3fbb9649c058650cbbf29d0f753696d0f3e805eeee",
+      "3460edfa365f703c75837de1889d0022a1cfc59477772aaa19359979eb971d88",
+      "937a105dcb84ce5aed6cc9bece2dd4271e25e22d90926400406ad7246784405d",
+      "7f0530099f6755731a8cbc650f356b6aa1babc6e26b96c42e53de3c45af6565a",
+      "5de71fb4aa7e06ad393c8ab8c36354c95ed785f8b3275bac448fc439bd9b08f7",
+      "416d8b7684281ec261d17db68aad8772920f520b92093b336379a381d0aab316",
+      "c0e75607f217429b9e242f48fb0adcbc21b9fd2359c17e273f2385965ad20b1e",
+      "1119234768910de25014ad0a0717673bf1a556a4f603ca7e80ba50472022e1c8"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "es-a1-social-chat": {
+    "sentences": [
+      "9ae03f2c7b90af4e5c48dbaf5a98953eea6139f9a0303459e130b73a9e63c5ba",
+      "456b468ff4814e1be0bf07f97c30eb005c8540b6605dd0bfdbc4741173b9388a",
+      "cd3636bafb7bd28ef9c88cc4b5d715bf9831e3469201ff75694b04dcddb0f3dc",
+      "172b33b476c3a778488bdf86fcf7cdc352606637f73989709922b9cb24eefa18",
+      "5451c2959abe1264a9bed49f9595e1e890da6045f653821e213d2fd1dfc43b05",
+      "6bb0d97ab9b5d19d99ae8a6573914988d217ffb4768e185d3e7a620a54174d64",
+      "3618c38142033b1087672405519dba7d05c1c6836c1c67c8fb49788f24590005",
+      "f264c80273b5f66d361a749cbced75d657fc5e2261250520e668565f2dba3827"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          1,
+          -1,
+          0
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "es-a1-public-transport": {
+    "sentences": [
+      "9c3ba04c68a40591f4543d7f566b0e08cc5d2ea1e76dd4e926325f2238a66d69",
+      "e3f58ea9f73a8377487509ed22ca7be55ece8b09b8c177a94aad85d11463821f",
+      "423fbbe9567fa3f158fa1a6102761b071b58629a7b1f6713b13a5bb097fc54c2",
+      "3c98b1c6ae9321d5663f58263ed04318caefe98a274176e8c8238405a1f8c6e2",
+      "a24f008bcaf7175c0040a305a38995d7f28e4ebf4f197ab9805f42e5975ae047",
+      "924aa23c4ba92f9bb032f0fa547d203cbee3b7fe7511475067f5916889018b71",
+      "3acaae9c00cb40c36a22ca66c37d3b8c6b62162085dcfd8d410398e3a4cfd7a7",
+      "09e76f8a25115a8c0f740da94e4bffe112b45d985770961b075c4fcf3482528d"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          1,
+          -1,
+          0
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "es-a1-travel-tickets": {
+    "sentences": [
+      "d74b3f06858f4f5be8b50d18070fafe1d0051e5044899e55df6e7d303c71ccbf",
+      "96723ad798bbc17d3fce83c0b3c4aa1e7f99ddd9cac11df49b7b72a4667c8fad",
+      "74650c236ead3544b1fe86741f0e5650fc0bdc95db98bf3d0baafcfca99093f1",
+      "396845cb328d22ec8ba30f0bdf4788f79fce6ed98c59f3d2b354df6f516af224",
+      "7bf0e42562bb850bddc9d004d0a96fa9526d8ce953faf49203d2a41cf3d6bba5",
+      "0dd1c1c8a54a380a4e7085e912e9df95cf623c2f5872b0468c5b0807707ba7d1",
+      "ffb71fc1c6c5f188462f52c04fc87b8adee1c349b3d8fbf149fa5b38a0ac8bd8",
+      "6d5b4b9faf8dd51e158a0ac748e14f8563376f52ee345125ebbcfc459447c41e"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          0,
+          1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  "es-a1-hotel-stay": {
+    "sentences": [
+      "69a477c0d05400db3023ddc24ca7cd4d20d88f6a604efed8067cb86799e1185b",
+      "130eaefdaa9daa57cbbb7ad724d6f911d6841e6316002fc38aa95b04a29d69d4",
+      "5d689aed9e12fbc4e5c81d68f121f5ec1867baf73e2d81eb61c27649a97cec32",
+      "655bcae43c197a5ac2f9ec0a9bc50cf1845254290a2e5f1c6ce4870c67315fdb",
+      "1b4f9b090c3727ab0437fa4b8f7d5fcee89d3449dc7b81d20547759f6ae5c47b",
+      "9e91e04b0352c3fd2ca77ce2fb55239ff9911475bdc2bb0bb8d3135dd7413669",
+      "dc25931135939c43108734aa3080911c8c170990dbacf005331f2ecccb040e8c",
+      "ed84886869035da109948e4ec61daa76ace01825bc20f1d40b2ac9814bce54ac"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "es-a1-polite-requests": {
+    "sentences": [
+      "aa57cb17398eaa0bc7c3660093f767d2af8f0d9842d8a64f8f86f50dfa3eedb4",
+      "7a40df063a38ea1824df2719f09fb8d301ffb9c606bede7283a1f428f214bbcd",
+      "bf8e97c3fa35aeda37d491eec56c9c9e462a0398025c92124e3f0ab171dc5fe0",
+      "48e4d496e1f6aba78928e5eb8029a5c527fef8ba41b0c579e2271bbc887a1d67",
+      "d5197b555f8f9b9cd9da0152185030a1dd39aa85495ffe95e2ad6ea61ca03e3a",
+      "81434c8d5599952434e9d785f90f74b8b9fbe644d34ec3416c0b29053ca94748",
+      "81cb588a818c74b180293355f856936b6fd171a511d3b5745a87d5fcc388acb4",
+      "7ff7c94fabec9616b3f0ba9d450de39cb120a8faf529b59419004e15e2b2cc03"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          1,
+          -1,
+          0
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "es-a1-phone-messages": {
+    "sentences": [
+      "a8494cab3aa6c71eece4d9e0b715b9f807266af2ced036bd5b002eb90c80c7ff",
+      "dbefce2040d49ff8eddaeb0d8c4c3ee284e01000afae6e9475dd3426aff0967a",
+      "9dd3364d4ada19c0d3148cb314a46ea3a9a81a37eeab2518c48638cbf8a0cc87",
+      "df232d880b3a9da6284c7550ad1f6e541184e23ac6c2a100741fdcecaeafcff0",
+      "8d2d2a49ceacbd28c31dd9003d9f2339399a9ab62f6b036951b72d2e876850f2",
+      "73a00996b606a04fdfc85bbc3671b1c32b45548109858791040aee21d0285e36",
+      "b98aa84cb93a0c42638dad1bcb1bd493dabaaf9165980dd0fd8ca47d1ac290b5",
+      "6ca4191de05b6b70a3f6da89fdcff3aee9f2adb9df4240fb3a78fdd26e92aee0"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          0,
+          1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  "es-a1-doctor-symptoms": {
+    "sentences": [
+      "cc04dcdeaae3a8f47c9df3e7d4d7f8aed8b530726f5d0d6a21eed8b53ef4635b",
+      "005e705937dd53af0f2ab4dcf1a125ce1b727acde74966d436e5f5796b332c00",
+      "cab8124c1438ee94f0728c569168b0fff56b60c55edc49f53fbf975ceebc4cfc",
+      "bd1708cb61811327141b0903fe987ef94faa4a2dec98c1e10c65e3858f794e1f",
+      "5cf9ae1731f2dff6daf2d5959e01aa1460ec1284619edd2b3f9a46f0c10586e7",
+      "0dcc0c4f53d530aabfc8ccecdb4fed6e42b849a974d7fd863810af4f02eddbd5",
+      "f04b4b1687b86c7800861a11f4babb5692f14ec7a5d0b6cc93717c4121487b49",
+      "00662e1ed3a351ba745a0cc6d4d4720a0664adf898a424915059511f3861fcf0"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          0,
+          1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "es-a1-reasons": {
+    "sentences": [
+      "a8fd5c8f74a4e41780342e336640a3d2b57555b7b009a223c18c42cfa893ceb5",
+      "ed46e53204714977fb80eda3433dc20b18c2c401bbefe7a73507b6e76497d8b3",
+      "48a358901b52a46ac5e9a44d20225142367e43d08ddf20d92215bb533925e72a",
+      "f89352b4c51f5bdec98233e019bb1e73d1e1a60d48e4940cb252629fec11d737",
+      "a45f15d8e456d1f4f627be5758089d2537bb37b5f026c77a99fe742eefb32e5d",
+      "1673b5863277db206bd02401faaa43c5dae8375c0215fba9c157882c1f5fac12",
+      "adb150060b89158aa7cad5af0876c7468b958bea6339068d8c8e81291b5a079e",
+      "44c2845dba028c8ee5a12b1667e1f19ca81d54ae28d10516ef9add737c9b3d32"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 2
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          1,
+          -1,
+          0
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "es-a1-connected-conversation": {
+    "sentences": [
+      "bc5be2f8ca49d3d106aa0675fa1b467c9f8910140f595d32b78ce1ad69c05abb",
+      "82e51c3cc9abe864b41f330277bd7615fe3fef3a16095206852b263d0cb9daf5",
+      "2a925744602c503994a5e0216a20045c563905e94ccba77d5c6bd3ee7fd789be",
+      "db0e0072ae21ea7e23222d968e55209388c5dfa0d2f4d81f3b9bb2ab13f5dcc5",
+      "c5a188b7e87cf6387e7eb9236e4f28155e2b4c131adccfe197c9aca07854b3e5",
+      "7a4da15e5ed119a896cbbc252e9fb020f410bd44fa7dda20048098d16b0cb69e",
+      "fd0f8a5223e76fb955a6e5ed566ccd70bd1619b36e297ce26a492957516c4e75",
+      "5513bf0dda2e33fbfc43bea07a92d95c3244a24a772d7f4c5b62f3d6c24b1b42"
+    ],
+    "dialogue": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "checks": [
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 1
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          0,
+          1
+        ],
+        "correctIndex": 0
+      },
+      {
+        "choices": [
+          -1,
+          -1,
+          -1
+        ],
+        "correctIndex": 0
+      }
+    ]
+  }
+}
