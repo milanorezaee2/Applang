@@ -1,0 +1,10390 @@
+{
+ "en": [
+  {
+   "n": 1,
+   "id": "prea1-01-hello",
+   "title": "سلام کردن",
+   "sentences": [
+    {
+     "text": "Hello.",
+     "vocab": [
+      [
+       "hello",
+       "سلام"
+      ]
+     ]
+    },
+    {
+     "text": "Hi.",
+     "vocab": [
+      [
+       "hi",
+       "سلام دوستانه"
+      ]
+     ]
+    },
+    {
+     "text": "Hello, Sara.",
+     "vocab": [
+      [
+       "hello",
+       "سلام"
+      ]
+     ]
+    },
+    {
+     "text": "Hi, Ali.",
+     "vocab": [
+      [
+       "hi",
+       "سلام دوستانه"
+      ]
+     ]
+    },
+    {
+     "text": "Good morning.",
+     "vocab": [
+      [
+       "morning",
+       "صبح"
+      ]
+     ]
+    },
+    {
+     "text": "Good afternoon.",
+     "vocab": [
+      [
+       "afternoon",
+       "بعدازظهر"
+      ]
+     ]
+    },
+    {
+     "text": "Good evening.",
+     "vocab": [
+      [
+       "evening",
+       "عصر"
+      ]
+     ]
+    },
+    {
+     "text": "Good morning, Sara.",
+     "vocab": [
+      [
+       "morning",
+       "صبح"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "id": "prea1-02-bye",
+   "title": "خداحافظی",
+   "sentences": [
+    {
+     "text": "Goodbye.",
+     "vocab": [
+      [
+       "goodbye",
+       "خداحافظ"
+      ]
+     ]
+    },
+    {
+     "text": "Bye.",
+     "vocab": [
+      [
+       "bye",
+       "خداحافظ دوستانه"
+      ]
+     ]
+    },
+    {
+     "text": "Bye, Sara.",
+     "vocab": [
+      [
+       "bye",
+       "خداحافظ دوستانه"
+      ]
+     ]
+    },
+    {
+     "text": "See you.",
+     "vocab": [
+      [
+       "see you",
+       "به امید دیدار"
+      ]
+     ]
+    },
+    {
+     "text": "See you tomorrow.",
+     "vocab": [
+      [
+       "tomorrow",
+       "فردا"
+      ]
+     ]
+    },
+    {
+     "text": "See you later.",
+     "vocab": [
+      [
+       "later",
+       "بعداً"
+      ]
+     ]
+    },
+    {
+     "text": "Good night.",
+     "vocab": [
+      [
+       "good night",
+       "شب بخیر"
+      ]
+     ]
+    },
+    {
+     "text": "Have a good day.",
+     "vocab": [
+      [
+       "good day",
+       "روز خوب"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "id": "prea1-03-yes-no",
+   "title": "بله و نه",
+   "sentences": [
+    {
+     "text": "Yes.",
+     "vocab": [
+      [
+       "yes",
+       "بله"
+      ]
+     ]
+    },
+    {
+     "text": "No.",
+     "vocab": [
+      [
+       "no",
+       "نه"
+      ]
+     ]
+    },
+    {
+     "text": "Yes, please.",
+     "vocab": [
+      [
+       "yes, please",
+       "بله، لطفاً"
+      ]
+     ]
+    },
+    {
+     "text": "No, thank you.",
+     "vocab": [
+      [
+       "no, thank you",
+       "نه، ممنون"
+      ]
+     ]
+    },
+    {
+     "text": "Sorry.",
+     "vocab": [
+      [
+       "sorry",
+       "ببخشید"
+      ]
+     ]
+    },
+    {
+     "text": "Excuse me.",
+     "vocab": [
+      [
+       "excuse me",
+       "ببخشید برای جلب توجه"
+      ]
+     ]
+    },
+    {
+     "text": "Please.",
+     "vocab": [
+      [
+       "please",
+       "لطفاً"
+      ]
+     ]
+    },
+    {
+     "text": "Thank you.",
+     "vocab": [
+      [
+       "thank you",
+       "ممنون"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "id": "prea1-04-i-am",
+   "title": "واژه‌های معرفی و حال",
+   "sentences": [
+    {
+     "text": "Ali.",
+     "vocab": [
+      [
+       "Ali",
+       "علی"
+      ]
+     ]
+    },
+    {
+     "text": "Sara.",
+     "vocab": [
+      [
+       "Sara",
+       "سارا"
+      ]
+     ]
+    },
+    {
+     "text": "Fine.",
+     "vocab": [
+      [
+       "fine",
+       "خوب"
+      ]
+     ]
+    },
+    {
+     "text": "Happy.",
+     "vocab": [
+      [
+       "happy",
+       "خوشحال"
+      ]
+     ]
+    },
+    {
+     "text": "Tired.",
+     "vocab": [
+      [
+       "tired",
+       "خسته"
+      ]
+     ]
+    },
+    {
+     "text": "Ready.",
+     "vocab": [
+      [
+       "ready",
+       "آماده"
+      ]
+     ]
+    },
+    {
+     "text": "Turkey.",
+     "vocab": [
+      [
+       "Turkey",
+       "ترکیه"
+      ]
+     ]
+    },
+    {
+     "text": "Tehran.",
+     "vocab": [
+      [
+       "Tehran",
+       "تهران"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "id": "prea1-05-numbers",
+   "title": "اعداد یک تا ده",
+   "sentences": [
+    {
+     "text": "One.",
+     "vocab": [
+      [
+       "one",
+       "یک"
+      ]
+     ]
+    },
+    {
+     "text": "Two.",
+     "vocab": [
+      [
+       "two",
+       "دو"
+      ]
+     ]
+    },
+    {
+     "text": "Three.",
+     "vocab": [
+      [
+       "three",
+       "سه"
+      ]
+     ]
+    },
+    {
+     "text": "Four.",
+     "vocab": [
+      [
+       "four",
+       "چهار"
+      ]
+     ]
+    },
+    {
+     "text": "Five.",
+     "vocab": [
+      [
+       "five",
+       "پنج"
+      ]
+     ]
+    },
+    {
+     "text": "Six.",
+     "vocab": [
+      [
+       "six",
+       "شش"
+      ]
+     ]
+    },
+    {
+     "text": "Seven.",
+     "vocab": [
+      [
+       "seven",
+       "هفت"
+      ]
+     ]
+    },
+    {
+     "text": "Eight, nine, ten.",
+     "vocab": [
+      [
+       "eight",
+       "هشت"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "id": "prea1-06-how-are-you",
+   "title": "حال شما چطور است؟",
+   "sentences": [
+    {
+     "text": "How are you?",
+     "vocab": [
+      [
+       "How are you",
+       "حال شما چطور است"
+      ]
+     ]
+    },
+    {
+     "text": "Fine, thank you.",
+     "vocab": [
+      [
+       "fine, thank you",
+       "خوبم، ممنون"
+      ]
+     ]
+    },
+    {
+     "text": "Not bad, thanks.",
+     "vocab": [
+      [
+       "not bad",
+       "بد نیست"
+      ]
+     ]
+    },
+    {
+     "text": "Good, thanks.",
+     "vocab": [
+      [
+       "good, thanks",
+       "خوبم، ممنون"
+      ]
+     ]
+    },
+    {
+     "text": "OK, thanks.",
+     "vocab": [
+      [
+       "OK, thanks",
+       "خوبم، ممنون"
+      ]
+     ]
+    },
+    {
+     "text": "Very well, thank you.",
+     "vocab": [
+      [
+       "very well",
+       "خیلی خوب"
+      ]
+     ]
+    },
+    {
+     "text": "And you?",
+     "vocab": [
+      [
+       "and you",
+       "و شما"
+      ]
+     ]
+    },
+    {
+     "text": "How are you, Sara?",
+     "vocab": [
+      [
+       "How are you",
+       "حال شما چطور است"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "id": "prea1-07-i-have",
+   "title": "وسایل روزمره",
+   "sentences": [
+    {
+     "text": "Book.",
+     "vocab": [
+      [
+       "book",
+       "کتاب"
+      ]
+     ]
+    },
+    {
+     "text": "Pen.",
+     "vocab": [
+      [
+       "pen",
+       "خودکار"
+      ]
+     ]
+    },
+    {
+     "text": "Phone.",
+     "vocab": [
+      [
+       "phone",
+       "گوشی"
+      ]
+     ]
+    },
+    {
+     "text": "Bag.",
+     "vocab": [
+      [
+       "bag",
+       "کیف"
+      ]
+     ]
+    },
+    {
+     "text": "Key.",
+     "vocab": [
+      [
+       "key",
+       "کلید"
+      ]
+     ]
+    },
+    {
+     "text": "Notebook.",
+     "vocab": [
+      [
+       "notebook",
+       "دفتر"
+      ]
+     ]
+    },
+    {
+     "text": "Watch.",
+     "vocab": [
+      [
+       "watch",
+       "ساعت مچی"
+      ]
+     ]
+    },
+    {
+     "text": "Cup.",
+     "vocab": [
+      [
+       "cup",
+       "فنجان"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "id": "prea1-08-please-thankyou",
+   "title": "لطفاً و ممنون",
+   "sentences": [
+    {
+     "text": "Water, please.",
+     "vocab": [
+      [
+       "water",
+       "آب"
+      ]
+     ]
+    },
+    {
+     "text": "A glass of water, please.",
+     "vocab": [
+      [
+       "glass of water",
+       "یک لیوان آب"
+      ]
+     ]
+    },
+    {
+     "text": "Here you are.",
+     "vocab": [
+      [
+       "Here you are",
+       "بفرمایید"
+      ]
+     ]
+    },
+    {
+     "text": "Thank you.",
+     "vocab": [
+      [
+       "Thank you",
+       "ممنون"
+      ]
+     ]
+    },
+    {
+     "text": "Thank you very much.",
+     "vocab": [
+      [
+       "Thank you",
+       "ممنون"
+      ]
+     ]
+    },
+    {
+     "text": "You are welcome.",
+     "vocab": [
+      [
+       "You are welcome",
+       "خواهش می‌کنم"
+      ]
+     ]
+    },
+    {
+     "text": "Tea, please.",
+     "vocab": [
+      [
+       "tea",
+       "چای"
+      ]
+     ]
+    },
+    {
+     "text": "Coffee, please.",
+     "vocab": [
+      [
+       "coffee",
+       "قهوه"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "id": "prea1-09-this-is",
+   "title": "واژه‌های اشاره",
+   "sentences": [
+    {
+     "text": "This.",
+     "vocab": [
+      [
+       "this",
+       "این"
+      ]
+     ]
+    },
+    {
+     "text": "That.",
+     "vocab": [
+      [
+       "that",
+       "آن"
+      ]
+     ]
+    },
+    {
+     "text": "These.",
+     "vocab": [
+      [
+       "these",
+       "این‌ها"
+      ]
+     ]
+    },
+    {
+     "text": "Those.",
+     "vocab": [
+      [
+       "those",
+       "آن‌ها"
+      ]
+     ]
+    },
+    {
+     "text": "This one.",
+     "vocab": [
+      [
+       "this one",
+       "این یکی"
+      ]
+     ]
+    },
+    {
+     "text": "That one.",
+     "vocab": [
+      [
+       "that one",
+       "آن یکی"
+      ]
+     ]
+    },
+    {
+     "text": "This book.",
+     "vocab": [
+      [
+       "this book",
+       "این کتاب"
+      ]
+     ]
+    },
+    {
+     "text": "That book.",
+     "vocab": [
+      [
+       "that book",
+       "آن کتاب"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "id": "prea1-11-at-home",
+   "title": "در خانه",
+   "sentences": [
+    {
+     "text": "House.",
+     "vocab": [
+      [
+       "house",
+       "خانه"
+      ]
+     ]
+    },
+    {
+     "text": "Home.",
+     "vocab": [
+      [
+       "home",
+       "خانه، محل زندگی"
+      ]
+     ]
+    },
+    {
+     "text": "Room.",
+     "vocab": [
+      [
+       "room",
+       "اتاق"
+      ]
+     ]
+    },
+    {
+     "text": "Door.",
+     "vocab": [
+      [
+       "door",
+       "در"
+      ]
+     ]
+    },
+    {
+     "text": "Table.",
+     "vocab": [
+      [
+       "table",
+       "میز"
+      ]
+     ]
+    },
+    {
+     "text": "Chair.",
+     "vocab": [
+      [
+       "chair",
+       "صندلی"
+      ]
+     ]
+    },
+    {
+     "text": "Come in.",
+     "vocab": [
+      [
+       "Come in",
+       "بیا داخل"
+      ]
+     ]
+    },
+    {
+     "text": "Sit down, please.",
+     "vocab": [
+      [
+       "Sit down",
+       "بنشین"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "id": "prea1-12-people",
+   "title": "آدم‌ها",
+   "sentences": [
+    {
+     "text": "Mother.",
+     "vocab": [
+      [
+       "mother",
+       "مادر"
+      ]
+     ]
+    },
+    {
+     "text": "Father.",
+     "vocab": [
+      [
+       "father",
+       "پدر"
+      ]
+     ]
+    },
+    {
+     "text": "Sister.",
+     "vocab": [
+      [
+       "sister",
+       "خواهر"
+      ]
+     ]
+    },
+    {
+     "text": "Brother.",
+     "vocab": [
+      [
+       "brother",
+       "برادر"
+      ]
+     ]
+    },
+    {
+     "text": "Friend.",
+     "vocab": [
+      [
+       "friend",
+       "دوست"
+      ]
+     ]
+    },
+    {
+     "text": "Teacher.",
+     "vocab": [
+      [
+       "teacher",
+       "معلم"
+      ]
+     ]
+    },
+    {
+     "text": "Student.",
+     "vocab": [
+      [
+       "student",
+       "دانش‌آموز"
+      ]
+     ]
+    },
+    {
+     "text": "Family.",
+     "vocab": [
+      [
+       "family",
+       "خانواده"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "id": "prea1-13-every-day",
+   "title": "هر روز",
+   "sentences": [
+    {
+     "text": "Morning.",
+     "vocab": [
+      [
+       "morning",
+       "صبح"
+      ]
+     ]
+    },
+    {
+     "text": "Afternoon.",
+     "vocab": [
+      [
+       "afternoon",
+       "بعدازظهر"
+      ]
+     ]
+    },
+    {
+     "text": "Evening.",
+     "vocab": [
+      [
+       "evening",
+       "عصر"
+      ]
+     ]
+    },
+    {
+     "text": "Night.",
+     "vocab": [
+      [
+       "night",
+       "شب"
+      ]
+     ]
+    },
+    {
+     "text": "Today.",
+     "vocab": [
+      [
+       "today",
+       "امروز"
+      ]
+     ]
+    },
+    {
+     "text": "Tomorrow.",
+     "vocab": [
+      [
+       "tomorrow",
+       "فردا"
+      ]
+     ]
+    },
+    {
+     "text": "Now.",
+     "vocab": [
+      [
+       "now",
+       "اکنون"
+      ]
+     ]
+    },
+    {
+     "text": "Later.",
+     "vocab": [
+      [
+       "later",
+       "بعداً"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "id": "prea1-14-i-like",
+   "title": "چیزهایی که دوست دارم",
+   "sentences": [
+    {
+     "text": "Tea.",
+     "vocab": [
+      [
+       "tea",
+       "چای"
+      ]
+     ]
+    },
+    {
+     "text": "Coffee.",
+     "vocab": [
+      [
+       "coffee",
+       "قهوه"
+      ]
+     ]
+    },
+    {
+     "text": "Water.",
+     "vocab": [
+      [
+       "water",
+       "آب"
+      ]
+     ]
+    },
+    {
+     "text": "Bread.",
+     "vocab": [
+      [
+       "bread",
+       "نان"
+      ]
+     ]
+    },
+    {
+     "text": "Music.",
+     "vocab": [
+      [
+       "music",
+       "موسیقی"
+      ]
+     ]
+    },
+    {
+     "text": "Books.",
+     "vocab": [
+      [
+       "books",
+       "کتاب‌ها"
+      ]
+     ]
+    },
+    {
+     "text": "Tea, please.",
+     "vocab": [
+      [
+       "tea",
+       "چای"
+      ]
+     ]
+    },
+    {
+     "text": "Coffee, please.",
+     "vocab": [
+      [
+       "coffee",
+       "قهوه"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "id": "prea1-10-review",
+   "title": "مرور و اولین گفتگو",
+   "sentences": [
+    {
+     "text": "Hello, Ali.",
+     "vocab": [
+      [
+       "Hello",
+       "سلام"
+      ]
+     ]
+    },
+    {
+     "text": "Good morning.",
+     "vocab": [
+      [
+       "morning",
+       "صبح"
+      ]
+     ]
+    },
+    {
+     "text": "How are you?",
+     "vocab": [
+      [
+       "How are you",
+       "حال شما چطور است"
+      ]
+     ]
+    },
+    {
+     "text": "Fine, thank you.",
+     "vocab": [
+      [
+       "Fine, thank you",
+       "خوبم، ممنون"
+      ]
+     ]
+    },
+    {
+     "text": "Tea, please.",
+     "vocab": [
+      [
+       "tea",
+       "چای"
+      ]
+     ]
+    },
+    {
+     "text": "Here you are.",
+     "vocab": [
+      [
+       "Here you are",
+       "بفرمایید"
+      ]
+     ]
+    },
+    {
+     "text": "Thank you.",
+     "vocab": [
+      [
+       "Thank you",
+       "ممنون"
+      ]
+     ]
+    },
+    {
+     "text": "Goodbye!",
+     "vocab": [
+      [
+       "Goodbye",
+       "خداحافظ"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "de": [
+  {
+   "n": 1,
+   "id": "de-foundation-sounds-1",
+   "title": "اولین صداهای آلمانی",
+   "sentences": [
+    {
+     "text": "Hallo",
+     "vocab": [
+      [
+       "Hallo",
+       "سلام"
+      ]
+     ]
+    },
+    {
+     "text": "ja",
+     "vocab": [
+      [
+       "ja",
+       "بله"
+      ]
+     ]
+    },
+    {
+     "text": "nein",
+     "vocab": [
+      [
+       "nein",
+       "نه"
+      ]
+     ]
+    },
+    {
+     "text": "danke",
+     "vocab": [
+      [
+       "danke",
+       "ممنون"
+      ]
+     ]
+    },
+    {
+     "text": "bitte",
+     "vocab": [
+      [
+       "bitte",
+       "لطفاً"
+      ]
+     ]
+    },
+    {
+     "text": "Auto",
+     "vocab": [
+      [
+       "Auto",
+       "ماشین"
+      ]
+     ]
+    },
+    {
+     "text": "Wasser",
+     "vocab": [
+      [
+       "Wasser",
+       "آب"
+      ]
+     ]
+    },
+    {
+     "text": "Haus",
+     "vocab": [
+      [
+       "Haus",
+       "خانه"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "id": "de-foundation-sounds-2",
+   "title": "صداهای ناآشناتر",
+   "sentences": [
+    {
+     "text": "Tür",
+     "vocab": [
+      [
+       "Tür",
+       "در"
+      ]
+     ]
+    },
+    {
+     "text": "schön",
+     "vocab": [
+      [
+       "schön",
+       "زیبا"
+      ]
+     ]
+    },
+    {
+     "text": "fünf",
+     "vocab": [
+      [
+       "fünf",
+       "پنج"
+      ]
+     ]
+    },
+    {
+     "text": "Buch",
+     "vocab": [
+      [
+       "Buch",
+       "کتاب"
+      ]
+     ]
+    },
+    {
+     "text": "ich",
+     "vocab": [
+      [
+       "ich",
+       "من"
+      ]
+     ]
+    },
+    {
+     "text": "Tschüss",
+     "vocab": [
+      [
+       "Tschüss",
+       "خداحافظ دوستانه"
+      ]
+     ]
+    },
+    {
+     "text": "Milch",
+     "vocab": [
+      [
+       "Milch",
+       "شیر"
+      ]
+     ]
+    },
+    {
+     "text": "Name",
+     "vocab": [
+      [
+       "Name",
+       "نام"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "id": "de-foundation-words-1",
+   "title": "خانواده و افراد نزدیک",
+   "sentences": [
+    {
+     "text": "Familie",
+     "vocab": [
+      [
+       "Familie",
+       "خانواده"
+      ]
+     ]
+    },
+    {
+     "text": "Mutter",
+     "vocab": [
+      [
+       "Mutter",
+       "مادر"
+      ]
+     ]
+    },
+    {
+     "text": "Vater",
+     "vocab": [
+      [
+       "Vater",
+       "پدر"
+      ]
+     ]
+    },
+    {
+     "text": "Bruder",
+     "vocab": [
+      [
+       "Bruder",
+       "برادر"
+      ]
+     ]
+    },
+    {
+     "text": "Schwester",
+     "vocab": [
+      [
+       "Schwester",
+       "خواهر"
+      ]
+     ]
+    },
+    {
+     "text": "Kind",
+     "vocab": [
+      [
+       "Kind",
+       "کودک"
+      ]
+     ]
+    },
+    {
+     "text": "Sohn",
+     "vocab": [
+      [
+       "Sohn",
+       "پسر"
+      ]
+     ]
+    },
+    {
+     "text": "Tochter",
+     "vocab": [
+      [
+       "Tochter",
+       "دختر"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "id": "de-foundation-words-2",
+   "title": "عددهای یک تا ده",
+   "sentences": [
+    {
+     "text": "eins",
+     "vocab": [
+      [
+       "eins",
+       "یک"
+      ]
+     ]
+    },
+    {
+     "text": "zwei",
+     "vocab": [
+      [
+       "zwei",
+       "دو"
+      ]
+     ]
+    },
+    {
+     "text": "drei",
+     "vocab": [
+      [
+       "drei",
+       "سه"
+      ]
+     ]
+    },
+    {
+     "text": "vier",
+     "vocab": [
+      [
+       "vier",
+       "چهار"
+      ]
+     ]
+    },
+    {
+     "text": "fünf",
+     "vocab": [
+      [
+       "fünf",
+       "پنج"
+      ]
+     ]
+    },
+    {
+     "text": "sechs",
+     "vocab": [
+      [
+       "sechs",
+       "شش"
+      ]
+     ]
+    },
+    {
+     "text": "sieben",
+     "vocab": [
+      [
+       "sieben",
+       "هفت"
+      ]
+     ]
+    },
+    {
+     "text": "acht",
+     "vocab": [
+      [
+       "acht",
+       "هشت"
+      ]
+     ]
+    },
+    {
+     "text": "neun",
+     "vocab": [
+      [
+       "neun",
+       "نه"
+      ]
+     ]
+    },
+    {
+     "text": "zehn",
+     "vocab": [
+      [
+       "zehn",
+       "ده"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "id": "de-foundation-chunks-1",
+   "title": "عبارت‌های کوتاه روزمره",
+   "sentences": [
+    {
+     "text": "Guten Morgen",
+     "vocab": [
+      [
+       "Guten Morgen",
+       "صبح بخیر"
+      ]
+     ]
+    },
+    {
+     "text": "Guten Tag",
+     "vocab": [
+      [
+       "Guten Tag",
+       "روز بخیر"
+      ]
+     ]
+    },
+    {
+     "text": "Guten Abend",
+     "vocab": [
+      [
+       "Guten Abend",
+       "عصر بخیر"
+      ]
+     ]
+    },
+    {
+     "text": "Bis dann",
+     "vocab": [
+      [
+       "Bis dann",
+       "تا بعد"
+      ]
+     ]
+    },
+    {
+     "text": "Auf Wiedersehen",
+     "vocab": [
+      [
+       "Auf Wiedersehen",
+       "خداحافظ رسمی"
+      ]
+     ]
+    },
+    {
+     "text": "Nein, danke",
+     "vocab": [
+      [
+       "Nein, danke",
+       "نه، ممنون"
+      ]
+     ]
+    },
+    {
+     "text": "Wasser, bitte",
+     "vocab": [
+      [
+       "Wasser, bitte",
+       "آب، لطفاً"
+      ]
+     ]
+    },
+    {
+     "text": "Vielen Dank",
+     "vocab": [
+      [
+       "Vielen Dank",
+       "خیلی ممنون"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "id": "de-foundation-chunks-2",
+   "title": "چند ترکیب پایه",
+   "sentences": [
+    {
+     "text": "ein Buch",
+     "vocab": [
+      [
+       "ein Buch",
+       "یک کتاب"
+      ]
+     ]
+    },
+    {
+     "text": "ein Stift",
+     "vocab": [
+      [
+       "ein Stift",
+       "یک خودکار"
+      ]
+     ]
+    },
+    {
+     "text": "der Name",
+     "vocab": [
+      [
+       "der Name",
+       "نام"
+      ]
+     ]
+    },
+    {
+     "text": "die Mutter",
+     "vocab": [
+      [
+       "die Mutter",
+       "مادر"
+      ]
+     ]
+    },
+    {
+     "text": "der Vater",
+     "vocab": [
+      [
+       "der Vater",
+       "پدر"
+      ]
+     ]
+    },
+    {
+     "text": "ganz gut",
+     "vocab": [
+      [
+       "ganz gut",
+       "خیلی خوب"
+      ]
+     ]
+    },
+    {
+     "text": "bis morgen",
+     "vocab": [
+      [
+       "bis morgen",
+       "تا فردا"
+      ]
+     ]
+    },
+    {
+     "text": "noch einmal",
+     "vocab": [
+      [
+       "noch einmal",
+       "یک بار دیگر"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "id": "de-pre-1",
+   "title": "سلام و خداحافظی",
+   "sentences": [
+    {
+     "text": "Guten Morgen, Ali.",
+     "vocab": [
+      [
+       "Morgen",
+       "صبح"
+      ]
+     ]
+    },
+    {
+     "text": "Guten Morgen, Mina.",
+     "vocab": [
+      [
+       "Morgen",
+       "صبح"
+      ]
+     ]
+    },
+    {
+     "text": "Bis morgen, Ali!",
+     "vocab": [
+      [
+       "morgen",
+       "فردا"
+      ]
+     ]
+    },
+    {
+     "text": "Bis morgen, Mina!",
+     "vocab": [
+      [
+       "morgen",
+       "فردا"
+      ]
+     ]
+    },
+    {
+     "text": "Danke, mir geht es prima.",
+     "vocab": [
+      [
+       "prima",
+       "عالی"
+      ]
+     ]
+    },
+    {
+     "text": "Bis morgen, Frau Weber!",
+     "vocab": [
+      [
+       "Frau",
+       "خانم"
+      ]
+     ]
+    },
+    {
+     "text": "Auf Wiedersehen, Herr Klein.",
+     "vocab": [
+      [
+       "Auf Wiedersehen",
+       "خداحافظی رسمی"
+      ]
+     ]
+    },
+    {
+     "text": "Tschüss, bis später!",
+     "vocab": [
+      [
+       "später",
+       "بعداً"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "id": "de-pre-2",
+   "title": "نام و املای آن",
+   "sentences": [
+    {
+     "text": "Wie heißt du?",
+     "vocab": [
+      [
+       "heißt",
+       "نام داری"
+      ]
+     ]
+    },
+    {
+     "text": "Ich heiße Darya.",
+     "vocab": [
+      [
+       "heiße",
+       "نام دارم"
+      ]
+     ]
+    },
+    {
+     "text": "Und ich heiße Amir.",
+     "vocab": [
+      [
+       "ich",
+       "من"
+      ]
+     ]
+    },
+    {
+     "text": "Hallo, Amir!",
+     "vocab": [
+      [
+       "Hallo",
+       "سلام"
+      ]
+     ]
+    },
+    {
+     "text": "Mein Vorname ist Lena.",
+     "vocab": [
+      [
+       "Vorname",
+       "نام کوچک"
+      ]
+     ]
+    },
+    {
+     "text": "Mein Nachname ist Müller.",
+     "vocab": [
+      [
+       "Nachname",
+       "نام خانوادگی"
+      ]
+     ]
+    },
+    {
+     "text": "Ich schreibe meinen Namen hier.",
+     "vocab": [
+      [
+       "hier",
+       "اینجا"
+      ]
+     ]
+    },
+    {
+     "text": "Danke, jetzt kenne ich deinen Namen.",
+     "vocab": [
+      [
+       "Namen",
+       "نام"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "id": "de-pre-3",
+   "title": "بله، نه و پاسخ کوتاه",
+   "sentences": [
+    {
+     "text": "Möchtest du Tee?",
+     "vocab": [
+      [
+       "Tee",
+       "چای"
+      ]
+     ]
+    },
+    {
+     "text": "Ja, bitte.",
+     "vocab": [
+      [
+       "bitte",
+       "لطفاً"
+      ]
+     ]
+    },
+    {
+     "text": "Möchtest du auch Kaffee?",
+     "vocab": [
+      [
+       "Kaffee",
+       "قهوه"
+      ]
+     ]
+    },
+    {
+     "text": "Nein, danke.",
+     "vocab": [
+      [
+       "danke",
+       "ممنون"
+      ]
+     ]
+    },
+    {
+     "text": "Ja, das ist mein Platz.",
+     "vocab": [
+      [
+       "mein",
+       "مال من"
+      ]
+     ]
+    },
+    {
+     "text": "Nein, das ist nicht mein Platz.",
+     "vocab": [
+      [
+       "nicht",
+       "نه؛ منفی‌ساز"
+      ]
+     ]
+    },
+    {
+     "text": "Kommst du aus Berlin?",
+     "vocab": [
+      [
+       "Kommst",
+       "می‌آیی"
+      ]
+     ]
+    },
+    {
+     "text": "Nein, ich komme aus Bonn.",
+     "vocab": [
+      [
+       "aus",
+       "اهلِ"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "id": "de-pre-4",
+   "title": "لطفاً، ممنون و ببخشید",
+   "sentences": [
+    {
+     "text": "Einen Stift, bitte.",
+     "vocab": [
+      [
+       "Stift",
+       "خودکار"
+      ]
+     ]
+    },
+    {
+     "text": "Hier, bitte.",
+     "vocab": [
+      [
+       "Hier",
+       "اینجا؛ بفرما"
+      ]
+     ]
+    },
+    {
+     "text": "Danke für den Stift.",
+     "vocab": [
+      [
+       "Danke",
+       "ممنون"
+      ]
+     ]
+    },
+    {
+     "text": "Gern!",
+     "vocab": [
+      [
+       "Gern",
+       "با میل؛ خواهش می‌کنم"
+      ]
+     ]
+    },
+    {
+     "text": "Es tut mir leid.",
+     "vocab": [
+      [
+       "leid",
+       "متأسف"
+      ]
+     ]
+    },
+    {
+     "text": "Das macht nichts.",
+     "vocab": [
+      [
+       "nichts",
+       "هیچ‌چیز"
+      ]
+     ]
+    },
+    {
+     "text": "Können Sie mir bitte helfen?",
+     "vocab": [
+      [
+       "helfen",
+       "کمک کردن"
+      ]
+     ]
+    },
+    {
+     "text": "Natürlich, ich helfe Ihnen.",
+     "vocab": [
+      [
+       "natürlich",
+       "البته"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "id": "de-pre-5",
+   "title": "عددهای یک تا دوازده",
+   "sentences": [
+    {
+     "text": "Wie viele Bücher sind das?",
+     "vocab": [
+      [
+       "Bücher",
+       "کتاب‌ها"
+      ]
+     ]
+    },
+    {
+     "text": "Drei Bücher.",
+     "vocab": [
+      [
+       "Drei",
+       "سه"
+      ]
+     ]
+    },
+    {
+     "text": "Und wie viele Stifte?",
+     "vocab": [
+      [
+       "Stifte",
+       "خودکارها"
+      ]
+     ]
+    },
+    {
+     "text": "Zwei Stifte.",
+     "vocab": [
+      [
+       "Zwei",
+       "دو"
+      ]
+     ]
+    },
+    {
+     "text": "Wie viele Stühle sind hier?",
+     "vocab": [
+      [
+       "viele",
+       "چند تا"
+      ]
+     ]
+    },
+    {
+     "text": "Hier sind vier Stühle.",
+     "vocab": [
+      [
+       "vier",
+       "چهار"
+      ]
+     ]
+    },
+    {
+     "text": "Das Kind ist zehn Jahre alt.",
+     "vocab": [
+      [
+       "Kind",
+       "کودک"
+      ]
+     ]
+    },
+    {
+     "text": "Das kostet fünf Euro.",
+     "vocab": [
+      [
+       "kostet",
+       "قیمت دارد"
+      ]
+     ]
+    },
+    {
+     "text": "Elf Bücher.",
+     "vocab": [
+      [
+       "Elf",
+       "یازده"
+      ]
+     ]
+    },
+    {
+     "text": "Zwölf Bücher.",
+     "vocab": [
+      [
+       "Zwölf",
+       "دوازده"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "id": "de-pre-6",
+   "title": "اشیای روزمره",
+   "sentences": [
+    {
+     "text": "Tisch",
+     "vocab": [
+      [
+       "Tisch",
+       "میز"
+      ]
+     ]
+    },
+    {
+     "text": "Tasche",
+     "vocab": [
+      [
+       "Tasche",
+       "کیف"
+      ]
+     ]
+    },
+    {
+     "text": "Handy",
+     "vocab": [
+      [
+       "Handy",
+       "گوشی همراه"
+      ]
+     ]
+    },
+    {
+     "text": "Telefon",
+     "vocab": [
+      [
+       "Telefon",
+       "تلفن"
+      ]
+     ]
+    },
+    {
+     "text": "Koffer",
+     "vocab": [
+      [
+       "Koffer",
+       "چمدان"
+      ]
+     ]
+    },
+    {
+     "text": "Schlüssel",
+     "vocab": [
+      [
+       "Schlüssel",
+       "کلید"
+      ]
+     ]
+    },
+    {
+     "text": "Stuhl",
+     "vocab": [
+      [
+       "Stuhl",
+       "صندلی"
+      ]
+     ]
+    },
+    {
+     "text": "Lampe",
+     "vocab": [
+      [
+       "Lampe",
+       "چراغ"
+      ]
+     ]
+    },
+    {
+     "text": "Brille",
+     "vocab": [
+      [
+       "Brille",
+       "عینک"
+      ]
+     ]
+    },
+    {
+     "text": "Flasche",
+     "vocab": [
+      [
+       "Flasche",
+       "بطری"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "id": "de-pre-7",
+   "title": "حالت و احساس",
+   "sentences": [
+    {
+     "text": "müde",
+     "vocab": [
+      [
+       "müde",
+       "خسته"
+      ]
+     ]
+    },
+    {
+     "text": "krank",
+     "vocab": [
+      [
+       "krank",
+       "بیمار"
+      ]
+     ]
+    },
+    {
+     "text": "froh",
+     "vocab": [
+      [
+       "froh",
+       "خوشحال"
+      ]
+     ]
+    },
+    {
+     "text": "ruhig",
+     "vocab": [
+      [
+       "ruhig",
+       "آرام"
+      ]
+     ]
+    },
+    {
+     "text": "traurig",
+     "vocab": [
+      [
+       "traurig",
+       "غمگین"
+      ]
+     ]
+    },
+    {
+     "text": "fit",
+     "vocab": [
+      [
+       "fit",
+       "سرحال"
+      ]
+     ]
+    },
+    {
+     "text": "hungrig",
+     "vocab": [
+      [
+       "hungrig",
+       "گرسنه"
+      ]
+     ]
+    },
+    {
+     "text": "durstig",
+     "vocab": [
+      [
+       "durstig",
+       "تشنه"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "id": "de-pre-8",
+   "title": "وسایل و چیزهای روزمره",
+   "sentences": [
+    {
+     "text": "Zeit",
+     "vocab": [
+      [
+       "Zeit",
+       "وقت"
+      ]
+     ]
+    },
+    {
+     "text": "Geld",
+     "vocab": [
+      [
+       "Geld",
+       "پول"
+      ]
+     ]
+    },
+    {
+     "text": "Frage",
+     "vocab": [
+      [
+       "Frage",
+       "پرسش"
+      ]
+     ]
+    },
+    {
+     "text": "Zimmer",
+     "vocab": [
+      [
+       "Zimmer",
+       "اتاق"
+      ]
+     ]
+    },
+    {
+     "text": "Buch",
+     "vocab": [
+      [
+       "Buch",
+       "کتاب"
+      ]
+     ]
+    },
+    {
+     "text": "Uhr",
+     "vocab": [
+      [
+       "Uhr",
+       "ساعت"
+      ]
+     ]
+    },
+    {
+     "text": "Stift",
+     "vocab": [
+      [
+       "Stift",
+       "خودکار"
+      ]
+     ]
+    },
+    {
+     "text": "Wasser",
+     "vocab": [
+      [
+       "Wasser",
+       "آب"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "id": "de-pre-9",
+   "title": "کمک و رفت‌وآمد",
+   "sentences": [
+    {
+     "text": "Hilfe",
+     "vocab": [
+      [
+       "Hilfe",
+       "کمک"
+      ]
+     ]
+    },
+    {
+     "text": "Formular",
+     "vocab": [
+      [
+       "Formular",
+       "فرم"
+      ]
+     ]
+    },
+    {
+     "text": "Fahrkarte",
+     "vocab": [
+      [
+       "Fahrkarte",
+       "بلیت"
+      ]
+     ]
+    },
+    {
+     "text": "Zug",
+     "vocab": [
+      [
+       "Zug",
+       "قطار"
+      ]
+     ]
+    },
+    {
+     "text": "Taxi",
+     "vocab": [
+      [
+       "Taxi",
+       "تاکسی"
+      ]
+     ]
+    },
+    {
+     "text": "Bahnhof",
+     "vocab": [
+      [
+       "Bahnhof",
+       "ایستگاه قطار"
+      ]
+     ]
+    },
+    {
+     "text": "Arzt",
+     "vocab": [
+      [
+       "Arzt",
+       "پزشک"
+      ]
+     ]
+    },
+    {
+     "text": "Gepäck",
+     "vocab": [
+      [
+       "Gepäck",
+       "بار و وسایل سفر"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "id": "de-pre-10",
+   "title": "خانوادهٔ من",
+   "sentences": [
+    {
+     "text": "Mutter",
+     "vocab": [
+      [
+       "Mutter",
+       "مادر"
+      ]
+     ]
+    },
+    {
+     "text": "Vater",
+     "vocab": [
+      [
+       "Vater",
+       "پدر"
+      ]
+     ]
+    },
+    {
+     "text": "Bruder",
+     "vocab": [
+      [
+       "Bruder",
+       "برادر"
+      ]
+     ]
+    },
+    {
+     "text": "Schwester",
+     "vocab": [
+      [
+       "Schwester",
+       "خواهر"
+      ]
+     ]
+    },
+    {
+     "text": "Eltern",
+     "vocab": [
+      [
+       "Eltern",
+       "والدین"
+      ]
+     ]
+    },
+    {
+     "text": "Kind",
+     "vocab": [
+      [
+       "Kind",
+       "کودک"
+      ]
+     ]
+    },
+    {
+     "text": "Sohn",
+     "vocab": [
+      [
+       "Sohn",
+       "پسر"
+      ]
+     ]
+    },
+    {
+     "text": "Tochter",
+     "vocab": [
+      [
+       "Tochter",
+       "دختر"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "id": "de-pre-11",
+   "title": "خوراکی‌ها و نوشیدنی‌ها",
+   "sentences": [
+    {
+     "text": "Brot",
+     "vocab": [
+      [
+       "Brot",
+       "نان"
+      ]
+     ]
+    },
+    {
+     "text": "Wasser",
+     "vocab": [
+      [
+       "Wasser",
+       "آب"
+      ]
+     ]
+    },
+    {
+     "text": "Milch",
+     "vocab": [
+      [
+       "Milch",
+       "شیر"
+      ]
+     ]
+    },
+    {
+     "text": "Apfel",
+     "vocab": [
+      [
+       "Apfel",
+       "سیب"
+      ]
+     ]
+    },
+    {
+     "text": "Kaffee",
+     "vocab": [
+      [
+       "Kaffee",
+       "قهوه"
+      ]
+     ]
+    },
+    {
+     "text": "Tee",
+     "vocab": [
+      [
+       "Tee",
+       "چای"
+      ]
+     ]
+    },
+    {
+     "text": "Käse",
+     "vocab": [
+      [
+       "Käse",
+       "پنیر"
+      ]
+     ]
+    },
+    {
+     "text": "Suppe",
+     "vocab": [
+      [
+       "Suppe",
+       "سوپ"
+      ]
+     ]
+    },
+    {
+     "text": "Reis",
+     "vocab": [
+      [
+       "Reis",
+       "برنج"
+      ]
+     ]
+    },
+    {
+     "text": "Ei",
+     "vocab": [
+      [
+       "Ei",
+       "تخم‌مرغ"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "id": "de-pre-12",
+   "title": "توصیف ساده",
+   "sentences": [
+    {
+     "text": "groß",
+     "vocab": [
+      [
+       "groß",
+       "بزرگ"
+      ]
+     ]
+    },
+    {
+     "text": "klein",
+     "vocab": [
+      [
+       "klein",
+       "کوچک"
+      ]
+     ]
+    },
+    {
+     "text": "neu",
+     "vocab": [
+      [
+       "neu",
+       "نو"
+      ]
+     ]
+    },
+    {
+     "text": "alt",
+     "vocab": [
+      [
+       "alt",
+       "قدیمی"
+      ]
+     ]
+    },
+    {
+     "text": "schön",
+     "vocab": [
+      [
+       "schön",
+       "زیبا"
+      ]
+     ]
+    },
+    {
+     "text": "teuer",
+     "vocab": [
+      [
+       "teuer",
+       "گران"
+      ]
+     ]
+    },
+    {
+     "text": "billig",
+     "vocab": [
+      [
+       "billig",
+       "ارزان"
+      ]
+     ]
+    },
+    {
+     "text": "hell",
+     "vocab": [
+      [
+       "hell",
+       "روشن"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "id": "de-pre-13",
+   "title": "رنگ‌ها",
+   "sentences": [
+    {
+     "text": "rot",
+     "vocab": [
+      [
+       "rot",
+       "قرمز"
+      ]
+     ]
+    },
+    {
+     "text": "blau",
+     "vocab": [
+      [
+       "blau",
+       "آبی"
+      ]
+     ]
+    },
+    {
+     "text": "grün",
+     "vocab": [
+      [
+       "grün",
+       "سبز"
+      ]
+     ]
+    },
+    {
+     "text": "gelb",
+     "vocab": [
+      [
+       "gelb",
+       "زرد"
+      ]
+     ]
+    },
+    {
+     "text": "schwarz",
+     "vocab": [
+      [
+       "schwarz",
+       "سیاه"
+      ]
+     ]
+    },
+    {
+     "text": "weiß",
+     "vocab": [
+      [
+       "weiß",
+       "سفید"
+      ]
+     ]
+    },
+    {
+     "text": "braun",
+     "vocab": [
+      [
+       "braun",
+       "قهوه‌ای"
+      ]
+     ]
+    },
+    {
+     "text": "grau",
+     "vocab": [
+      [
+       "grau",
+       "خاکستری"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "id": "de-pre-14",
+   "title": "در کلاس",
+   "sentences": [
+    {
+     "text": "Stift",
+     "vocab": [
+      [
+       "Stift",
+       "خودکار"
+      ]
+     ]
+    },
+    {
+     "text": "Buch",
+     "vocab": [
+      [
+       "Buch",
+       "کتاب"
+      ]
+     ]
+    },
+    {
+     "text": "Heft",
+     "vocab": [
+      [
+       "Heft",
+       "دفتر"
+      ]
+     ]
+    },
+    {
+     "text": "Tafel",
+     "vocab": [
+      [
+       "Tafel",
+       "تختهٔ کلاس"
+      ]
+     ]
+    },
+    {
+     "text": "Frage",
+     "vocab": [
+      [
+       "Frage",
+       "پرسش"
+      ]
+     ]
+    },
+    {
+     "text": "Noch einmal, bitte.",
+     "vocab": [
+      [
+       "Noch einmal, bitte.",
+       "یک بار دیگر، لطفاً"
+      ]
+     ]
+    },
+    {
+     "text": "Langsamer, bitte.",
+     "vocab": [
+      [
+       "Langsamer, bitte.",
+       "آهسته‌تر، لطفاً"
+      ]
+     ]
+    },
+    {
+     "text": "Ich verstehe.",
+     "vocab": [
+      [
+       "Ich verstehe.",
+       "متوجه می‌شوم"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "id": "de-pre-15",
+   "title": "کشورها",
+   "sentences": [
+    {
+     "text": "Deutschland",
+     "vocab": [
+      [
+       "Deutschland",
+       "آلمان"
+      ]
+     ]
+    },
+    {
+     "text": "Iran",
+     "vocab": [
+      [
+       "Iran",
+       "ایران"
+      ]
+     ]
+    },
+    {
+     "text": "Österreich",
+     "vocab": [
+      [
+       "Österreich",
+       "اتریش"
+      ]
+     ]
+    },
+    {
+     "text": "Schweiz",
+     "vocab": [
+      [
+       "Schweiz",
+       "سوئیس"
+      ]
+     ]
+    },
+    {
+     "text": "Türkei",
+     "vocab": [
+      [
+       "Türkei",
+       "ترکیه"
+      ]
+     ]
+    },
+    {
+     "text": "Frankreich",
+     "vocab": [
+      [
+       "Frankreich",
+       "فرانسه"
+      ]
+     ]
+    },
+    {
+     "text": "Spanien",
+     "vocab": [
+      [
+       "Spanien",
+       "اسپانیا"
+      ]
+     ]
+    },
+    {
+     "text": "Italien",
+     "vocab": [
+      [
+       "Italien",
+       "ایتالیا"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "id": "de-pre-16",
+   "title": "خانه و محل زندگی",
+   "sentences": [
+    {
+     "text": "Haus",
+     "vocab": [
+      [
+       "Haus",
+       "خانه"
+      ]
+     ]
+    },
+    {
+     "text": "Wohnung",
+     "vocab": [
+      [
+       "Wohnung",
+       "آپارتمان"
+      ]
+     ]
+    },
+    {
+     "text": "Zimmer",
+     "vocab": [
+      [
+       "Zimmer",
+       "اتاق"
+      ]
+     ]
+    },
+    {
+     "text": "Stadt",
+     "vocab": [
+      [
+       "Stadt",
+       "شهر"
+      ]
+     ]
+    },
+    {
+     "text": "Dorf",
+     "vocab": [
+      [
+       "Dorf",
+       "روستا"
+      ]
+     ]
+    },
+    {
+     "text": "Zentrum",
+     "vocab": [
+      [
+       "Zentrum",
+       "مرکز شهر"
+      ]
+     ]
+    },
+    {
+     "text": "Adresse",
+     "vocab": [
+      [
+       "Adresse",
+       "نشانی"
+      ]
+     ]
+    },
+    {
+     "text": "Nachbarschaft",
+     "vocab": [
+      [
+       "Nachbarschaft",
+       "محله"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "id": "de-pre-17",
+   "title": "مکان و جهت‌ها",
+   "sentences": [
+    {
+     "text": "hier",
+     "vocab": [
+      [
+       "hier",
+       "اینجا"
+      ]
+     ]
+    },
+    {
+     "text": "dort",
+     "vocab": [
+      [
+       "dort",
+       "آنجا"
+      ]
+     ]
+    },
+    {
+     "text": "links",
+     "vocab": [
+      [
+       "links",
+       "سمت چپ"
+      ]
+     ]
+    },
+    {
+     "text": "rechts",
+     "vocab": [
+      [
+       "rechts",
+       "سمت راست"
+      ]
+     ]
+    },
+    {
+     "text": "geradeaus",
+     "vocab": [
+      [
+       "geradeaus",
+       "مستقیم"
+      ]
+     ]
+    },
+    {
+     "text": "nah",
+     "vocab": [
+      [
+       "nah",
+       "نزدیک"
+      ]
+     ]
+    },
+    {
+     "text": "weit",
+     "vocab": [
+      [
+       "weit",
+       "دور"
+      ]
+     ]
+    },
+    {
+     "text": "Mitte",
+     "vocab": [
+      [
+       "Mitte",
+       "وسط"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "id": "de-pre-18",
+   "title": "در کافه",
+   "sentences": [
+    {
+     "text": "Kaffee",
+     "vocab": [
+      [
+       "Kaffee",
+       "قهوه"
+      ]
+     ]
+    },
+    {
+     "text": "Tee",
+     "vocab": [
+      [
+       "Tee",
+       "چای"
+      ]
+     ]
+    },
+    {
+     "text": "Wasser",
+     "vocab": [
+      [
+       "Wasser",
+       "آب"
+      ]
+     ]
+    },
+    {
+     "text": "Kuchen",
+     "vocab": [
+      [
+       "Kuchen",
+       "کیک"
+      ]
+     ]
+    },
+    {
+     "text": "Rechnung",
+     "vocab": [
+      [
+       "Rechnung",
+       "صورت‌حساب"
+      ]
+     ]
+    },
+    {
+     "text": "Einen Kaffee, bitte.",
+     "vocab": [
+      [
+       "Einen Kaffee, bitte.",
+       "یک قهوه، لطفاً"
+      ]
+     ]
+    },
+    {
+     "text": "Ein Wasser, bitte.",
+     "vocab": [
+      [
+       "Ein Wasser, bitte.",
+       "یک آب، لطفاً"
+      ]
+     ]
+    },
+    {
+     "text": "Die Rechnung, bitte.",
+     "vocab": [
+      [
+       "Die Rechnung, bitte.",
+       "صورت‌حساب، لطفاً"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "id": "de-pre-19",
+   "title": "ساعت و وقت",
+   "sentences": [
+    {
+     "text": "Uhrzeit",
+     "vocab": [
+      [
+       "Uhrzeit",
+       "وقتِ ساعت، زمان"
+      ]
+     ]
+    },
+    {
+     "text": "acht Uhr",
+     "vocab": [
+      [
+       "acht Uhr",
+       "ساعت هشت"
+      ]
+     ]
+    },
+    {
+     "text": "neun Uhr",
+     "vocab": [
+      [
+       "neun Uhr",
+       "ساعت نه"
+      ]
+     ]
+    },
+    {
+     "text": "zehn Uhr",
+     "vocab": [
+      [
+       "zehn Uhr",
+       "ساعت ده"
+      ]
+     ]
+    },
+    {
+     "text": "zwölf Uhr",
+     "vocab": [
+      [
+       "zwölf Uhr",
+       "ساعت دوازده"
+      ]
+     ]
+    },
+    {
+     "text": "morgens",
+     "vocab": [
+      [
+       "morgens",
+       "صبح‌ها"
+      ]
+     ]
+    },
+    {
+     "text": "mittags",
+     "vocab": [
+      [
+       "mittags",
+       "ظهرها"
+      ]
+     ]
+    },
+    {
+     "text": "abends",
+     "vocab": [
+      [
+       "abends",
+       "عصرها"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "id": "de-pre-20",
+   "title": "روزهای هفته",
+   "sentences": [
+    {
+     "text": "Montag",
+     "vocab": [
+      [
+       "Montag",
+       "دوشنبه"
+      ]
+     ]
+    },
+    {
+     "text": "Dienstag",
+     "vocab": [
+      [
+       "Dienstag",
+       "سه‌شنبه"
+      ]
+     ]
+    },
+    {
+     "text": "Mittwoch",
+     "vocab": [
+      [
+       "Mittwoch",
+       "چهارشنبه"
+      ]
+     ]
+    },
+    {
+     "text": "Donnerstag",
+     "vocab": [
+      [
+       "Donnerstag",
+       "پنجشنبه"
+      ]
+     ]
+    },
+    {
+     "text": "Freitag",
+     "vocab": [
+      [
+       "Freitag",
+       "جمعه"
+      ]
+     ]
+    },
+    {
+     "text": "Samstag",
+     "vocab": [
+      [
+       "Samstag",
+       "شنبه"
+      ]
+     ]
+    },
+    {
+     "text": "Sonntag",
+     "vocab": [
+      [
+       "Sonntag",
+       "یکشنبه"
+      ]
+     ]
+    },
+    {
+     "text": "Wochenende",
+     "vocab": [
+      [
+       "Wochenende",
+       "آخر هفته"
+      ]
+     ]
+    },
+    {
+     "text": "Woche",
+     "vocab": [
+      [
+       "Woche",
+       "هفته"
+      ]
+     ]
+    },
+    {
+     "text": "Wochentag",
+     "vocab": [
+      [
+       "Wochentag",
+       "روزِ هفته"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "id": "de-pre-21",
+   "title": "مرور پایانی",
+   "sentences": [
+    {
+     "text": "Mutter",
+     "vocab": [
+      [
+       "Mutter",
+       "مادر"
+      ]
+     ]
+    },
+    {
+     "text": "Bahnhof",
+     "vocab": [
+      [
+       "Bahnhof",
+       "ایستگاه قطار"
+      ]
+     ]
+    },
+    {
+     "text": "blau",
+     "vocab": [
+      [
+       "blau",
+       "آبی"
+      ]
+     ]
+    },
+    {
+     "text": "Montag",
+     "vocab": [
+      [
+       "Montag",
+       "دوشنبه"
+      ]
+     ]
+    },
+    {
+     "text": "Guten Tag!",
+     "vocab": [
+      [
+       "Guten Tag!",
+       "روز بخیر"
+      ]
+     ]
+    },
+    {
+     "text": "Auf Wiedersehen!",
+     "vocab": [
+      [
+       "Auf Wiedersehen!",
+       "خداحافظ"
+      ]
+     ]
+    },
+    {
+     "text": "Noch einmal, bitte.",
+     "vocab": [
+      [
+       "Noch einmal, bitte.",
+       "یک بار دیگر، لطفاً"
+      ]
+     ]
+    },
+    {
+     "text": "Kaffee, bitte.",
+     "vocab": [
+      [
+       "Kaffee, bitte.",
+       "قهوه، لطفاً"
+      ]
+     ]
+    },
+    {
+     "text": "Danke!",
+     "vocab": [
+      [
+       "Danke!",
+       "ممنون"
+      ]
+     ]
+    },
+    {
+     "text": "Bitte!",
+     "vocab": [
+      [
+       "Bitte!",
+       "لطفاً / خواهش می‌کنم"
+      ]
+     ]
+    },
+    {
+     "text": "Apfel",
+     "vocab": [
+      [
+       "Apfel",
+       "سیب"
+      ]
+     ]
+    },
+    {
+     "text": "müde",
+     "vocab": [
+      [
+       "müde",
+       "خسته"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "fr": [
+  {
+   "n": 1,
+   "id": "fr-foundation-sounds-1",
+   "title": "اولین صداهای فرانسوی",
+   "sentences": [
+    {
+     "text": "salut",
+     "vocab": [
+      [
+       "salut",
+       "سلام دوستانه"
+      ]
+     ]
+    },
+    {
+     "text": "oui",
+     "vocab": [
+      [
+       "oui",
+       "بله"
+      ]
+     ]
+    },
+    {
+     "text": "non",
+     "vocab": [
+      [
+       "non",
+       "نه"
+      ]
+     ]
+    },
+    {
+     "text": "merci",
+     "vocab": [
+      [
+       "merci",
+       "ممنون"
+      ]
+     ]
+    },
+    {
+     "text": "papa",
+     "vocab": [
+      [
+       "papa",
+       "بابا"
+      ]
+     ]
+    },
+    {
+     "text": "maman",
+     "vocab": [
+      [
+       "maman",
+       "مامان"
+      ]
+     ]
+    },
+    {
+     "text": "café",
+     "vocab": [
+      [
+       "café",
+       "قهوه"
+      ]
+     ]
+    },
+    {
+     "text": "thé",
+     "vocab": [
+      [
+       "thé",
+       "چای"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "id": "fr-foundation-sounds-2",
+   "title": "صداهای ناآشناتر",
+   "sentences": [
+    {
+     "text": "hôtel",
+     "vocab": [
+      [
+       "hôtel",
+       "هتل"
+      ]
+     ]
+    },
+    {
+     "text": "été",
+     "vocab": [
+      [
+       "été",
+       "تابستان"
+      ]
+     ]
+    },
+    {
+     "text": "école",
+     "vocab": [
+      [
+       "école",
+       "مدرسه"
+      ]
+     ]
+    },
+    {
+     "text": "mère",
+     "vocab": [
+      [
+       "mère",
+       "مادر"
+      ]
+     ]
+    },
+    {
+     "text": "eau",
+     "vocab": [
+      [
+       "eau",
+       "آب"
+      ]
+     ]
+    },
+    {
+     "text": "bon",
+     "vocab": [
+      [
+       "bon",
+       "خوب"
+      ]
+     ]
+    },
+    {
+     "text": "livre",
+     "vocab": [
+      [
+       "livre",
+       "کتاب"
+      ]
+     ]
+    },
+    {
+     "text": "français",
+     "vocab": [
+      [
+       "français",
+       "فرانسوی"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "id": "fr-foundation-words-1",
+   "title": "واژه‌های نخستین",
+   "sentences": [
+    {
+     "text": "Bonjour",
+     "vocab": [
+      [
+       "Bonjour",
+       "سلام / روز بخیر"
+      ]
+     ]
+    },
+    {
+     "text": "Pardon",
+     "vocab": [
+      [
+       "Pardon",
+       "ببخشید"
+      ]
+     ]
+    },
+    {
+     "text": "Aide",
+     "vocab": [
+      [
+       "Aide",
+       "کمک"
+      ]
+     ]
+    },
+    {
+     "text": "Femme",
+     "vocab": [
+      [
+       "Femme",
+       "زن"
+      ]
+     ]
+    },
+    {
+     "text": "Homme",
+     "vocab": [
+      [
+       "Homme",
+       "مرد"
+      ]
+     ]
+    },
+    {
+     "text": "Enfant",
+     "vocab": [
+      [
+       "Enfant",
+       "کودک"
+      ]
+     ]
+    },
+    {
+     "text": "Ami",
+     "vocab": [
+      [
+       "Ami",
+       "دوست"
+      ]
+     ]
+    },
+    {
+     "text": "Fille",
+     "vocab": [
+      [
+       "Fille",
+       "دختر"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "id": "fr-foundation-words-2",
+   "title": "اشیا و واژه‌های پایه",
+   "sentences": [
+    {
+     "text": "stylo",
+     "vocab": [
+      [
+       "stylo",
+       "خودکار"
+      ]
+     ]
+    },
+    {
+     "text": "maison",
+     "vocab": [
+      [
+       "maison",
+       "خانه"
+      ]
+     ]
+    },
+    {
+     "text": "table",
+     "vocab": [
+      [
+       "table",
+       "میز"
+      ]
+     ]
+    },
+    {
+     "text": "chaise",
+     "vocab": [
+      [
+       "chaise",
+       "صندلی"
+      ]
+     ]
+    },
+    {
+     "text": "porte",
+     "vocab": [
+      [
+       "porte",
+       "در"
+      ]
+     ]
+    },
+    {
+     "text": "fenêtre",
+     "vocab": [
+      [
+       "fenêtre",
+       "پنجره"
+      ]
+     ]
+    },
+    {
+     "text": "livre",
+     "vocab": [
+      [
+       "livre",
+       "کتاب"
+      ]
+     ]
+    },
+    {
+     "text": "clé",
+     "vocab": [
+      [
+       "clé",
+       "کلید"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "id": "fr-foundation-chunks-1",
+   "title": "عبارت‌های کوتاه روزمره",
+   "sentences": [
+    {
+     "text": "Bonne journée",
+     "vocab": [
+      [
+       "Bonne journée",
+       "روز خوبی داشته باشید"
+      ]
+     ]
+    },
+    {
+     "text": "Bonne soirée",
+     "vocab": [
+      [
+       "Bonne soirée",
+       "عصر خوبی داشته باشید"
+      ]
+     ]
+    },
+    {
+     "text": "À tout à l’heure",
+     "vocab": [
+      [
+       "À tout à l’heure",
+       "بعداً می‌بینمت"
+      ]
+     ]
+    },
+    {
+     "text": "Non, merci",
+     "vocab": [
+      [
+       "Non, merci",
+       "نه، ممنون"
+      ]
+     ]
+    },
+    {
+     "text": "S’il vous plaît",
+     "vocab": [
+      [
+       "S’il vous plaît",
+       "لطفاً، مؤدبانه"
+      ]
+     ]
+    },
+    {
+     "text": "Merci beaucoup",
+     "vocab": [
+      [
+       "Merci beaucoup",
+       "خیلی ممنون"
+      ]
+     ]
+    },
+    {
+     "text": "De l’eau",
+     "vocab": [
+      [
+       "De l’eau",
+       "کمی آب"
+      ]
+     ]
+    },
+    {
+     "text": "Excusez-moi",
+     "vocab": [
+      [
+       "Excusez-moi",
+       "ببخشید"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "id": "fr-foundation-chunks-2",
+   "title": "عبارت‌های کوتاه کاربردی",
+   "sentences": [
+    {
+     "text": "un livre",
+     "vocab": [
+      [
+       "un livre",
+       "یک کتاب"
+      ]
+     ]
+    },
+    {
+     "text": "un stylo",
+     "vocab": [
+      [
+       "un stylo",
+       "یک خودکار"
+      ]
+     ]
+    },
+    {
+     "text": "un café",
+     "vocab": [
+      [
+       "un café",
+       "یک قهوه"
+      ]
+     ]
+    },
+    {
+     "text": "un thé",
+     "vocab": [
+      [
+       "un thé",
+       "یک چای"
+      ]
+     ]
+    },
+    {
+     "text": "un croissant",
+     "vocab": [
+      [
+       "un croissant",
+       "یک کروسان"
+      ]
+     ]
+    },
+    {
+     "text": "de l’eau",
+     "vocab": [
+      [
+       "de l’eau",
+       "آب"
+      ]
+     ]
+    },
+    {
+     "text": "à demain",
+     "vocab": [
+      [
+       "à demain",
+       "تا فردا"
+      ]
+     ]
+    },
+    {
+     "text": "encore une fois",
+     "vocab": [
+      [
+       "encore une fois",
+       "یک بار دیگر"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "id": "fr-pre-1",
+   "title": "سلام، احوال و خداحافظی",
+   "sentences": [
+    {
+     "text": "Bonjour !",
+     "vocab": [
+      [
+       "Bonjour",
+       "سلام"
+      ]
+     ]
+    },
+    {
+     "text": "Salut !",
+     "vocab": [
+      [
+       "Salut",
+       "سلام دوستانه"
+      ]
+     ]
+    },
+    {
+     "text": "Ça va ?",
+     "vocab": [
+      [
+       "Ça va",
+       "حالت چطور است"
+      ]
+     ]
+    },
+    {
+     "text": "Bien, merci.",
+     "vocab": [
+      [
+       "merci",
+       "ممنون"
+      ]
+     ]
+    },
+    {
+     "text": "Bonsoir !",
+     "vocab": [
+      [
+       "Bonsoir",
+       "عصر بخیر"
+      ]
+     ]
+    },
+    {
+     "text": "Bonne journée !",
+     "vocab": [
+      [
+       "journée",
+       "روز"
+      ]
+     ]
+    },
+    {
+     "text": "Au revoir !",
+     "vocab": [
+      [
+       "Au revoir",
+       "خداحافظ"
+      ]
+     ]
+    },
+    {
+     "text": "À demain !",
+     "vocab": [
+      [
+       "demain",
+       "فردا"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "id": "fr-pre-2",
+   "title": "نام و املای آن",
+   "sentences": [
+    {
+     "text": "Votre prénom, s’il vous plaît.",
+     "vocab": [
+      [
+       "prénom",
+       "نام کوچک"
+      ]
+     ]
+    },
+    {
+     "text": "Je m’appelle Darya.",
+     "vocab": [
+      [
+       "m’appelle",
+       "اسم من است"
+      ]
+     ]
+    },
+    {
+     "text": "Moi, c’est Amir.",
+     "vocab": [
+      [
+       "moi",
+       "من"
+      ]
+     ]
+    },
+    {
+     "text": "Bonjour, Amir !",
+     "vocab": [
+      [
+       "Bonjour",
+       "سلام"
+      ]
+     ]
+    },
+    {
+     "text": "Prénom : Sara.",
+     "vocab": [
+      [
+       "prénom",
+       "نام کوچک"
+      ]
+     ]
+    },
+    {
+     "text": "Nom : Martin.",
+     "vocab": [
+      [
+       "nom",
+       "نام خانوادگی"
+      ]
+     ]
+    },
+    {
+     "text": "A-L-I.",
+     "vocab": [
+      [
+       "A-L-I",
+       "هجی نام علی"
+      ]
+     ]
+    },
+    {
+     "text": "Encore une fois, s’il vous plaît.",
+     "vocab": [
+      [
+       "Encore une fois",
+       "یک بار دیگر"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "id": "fr-pre-3",
+   "title": "پاسخ کوتاه",
+   "sentences": [
+    {
+     "text": "Oui.",
+     "vocab": [
+      [
+       "Oui",
+       "بله"
+      ]
+     ]
+    },
+    {
+     "text": "Non.",
+     "vocab": [
+      [
+       "Non",
+       "نه"
+      ]
+     ]
+    },
+    {
+     "text": "Oui, merci.",
+     "vocab": [
+      [
+       "merci",
+       "ممنون"
+      ]
+     ]
+    },
+    {
+     "text": "Non, merci.",
+     "vocab": [
+      [
+       "merci",
+       "ممنون"
+      ]
+     ]
+    },
+    {
+     "text": "D’accord.",
+     "vocab": [
+      [
+       "D’accord",
+       "باشد"
+      ]
+     ]
+    },
+    {
+     "text": "Très bien.",
+     "vocab": [
+      [
+       "bien",
+       "خوب"
+      ]
+     ]
+    },
+    {
+     "text": "Pas maintenant.",
+     "vocab": [
+      [
+       "maintenant",
+       "اکنون"
+      ]
+     ]
+    },
+    {
+     "text": "Ça va.",
+     "vocab": [
+      [
+       "Ça va",
+       "خوب است"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "id": "fr-pre-4",
+   "title": "ادب و درخواست",
+   "sentences": [
+    {
+     "text": "S’il vous plaît.",
+     "vocab": [
+      [
+       "S’il vous plaît",
+       "لطفاً"
+      ]
+     ]
+    },
+    {
+     "text": "Merci.",
+     "vocab": [
+      [
+       "Merci",
+       "ممنون"
+      ]
+     ]
+    },
+    {
+     "text": "Merci beaucoup.",
+     "vocab": [
+      [
+       "beaucoup",
+       "خیلی"
+      ]
+     ]
+    },
+    {
+     "text": "De rien.",
+     "vocab": [
+      [
+       "De rien",
+       "خواهش می‌کنم"
+      ]
+     ]
+    },
+    {
+     "text": "Pardon.",
+     "vocab": [
+      [
+       "Pardon",
+       "ببخشید"
+      ]
+     ]
+    },
+    {
+     "text": "Excusez-moi.",
+     "vocab": [
+      [
+       "Excusez-moi",
+       "ببخشید"
+      ]
+     ]
+    },
+    {
+     "text": "Avec plaisir.",
+     "vocab": [
+      [
+       "plaisir",
+       "میل، خوشحالی"
+      ]
+     ]
+    },
+    {
+     "text": "Bonne journée.",
+     "vocab": [
+      [
+       "journée",
+       "روز"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "id": "fr-pre-5",
+   "title": "عددها",
+   "sentences": [
+    {
+     "text": "Un.",
+     "vocab": [
+      [
+       "Un",
+       "یک"
+      ]
+     ]
+    },
+    {
+     "text": "Deux.",
+     "vocab": [
+      [
+       "Deux",
+       "دو"
+      ]
+     ]
+    },
+    {
+     "text": "Trois.",
+     "vocab": [
+      [
+       "Trois",
+       "سه"
+      ]
+     ]
+    },
+    {
+     "text": "Quatre.",
+     "vocab": [
+      [
+       "Quatre",
+       "چهار"
+      ]
+     ]
+    },
+    {
+     "text": "Cinq.",
+     "vocab": [
+      [
+       "Cinq",
+       "پنج"
+      ]
+     ]
+    },
+    {
+     "text": "Zéro.",
+     "vocab": [
+      [
+       "Zéro",
+       "صفر"
+      ]
+     ]
+    },
+    {
+     "text": "Onze.",
+     "vocab": [
+      [
+       "Onze",
+       "یازده"
+      ]
+     ]
+    },
+    {
+     "text": "Douze.",
+     "vocab": [
+      [
+       "Douze",
+       "دوازده"
+      ]
+     ]
+    },
+    {
+     "text": "Six.",
+     "vocab": [
+      [
+       "six",
+       "شش"
+      ]
+     ]
+    },
+    {
+     "text": "Sept.",
+     "vocab": [
+      [
+       "sept",
+       "هفت"
+      ]
+     ]
+    },
+    {
+     "text": "Huit.",
+     "vocab": [
+      [
+       "huit",
+       "هشت"
+      ]
+     ]
+    },
+    {
+     "text": "Neuf.",
+     "vocab": [
+      [
+       "neuf",
+       "نه"
+      ]
+     ]
+    },
+    {
+     "text": "Dix.",
+     "vocab": [
+      [
+       "dix",
+       "ده"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "id": "fr-pre-6",
+   "title": "اشیای روزمره",
+   "sentences": [
+    {
+     "text": "cahier",
+     "vocab": [
+      [
+       "cahier",
+       "دفتر"
+      ]
+     ]
+    },
+    {
+     "text": "table",
+     "vocab": [
+      [
+       "table",
+       "میز"
+      ]
+     ]
+    },
+    {
+     "text": "livre",
+     "vocab": [
+      [
+       "livre",
+       "کتاب"
+      ]
+     ]
+    },
+    {
+     "text": "chaise",
+     "vocab": [
+      [
+       "chaise",
+       "صندلی"
+      ]
+     ]
+    },
+    {
+     "text": "stylo",
+     "vocab": [
+      [
+       "stylo",
+       "خودکار"
+      ]
+     ]
+    },
+    {
+     "text": "sac",
+     "vocab": [
+      [
+       "sac",
+       "کیف"
+      ]
+     ]
+    },
+    {
+     "text": "clé",
+     "vocab": [
+      [
+       "clé",
+       "کلید"
+      ]
+     ]
+    },
+    {
+     "text": "téléphone",
+     "vocab": [
+      [
+       "téléphone",
+       "تلفن"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "id": "fr-pre-7",
+   "title": "حال و احساس",
+   "sentences": [
+    {
+     "text": "fatigué",
+     "vocab": [
+      [
+       "fatigué",
+       "خسته"
+      ]
+     ]
+    },
+    {
+     "text": "content",
+     "vocab": [
+      [
+       "content",
+       "خوشحال"
+      ]
+     ]
+    },
+    {
+     "text": "triste",
+     "vocab": [
+      [
+       "triste",
+       "غمگین"
+      ]
+     ]
+    },
+    {
+     "text": "calme",
+     "vocab": [
+      [
+       "calme",
+       "آرام"
+      ]
+     ]
+    },
+    {
+     "text": "malade",
+     "vocab": [
+      [
+       "malade",
+       "بیمار"
+      ]
+     ]
+    },
+    {
+     "text": "heureux",
+     "vocab": [
+      [
+       "heureux",
+       "خوشحال"
+      ]
+     ]
+    },
+    {
+     "text": "stressé",
+     "vocab": [
+      [
+       "stressé",
+       "پراسترس"
+      ]
+     ]
+    },
+    {
+     "text": "en colère",
+     "vocab": [
+      [
+       "colère",
+       "عصبانیت"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "id": "fr-pre-8",
+   "title": "وسایل و نیازهای روزمره",
+   "sentences": [
+    {
+     "text": "crayon",
+     "vocab": [
+      [
+       "crayon",
+       "مداد"
+      ]
+     ]
+    },
+    {
+     "text": "cahier",
+     "vocab": [
+      [
+       "cahier",
+       "دفتر"
+      ]
+     ]
+    },
+    {
+     "text": "livre",
+     "vocab": [
+      [
+       "livre",
+       "کتاب"
+      ]
+     ]
+    },
+    {
+     "text": "sac",
+     "vocab": [
+      [
+       "sac",
+       "کیف"
+      ]
+     ]
+    },
+    {
+     "text": "clé",
+     "vocab": [
+      [
+       "clé",
+       "کلید"
+      ]
+     ]
+    },
+    {
+     "text": "téléphone",
+     "vocab": [
+      [
+       "téléphone",
+       "تلفن"
+      ]
+     ]
+    },
+    {
+     "text": "eau",
+     "vocab": [
+      [
+       "eau",
+       "آب"
+      ]
+     ]
+    },
+    {
+     "text": "argent",
+     "vocab": [
+      [
+       "argent",
+       "پول"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "id": "fr-pre-9",
+   "title": "نیازهای روزمره",
+   "sentences": [
+    {
+     "text": "eau",
+     "vocab": [
+      [
+       "eau",
+       "آب"
+      ]
+     ]
+    },
+    {
+     "text": "pain",
+     "vocab": [
+      [
+       "pain",
+       "نان"
+      ]
+     ]
+    },
+    {
+     "text": "lait",
+     "vocab": [
+      [
+       "lait",
+       "شیر"
+      ]
+     ]
+    },
+    {
+     "text": "aide",
+     "vocab": [
+      [
+       "aide",
+       "کمک"
+      ]
+     ]
+    },
+    {
+     "text": "médecin",
+     "vocab": [
+      [
+       "médecin",
+       "پزشک"
+      ]
+     ]
+    },
+    {
+     "text": "taxi",
+     "vocab": [
+      [
+       "taxi",
+       "تاکسی"
+      ]
+     ]
+    },
+    {
+     "text": "billet",
+     "vocab": [
+      [
+       "billet",
+       "بلیت"
+      ]
+     ]
+    },
+    {
+     "text": "S’il vous plaît.",
+     "vocab": [
+      [
+       "S’il vous plaît",
+       "لطفاً"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "id": "fr-pre-10",
+   "title": "خانواده و افراد نزدیک",
+   "sentences": [
+    {
+     "text": "père",
+     "vocab": [
+      [
+       "père",
+       "پدر"
+      ]
+     ]
+    },
+    {
+     "text": "mère",
+     "vocab": [
+      [
+       "mère",
+       "مادر"
+      ]
+     ]
+    },
+    {
+     "text": "frère",
+     "vocab": [
+      [
+       "frère",
+       "برادر"
+      ]
+     ]
+    },
+    {
+     "text": "sœur",
+     "vocab": [
+      [
+       "sœur",
+       "خواهر"
+      ]
+     ]
+    },
+    {
+     "text": "famille",
+     "vocab": [
+      [
+       "famille",
+       "خانواده"
+      ]
+     ]
+    },
+    {
+     "text": "ami",
+     "vocab": [
+      [
+       "ami",
+       "دوست"
+      ]
+     ]
+    },
+    {
+     "text": "enfant",
+     "vocab": [
+      [
+       "enfant",
+       "کودک"
+      ]
+     ]
+    },
+    {
+     "text": "grand-mère",
+     "vocab": [
+      [
+       "grand-mère",
+       "مادربزرگ"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "id": "fr-pre-11",
+   "title": "واژه‌های روزمره",
+   "sentences": [
+    {
+     "text": "fenêtre",
+     "vocab": [
+      [
+       "fenêtre",
+       "پنجره"
+      ]
+     ]
+    },
+    {
+     "text": "porte",
+     "vocab": [
+      [
+       "porte",
+       "در"
+      ]
+     ]
+    },
+    {
+     "text": "chaise",
+     "vocab": [
+      [
+       "chaise",
+       "صندلی"
+      ]
+     ]
+    },
+    {
+     "text": "table",
+     "vocab": [
+      [
+       "table",
+       "میز"
+      ]
+     ]
+    },
+    {
+     "text": "livre",
+     "vocab": [
+      [
+       "livre",
+       "کتاب"
+      ]
+     ]
+    },
+    {
+     "text": "cahier",
+     "vocab": [
+      [
+       "cahier",
+       "دفتر"
+      ]
+     ]
+    },
+    {
+     "text": "stylo",
+     "vocab": [
+      [
+       "stylo",
+       "خودکار"
+      ]
+     ]
+    },
+    {
+     "text": "sac",
+     "vocab": [
+      [
+       "sac",
+       "کیف"
+      ]
+     ]
+    },
+    {
+     "text": "téléphone",
+     "vocab": [
+      [
+       "téléphone",
+       "تلفن"
+      ]
+     ]
+    },
+    {
+     "text": "clé",
+     "vocab": [
+      [
+       "clé",
+       "کلید"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "id": "fr-pre-12",
+   "title": "توصیف آدم و چیز",
+   "sentences": [
+    {
+     "text": "grand",
+     "vocab": [
+      [
+       "grand",
+       "بزرگ"
+      ]
+     ]
+    },
+    {
+     "text": "petit",
+     "vocab": [
+      [
+       "petit",
+       "کوچک"
+      ]
+     ]
+    },
+    {
+     "text": "calme",
+     "vocab": [
+      [
+       "calme",
+       "آرام"
+      ]
+     ]
+    },
+    {
+     "text": "bon",
+     "vocab": [
+      [
+       "bon",
+       "خوب"
+      ]
+     ]
+    },
+    {
+     "text": "joli",
+     "vocab": [
+      [
+       "joli",
+       "زیبا"
+      ]
+     ]
+    },
+    {
+     "text": "chaud",
+     "vocab": [
+      [
+       "chaud",
+       "گرم"
+      ]
+     ]
+    },
+    {
+     "text": "froid",
+     "vocab": [
+      [
+       "froid",
+       "سرد"
+      ]
+     ]
+    },
+    {
+     "text": "facile",
+     "vocab": [
+      [
+       "facile",
+       "آسان"
+      ]
+     ]
+    },
+    {
+     "text": "rapide",
+     "vocab": [
+      [
+       "rapide",
+       "سریع"
+      ]
+     ]
+    },
+    {
+     "text": "lent",
+     "vocab": [
+      [
+       "lent",
+       "کند"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "id": "fr-pre-13",
+   "title": "رنگ‌ها",
+   "sentences": [
+    {
+     "text": "bleu",
+     "vocab": [
+      [
+       "bleu",
+       "آبی"
+      ]
+     ]
+    },
+    {
+     "text": "rouge",
+     "vocab": [
+      [
+       "rouge",
+       "قرمز"
+      ]
+     ]
+    },
+    {
+     "text": "vert",
+     "vocab": [
+      [
+       "vert",
+       "سبز"
+      ]
+     ]
+    },
+    {
+     "text": "jaune",
+     "vocab": [
+      [
+       "jaune",
+       "زرد"
+      ]
+     ]
+    },
+    {
+     "text": "noir",
+     "vocab": [
+      [
+       "noir",
+       "سیاه"
+      ]
+     ]
+    },
+    {
+     "text": "blanc",
+     "vocab": [
+      [
+       "blanc",
+       "سفید"
+      ]
+     ]
+    },
+    {
+     "text": "rose",
+     "vocab": [
+      [
+       "rose",
+       "صورتی"
+      ]
+     ]
+    },
+    {
+     "text": "gris",
+     "vocab": [
+      [
+       "gris",
+       "خاکستری"
+      ]
+     ]
+    },
+    {
+     "text": "orange",
+     "vocab": [
+      [
+       "orange",
+       "نارنجی"
+      ]
+     ]
+    },
+    {
+     "text": "violet",
+     "vocab": [
+      [
+       "violet",
+       "بنفش"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "id": "fr-pre-14",
+   "title": "در کلاس درس",
+   "sentences": [
+    {
+     "text": "livre",
+     "vocab": [
+      [
+       "livre",
+       "کتاب"
+      ]
+     ]
+    },
+    {
+     "text": "cahier",
+     "vocab": [
+      [
+       "cahier",
+       "دفتر"
+      ]
+     ]
+    },
+    {
+     "text": "stylo",
+     "vocab": [
+      [
+       "stylo",
+       "خودکار"
+      ]
+     ]
+    },
+    {
+     "text": "tableau",
+     "vocab": [
+      [
+       "tableau",
+       "تخته"
+      ]
+     ]
+    },
+    {
+     "text": "Encore une fois, s’il vous plaît.",
+     "vocab": [
+      [
+       "Encore une fois",
+       "یک بار دیگر"
+      ]
+     ]
+    },
+    {
+     "text": "Plus lentement, s’il vous plaît.",
+     "vocab": [
+      [
+       "lentement",
+       "آهسته"
+      ]
+     ]
+    },
+    {
+     "text": "Bonjour, Madame.",
+     "vocab": [
+      [
+       "Bonjour",
+       "سلام"
+      ]
+     ]
+    },
+    {
+     "text": "Merci.",
+     "vocab": [
+      [
+       "Merci",
+       "ممنون"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "id": "fr-pre-15",
+   "title": "اصل و ملیت",
+   "sentences": [
+    {
+     "text": "Iran",
+     "vocab": [
+      [
+       "Iran",
+       "ایران"
+      ]
+     ]
+    },
+    {
+     "text": "France",
+     "vocab": [
+      [
+       "France",
+       "فرانسه"
+      ]
+     ]
+    },
+    {
+     "text": "Italie",
+     "vocab": [
+      [
+       "Italie",
+       "ایتالیا"
+      ]
+     ]
+    },
+    {
+     "text": "Espagne",
+     "vocab": [
+      [
+       "Espagne",
+       "اسپانیا"
+      ]
+     ]
+    },
+    {
+     "text": "iranien",
+     "vocab": [
+      [
+       "iranien",
+       "ایرانی"
+      ]
+     ]
+    },
+    {
+     "text": "français",
+     "vocab": [
+      [
+       "français",
+       "فرانسوی"
+      ]
+     ]
+    },
+    {
+     "text": "italien",
+     "vocab": [
+      [
+       "italien",
+       "ایتالیایی"
+      ]
+     ]
+    },
+    {
+     "text": "espagnol",
+     "vocab": [
+      [
+       "espagnol",
+       "اسپانیایی"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "id": "fr-pre-16",
+   "title": "خانه و اتاق‌ها",
+   "sentences": [
+    {
+     "text": "maison",
+     "vocab": [
+      [
+       "maison",
+       "خانه"
+      ]
+     ]
+    },
+    {
+     "text": "appartement",
+     "vocab": [
+      [
+       "appartement",
+       "آپارتمان"
+      ]
+     ]
+    },
+    {
+     "text": "chambre",
+     "vocab": [
+      [
+       "chambre",
+       "اتاق"
+      ]
+     ]
+    },
+    {
+     "text": "cuisine",
+     "vocab": [
+      [
+       "cuisine",
+       "آشپزخانه"
+      ]
+     ]
+    },
+    {
+     "text": "salon",
+     "vocab": [
+      [
+       "salon",
+       "پذیرایی"
+      ]
+     ]
+    },
+    {
+     "text": "salle de bain",
+     "vocab": [
+      [
+       "salle de bain",
+       "حمام"
+      ]
+     ]
+    },
+    {
+     "text": "porte",
+     "vocab": [
+      [
+       "porte",
+       "در"
+      ]
+     ]
+    },
+    {
+     "text": "fenêtre",
+     "vocab": [
+      [
+       "fenêtre",
+       "پنجره"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "id": "fr-pre-17",
+   "title": "مکان‌های آشنا",
+   "sentences": [
+    {
+     "text": "gare",
+     "vocab": [
+      [
+       "gare",
+       "ایستگاه"
+      ]
+     ]
+    },
+    {
+     "text": "banque",
+     "vocab": [
+      [
+       "banque",
+       "بانک"
+      ]
+     ]
+    },
+    {
+     "text": "école",
+     "vocab": [
+      [
+       "école",
+       "مدرسه"
+      ]
+     ]
+    },
+    {
+     "text": "hôtel",
+     "vocab": [
+      [
+       "hôtel",
+       "هتل"
+      ]
+     ]
+    },
+    {
+     "text": "parc",
+     "vocab": [
+      [
+       "parc",
+       "پارک"
+      ]
+     ]
+    },
+    {
+     "text": "marché",
+     "vocab": [
+      [
+       "marché",
+       "بازار"
+      ]
+     ]
+    },
+    {
+     "text": "rue",
+     "vocab": [
+      [
+       "rue",
+       "خیابان"
+      ]
+     ]
+    },
+    {
+     "text": "pharmacie",
+     "vocab": [
+      [
+       "pharmacie",
+       "داروخانه"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "id": "fr-pre-18",
+   "title": "در کافه",
+   "sentences": [
+    {
+     "text": "café",
+     "vocab": [
+      [
+       "café",
+       "قهوه"
+      ]
+     ]
+    },
+    {
+     "text": "thé",
+     "vocab": [
+      [
+       "thé",
+       "چای"
+      ]
+     ]
+    },
+    {
+     "text": "eau",
+     "vocab": [
+      [
+       "eau",
+       "آب"
+      ]
+     ]
+    },
+    {
+     "text": "croissant",
+     "vocab": [
+      [
+       "croissant",
+       "کروسان"
+      ]
+     ]
+    },
+    {
+     "text": "pain au chocolat",
+     "vocab": [
+      [
+       "pain au chocolat",
+       "نان شکلاتی"
+      ]
+     ]
+    },
+    {
+     "text": "Un café, s’il vous plaît.",
+     "vocab": [
+      [
+       "café",
+       "قهوه"
+      ]
+     ]
+    },
+    {
+     "text": "Un thé, s’il vous plaît.",
+     "vocab": [
+      [
+       "thé",
+       "چای"
+      ]
+     ]
+    },
+    {
+     "text": "L’addition, s’il vous plaît.",
+     "vocab": [
+      [
+       "addition",
+       "صورتحساب"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "id": "fr-pre-19",
+   "title": "ساعت و زمان",
+   "sentences": [
+    {
+     "text": "une heure.",
+     "vocab": [
+      [
+       "une heure",
+       "ساعت یک"
+      ]
+     ]
+    },
+    {
+     "text": "deux heures.",
+     "vocab": [
+      [
+       "deux heures",
+       "ساعت دو"
+      ]
+     ]
+    },
+    {
+     "text": "trois heures.",
+     "vocab": [
+      [
+       "trois heures",
+       "ساعت سه"
+      ]
+     ]
+    },
+    {
+     "text": "midi",
+     "vocab": [
+      [
+       "midi",
+       "ظهر"
+      ]
+     ]
+    },
+    {
+     "text": "minuit",
+     "vocab": [
+      [
+       "minuit",
+       "نیمه‌شب"
+      ]
+     ]
+    },
+    {
+     "text": "matin",
+     "vocab": [
+      [
+       "matin",
+       "صبح"
+      ]
+     ]
+    },
+    {
+     "text": "soir",
+     "vocab": [
+      [
+       "soir",
+       "عصر"
+      ]
+     ]
+    },
+    {
+     "text": "maintenant",
+     "vocab": [
+      [
+       "maintenant",
+       "اکنون"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "id": "fr-pre-20",
+   "title": "روزهای هفته",
+   "sentences": [
+    {
+     "text": "lundi",
+     "vocab": [
+      [
+       "lundi",
+       "دوشنبه"
+      ]
+     ]
+    },
+    {
+     "text": "mardi",
+     "vocab": [
+      [
+       "mardi",
+       "سه‌شنبه"
+      ]
+     ]
+    },
+    {
+     "text": "mercredi",
+     "vocab": [
+      [
+       "mercredi",
+       "چهارشنبه"
+      ]
+     ]
+    },
+    {
+     "text": "jeudi",
+     "vocab": [
+      [
+       "jeudi",
+       "پنجشنبه"
+      ]
+     ]
+    },
+    {
+     "text": "vendredi",
+     "vocab": [
+      [
+       "vendredi",
+       "جمعه"
+      ]
+     ]
+    },
+    {
+     "text": "samedi",
+     "vocab": [
+      [
+       "samedi",
+       "شنبه"
+      ]
+     ]
+    },
+    {
+     "text": "dimanche",
+     "vocab": [
+      [
+       "dimanche",
+       "یکشنبه"
+      ]
+     ]
+    },
+    {
+     "text": "aujourd’hui",
+     "vocab": [
+      [
+       "aujourd’hui",
+       "امروز"
+      ]
+     ]
+    },
+    {
+     "text": "demain",
+     "vocab": [
+      [
+       "demain",
+       "فردا"
+      ]
+     ]
+    },
+    {
+     "text": "lundi matin",
+     "vocab": [
+      [
+       "lundi",
+       "دوشنبه"
+      ]
+     ]
+    },
+    {
+     "text": "samedi soir",
+     "vocab": [
+      [
+       "samedi",
+       "شنبه"
+      ]
+     ]
+    },
+    {
+     "text": "dimanche matin",
+     "vocab": [
+      [
+       "dimanche",
+       "یکشنبه"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "id": "fr-pre-21",
+   "title": "مرور پایانی",
+   "sentences": [
+    {
+     "text": "Bonjour !",
+     "vocab": [
+      [
+       "Bonjour",
+       "سلام"
+      ]
+     ]
+    },
+    {
+     "text": "Salut !",
+     "vocab": [
+      [
+       "Salut",
+       "سلام دوستانه"
+      ]
+     ]
+    },
+    {
+     "text": "Ça va ?",
+     "vocab": [
+      [
+       "Ça va",
+       "حالت چطور است"
+      ]
+     ]
+    },
+    {
+     "text": "Bien, merci.",
+     "vocab": [
+      [
+       "merci",
+       "ممنون"
+      ]
+     ]
+    },
+    {
+     "text": "Oui, merci.",
+     "vocab": [
+      [
+       "oui",
+       "بله"
+      ]
+     ]
+    },
+    {
+     "text": "Non, merci.",
+     "vocab": [
+      [
+       "non",
+       "نه"
+      ]
+     ]
+    },
+    {
+     "text": "S’il vous plaît.",
+     "vocab": [
+      [
+       "S’il vous plaît",
+       "لطفاً"
+      ]
+     ]
+    },
+    {
+     "text": "Merci beaucoup.",
+     "vocab": [
+      [
+       "beaucoup",
+       "خیلی"
+      ]
+     ]
+    },
+    {
+     "text": "Un café, s’il vous plaît.",
+     "vocab": [
+      [
+       "café",
+       "قهوه"
+      ]
+     ]
+    },
+    {
+     "text": "Un thé, s’il vous plaît.",
+     "vocab": [
+      [
+       "thé",
+       "چای"
+      ]
+     ]
+    },
+    {
+     "text": "À demain !",
+     "vocab": [
+      [
+       "demain",
+       "فردا"
+      ]
+     ]
+    },
+    {
+     "text": "Au revoir !",
+     "vocab": [
+      [
+       "Au revoir",
+       "خداحافظ"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "es": [
+  {
+   "n": 1,
+   "id": "es-foundation-sounds-1",
+   "title": "اولین صداهای اسپانیایی",
+   "sentences": [
+    {
+     "text": "hola",
+     "vocab": [
+      [
+       "hola",
+       "سلام"
+      ]
+     ]
+    },
+    {
+     "text": "sí",
+     "vocab": [
+      [
+       "sí",
+       "بله"
+      ]
+     ]
+    },
+    {
+     "text": "no",
+     "vocab": [
+      [
+       "no",
+       "نه"
+      ]
+     ]
+    },
+    {
+     "text": "gracias",
+     "vocab": [
+      [
+       "gracias",
+       "ممنون"
+      ]
+     ]
+    },
+    {
+     "text": "casa",
+     "vocab": [
+      [
+       "casa",
+       "خانه"
+      ]
+     ]
+    },
+    {
+     "text": "agua",
+     "vocab": [
+      [
+       "agua",
+       "آب"
+      ]
+     ]
+    },
+    {
+     "text": "café",
+     "vocab": [
+      [
+       "café",
+       "قهوه"
+      ]
+     ]
+    },
+    {
+     "text": "té",
+     "vocab": [
+      [
+       "té",
+       "چای"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "id": "es-foundation-sounds-2",
+   "title": "صداهای ناآشناتر",
+   "sentences": [
+    {
+     "text": "cinco",
+     "vocab": [
+      [
+       "cinco",
+       "پنج"
+      ]
+     ]
+    },
+    {
+     "text": "cero",
+     "vocab": [
+      [
+       "cero",
+       "صفر"
+      ]
+     ]
+    },
+    {
+     "text": "mañana",
+     "vocab": [
+      [
+       "mañana",
+       "فردا"
+      ]
+     ]
+    },
+    {
+     "text": "niño",
+     "vocab": [
+      [
+       "niño",
+       "پسر / کودک پسر"
+      ]
+     ]
+    },
+    {
+     "text": "rojo",
+     "vocab": [
+      [
+       "rojo",
+       "قرمز"
+      ]
+     ]
+    },
+    {
+     "text": "leche",
+     "vocab": [
+      [
+       "leche",
+       "شیر"
+      ]
+     ]
+    },
+    {
+     "text": "libro",
+     "vocab": [
+      [
+       "libro",
+       "کتاب"
+      ]
+     ]
+    },
+    {
+     "text": "sol",
+     "vocab": [
+      [
+       "sol",
+       "خورشید"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "id": "es-foundation-words-1",
+   "title": "واژه‌های نخستین",
+   "sentences": [
+    {
+     "text": "Adiós",
+     "vocab": [
+      [
+       "Adiós",
+       "خداحافظ"
+      ]
+     ]
+    },
+    {
+     "text": "Perdón",
+     "vocab": [
+      [
+       "Perdón",
+       "ببخشید"
+      ]
+     ]
+    },
+    {
+     "text": "Ayuda",
+     "vocab": [
+      [
+       "Ayuda",
+       "کمک"
+      ]
+     ]
+    },
+    {
+     "text": "Mujer",
+     "vocab": [
+      [
+       "Mujer",
+       "زن"
+      ]
+     ]
+    },
+    {
+     "text": "Hombre",
+     "vocab": [
+      [
+       "Hombre",
+       "مرد"
+      ]
+     ]
+    },
+    {
+     "text": "Amigo",
+     "vocab": [
+      [
+       "Amigo",
+       "دوست"
+      ]
+     ]
+    },
+    {
+     "text": "Vecino",
+     "vocab": [
+      [
+       "Vecino",
+       "همسایه"
+      ]
+     ]
+    },
+    {
+     "text": "Señor",
+     "vocab": [
+      [
+       "Señor",
+       "آقا"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "id": "es-foundation-words-2",
+   "title": "چیزهای اطراف",
+   "sentences": [
+    {
+     "text": "libro",
+     "vocab": [
+      [
+       "libro",
+       "کتاب"
+      ]
+     ]
+    },
+    {
+     "text": "agua",
+     "vocab": [
+      [
+       "agua",
+       "آب"
+      ]
+     ]
+    },
+    {
+     "text": "casa",
+     "vocab": [
+      [
+       "casa",
+       "خانه"
+      ]
+     ]
+    },
+    {
+     "text": "bolígrafo",
+     "vocab": [
+      [
+       "bolígrafo",
+       "خودکار"
+      ]
+     ]
+    },
+    {
+     "text": "escuela",
+     "vocab": [
+      [
+       "escuela",
+       "مدرسه"
+      ]
+     ]
+    },
+    {
+     "text": "mesa",
+     "vocab": [
+      [
+       "mesa",
+       "میز"
+      ]
+     ]
+    },
+    {
+     "text": "silla",
+     "vocab": [
+      [
+       "silla",
+       "صندلی"
+      ]
+     ]
+    },
+    {
+     "text": "puerta",
+     "vocab": [
+      [
+       "puerta",
+       "در"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "id": "es-foundation-chunks-1",
+   "title": "عبارت‌های کوتاه روزمره",
+   "sentences": [
+    {
+     "text": "Buenas tardes",
+     "vocab": [
+      [
+       "Buenas tardes",
+       "بعدازظهر بخیر"
+      ]
+     ]
+    },
+    {
+     "text": "Buenas noches",
+     "vocab": [
+      [
+       "Buenas noches",
+       "شب بخیر"
+      ]
+     ]
+    },
+    {
+     "text": "Hasta luego",
+     "vocab": [
+      [
+       "Hasta luego",
+       "تا بعد"
+      ]
+     ]
+    },
+    {
+     "text": "Hasta el lunes",
+     "vocab": [
+      [
+       "Hasta el lunes",
+       "تا دوشنبه"
+      ]
+     ]
+    },
+    {
+     "text": "No, gracias",
+     "vocab": [
+      [
+       "No, gracias",
+       "نه، ممنون"
+      ]
+     ]
+    },
+    {
+     "text": "Por favor",
+     "vocab": [
+      [
+       "Por favor",
+       "لطفاً"
+      ]
+     ]
+    },
+    {
+     "text": "Muchas gracias",
+     "vocab": [
+      [
+       "Muchas gracias",
+       "خیلی ممنون"
+      ]
+     ]
+    },
+    {
+     "text": "Bienvenido",
+     "vocab": [
+      [
+       "Bienvenido",
+       "خوش آمدید"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "id": "es-foundation-chunks-2",
+   "title": "چند ترکیب پایه",
+   "sentences": [
+    {
+     "text": "un libro",
+     "vocab": [
+      [
+       "un libro",
+       "یک کتاب"
+      ]
+     ]
+    },
+    {
+     "text": "un bolígrafo",
+     "vocab": [
+      [
+       "un bolígrafo",
+       "یک خودکار"
+      ]
+     ]
+    },
+    {
+     "text": "el nombre",
+     "vocab": [
+      [
+       "el nombre",
+       "نام"
+      ]
+     ]
+    },
+    {
+     "text": "la madre",
+     "vocab": [
+      [
+       "la madre",
+       "مادر"
+      ]
+     ]
+    },
+    {
+     "text": "el padre",
+     "vocab": [
+      [
+       "el padre",
+       "پدر"
+      ]
+     ]
+    },
+    {
+     "text": "más o menos",
+     "vocab": [
+      [
+       "más o menos",
+       "نه خوب نه بد"
+      ]
+     ]
+    },
+    {
+     "text": "hasta mañana",
+     "vocab": [
+      [
+       "hasta mañana",
+       "تا فردا"
+      ]
+     ]
+    },
+    {
+     "text": "otra vez",
+     "vocab": [
+      [
+       "otra vez",
+       "یک بار دیگر"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "id": "es-pre-1",
+   "title": "سلام، احوال و خداحافظی",
+   "sentences": [
+    {
+     "text": "Buenos días.",
+     "vocab": [
+      [
+       "Buenos días",
+       "صبح بخیر"
+      ]
+     ]
+    },
+    {
+     "text": "Buenas tardes.",
+     "vocab": [
+      [
+       "Buenas tardes",
+       "عصر بخیر"
+      ]
+     ]
+    },
+    {
+     "text": "Buenas noches.",
+     "vocab": [
+      [
+       "Buenas noches",
+       "شب بخیر"
+      ]
+     ]
+    },
+    {
+     "text": "Hola.",
+     "vocab": [
+      [
+       "Hola",
+       "سلام"
+      ]
+     ]
+    },
+    {
+     "text": "¿Qué tal?",
+     "vocab": [
+      [
+       "Qué tal",
+       "حالت چطور است"
+      ]
+     ]
+    },
+    {
+     "text": "Bien, gracias.",
+     "vocab": [
+      [
+       "Bien, gracias",
+       "خوبم، ممنون"
+      ]
+     ]
+    },
+    {
+     "text": "Me llamo Sara.",
+     "vocab": [
+      [
+       "Me llamo Sara",
+       "اسمم سارا است"
+      ]
+     ]
+    },
+    {
+     "text": "Hasta luego.",
+     "vocab": [
+      [
+       "Hasta luego",
+       "تا بعد"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "id": "es-pre-2",
+   "title": "نام و املای آن",
+   "sentences": [
+    {
+     "text": "¿Cómo te llamas?",
+     "vocab": [
+      [
+       "Cómo te llamas",
+       "اسمت چیست"
+      ]
+     ]
+    },
+    {
+     "text": "Me llamo Sara.",
+     "vocab": [
+      [
+       "Me llamo Sara",
+       "اسمم سارا است"
+      ]
+     ]
+    },
+    {
+     "text": "¿Tu nombre?",
+     "vocab": [
+      [
+       "nombre",
+       "نام"
+      ]
+     ]
+    },
+    {
+     "text": "Ana.",
+     "vocab": [
+      [
+       "Ana",
+       "آنا"
+      ]
+     ]
+    },
+    {
+     "text": "Mi nombre: Ali.",
+     "vocab": [
+      [
+       "nombre",
+       "نام"
+      ]
+     ]
+    },
+    {
+     "text": "A-L-I.",
+     "vocab": [
+      [
+       "A-L-I",
+       "املای علی"
+      ]
+     ]
+    },
+    {
+     "text": "Apellido: García.",
+     "vocab": [
+      [
+       "apellido",
+       "نام خانوادگی"
+      ]
+     ]
+    },
+    {
+     "text": "Mucho gusto.",
+     "vocab": [
+      [
+       "Mucho gusto",
+       "از آشنایی خوشوقتم"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "id": "es-pre-3",
+   "title": "پاسخ کوتاه",
+   "sentences": [
+    {
+     "text": "Sí.",
+     "vocab": [
+      [
+       "Sí",
+       "بله"
+      ]
+     ]
+    },
+    {
+     "text": "No.",
+     "vocab": [
+      [
+       "No",
+       "نه"
+      ]
+     ]
+    },
+    {
+     "text": "Sí, gracias.",
+     "vocab": [
+      [
+       "Sí, gracias",
+       "بله، ممنون"
+      ]
+     ]
+    },
+    {
+     "text": "No, gracias.",
+     "vocab": [
+      [
+       "No, gracias",
+       "نه، ممنون"
+      ]
+     ]
+    },
+    {
+     "text": "Bien.",
+     "vocab": [
+      [
+       "Bien",
+       "خوب"
+      ]
+     ]
+    },
+    {
+     "text": "Muy bien.",
+     "vocab": [
+      [
+       "Muy bien",
+       "خیلی خوب"
+      ]
+     ]
+    },
+    {
+     "text": "Un poco.",
+     "vocab": [
+      [
+       "Un poco",
+       "کمی"
+      ]
+     ]
+    },
+    {
+     "text": "No entiendo.",
+     "vocab": [
+      [
+       "No entiendo",
+       "متوجه نمی‌شوم"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "id": "es-pre-4",
+   "title": "ادب و درخواست",
+   "sentences": [
+    {
+     "text": "Por favor.",
+     "vocab": [
+      [
+       "Por favor",
+       "لطفاً"
+      ]
+     ]
+    },
+    {
+     "text": "Muchas gracias.",
+     "vocab": [
+      [
+       "Muchas gracias",
+       "خیلی ممنون"
+      ]
+     ]
+    },
+    {
+     "text": "De nada.",
+     "vocab": [
+      [
+       "De nada",
+       "خواهش می‌کنم"
+      ]
+     ]
+    },
+    {
+     "text": "Perdón.",
+     "vocab": [
+      [
+       "Perdón",
+       "ببخشید"
+      ]
+     ]
+    },
+    {
+     "text": "Disculpe.",
+     "vocab": [
+      [
+       "Disculpe",
+       "ببخشید"
+      ]
+     ]
+    },
+    {
+     "text": "Con permiso.",
+     "vocab": [
+      [
+       "Con permiso",
+       "با اجازه"
+      ]
+     ]
+    },
+    {
+     "text": "Lo siento.",
+     "vocab": [
+      [
+       "Lo siento",
+       "متأسفم"
+      ]
+     ]
+    },
+    {
+     "text": "No pasa nada.",
+     "vocab": [
+      [
+       "No pasa nada",
+       "اشکالی ندارد"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "id": "es-pre-5",
+   "title": "عددها",
+   "sentences": [
+    {
+     "text": "Uno.",
+     "vocab": [
+      [
+       "uno",
+       "یک"
+      ]
+     ]
+    },
+    {
+     "text": "Dos.",
+     "vocab": [
+      [
+       "dos",
+       "دو"
+      ]
+     ]
+    },
+    {
+     "text": "Tres.",
+     "vocab": [
+      [
+       "tres",
+       "سه"
+      ]
+     ]
+    },
+    {
+     "text": "Cuatro.",
+     "vocab": [
+      [
+       "cuatro",
+       "چهار"
+      ]
+     ]
+    },
+    {
+     "text": "Cinco.",
+     "vocab": [
+      [
+       "cinco",
+       "پنج"
+      ]
+     ]
+    },
+    {
+     "text": "Seis.",
+     "vocab": [
+      [
+       "seis",
+       "شش"
+      ]
+     ]
+    },
+    {
+     "text": "Siete.",
+     "vocab": [
+      [
+       "siete",
+       "هفت"
+      ]
+     ]
+    },
+    {
+     "text": "Ocho.",
+     "vocab": [
+      [
+       "ocho",
+       "هشت"
+      ]
+     ]
+    },
+    {
+     "text": "Nueve.",
+     "vocab": [
+      [
+       "nueve",
+       "نه"
+      ]
+     ]
+    },
+    {
+     "text": "Diez.",
+     "vocab": [
+      [
+       "diez",
+       "ده"
+      ]
+     ]
+    },
+    {
+     "text": "Once.",
+     "vocab": [
+      [
+       "once",
+       "یازده"
+      ]
+     ]
+    },
+    {
+     "text": "Doce.",
+     "vocab": [
+      [
+       "doce",
+       "دوازده"
+      ]
+     ]
+    },
+    {
+     "text": "Trece.",
+     "vocab": [
+      [
+       "trece",
+       "سیزده"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "id": "es-pre-6",
+   "title": "اشیا و واژه‌های اشاره",
+   "sentences": [
+    {
+     "text": "libro.",
+     "vocab": [
+      [
+       "libro",
+       "کتاب"
+      ]
+     ]
+    },
+    {
+     "text": "mesa.",
+     "vocab": [
+      [
+       "mesa",
+       "میز"
+      ]
+     ]
+    },
+    {
+     "text": "silla.",
+     "vocab": [
+      [
+       "silla",
+       "صندلی"
+      ]
+     ]
+    },
+    {
+     "text": "cuaderno.",
+     "vocab": [
+      [
+       "cuaderno",
+       "دفتر"
+      ]
+     ]
+    },
+    {
+     "text": "esto.",
+     "vocab": [
+      [
+       "esto",
+       "این"
+      ]
+     ]
+    },
+    {
+     "text": "eso.",
+     "vocab": [
+      [
+       "eso",
+       "آن"
+      ]
+     ]
+    },
+    {
+     "text": "aquí.",
+     "vocab": [
+      [
+       "aquí",
+       "اینجا"
+      ]
+     ]
+    },
+    {
+     "text": "allí.",
+     "vocab": [
+      [
+       "allí",
+       "آنجا"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "id": "es-pre-7",
+   "title": "حال و احساس",
+   "sentences": [
+    {
+     "text": "alegría.",
+     "vocab": [
+      [
+       "alegría",
+       "شادی"
+      ]
+     ]
+    },
+    {
+     "text": "tristeza.",
+     "vocab": [
+      [
+       "tristeza",
+       "اندوه"
+      ]
+     ]
+    },
+    {
+     "text": "calma.",
+     "vocab": [
+      [
+       "calma",
+       "آرامش"
+      ]
+     ]
+    },
+    {
+     "text": "miedo.",
+     "vocab": [
+      [
+       "miedo",
+       "ترس"
+      ]
+     ]
+    },
+    {
+     "text": "cansancio.",
+     "vocab": [
+      [
+       "cansancio",
+       "خستگی"
+      ]
+     ]
+    },
+    {
+     "text": "sueño.",
+     "vocab": [
+      [
+       "sueño",
+       "خواب‌آلودگی"
+      ]
+     ]
+    },
+    {
+     "text": "felicidad.",
+     "vocab": [
+      [
+       "felicidad",
+       "خوشحالی"
+      ]
+     ]
+    },
+    {
+     "text": "energía.",
+     "vocab": [
+      [
+       "energía",
+       "انرژی"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "id": "es-pre-8",
+   "title": "وسایل شخصی",
+   "sentences": [
+    {
+     "text": "mochila.",
+     "vocab": [
+      [
+       "mochila",
+       "کوله‌پشتی"
+      ]
+     ]
+    },
+    {
+     "text": "llaves.",
+     "vocab": [
+      [
+       "llaves",
+       "کلیدها"
+      ]
+     ]
+    },
+    {
+     "text": "teléfono.",
+     "vocab": [
+      [
+       "teléfono",
+       "تلفن"
+      ]
+     ]
+    },
+    {
+     "text": "cartera.",
+     "vocab": [
+      [
+       "cartera",
+       "کیف پول"
+      ]
+     ]
+    },
+    {
+     "text": "gafas.",
+     "vocab": [
+      [
+       "gafas",
+       "عینک"
+      ]
+     ]
+    },
+    {
+     "text": "botella.",
+     "vocab": [
+      [
+       "botella",
+       "بطری"
+      ]
+     ]
+    },
+    {
+     "text": "libro.",
+     "vocab": [
+      [
+       "libro",
+       "کتاب"
+      ]
+     ]
+    },
+    {
+     "text": "mapa.",
+     "vocab": [
+      [
+       "mapa",
+       "نقشه"
+      ]
+     ]
+    },
+    {
+     "text": "paraguas.",
+     "vocab": [
+      [
+       "paraguas",
+       "چتر"
+      ]
+     ]
+    },
+    {
+     "text": "auriculares.",
+     "vocab": [
+      [
+       "auriculares",
+       "هدفون"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "id": "es-pre-9",
+   "title": "درخواست‌های ضروری",
+   "sentences": [
+    {
+     "text": "Agua, por favor.",
+     "vocab": [
+      [
+       "Agua, por favor",
+       "آب، لطفاً"
+      ]
+     ]
+    },
+    {
+     "text": "Un médico, por favor.",
+     "vocab": [
+      [
+       "Un médico, por favor",
+       "یک پزشک، لطفاً"
+      ]
+     ]
+    },
+    {
+     "text": "Ayuda, por favor.",
+     "vocab": [
+      [
+       "Ayuda, por favor",
+       "کمک، لطفاً"
+      ]
+     ]
+    },
+    {
+     "text": "Un taxi, por favor.",
+     "vocab": [
+      [
+       "Un taxi, por favor",
+       "یک تاکسی، لطفاً"
+      ]
+     ]
+    },
+    {
+     "text": "Un billete, por favor.",
+     "vocab": [
+      [
+       "Un billete, por favor",
+       "یک بلیت، لطفاً"
+      ]
+     ]
+    },
+    {
+     "text": "Una pausa, por favor.",
+     "vocab": [
+      [
+       "Una pausa, por favor",
+       "یک استراحت، لطفاً"
+      ]
+     ]
+    },
+    {
+     "text": "Un mapa, por favor.",
+     "vocab": [
+      [
+       "Un mapa, por favor",
+       "یک نقشه، لطفاً"
+      ]
+     ]
+    },
+    {
+     "text": "Un teléfono, por favor.",
+     "vocab": [
+      [
+       "Un teléfono, por favor",
+       "یک تلفن، لطفاً"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "id": "es-pre-10",
+   "title": "خانواده و افراد نزدیک",
+   "sentences": [
+    {
+     "text": "madre.",
+     "vocab": [
+      [
+       "madre",
+       "مادر"
+      ]
+     ]
+    },
+    {
+     "text": "padre.",
+     "vocab": [
+      [
+       "padre",
+       "پدر"
+      ]
+     ]
+    },
+    {
+     "text": "hermana.",
+     "vocab": [
+      [
+       "hermana",
+       "خواهر"
+      ]
+     ]
+    },
+    {
+     "text": "hermano.",
+     "vocab": [
+      [
+       "hermano",
+       "برادر"
+      ]
+     ]
+    },
+    {
+     "text": "hija.",
+     "vocab": [
+      [
+       "hija",
+       "دختر"
+      ]
+     ]
+    },
+    {
+     "text": "hijo.",
+     "vocab": [
+      [
+       "hijo",
+       "پسر"
+      ]
+     ]
+    },
+    {
+     "text": "abuela.",
+     "vocab": [
+      [
+       "abuela",
+       "مادربزرگ"
+      ]
+     ]
+    },
+    {
+     "text": "abuelo.",
+     "vocab": [
+      [
+       "abuelo",
+       "پدربزرگ"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "id": "es-pre-11",
+   "title": "واژه‌های اطلاعات شخصی",
+   "sentences": [
+    {
+     "text": "nombre.",
+     "vocab": [
+      [
+       "nombre",
+       "نام"
+      ]
+     ]
+    },
+    {
+     "text": "apellido.",
+     "vocab": [
+      [
+       "apellido",
+       "نام خانوادگی"
+      ]
+     ]
+    },
+    {
+     "text": "dirección.",
+     "vocab": [
+      [
+       "dirección",
+       "نشانی"
+      ]
+     ]
+    },
+    {
+     "text": "teléfono.",
+     "vocab": [
+      [
+       "teléfono",
+       "تلفن"
+      ]
+     ]
+    },
+    {
+     "text": "correo electrónico.",
+     "vocab": [
+      [
+       "correo electrónico",
+       "رایانامه"
+      ]
+     ]
+    },
+    {
+     "text": "ciudad.",
+     "vocab": [
+      [
+       "ciudad",
+       "شهر"
+      ]
+     ]
+    },
+    {
+     "text": "pasaporte.",
+     "vocab": [
+      [
+       "pasaporte",
+       "گذرنامه"
+      ]
+     ]
+    },
+    {
+     "text": "documento.",
+     "vocab": [
+      [
+       "documento",
+       "مدرک"
+      ]
+     ]
+    },
+    {
+     "text": "edad.",
+     "vocab": [
+      [
+       "edad",
+       "سن"
+      ]
+     ]
+    },
+    {
+     "text": "correo.",
+     "vocab": [
+      [
+       "correo",
+       "رایانامه"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "id": "es-pre-12",
+   "title": "صفات مستقل",
+   "sentences": [
+    {
+     "text": "grande.",
+     "vocab": [
+      [
+       "grande",
+       "بزرگ"
+      ]
+     ]
+    },
+    {
+     "text": "pequeño.",
+     "vocab": [
+      [
+       "pequeño",
+       "کوچک"
+      ]
+     ]
+    },
+    {
+     "text": "bonito.",
+     "vocab": [
+      [
+       "bonito",
+       "زیبا"
+      ]
+     ]
+    },
+    {
+     "text": "nuevo.",
+     "vocab": [
+      [
+       "nuevo",
+       "نو"
+      ]
+     ]
+    },
+    {
+     "text": "viejo.",
+     "vocab": [
+      [
+       "viejo",
+       "قدیمی"
+      ]
+     ]
+    },
+    {
+     "text": "limpio.",
+     "vocab": [
+      [
+       "limpio",
+       "تمیز"
+      ]
+     ]
+    },
+    {
+     "text": "tranquilo.",
+     "vocab": [
+      [
+       "tranquilo",
+       "آرام"
+      ]
+     ]
+    },
+    {
+     "text": "fácil.",
+     "vocab": [
+      [
+       "fácil",
+       "آسان"
+      ]
+     ]
+    },
+    {
+     "text": "difícil.",
+     "vocab": [
+      [
+       "difícil",
+       "سخت"
+      ]
+     ]
+    },
+    {
+     "text": "amable.",
+     "vocab": [
+      [
+       "amable",
+       "مهربان"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "id": "es-pre-13",
+   "title": "رنگ‌ها",
+   "sentences": [
+    {
+     "text": "azul.",
+     "vocab": [
+      [
+       "azul",
+       "آبی"
+      ]
+     ]
+    },
+    {
+     "text": "rojo.",
+     "vocab": [
+      [
+       "rojo",
+       "قرمز"
+      ]
+     ]
+    },
+    {
+     "text": "verde.",
+     "vocab": [
+      [
+       "verde",
+       "سبز"
+      ]
+     ]
+    },
+    {
+     "text": "blanco.",
+     "vocab": [
+      [
+       "blanco",
+       "سفید"
+      ]
+     ]
+    },
+    {
+     "text": "negro.",
+     "vocab": [
+      [
+       "negro",
+       "سیاه"
+      ]
+     ]
+    },
+    {
+     "text": "amarillo.",
+     "vocab": [
+      [
+       "amarillo",
+       "زرد"
+      ]
+     ]
+    },
+    {
+     "text": "gris.",
+     "vocab": [
+      [
+       "gris",
+       "خاکستری"
+      ]
+     ]
+    },
+    {
+     "text": "rosa.",
+     "vocab": [
+      [
+       "rosa",
+       "صورتی"
+      ]
+     ]
+    },
+    {
+     "text": "naranja.",
+     "vocab": [
+      [
+       "naranja",
+       "نارنجی"
+      ]
+     ]
+    },
+    {
+     "text": "marrón.",
+     "vocab": [
+      [
+       "marrón",
+       "قهوه‌ای"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "id": "es-pre-14",
+   "title": "واژگان کلاس",
+   "sentences": [
+    {
+     "text": "libro.",
+     "vocab": [
+      [
+       "libro",
+       "کتاب"
+      ]
+     ]
+    },
+    {
+     "text": "cuaderno.",
+     "vocab": [
+      [
+       "cuaderno",
+       "دفتر"
+      ]
+     ]
+    },
+    {
+     "text": "bolígrafo.",
+     "vocab": [
+      [
+       "bolígrafo",
+       "خودکار"
+      ]
+     ]
+    },
+    {
+     "text": "lápiz.",
+     "vocab": [
+      [
+       "lápiz",
+       "مداد"
+      ]
+     ]
+    },
+    {
+     "text": "papel.",
+     "vocab": [
+      [
+       "papel",
+       "کاغذ"
+      ]
+     ]
+    },
+    {
+     "text": "mesa.",
+     "vocab": [
+      [
+       "mesa",
+       "میز"
+      ]
+     ]
+    },
+    {
+     "text": "silla.",
+     "vocab": [
+      [
+       "silla",
+       "صندلی"
+      ]
+     ]
+    },
+    {
+     "text": "pizarra.",
+     "vocab": [
+      [
+       "pizarra",
+       "تخته"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "id": "es-pre-15",
+   "title": "کشورها و ملیت‌ها",
+   "sentences": [
+    {
+     "text": "España.",
+     "vocab": [
+      [
+       "España",
+       "اسپانیا"
+      ]
+     ]
+    },
+    {
+     "text": "Irán.",
+     "vocab": [
+      [
+       "Irán",
+       "ایران"
+      ]
+     ]
+    },
+    {
+     "text": "México.",
+     "vocab": [
+      [
+       "México",
+       "مکزیک"
+      ]
+     ]
+    },
+    {
+     "text": "Francia.",
+     "vocab": [
+      [
+       "Francia",
+       "فرانسه"
+      ]
+     ]
+    },
+    {
+     "text": "Italia.",
+     "vocab": [
+      [
+       "Italia",
+       "ایتالیا"
+      ]
+     ]
+    },
+    {
+     "text": "Alemania.",
+     "vocab": [
+      [
+       "Alemania",
+       "آلمان"
+      ]
+     ]
+    },
+    {
+     "text": "español.",
+     "vocab": [
+      [
+       "español",
+       "اسپانیایی"
+      ]
+     ]
+    },
+    {
+     "text": "iraní.",
+     "vocab": [
+      [
+       "iraní",
+       "ایرانی"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "id": "es-pre-16",
+   "title": "خانه و اتاق‌ها",
+   "sentences": [
+    {
+     "text": "casa.",
+     "vocab": [
+      [
+       "casa",
+       "خانه"
+      ]
+     ]
+    },
+    {
+     "text": "piso.",
+     "vocab": [
+      [
+       "piso",
+       "آپارتمان"
+      ]
+     ]
+    },
+    {
+     "text": "habitación.",
+     "vocab": [
+      [
+       "habitación",
+       "اتاق"
+      ]
+     ]
+    },
+    {
+     "text": "cocina.",
+     "vocab": [
+      [
+       "cocina",
+       "آشپزخانه"
+      ]
+     ]
+    },
+    {
+     "text": "baño.",
+     "vocab": [
+      [
+       "baño",
+       "حمام"
+      ]
+     ]
+    },
+    {
+     "text": "salón.",
+     "vocab": [
+      [
+       "salón",
+       "اتاق نشیمن"
+      ]
+     ]
+    },
+    {
+     "text": "dormitorio.",
+     "vocab": [
+      [
+       "dormitorio",
+       "اتاق خواب"
+      ]
+     ]
+    },
+    {
+     "text": "balcón.",
+     "vocab": [
+      [
+       "balcón",
+       "بالکن"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "id": "es-pre-17",
+   "title": "مکان‌های عمومی",
+   "sentences": [
+    {
+     "text": "estación.",
+     "vocab": [
+      [
+       "estación",
+       "ایستگاه"
+      ]
+     ]
+    },
+    {
+     "text": "banco.",
+     "vocab": [
+      [
+       "banco",
+       "بانک"
+      ]
+     ]
+    },
+    {
+     "text": "mercado.",
+     "vocab": [
+      [
+       "mercado",
+       "بازار"
+      ]
+     ]
+    },
+    {
+     "text": "farmacia.",
+     "vocab": [
+      [
+       "farmacia",
+       "داروخانه"
+      ]
+     ]
+    },
+    {
+     "text": "hotel.",
+     "vocab": [
+      [
+       "hotel",
+       "هتل"
+      ]
+     ]
+    },
+    {
+     "text": "parque.",
+     "vocab": [
+      [
+       "parque",
+       "پارک"
+      ]
+     ]
+    },
+    {
+     "text": "aquí.",
+     "vocab": [
+      [
+       "aquí",
+       "اینجا"
+      ]
+     ]
+    },
+    {
+     "text": "allí.",
+     "vocab": [
+      [
+       "allí",
+       "آنجا"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "id": "es-pre-18",
+   "title": "در کافه",
+   "sentences": [
+    {
+     "text": "café.",
+     "vocab": [
+      [
+       "café",
+       "قهوه"
+      ]
+     ]
+    },
+    {
+     "text": "té.",
+     "vocab": [
+      [
+       "té",
+       "چای"
+      ]
+     ]
+    },
+    {
+     "text": "agua.",
+     "vocab": [
+      [
+       "agua",
+       "آب"
+      ]
+     ]
+    },
+    {
+     "text": "leche.",
+     "vocab": [
+      [
+       "leche",
+       "شیر"
+      ]
+     ]
+    },
+    {
+     "text": "azúcar.",
+     "vocab": [
+      [
+       "azúcar",
+       "شکر"
+      ]
+     ]
+    },
+    {
+     "text": "Un café, por favor.",
+     "vocab": [
+      [
+       "Un café, por favor",
+       "یک قهوه، لطفاً"
+      ]
+     ]
+    },
+    {
+     "text": "La cuenta, por favor.",
+     "vocab": [
+      [
+       "La cuenta, por favor",
+       "صورتحساب، لطفاً"
+      ]
+     ]
+    },
+    {
+     "text": "Para llevar, por favor.",
+     "vocab": [
+      [
+       "Para llevar, por favor",
+       "بیرون‌بر، لطفاً"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "id": "es-pre-19",
+   "title": "ساعت‌های ساده",
+   "sentences": [
+    {
+     "text": "la una.",
+     "vocab": [
+      [
+       "la una",
+       "ساعت یک"
+      ]
+     ]
+    },
+    {
+     "text": "las dos.",
+     "vocab": [
+      [
+       "las dos",
+       "ساعت دو"
+      ]
+     ]
+    },
+    {
+     "text": "las tres.",
+     "vocab": [
+      [
+       "las tres",
+       "ساعت سه"
+      ]
+     ]
+    },
+    {
+     "text": "las cuatro.",
+     "vocab": [
+      [
+       "las cuatro",
+       "ساعت چهار"
+      ]
+     ]
+    },
+    {
+     "text": "las cinco.",
+     "vocab": [
+      [
+       "las cinco",
+       "ساعت پنج"
+      ]
+     ]
+    },
+    {
+     "text": "las seis.",
+     "vocab": [
+      [
+       "las seis",
+       "ساعت شش"
+      ]
+     ]
+    },
+    {
+     "text": "mediodía.",
+     "vocab": [
+      [
+       "mediodía",
+       "ظهر"
+      ]
+     ]
+    },
+    {
+     "text": "medianoche.",
+     "vocab": [
+      [
+       "medianoche",
+       "نیمه‌شب"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "id": "es-pre-20",
+   "title": "روزهای هفته",
+   "sentences": [
+    {
+     "text": "lunes.",
+     "vocab": [
+      [
+       "lunes",
+       "دوشنبه"
+      ]
+     ]
+    },
+    {
+     "text": "martes.",
+     "vocab": [
+      [
+       "martes",
+       "سه‌شنبه"
+      ]
+     ]
+    },
+    {
+     "text": "miércoles.",
+     "vocab": [
+      [
+       "miércoles",
+       "چهارشنبه"
+      ]
+     ]
+    },
+    {
+     "text": "jueves.",
+     "vocab": [
+      [
+       "jueves",
+       "پنجشنبه"
+      ]
+     ]
+    },
+    {
+     "text": "viernes.",
+     "vocab": [
+      [
+       "viernes",
+       "جمعه"
+      ]
+     ]
+    },
+    {
+     "text": "sábado.",
+     "vocab": [
+      [
+       "sábado",
+       "شنبه"
+      ]
+     ]
+    },
+    {
+     "text": "domingo.",
+     "vocab": [
+      [
+       "domingo",
+       "یکشنبه"
+      ]
+     ]
+    },
+    {
+     "text": "fin de semana.",
+     "vocab": [
+      [
+       "fin de semana",
+       "آخر هفته"
+      ]
+     ]
+    },
+    {
+     "text": "día.",
+     "vocab": [
+      [
+       "día",
+       "روز"
+      ]
+     ]
+    },
+    {
+     "text": "semana.",
+     "vocab": [
+      [
+       "semana",
+       "هفته"
+      ]
+     ]
+    },
+    {
+     "text": "hoy.",
+     "vocab": [
+      [
+       "hoy",
+       "امروز"
+      ]
+     ]
+    },
+    {
+     "text": "mañana.",
+     "vocab": [
+      [
+       "mañana",
+       "فردا"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "id": "es-pre-21",
+   "title": "مرور پایانی",
+   "sentences": [
+    {
+     "text": "Buenos días.",
+     "vocab": [
+      [
+       "Buenos días",
+       "صبح بخیر"
+      ]
+     ]
+    },
+    {
+     "text": "Hola.",
+     "vocab": [
+      [
+       "Hola",
+       "سلام"
+      ]
+     ]
+    },
+    {
+     "text": "Me llamo Sara.",
+     "vocab": [
+      [
+       "Me llamo Sara",
+       "اسمم سارا است"
+      ]
+     ]
+    },
+    {
+     "text": "Mucho gusto.",
+     "vocab": [
+      [
+       "Mucho gusto",
+       "از آشنایی خوشوقتم"
+      ]
+     ]
+    },
+    {
+     "text": "Sí, gracias.",
+     "vocab": [
+      [
+       "Sí, gracias",
+       "بله، ممنون"
+      ]
+     ]
+    },
+    {
+     "text": "De nada.",
+     "vocab": [
+      [
+       "De nada",
+       "خواهش می‌کنم"
+      ]
+     ]
+    },
+    {
+     "text": "Cinco.",
+     "vocab": [
+      [
+       "cinco",
+       "پنج"
+      ]
+     ]
+    },
+    {
+     "text": "Un café, por favor.",
+     "vocab": [
+      [
+       "Un café, por favor",
+       "یک قهوه، لطفاً"
+      ]
+     ]
+    },
+    {
+     "text": "libro.",
+     "vocab": [
+      [
+       "libro",
+       "کتاب"
+      ]
+     ]
+    },
+    {
+     "text": "alegría.",
+     "vocab": [
+      [
+       "alegría",
+       "شادی"
+      ]
+     ]
+    },
+    {
+     "text": "madre.",
+     "vocab": [
+      [
+       "madre",
+       "مادر"
+      ]
+     ]
+    },
+    {
+     "text": "lunes.",
+     "vocab": [
+      [
+       "lunes",
+       "دوشنبه"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "tr": [
+  {
+   "n": 1,
+   "id": "tr-prea1-01-greetings",
+   "title": "واژه‌های نخستین و پاسخ‌های کوتاه",
+   "sentences": [
+    {
+     "text": "Merhaba",
+     "vocab": [
+      [
+       "Merhaba",
+       "سلام"
+      ]
+     ]
+    },
+    {
+     "text": "Selam",
+     "vocab": [
+      [
+       "Selam",
+       "سلام دوستانه"
+      ]
+     ]
+    },
+    {
+     "text": "Günaydın",
+     "vocab": [
+      [
+       "Günaydın",
+       "صبح‌به‌خیر"
+      ]
+     ]
+    },
+    {
+     "text": "Lütfen",
+     "vocab": [
+      [
+       "Lütfen",
+       "لطفاً"
+      ]
+     ]
+    },
+    {
+     "text": "Teşekkürler",
+     "vocab": [
+      [
+       "Teşekkürler",
+       "ممنون"
+      ]
+     ]
+    },
+    {
+     "text": "Evet",
+     "vocab": [
+      [
+       "Evet",
+       "بله"
+      ]
+     ]
+    },
+    {
+     "text": "Hayır",
+     "vocab": [
+      [
+       "Hayır",
+       "نه"
+      ]
+     ]
+    },
+    {
+     "text": "Tamam",
+     "vocab": [
+      [
+       "Tamam",
+       "باشه"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "id": "tr-prea1-02-how-are-you",
+   "title": "اشخاص و اسم‌های پایه",
+   "sentences": [
+    {
+     "text": "Öğrenci",
+     "vocab": [
+      [
+       "Öğrenci",
+       "دانش‌آموز؛ دانشجو"
+      ]
+     ]
+    },
+    {
+     "text": "Öğretmen",
+     "vocab": [
+      [
+       "Öğretmen",
+       "معلم"
+      ]
+     ]
+    },
+    {
+     "text": "Kadın",
+     "vocab": [
+      [
+       "Kadın",
+       "زن"
+      ]
+     ]
+    },
+    {
+     "text": "Erkek",
+     "vocab": [
+      [
+       "Erkek",
+       "مرد"
+      ]
+     ]
+    },
+    {
+     "text": "Aile",
+     "vocab": [
+      [
+       "Aile",
+       "خانواده"
+      ]
+     ]
+    },
+    {
+     "text": "İnsan",
+     "vocab": [
+      [
+       "İnsan",
+       "انسان"
+      ]
+     ]
+    },
+    {
+     "text": "Arkadaş",
+     "vocab": [
+      [
+       "Arkadaş",
+       "دوست"
+      ]
+     ]
+    },
+    {
+     "text": "Kişi",
+     "vocab": [
+      [
+       "Kişi",
+       "شخص"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "id": "tr-prea1-03-basic-verbs",
+   "title": "خوراکی‌های پایهٔ بیشتر",
+   "sentences": [
+    {
+     "text": "Simit",
+     "vocab": [
+      [
+       "Simit",
+       "نان سیمیت"
+      ]
+     ]
+    },
+    {
+     "text": "Peynir",
+     "vocab": [
+      [
+       "Peynir",
+       "پنیر"
+      ]
+     ]
+    },
+    {
+     "text": "Yumurta",
+     "vocab": [
+      [
+       "Yumurta",
+       "تخم‌مرغ"
+      ]
+     ]
+    },
+    {
+     "text": "Balık",
+     "vocab": [
+      [
+       "Balık",
+       "ماهی"
+      ]
+     ]
+    },
+    {
+     "text": "Tavuk",
+     "vocab": [
+      [
+       "Tavuk",
+       "مرغ"
+      ]
+     ]
+    },
+    {
+     "text": "Pirinç",
+     "vocab": [
+      [
+       "Pirinç",
+       "برنج"
+      ]
+     ]
+    },
+    {
+     "text": "Portakal",
+     "vocab": [
+      [
+       "Portakal",
+       "پرتقال"
+      ]
+     ]
+    },
+    {
+     "text": "Domates",
+     "vocab": [
+      [
+       "Domates",
+       "گوجه‌فرنگی"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "id": "tr-prea1-04-adjectives-and-adverbs",
+   "title": "صفت‌ها و رنگ‌های پایه",
+   "sentences": [
+    {
+     "text": "İyi",
+     "vocab": [
+      [
+       "İyi",
+       "خوب"
+      ]
+     ]
+    },
+    {
+     "text": "Güzel",
+     "vocab": [
+      [
+       "Güzel",
+       "زیبا"
+      ]
+     ]
+    },
+    {
+     "text": "Küçük",
+     "vocab": [
+      [
+       "Küçük",
+       "کوچک"
+      ]
+     ]
+    },
+    {
+     "text": "Büyük",
+     "vocab": [
+      [
+       "Büyük",
+       "بزرگ"
+      ]
+     ]
+    },
+    {
+     "text": "Yeni",
+     "vocab": [
+      [
+       "Yeni",
+       "نو"
+      ]
+     ]
+    },
+    {
+     "text": "Kırmızı",
+     "vocab": [
+      [
+       "Kırmızı",
+       "قرمز"
+      ]
+     ]
+    },
+    {
+     "text": "Mavi",
+     "vocab": [
+      [
+       "Mavi",
+       "آبی"
+      ]
+     ]
+    },
+    {
+     "text": "Beyaz",
+     "vocab": [
+      [
+       "Beyaz",
+       "سفید"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "id": "tr-prea1-05-numbers-zero-to-seven",
+   "title": "عددهای صفر تا هفت",
+   "sentences": [
+    {
+     "text": "Sıfır",
+     "vocab": [
+      [
+       "Sıfır",
+       "صفر"
+      ]
+     ]
+    },
+    {
+     "text": "Bir",
+     "vocab": [
+      [
+       "Bir",
+       "یک"
+      ]
+     ]
+    },
+    {
+     "text": "İki",
+     "vocab": [
+      [
+       "İki",
+       "دو"
+      ]
+     ]
+    },
+    {
+     "text": "Üç",
+     "vocab": [
+      [
+       "Üç",
+       "سه"
+      ]
+     ]
+    },
+    {
+     "text": "Dört",
+     "vocab": [
+      [
+       "Dört",
+       "چهار"
+      ]
+     ]
+    },
+    {
+     "text": "Beş",
+     "vocab": [
+      [
+       "Beş",
+       "پنج"
+      ]
+     ]
+    },
+    {
+     "text": "Altı",
+     "vocab": [
+      [
+       "Altı",
+       "شش"
+      ]
+     ]
+    },
+    {
+     "text": "Yedi",
+     "vocab": [
+      [
+       "Yedi",
+       "هفت"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "id": "tr-prea1-06-numbers-eight-to-ten-weekdays",
+   "title": "عددهای هشت تا ده و روزهای هفته",
+   "sentences": [
+    {
+     "text": "Sekiz",
+     "vocab": [
+      [
+       "Sekiz",
+       "هشت"
+      ]
+     ]
+    },
+    {
+     "text": "Dokuz",
+     "vocab": [
+      [
+       "Dokuz",
+       "نه"
+      ]
+     ]
+    },
+    {
+     "text": "On",
+     "vocab": [
+      [
+       "On",
+       "ده"
+      ]
+     ]
+    },
+    {
+     "text": "Pazartesi",
+     "vocab": [
+      [
+       "Pazartesi",
+       "دوشنبه"
+      ]
+     ]
+    },
+    {
+     "text": "Salı",
+     "vocab": [
+      [
+       "Salı",
+       "سه‌شنبه"
+      ]
+     ]
+    },
+    {
+     "text": "Çarşamba",
+     "vocab": [
+      [
+       "Çarşamba",
+       "چهارشنبه"
+      ]
+     ]
+    },
+    {
+     "text": "Perşembe",
+     "vocab": [
+      [
+       "Perşembe",
+       "پنج‌شنبه"
+      ]
+     ]
+    },
+    {
+     "text": "Cuma",
+     "vocab": [
+      [
+       "Cuma",
+       "جمعه"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "id": "tr-prea1-07-food-and-drink",
+   "title": "خوراکی‌ها و نوشیدنی‌های پایه",
+   "sentences": [
+    {
+     "text": "Su",
+     "vocab": [
+      [
+       "Su",
+       "آب"
+      ]
+     ]
+    },
+    {
+     "text": "Çay",
+     "vocab": [
+      [
+       "Çay",
+       "چای"
+      ]
+     ]
+    },
+    {
+     "text": "Kahve",
+     "vocab": [
+      [
+       "Kahve",
+       "قهوه"
+      ]
+     ]
+    },
+    {
+     "text": "Ekmek",
+     "vocab": [
+      [
+       "Ekmek",
+       "نان"
+      ]
+     ]
+    },
+    {
+     "text": "Süt",
+     "vocab": [
+      [
+       "Süt",
+       "شیر"
+      ]
+     ]
+    },
+    {
+     "text": "Elma",
+     "vocab": [
+      [
+       "Elma",
+       "سیب"
+      ]
+     ]
+    },
+    {
+     "text": "Yemek",
+     "vocab": [
+      [
+       "Yemek",
+       "غذا"
+      ]
+     ]
+    },
+    {
+     "text": "Meyve",
+     "vocab": [
+      [
+       "Meyve",
+       "میوه"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "id": "tr-prea1-08-family-and-relations",
+   "title": "خانواده و خویشاوندان نزدیک",
+   "sentences": [
+    {
+     "text": "Anne",
+     "vocab": [
+      [
+       "Anne",
+       "مادر"
+      ]
+     ]
+    },
+    {
+     "text": "Baba",
+     "vocab": [
+      [
+       "Baba",
+       "پدر"
+      ]
+     ]
+    },
+    {
+     "text": "Kardeş",
+     "vocab": [
+      [
+       "Kardeş",
+       "خواهر یا برادر"
+      ]
+     ]
+    },
+    {
+     "text": "Çocuk",
+     "vocab": [
+      [
+       "Çocuk",
+       "کودک"
+      ]
+     ]
+    },
+    {
+     "text": "Büyükanne",
+     "vocab": [
+      [
+       "Büyükanne",
+       "مادربزرگ"
+      ]
+     ]
+    },
+    {
+     "text": "Büyükbaba",
+     "vocab": [
+      [
+       "Büyükbaba",
+       "پدربزرگ"
+      ]
+     ]
+    },
+    {
+     "text": "Teyze",
+     "vocab": [
+      [
+       "Teyze",
+       "خاله"
+      ]
+     ]
+    },
+    {
+     "text": "Amca",
+     "vocab": [
+      [
+       "Amca",
+       "عمو"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "id": "tr-prea1-09-places",
+   "title": "مکان‌های روزمره",
+   "sentences": [
+    {
+     "text": "Ev",
+     "vocab": [
+      [
+       "Ev",
+       "خانه"
+      ]
+     ]
+    },
+    {
+     "text": "Okul",
+     "vocab": [
+      [
+       "Okul",
+       "مدرسه"
+      ]
+     ]
+    },
+    {
+     "text": "Market",
+     "vocab": [
+      [
+       "Market",
+       "فروشگاه"
+      ]
+     ]
+    },
+    {
+     "text": "Metro",
+     "vocab": [
+      [
+       "Metro",
+       "مترو"
+      ]
+     ]
+    },
+    {
+     "text": "Tuvalet",
+     "vocab": [
+      [
+       "Tuvalet",
+       "سرویس بهداشتی"
+      ]
+     ]
+    },
+    {
+     "text": "Banka",
+     "vocab": [
+      [
+       "Banka",
+       "بانک"
+      ]
+     ]
+    },
+    {
+     "text": "Durak",
+     "vocab": [
+      [
+       "Durak",
+       "ایستگاه اتوبوس"
+      ]
+     ]
+    },
+    {
+     "text": "İstasyon",
+     "vocab": [
+      [
+       "İstasyon",
+       "ایستگاه"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "id": "tr-prea1-10-home-and-everyday-objects",
+   "title": "وسایل خانه و اشیای روزمره",
+   "sentences": [
+    {
+     "text": "Kitap",
+     "vocab": [
+      [
+       "Kitap",
+       "کتاب"
+      ]
+     ]
+    },
+    {
+     "text": "Defter",
+     "vocab": [
+      [
+       "Defter",
+       "دفتر"
+      ]
+     ]
+    },
+    {
+     "text": "Kalem",
+     "vocab": [
+      [
+       "Kalem",
+       "خودکار"
+      ]
+     ]
+    },
+    {
+     "text": "Telefon",
+     "vocab": [
+      [
+       "Telefon",
+       "تلفن"
+      ]
+     ]
+    },
+    {
+     "text": "Çanta",
+     "vocab": [
+      [
+       "Çanta",
+       "کیف"
+      ]
+     ]
+    },
+    {
+     "text": "Masa",
+     "vocab": [
+      [
+       "Masa",
+       "میز"
+      ]
+     ]
+    },
+    {
+     "text": "Kapı",
+     "vocab": [
+      [
+       "Kapı",
+       "در"
+      ]
+     ]
+    },
+    {
+     "text": "Anahtar",
+     "vocab": [
+      [
+       "Anahtar",
+       "کلید"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "id": "tr-prea1-11-personal-details-and-languages",
+   "title": "نام، کشور و زبان",
+   "sentences": [
+    {
+     "text": "Ad",
+     "vocab": [
+      [
+       "Ad",
+       "نام"
+      ]
+     ]
+    },
+    {
+     "text": "Yaş",
+     "vocab": [
+      [
+       "Yaş",
+       "سن"
+      ]
+     ]
+    },
+    {
+     "text": "İranlı",
+     "vocab": [
+      [
+       "İranlı",
+       "ایرانی"
+      ]
+     ]
+    },
+    {
+     "text": "Dil",
+     "vocab": [
+      [
+       "Dil",
+       "زبان"
+      ]
+     ]
+    },
+    {
+     "text": "Türkçe",
+     "vocab": [
+      [
+       "Türkçe",
+       "ترکی استانبولی"
+      ]
+     ]
+    },
+    {
+     "text": "Farsça",
+     "vocab": [
+      [
+       "Farsça",
+       "فارسی"
+      ]
+     ]
+    },
+    {
+     "text": "İran",
+     "vocab": [
+      [
+       "İran",
+       "ایران"
+      ]
+     ]
+    },
+    {
+     "text": "Türkiye",
+     "vocab": [
+      [
+       "Türkiye",
+       "ترکیه"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "id": "tr-prea1-12-location-and-direction-words",
+   "title": "جهت‌های پایه",
+   "sentences": [
+    {
+     "text": "Yakın",
+     "vocab": [
+      [
+       "Yakın",
+       "نزدیک"
+      ]
+     ]
+    },
+    {
+     "text": "Uzak",
+     "vocab": [
+      [
+       "Uzak",
+       "دور"
+      ]
+     ]
+    },
+    {
+     "text": "Sağ",
+     "vocab": [
+      [
+       "Sağ",
+       "راست"
+      ]
+     ]
+    },
+    {
+     "text": "Sol",
+     "vocab": [
+      [
+       "Sol",
+       "چپ"
+      ]
+     ]
+    },
+    {
+     "text": "Kuzey",
+     "vocab": [
+      [
+       "Kuzey",
+       "شمال"
+      ]
+     ]
+    },
+    {
+     "text": "Güney",
+     "vocab": [
+      [
+       "Güney",
+       "جنوب"
+      ]
+     ]
+    },
+    {
+     "text": "Doğu",
+     "vocab": [
+      [
+       "Doğu",
+       "شرق"
+      ]
+     ]
+    },
+    {
+     "text": "Batı",
+     "vocab": [
+      [
+       "Batı",
+       "غرب"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "id": "tr-prea1-13-calendar-and-time-words",
+   "title": "تقویم و زمان روز",
+   "sentences": [
+    {
+     "text": "Cumartesi",
+     "vocab": [
+      [
+       "Cumartesi",
+       "شنبه"
+      ]
+     ]
+    },
+    {
+     "text": "Pazar",
+     "vocab": [
+      [
+       "Pazar",
+       "یکشنبه"
+      ]
+     ]
+    },
+    {
+     "text": "Bugün",
+     "vocab": [
+      [
+       "Bugün",
+       "امروز"
+      ]
+     ]
+    },
+    {
+     "text": "Yarın",
+     "vocab": [
+      [
+       "Yarın",
+       "فردا"
+      ]
+     ]
+    },
+    {
+     "text": "Şimdi",
+     "vocab": [
+      [
+       "Şimdi",
+       "اکنون"
+      ]
+     ]
+    },
+    {
+     "text": "Saat",
+     "vocab": [
+      [
+       "Saat",
+       "ساعت"
+      ]
+     ]
+    },
+    {
+     "text": "Sabah",
+     "vocab": [
+      [
+       "Sabah",
+       "صبح"
+      ]
+     ]
+    },
+    {
+     "text": "Akşam",
+     "vocab": [
+      [
+       "Akşam",
+       "عصر؛ شب"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "id": "tr-prea1-14-question-and-connecting-words",
+   "title": "واژه‌های پرسشی و ادب",
+   "sentences": [
+    {
+     "text": "Bu",
+     "vocab": [
+      [
+       "Bu",
+       "این"
+      ]
+     ]
+    },
+    {
+     "text": "Ne",
+     "vocab": [
+      [
+       "Ne",
+       "چه"
+      ]
+     ]
+    },
+    {
+     "text": "Kim",
+     "vocab": [
+      [
+       "Kim",
+       "چه‌کسی"
+      ]
+     ]
+    },
+    {
+     "text": "Nasıl",
+     "vocab": [
+      [
+       "Nasıl",
+       "چطور"
+      ]
+     ]
+    },
+    {
+     "text": "Kaç",
+     "vocab": [
+      [
+       "Kaç",
+       "چند"
+      ]
+     ]
+    },
+    {
+     "text": "Hangi",
+     "vocab": [
+      [
+       "Hangi",
+       "کدام"
+      ]
+     ]
+    },
+    {
+     "text": "Nerede",
+     "vocab": [
+      [
+       "Nerede",
+       "کجا"
+      ]
+     ]
+    },
+    {
+     "text": "Affedersiniz",
+     "vocab": [
+      [
+       "Affedersiniz",
+       "ببخشید"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "id": "tr-prea1-05-first-word-pairs",
+   "title": "دو واژه کنار هم",
+   "sentences": [
+    {
+     "text": "küçük ev",
+     "vocab": [
+      [
+       "ev",
+       "خانه"
+      ],
+      [
+       "küçük",
+       "کوچک"
+      ]
+     ]
+    },
+    {
+     "text": "büyük okul",
+     "vocab": [
+      [
+       "okul",
+       "مدرسه"
+      ],
+      [
+       "büyük",
+       "بزرگ"
+      ]
+     ]
+    },
+    {
+     "text": "yeni kitap",
+     "vocab": [
+      [
+       "kitap",
+       "کتاب"
+      ],
+      [
+       "yeni",
+       "نو"
+      ]
+     ]
+    },
+    {
+     "text": "mavi çanta",
+     "vocab": [
+      [
+       "çanta",
+       "کیف"
+      ],
+      [
+       "mavi",
+       "آبی"
+      ]
+     ]
+    },
+    {
+     "text": "kırmızı elma",
+     "vocab": [
+      [
+       "elma",
+       "سیب"
+      ],
+      [
+       "kırmızı",
+       "قرمز"
+      ]
+     ]
+    },
+    {
+     "text": "iki kitap",
+     "vocab": [
+      [
+       "kitap",
+       "کتاب"
+      ],
+      [
+       "iki",
+       "دو"
+      ]
+     ]
+    },
+    {
+     "text": "üç elma",
+     "vocab": [
+      [
+       "elma",
+       "سیب"
+      ],
+      [
+       "üç",
+       "سه"
+      ]
+     ]
+    },
+    {
+     "text": "çok güzel",
+     "vocab": [
+      [
+       "güzel",
+       "زیبا"
+      ],
+      [
+       "çok",
+       "بسیار"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "id": "tr-prea1-06-verb-chunks",
+   "title": "فعل در ترکیب کوتاه",
+   "sentences": [
+    {
+     "text": "kitap okumak",
+     "vocab": [
+      [
+       "okumak",
+       "خواندن"
+      ],
+      [
+       "kitap",
+       "کتاب"
+      ]
+     ]
+    },
+    {
+     "text": "defter almak",
+     "vocab": [
+      [
+       "almak",
+       "گرفتن؛ خریدن"
+      ],
+      [
+       "defter",
+       "دفتر"
+      ]
+     ]
+    },
+    {
+     "text": "çay içmek",
+     "vocab": [
+      [
+       "içmek",
+       "نوشیدن"
+      ],
+      [
+       "çay",
+       "چای"
+      ]
+     ]
+    },
+    {
+     "text": "kahve içmek",
+     "vocab": [
+      [
+       "içmek",
+       "نوشیدن"
+      ],
+      [
+       "kahve",
+       "قهوه"
+      ]
+     ]
+    },
+    {
+     "text": "Türkçe konuşmak",
+     "vocab": [
+      [
+       "konuşmak",
+       "صحبت‌کردن"
+      ],
+      [
+       "Türkçe",
+       "ترکی استانبولی"
+      ]
+     ]
+    },
+    {
+     "text": "yemek istemek",
+     "vocab": [
+      [
+       "istemek",
+       "خواستن"
+      ],
+      [
+       "yemek",
+       "غذا"
+      ]
+     ]
+    },
+    {
+     "text": "markete gitmek",
+     "vocab": [
+      [
+       "gitmek",
+       "رفتن"
+      ],
+      [
+       "market",
+       "فروشگاه"
+      ]
+     ]
+    },
+    {
+     "text": "eve gelmek",
+     "vocab": [
+      [
+       "gelmek",
+       "آمدن"
+      ],
+      [
+       "ev",
+       "خانه"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "id": "tr-prea1-introduction-chunks",
+   "title": "ترکیب‌های کوتاه برای معرفی خود",
+   "sentences": [
+    {
+     "text": "Adım Ece",
+     "vocab": [
+      [
+       "Adım",
+       "اسمم"
+      ],
+      [
+       "Ece",
+       "نام اجه"
+      ]
+     ]
+    },
+    {
+     "text": "Ben İranlıyım",
+     "vocab": [
+      [
+       "İranlıyım",
+       "ایرانی‌ام"
+      ],
+      [
+       "Ben",
+       "من"
+      ]
+     ]
+    },
+    {
+     "text": "Ben buradayım",
+     "vocab": [
+      [
+       "Buradayım",
+       "اینجا هستم"
+      ],
+      [
+       "Ben",
+       "من"
+      ]
+     ]
+    },
+    {
+     "text": "Türkçe konuşuyorum",
+     "vocab": [
+      [
+       "konuşuyorum",
+       "صحبت می‌کنم"
+      ],
+      [
+       "Türkçe",
+       "ترکی استانبولی"
+      ]
+     ]
+    },
+    {
+     "text": "Farsça konuşuyorum",
+     "vocab": [
+      [
+       "konuşuyorum",
+       "صحبت می‌کنم"
+      ],
+      [
+       "Farsça",
+       "فارسی"
+      ]
+     ]
+    },
+    {
+     "text": "Türkçe öğreniyorum",
+     "vocab": [
+      [
+       "öğreniyorum",
+       "یاد می‌گیرم"
+      ],
+      [
+       "Türkçe",
+       "ترکی استانبولی"
+      ]
+     ]
+    },
+    {
+     "text": "On yaşındayım",
+     "vocab": [
+      [
+       "yaşındayım",
+       "ساله‌ام"
+      ],
+      [
+       "On",
+       "ده"
+      ]
+     ]
+    },
+    {
+     "text": "Adın ne?",
+     "vocab": [
+      [
+       "Adın",
+       "اسمت"
+      ],
+      [
+       "ne",
+       "چه؛ چیست"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "id": "tr-prea1-number-and-time-chunks",
+   "title": "ترکیب‌های عددی و زمانی",
+   "sentences": [
+    {
+     "text": "dört kalem",
+     "vocab": [
+      [
+       "dört",
+       "چهار"
+      ],
+      [
+       "kalem",
+       "خودکار"
+      ]
+     ]
+    },
+    {
+     "text": "beş kitap",
+     "vocab": [
+      [
+       "beş",
+       "پنج"
+      ],
+      [
+       "kitap",
+       "کتاب"
+      ]
+     ]
+    },
+    {
+     "text": "on yaş",
+     "vocab": [
+      [
+       "on",
+       "ده"
+      ],
+      [
+       "yaş",
+       "سن"
+      ]
+     ]
+    },
+    {
+     "text": "bugün pazartesi",
+     "vocab": [
+      [
+       "bugün",
+       "امروز"
+      ],
+      [
+       "pazartesi",
+       "دوشنبه"
+      ]
+     ]
+    },
+    {
+     "text": "yarın sabah",
+     "vocab": [
+      [
+       "yarın",
+       "فردا"
+      ],
+      [
+       "sabah",
+       "صبح"
+      ]
+     ]
+    },
+    {
+     "text": "bu akşam",
+     "vocab": [
+      [
+       "akşam",
+       "عصر؛ شب"
+      ],
+      [
+       "bu",
+       "این"
+      ]
+     ]
+    },
+    {
+     "text": "saat üç",
+     "vocab": [
+      [
+       "saat",
+       "ساعت"
+      ],
+      [
+       "üç",
+       "سه"
+      ]
+     ]
+    },
+    {
+     "text": "cumartesi ve pazar",
+     "vocab": [
+      [
+       "cumartesi",
+       "شنبه"
+      ],
+      [
+       "ve",
+       "و"
+      ],
+      [
+       "pazar",
+       "یکشنبه"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "id": "tr-prea1-polite-requests-and-directions",
+   "title": "درخواست مؤدبانه و مسیر کوتاه",
+   "sentences": [
+    {
+     "text": "Bir çay, lütfen",
+     "vocab": [
+      [
+       "çay",
+       "چای"
+      ],
+      [
+       "bir",
+       "یک"
+      ],
+      [
+       "lütfen",
+       "لطفاً"
+      ]
+     ]
+    },
+    {
+     "text": "Bir kahve, lütfen",
+     "vocab": [
+      [
+       "kahve",
+       "قهوه"
+      ],
+      [
+       "bir",
+       "یک"
+      ],
+      [
+       "lütfen",
+       "لطفاً"
+      ]
+     ]
+    },
+    {
+     "text": "Su, lütfen",
+     "vocab": [
+      [
+       "su",
+       "آب"
+      ],
+      [
+       "lütfen",
+       "لطفاً"
+      ]
+     ]
+    },
+    {
+     "text": "Metro nerede?",
+     "vocab": [
+      [
+       "metro",
+       "مترو"
+      ],
+      [
+       "nerede",
+       "کجا"
+      ]
+     ]
+    },
+    {
+     "text": "Tuvalet nerede?",
+     "vocab": [
+      [
+       "tuvalet",
+       "سرویس بهداشتی"
+      ],
+      [
+       "nerede",
+       "کجا"
+      ]
+     ]
+    },
+    {
+     "text": "Düz gidin",
+     "vocab": [
+      [
+       "gidin",
+       "بروید"
+      ],
+      [
+       "düz",
+       "مستقیم"
+      ]
+     ]
+    },
+    {
+     "text": "Sağa dönün",
+     "vocab": [
+      [
+       "sağa",
+       "به راست"
+      ],
+      [
+       "dönün",
+       "بپیچید"
+      ]
+     ]
+    },
+    {
+     "text": "Sola dönün",
+     "vocab": [
+      [
+       "sola",
+       "به چپ"
+      ],
+      [
+       "dönün",
+       "بپیچید"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "id": "tr-prea1-07-first-short-sentences",
+   "title": "جمله‌های نخست برای آشنایی",
+   "sentences": [
+    {
+     "text": "Merhaba, ben Ece.",
+     "vocab": [
+      [
+       "Merhaba",
+       "سلام"
+      ],
+      [
+       "ben",
+       "من"
+      ]
+     ]
+    },
+    {
+     "text": "Ben Mert.",
+     "vocab": [
+      [
+       "Ben",
+       "من"
+      ],
+      [
+       "Mert",
+       "نام مرت"
+      ]
+     ]
+    },
+    {
+     "text": "Adım Ece.",
+     "vocab": [
+      [
+       "Adım",
+       "اسمم"
+      ],
+      [
+       "Ece",
+       "نام اجه"
+      ]
+     ]
+    },
+    {
+     "text": "Sen Mert misin?",
+     "vocab": [
+      [
+       "Sen",
+       "تو"
+      ],
+      [
+       "Mert",
+       "نام مرت"
+      ]
+     ]
+    },
+    {
+     "text": "Evet, ben Mert.",
+     "vocab": [
+      [
+       "Evet",
+       "بله"
+      ],
+      [
+       "ben",
+       "من"
+      ]
+     ]
+    },
+    {
+     "text": "Ben İranlıyım.",
+     "vocab": [
+      [
+       "İranlıyım",
+       "ایرانی‌ام"
+      ],
+      [
+       "Ben",
+       "من"
+      ]
+     ]
+    },
+    {
+     "text": "Ben Farsça konuşuyorum.",
+     "vocab": [
+      [
+       "Farsça",
+       "فارسی"
+      ],
+      [
+       "Ben",
+       "من"
+      ],
+      [
+       "konuşuyorum",
+       "صحبت می‌کنم"
+      ]
+     ]
+    },
+    {
+     "text": "Türkçe öğreniyorum.",
+     "vocab": [
+      [
+       "Türkçe",
+       "ترکی استانبولی"
+      ],
+      [
+       "öğreniyorum",
+       "یاد می‌گیرم"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "id": "tr-prea1-descriptions-and-family",
+   "title": "توصیف‌های ساده و خانواده",
+   "sentences": [
+    {
+     "text": "Ev büyük.",
+     "vocab": [
+      [
+       "Ev",
+       "خانه"
+      ],
+      [
+       "büyük",
+       "بزرگ"
+      ]
+     ]
+    },
+    {
+     "text": "Okul yakın.",
+     "vocab": [
+      [
+       "Okul",
+       "مدرسه"
+      ],
+      [
+       "yakın",
+       "نزدیک"
+      ]
+     ]
+    },
+    {
+     "text": "Küçük ev.",
+     "vocab": [
+      [
+       "Küçük",
+       "کوچک"
+      ],
+      [
+       "ev",
+       "خانه"
+      ]
+     ]
+    },
+    {
+     "text": "Çanta mavi.",
+     "vocab": [
+      [
+       "Çanta",
+       "کیف"
+      ],
+      [
+       "mavi",
+       "آبی"
+      ]
+     ]
+    },
+    {
+     "text": "Kitap yeni.",
+     "vocab": [
+      [
+       "Kitap",
+       "کتاب"
+      ],
+      [
+       "yeni",
+       "نو"
+      ]
+     ]
+    },
+    {
+     "text": "Annem burada.",
+     "vocab": [
+      [
+       "Annem",
+       "مادرم"
+      ],
+      [
+       "burada",
+       "اینجا"
+      ]
+     ]
+    },
+    {
+     "text": "Babam iyi.",
+     "vocab": [
+      [
+       "Babam",
+       "پدرم"
+      ],
+      [
+       "iyi",
+       "خوب"
+      ]
+     ]
+    },
+    {
+     "text": "Ben iyiyim.",
+     "vocab": [
+      [
+       "Ben",
+       "من"
+      ],
+      [
+       "iyiyim",
+       "خوبم"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "id": "tr-prea1-08-simple-questions",
+   "title": "پرسش و پاسخ دربارهٔ اشیا",
+   "sentences": [
+    {
+     "text": "Bu ne?",
+     "vocab": [
+      [
+       "Bu",
+       "این"
+      ],
+      [
+       "ne",
+       "چه"
+      ]
+     ]
+    },
+    {
+     "text": "Bu kitap.",
+     "vocab": [
+      [
+       "Bu",
+       "این"
+      ],
+      [
+       "kitap",
+       "کتاب"
+      ]
+     ]
+    },
+    {
+     "text": "Bu bir telefon.",
+     "vocab": [
+      [
+       "Bu",
+       "این"
+      ],
+      [
+       "bir",
+       "یک"
+      ],
+      [
+       "telefon",
+       "تلفن"
+      ]
+     ]
+    },
+    {
+     "text": "Çanta nerede?",
+     "vocab": [
+      [
+       "Çanta",
+       "کیف"
+      ],
+      [
+       "nerede",
+       "کجا"
+      ]
+     ]
+    },
+    {
+     "text": "Çanta burada.",
+     "vocab": [
+      [
+       "Çanta",
+       "کیف"
+      ],
+      [
+       "burada",
+       "اینجا"
+      ]
+     ]
+    },
+    {
+     "text": "Anahtar nerede?",
+     "vocab": [
+      [
+       "Anahtar",
+       "کلید"
+      ],
+      [
+       "nerede",
+       "کجا"
+      ]
+     ]
+    },
+    {
+     "text": "Masa burada.",
+     "vocab": [
+      [
+       "Masa",
+       "میز"
+      ],
+      [
+       "burada",
+       "اینجا"
+      ]
+     ]
+    },
+    {
+     "text": "Kitap küçük mü?",
+     "vocab": [
+      [
+       "Kitap",
+       "کتاب"
+      ],
+      [
+       "küçük",
+       "کوچک"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "id": "tr-prea1-09-needs-and-places",
+   "title": "درخواست‌های ساده در کافه",
+   "sentences": [
+    {
+     "text": "Bir çay istiyorum.",
+     "vocab": [
+      [
+       "Bir",
+       "یک"
+      ],
+      [
+       "çay",
+       "چای"
+      ],
+      [
+       "istiyorum",
+       "می‌خواهم"
+      ]
+     ]
+    },
+    {
+     "text": "Bir kahve, lütfen.",
+     "vocab": [
+      [
+       "Bir",
+       "یک"
+      ],
+      [
+       "kahve",
+       "قهوه"
+      ],
+      [
+       "lütfen",
+       "لطفاً"
+      ]
+     ]
+    },
+    {
+     "text": "Su istiyorum.",
+     "vocab": [
+      [
+       "Su",
+       "آب"
+      ],
+      [
+       "istiyorum",
+       "می‌خواهم"
+      ]
+     ]
+    },
+    {
+     "text": "Bir ekmek, lütfen.",
+     "vocab": [
+      [
+       "Bir",
+       "یک"
+      ],
+      [
+       "ekmek",
+       "نان"
+      ],
+      [
+       "lütfen",
+       "لطفاً"
+      ]
+     ]
+    },
+    {
+     "text": "Bir elma istiyorum.",
+     "vocab": [
+      [
+       "Bir",
+       "یک"
+      ],
+      [
+       "elma",
+       "سیب"
+      ],
+      [
+       "istiyorum",
+       "می‌خواهم"
+      ]
+     ]
+    },
+    {
+     "text": "Çay ve su, lütfen.",
+     "vocab": [
+      [
+       "Çay",
+       "چای"
+      ],
+      [
+       "ve",
+       "و"
+      ],
+      [
+       "su",
+       "آب"
+      ],
+      [
+       "lütfen",
+       "لطفاً"
+      ]
+     ]
+    },
+    {
+     "text": "Çok teşekkürler.",
+     "vocab": [
+      [
+       "Çok",
+       "خیلی"
+      ],
+      [
+       "teşekkürler",
+       "ممنون"
+      ]
+     ]
+    },
+    {
+     "text": "Çok güzel.",
+     "vocab": [
+      [
+       "Çok",
+       "خیلی"
+      ],
+      [
+       "güzel",
+       "خوب؛ زیبا"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "id": "tr-prea1-time-and-calendar-sentences",
+   "title": "روز، ساعت و زمان نزدیک",
+   "sentences": [
+    {
+     "text": "Bugün pazartesi.",
+     "vocab": [
+      [
+       "Bugün",
+       "امروز"
+      ],
+      [
+       "pazartesi",
+       "دوشنبه"
+      ]
+     ]
+    },
+    {
+     "text": "Yarın cumartesi.",
+     "vocab": [
+      [
+       "Yarın",
+       "فردا"
+      ],
+      [
+       "cumartesi",
+       "شنبه"
+      ]
+     ]
+    },
+    {
+     "text": "Bugün pazar.",
+     "vocab": [
+      [
+       "Bugün",
+       "امروز"
+      ],
+      [
+       "pazar",
+       "یکشنبه"
+      ]
+     ]
+    },
+    {
+     "text": "Saat üç.",
+     "vocab": [
+      [
+       "Saat",
+       "ساعت"
+      ],
+      [
+       "üç",
+       "سه"
+      ]
+     ]
+    },
+    {
+     "text": "Saat kaç?",
+     "vocab": [
+      [
+       "Saat",
+       "ساعت"
+      ],
+      [
+       "kaç",
+       "چند"
+      ]
+     ]
+    },
+    {
+     "text": "Yarın sabah.",
+     "vocab": [
+      [
+       "Yarın",
+       "فردا"
+      ],
+      [
+       "sabah",
+       "صبح"
+      ]
+     ]
+    },
+    {
+     "text": "Şimdi saat beş.",
+     "vocab": [
+      [
+       "Şimdi",
+       "الان"
+      ],
+      [
+       "saat",
+       "ساعت"
+      ],
+      [
+       "beş",
+       "پنج"
+      ]
+     ]
+    },
+    {
+     "text": "Bu akşam görüşürüz.",
+     "vocab": [
+      [
+       "Akşam",
+       "عصر؛ شب"
+      ],
+      [
+       "bu",
+       "این"
+      ],
+      [
+       "görüşürüz",
+       "می‌بینیم؛ می‌بینمت"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "id": "tr-prea1-10-first-conversation",
+   "title": "گفت‌وگوی نخست؛ واژه تا مسیر",
+   "sentences": [
+    {
+     "text": "Affedersiniz, metro nerede?",
+     "vocab": [
+      [
+       "Metro",
+       "مترو"
+      ],
+      [
+       "affedersiniz",
+       "ببخشید"
+      ],
+      [
+       "nerede",
+       "کجا"
+      ]
+     ]
+    },
+    {
+     "text": "Metro burada.",
+     "vocab": [
+      [
+       "Metro",
+       "مترو"
+      ],
+      [
+       "burada",
+       "اینجا"
+      ]
+     ]
+    },
+    {
+     "text": "Düz gidin.",
+     "vocab": [
+      [
+       "Düz",
+       "مستقیم"
+      ],
+      [
+       "gidin",
+       "بروید"
+      ]
+     ]
+    },
+    {
+     "text": "Sonra sağa dönün.",
+     "vocab": [
+      [
+       "Sağa",
+       "به راست"
+      ],
+      [
+       "sonra",
+       "بعد"
+      ],
+      [
+       "dönün",
+       "بپیچید"
+      ]
+     ]
+    },
+    {
+     "text": "Çok yakın mı?",
+     "vocab": [
+      [
+       "Yakın",
+       "نزدیک"
+      ],
+      [
+       "çok",
+       "خیلی"
+      ]
+     ]
+    },
+    {
+     "text": "Evet, çok yakın.",
+     "vocab": [
+      [
+       "Evet",
+       "بله"
+      ],
+      [
+       "çok",
+       "خیلی"
+      ]
+     ]
+    },
+    {
+     "text": "Bugün görüşürüz.",
+     "vocab": [
+      [
+       "Bugün",
+       "امروز"
+      ],
+      [
+       "görüşürüz",
+       "می‌بینمت"
+      ]
+     ]
+    },
+    {
+     "text": "İyi akşamlar.",
+     "vocab": [
+      [
+       "İyi",
+       "خوب"
+      ],
+      [
+       "akşamlar",
+       "عصرها؛ شب‌ها"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

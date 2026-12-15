@@ -1,0 +1,1404 @@
+{
+  "scope": "Russian Pre-A1 only; read-only audit, not a proficiency test",
+  "date": "2026-11-26",
+  "method": "Cyrillic tokens; acute stress removed and ё folded to е. Unique forms are NOT lemmas or independently taught vocabulary items. Renderer uses simulated native views, speech callbacks and isolated in-memory history using the real history module; no device audio evaluated.",
+  "totals": {
+    "lessons": 31,
+    "expressions": 310,
+    "authoredSceneTurns": 192,
+    "authoredChecks": 122,
+    "renderedChecks": 156,
+    "estimatedMinutes": 182,
+    "tokens": 680,
+    "distinctSurfaceForms": 275,
+    "formsPresentInOnlyOneLesson": 187,
+    "roomEchoPairs": 310,
+    "roomExchangePairs": 96,
+    "authoredSceneTurnsFoundVerbatim": 192,
+    "lessonsWithFullSceneVerbatim": 31,
+    "partnerLinesAssignedToLearner": 0,
+    "guidedBuilderTargets": 308,
+    "roomRunsRendered": 62,
+    "learnerTargetsRendered": 812
+  },
+  "observations": {
+    "firstNameIntroductionAt": 16,
+    "repetitionRequestAt": 17,
+    "pictureOrMapContexts": [],
+    "guidedExceptions": [
+      "ru-pre-01-hello-09",
+      "ru-pre-01-hello-10"
+    ],
+    "twelveThirteenVariants": [
+      "Двена́дцать",
+      "Трина́дцать",
+      "трина́дцать"
+    ],
+    "listeningAllowsRevealWithoutCompletedPlayback": true,
+    "courseInventoriesUnchanged": true
+  },
+  "inventoryHashes": {
+    "en": "06f541791b119f518294891dc8c2f7df15c58ccfa7a3b59e3c8860890d186a63",
+    "ru": "dc80930a406d6dd33da1a1959cbbb2f32801470c56414cfce2868206e54470bb",
+    "tr": "2775f2e311071a3d1fe3dab6f784d152f643547569b72bdcae410365e42d6857",
+    "ar": "ba32229457e6fe4d1da7b5c61276cdaab86534e7db962f142ded6cf56f4db57d",
+    "de": "440d5f1530dd4d02a8c9ba312c9760ce02a97a68673d69c6e86eb4de4df9cf69",
+    "fr": "739ae50dcde4a532f0a4b01d48e38f006a745d0043334d22aba8127e7791609f",
+    "es": "b330853b1357e31413bf6016c0153170bb94327671a9bab4620f37d862953097"
+  },
+  "lessons": [
+    {
+      "order": 1,
+      "id": "ru-pre-01-hello",
+      "title": "بله، خیر، سلام و خداحافظ",
+      "durationMinutes": 10,
+      "expressions": 12,
+      "tokens": 19,
+      "meanTokensPerExpression": 1.5833333333333333,
+      "firstSeenSurfaceForms": [
+        "да",
+        "нет",
+        "привет",
+        "здравствуйте",
+        "пока",
+        "увидимся",
+        "спасибо",
+        "пожалуйста",
+        "извините",
+        "как",
+        "ты",
+        "хорошо",
+        "а"
+      ],
+      "authoredChecks": 3,
+      "renderedChecks": 6,
+      "room": {
+        "exchange": 3,
+        "echo": 12
+      },
+      "authoredSceneTurns": 6,
+      "authoredSceneTurnsFoundVerbatim": 6,
+      "missingSceneTurns": [],
+      "partnerLinesAssignedToLearner": [],
+      "guidedBuilderTargets": 10,
+      "bridges": [
+        {
+          "id": "pozhaluysta",
+          "title": "یک کلمه، سه معنی",
+          "note": "«пожалуйста» در روسی سه کار می‌کند: «لطفاً» (در خواهش)، «خواهش می‌کنم» (در جواب تشکر) و «بفرمایید» (وقتی چیزی می‌دهی). فارسی برای هر سه کلمهٔ جدا دارد؛ روسی یکی."
+        },
+        {
+          "id": "izvinite",
+          "title": "عین فارسی",
+          "note": "«Извините / Простите» مثل «ببخشید» فارسی هم برای عذرخواهی است هم برای صدا زدن غریبه. «извините» کمی رسمی‌تر و «прости» خودمانی است."
+        },
+        {
+          "id": "spasibo",
+          "title": "تشکر",
+          "note": "«Спаси́бо» یعنی ممنون. پاسخ آن «Пожа́луйста» یعنی خواهش می‌کنم است."
+        },
+        {
+          "id": "kak-dela",
+          "title": "عین فارسی",
+          "note": "«Как ты?» خودمانی و «Как вы?» محترمانه است. برای پاسخ می‌توانی بگویی «Хорошо́, спаси́бо»؛ خوبم، ممنون."
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "id": "ru-pre-02-i-you-this-that",
+      "title": "واژه‌های مستقل: مکان و اشیای ساده",
+      "durationMinutes": 5,
+      "expressions": 10,
+      "tokens": 14,
+      "meanTokensPerExpression": 1.4,
+      "firstSeenSurfaceForms": [
+        "здесь",
+        "там",
+        "или",
+        "дом",
+        "стол",
+        "стул",
+        "ключ",
+        "телефон",
+        "класс",
+        "что"
+      ],
+      "authoredChecks": 4,
+      "renderedChecks": 5,
+      "room": {
+        "exchange": 3,
+        "echo": 10
+      },
+      "authoredSceneTurns": 6,
+      "authoredSceneTurnsFoundVerbatim": 6,
+      "missingSceneTurns": [],
+      "partnerLinesAssignedToLearner": [],
+      "guidedBuilderTargets": 10,
+      "bridges": [
+        {
+          "id": "articles",
+          "title": "خبری از a / the نیست",
+          "note": "روسی حرف تعریف ندارد. «текст» می‌تواند یک متن یا متن مشخص باشد؛ معنی دقیق از جمله فهمیده می‌شود."
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "id": "ru-pre-03-family-home",
+      "title": "خانواده، خانه و میز",
+      "durationMinutes": 5,
+      "expressions": 10,
+      "tokens": 12,
+      "meanTokensPerExpression": 1.2,
+      "firstSeenSurfaceForms": [
+        "мама",
+        "папа",
+        "брат",
+        "сестра",
+        "семья",
+        "окно",
+        "дверь",
+        "кровать",
+        "кто",
+        "это"
+      ],
+      "authoredChecks": 4,
+      "renderedChecks": 5,
+      "room": {
+        "exchange": 3,
+        "echo": 10
+      },
+      "authoredSceneTurns": 6,
+      "authoredSceneTurnsFoundVerbatim": 6,
+      "missingSceneTurns": [],
+      "partnerLinesAssignedToLearner": [],
+      "guidedBuilderTargets": 10,
+      "bridges": [
+        {
+          "id": "eto",
+          "title": "«است» در جملهٔ سادهٔ حال",
+          "note": "در جملهٔ اسمی سادهٔ زمان حال، معمولاً معادل «است» گفته نمی‌شود: «Это дом» یعنی این خانه است. برای همین نمونه، فعل جداگانه اضافه نکن."
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "id": "ru-pre-05-pronouns-family",
+      "title": "اعضای خانواده",
+      "durationMinutes": 5,
+      "expressions": 10,
+      "tokens": 12,
+      "meanTokensPerExpression": 1.2,
+      "firstSeenSurfaceForms": [
+        "сын",
+        "дочь",
+        "тетя",
+        "дядя",
+        "дедушка",
+        "бабушка",
+        "ребенок",
+        "родители"
+      ],
+      "authoredChecks": 4,
+      "renderedChecks": 5,
+      "room": {
+        "exchange": 3,
+        "echo": 10
+      },
+      "authoredSceneTurns": 6,
+      "authoredSceneTurnsFoundVerbatim": 6,
+      "missingSceneTurns": [],
+      "partnerLinesAssignedToLearner": [],
+      "guidedBuilderTargets": 10,
+      "bridges": [
+        {
+          "id": "eto",
+          "title": "«است» در جملهٔ سادهٔ حال",
+          "note": "در جملهٔ اسمی سادهٔ زمان حال، معمولاً معادل «است» گفته نمی‌شود: «Это дом» یعنی این خانه است. برای همین نمونه، فعل جداگانه اضافه نکن."
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "id": "ru-pre-06-people-objects",
+      "title": "آدم‌ها و اشیای ساده",
+      "durationMinutes": 6,
+      "expressions": 10,
+      "tokens": 12,
+      "meanTokensPerExpression": 1.2,
+      "firstSeenSurfaceForms": [
+        "человек",
+        "друг",
+        "учитель",
+        "студент",
+        "мальчик",
+        "сумка",
+        "часы",
+        "очки"
+      ],
+      "authoredChecks": 4,
+      "renderedChecks": 5,
+      "room": {
+        "exchange": 3,
+        "echo": 10
+      },
+      "authoredSceneTurns": 6,
+      "authoredSceneTurnsFoundVerbatim": 6,
+      "missingSceneTurns": [],
+      "partnerLinesAssignedToLearner": [],
+      "guidedBuilderTargets": 10,
+      "bridges": [
+        {
+          "id": "eto",
+          "title": "«است» در جملهٔ سادهٔ حال",
+          "note": "در جملهٔ اسمی سادهٔ زمان حال، معمولاً معادل «است» گفته نمی‌شود: «Это дом» یعنی این خانه است. برای همین نمونه، فعل جداگانه اضافه نکن."
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "id": "ru-pre-04-food-study-daily",
+      "title": "چای، نان، متن و مداد",
+      "durationMinutes": 5,
+      "expressions": 10,
+      "tokens": 17,
+      "meanTokensPerExpression": 1.7,
+      "firstSeenSurfaceForms": [
+        "чай",
+        "хлеб",
+        "вода",
+        "текст",
+        "карандаш",
+        "бумага",
+        "день",
+        "и",
+        "вечер",
+        "номер",
+        "урок"
+      ],
+      "authoredChecks": 4,
+      "renderedChecks": 5,
+      "room": {
+        "exchange": 3,
+        "echo": 10
+      },
+      "authoredSceneTurns": 6,
+      "authoredSceneTurnsFoundVerbatim": 6,
+      "missingSceneTurns": [],
+      "partnerLinesAssignedToLearner": [],
+      "guidedBuilderTargets": 10,
+      "bridges": [
+        {
+          "id": "pozhaluysta",
+          "title": "یک کلمه، سه معنی",
+          "note": "«пожалуйста» در روسی سه کار می‌کند: «لطفاً» (در خواهش)، «خواهش می‌کنم» (در جواب تشکر) و «بفرمایید» (وقتی چیزی می‌دهی). فارسی برای هر سه کلمهٔ جدا دارد؛ روسی یکی."
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "id": "ru-pre-07-food-drinks",
+      "title": "خوراکی‌ها و نوشیدنی‌ها",
+      "durationMinutes": 5,
+      "expressions": 10,
+      "tokens": 13,
+      "meanTokensPerExpression": 1.3,
+      "firstSeenSurfaceForms": [
+        "суп",
+        "сыр",
+        "молоко",
+        "сахар",
+        "мясо",
+        "кофе",
+        "мед",
+        "сок"
+      ],
+      "authoredChecks": 4,
+      "renderedChecks": 5,
+      "room": {
+        "exchange": 3,
+        "echo": 10
+      },
+      "authoredSceneTurns": 6,
+      "authoredSceneTurnsFoundVerbatim": 6,
+      "missingSceneTurns": [],
+      "partnerLinesAssignedToLearner": [],
+      "guidedBuilderTargets": 10,
+      "bridges": [
+        {
+          "id": "pozhaluysta",
+          "title": "یک کلمه، سه معنی",
+          "note": "«пожалуйста» در روسی سه کار می‌کند: «لطفاً» (در خواهش)، «خواهش می‌کنم» (در جواب تشکر) و «بفرمایید» (وقتی چیزی می‌دهی). فارسی برای هر سه کلمهٔ جدا دارد؛ روسی یکی."
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "id": "ru-pre-08-animals-colors",
+      "title": "حیوانات و رنگ‌ها",
+      "durationMinutes": 6,
+      "expressions": 10,
+      "tokens": 12,
+      "meanTokensPerExpression": 1.2,
+      "firstSeenSurfaceForms": [
+        "кошка",
+        "собака",
+        "лев",
+        "тигр",
+        "белый",
+        "черный",
+        "красный",
+        "зеленый"
+      ],
+      "authoredChecks": 4,
+      "renderedChecks": 5,
+      "room": {
+        "exchange": 3,
+        "echo": 10
+      },
+      "authoredSceneTurns": 6,
+      "authoredSceneTurnsFoundVerbatim": 6,
+      "missingSceneTurns": [],
+      "partnerLinesAssignedToLearner": [],
+      "guidedBuilderTargets": 10,
+      "bridges": [
+        {
+          "id": "eto",
+          "title": "«است» در جملهٔ سادهٔ حال",
+          "note": "در جملهٔ اسمی سادهٔ زمان حال، معمولاً معادل «است» گفته نمی‌شود: «Это дом» یعنی این خانه است. برای همین نمونه، فعل جداگانه اضافه نکن."
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "id": "ru-pre-09-numbers",
+      "title": "اعداد پایه",
+      "durationMinutes": 5,
+      "expressions": 10,
+      "tokens": 15,
+      "meanTokensPerExpression": 1.5,
+      "firstSeenSurfaceForms": [
+        "ноль",
+        "один",
+        "два",
+        "три",
+        "четыре",
+        "пять",
+        "шесть",
+        "семь",
+        "восемь",
+        "девять",
+        "десять"
+      ],
+      "authoredChecks": 4,
+      "renderedChecks": 5,
+      "room": {
+        "exchange": 3,
+        "echo": 10
+      },
+      "authoredSceneTurns": 6,
+      "authoredSceneTurnsFoundVerbatim": 6,
+      "missingSceneTurns": [],
+      "partnerLinesAssignedToLearner": [],
+      "guidedBuilderTargets": 10,
+      "bridges": [
+        {
+          "id": "count",
+          "title": "بعد از عدد، اسم تغییر می‌کند",
+          "note": "بعد از عدد، شکل اسم روسی تغییر می‌کند: «оди́н текст»، «три те́кста»، «пять те́кстов». اسم پایهٔ این نمونه‌ها «текст» است."
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "id": "ru-pre-29-numbers-teens",
+      "title": "عددهای یازده تا بیست",
+      "durationMinutes": 5,
+      "expressions": 10,
+      "tokens": 14,
+      "meanTokensPerExpression": 1.4,
+      "firstSeenSurfaceForms": [
+        "одиннадцать",
+        "двенадцать",
+        "тринадцать",
+        "четырнадцать",
+        "пятнадцать",
+        "шестнадцать",
+        "семнадцать",
+        "восемнадцать",
+        "девятнадцать",
+        "двадцать"
+      ],
+      "authoredChecks": 4,
+      "renderedChecks": 5,
+      "room": {
+        "exchange": 3,
+        "echo": 10
+      },
+      "authoredSceneTurns": 6,
+      "authoredSceneTurnsFoundVerbatim": 6,
+      "missingSceneTurns": [],
+      "partnerLinesAssignedToLearner": [],
+      "guidedBuilderTargets": 10,
+      "bridges": []
+    },
+    {
+      "order": 11,
+      "id": "ru-pre-10-days-places",
+      "title": "روزهای هفته و مکان‌ها",
+      "durationMinutes": 6,
+      "expressions": 10,
+      "tokens": 15,
+      "meanTokensPerExpression": 1.5,
+      "firstSeenSurfaceForms": [
+        "понедельник",
+        "вторник",
+        "среда",
+        "четверг",
+        "пятница",
+        "суббота",
+        "воскресенье",
+        "школа",
+        "магазин",
+        "парк",
+        "город",
+        "где"
+      ],
+      "authoredChecks": 4,
+      "renderedChecks": 5,
+      "room": {
+        "exchange": 3,
+        "echo": 10
+      },
+      "authoredSceneTurns": 6,
+      "authoredSceneTurnsFoundVerbatim": 6,
+      "missingSceneTurns": [],
+      "partnerLinesAssignedToLearner": [],
+      "guidedBuilderTargets": 10,
+      "bridges": [
+        {
+          "id": "articles",
+          "title": "خبری از a / the نیست",
+          "note": "روسی حرف تعریف ندارد. «текст» می‌تواند یک متن یا متن مشخص باشد؛ معنی دقیق از جمله فهمیده می‌شود."
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "id": "ru-pre-11-adjectives",
+      "title": "صفت‌های ساده",
+      "durationMinutes": 6,
+      "expressions": 10,
+      "tokens": 14,
+      "meanTokensPerExpression": 1.4,
+      "firstSeenSurfaceForms": [
+        "большой",
+        "маленький",
+        "хороший",
+        "новый",
+        "старый",
+        "плохой",
+        "красивый",
+        "умный"
+      ],
+      "authoredChecks": 4,
+      "renderedChecks": 5,
+      "room": {
+        "exchange": 2,
+        "echo": 10
+      },
+      "authoredSceneTurns": 4,
+      "authoredSceneTurnsFoundVerbatim": 4,
+      "missingSceneTurns": [],
+      "partnerLinesAssignedToLearner": [],
+      "guidedBuilderTargets": 10,
+      "bridges": [
+        {
+          "id": "eto",
+          "title": "«است» در جملهٔ سادهٔ حال",
+          "note": "در جملهٔ اسمی سادهٔ زمان حال، معمولاً معادل «است» گفته نمی‌شود: «Это дом» یعنی این خانه است. برای همین نمونه، فعل جداگانه اضافه نکن."
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "id": "ru-pre-31-more-descriptions",
+      "title": "رنگ‌ها و شغل‌ها",
+      "durationMinutes": 6,
+      "expressions": 10,
+      "tokens": 11,
+      "meanTokensPerExpression": 1.1,
+      "firstSeenSurfaceForms": [
+        "синий",
+        "желтый",
+        "оранжевый",
+        "розовый",
+        "серый",
+        "коричневый",
+        "врач",
+        "водитель"
+      ],
+      "authoredChecks": 4,
+      "renderedChecks": 5,
+      "room": {
+        "exchange": 3,
+        "echo": 10
+      },
+      "authoredSceneTurns": 6,
+      "authoredSceneTurnsFoundVerbatim": 6,
+      "missingSceneTurns": [],
+      "partnerLinesAssignedToLearner": [],
+      "guidedBuilderTargets": 10,
+      "bridges": [
+        {
+          "id": "eto",
+          "title": "«است» در جملهٔ سادهٔ حال",
+          "note": "در جملهٔ اسمی سادهٔ زمان حال، معمولاً معادل «است» گفته نمی‌شود: «Это дом» یعنی این خانه است. برای همین نمونه، فعل جداگانه اضافه نکن."
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "id": "ru-pre-23-daily-descriptions",
+      "title": "گسترش جمله‌های خبری با توصیف",
+      "durationMinutes": 6,
+      "expressions": 10,
+      "tokens": 37,
+      "meanTokensPerExpression": 3.7,
+      "firstSeenSurfaceForms": [
+        "теплый",
+        "холодный",
+        "длинный",
+        "на",
+        "столе",
+        "высокий",
+        "низкий",
+        "тяжелый",
+        "рюкзак",
+        "легкий",
+        "дорогой",
+        "вкусный",
+        "новые",
+        "тексты",
+        "наш",
+        "добрый"
+      ],
+      "authoredChecks": 4,
+      "renderedChecks": 5,
+      "room": {
+        "exchange": 3,
+        "echo": 10
+      },
+      "authoredSceneTurns": 6,
+      "authoredSceneTurnsFoundVerbatim": 6,
+      "missingSceneTurns": [],
+      "partnerLinesAssignedToLearner": [],
+      "guidedBuilderTargets": 10,
+      "bridges": [
+        {
+          "id": "prep-place",
+          "title": "«در» اسم را تغییر می‌دهد",
+          "note": "بعد از «в / на» برای بیان مکان، شکل اسم عوض می‌شود: «класс → в кла́ссе» و «стол → на столе́»."
+        },
+        {
+          "id": "eto",
+          "title": "«است» در جملهٔ سادهٔ حال",
+          "note": "در جملهٔ اسمی سادهٔ زمان حال، معمولاً معادل «است» گفته نمی‌شود: «Это дом» یعنی این خانه است. برای همین نمونه، فعل جداگانه اضافه نکن."
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "id": "ru-pre-12-verbs",
+      "title": "کلاس و وسایل",
+      "durationMinutes": 6,
+      "expressions": 10,
+      "tokens": 12,
+      "meanTokensPerExpression": 1.2,
+      "firstSeenSurfaceForms": [
+        "книга",
+        "доска",
+        "парта",
+        "ручка",
+        "тетрадь",
+        "мел",
+        "линейка",
+        "словарь"
+      ],
+      "authoredChecks": 4,
+      "renderedChecks": 5,
+      "room": {
+        "exchange": 3,
+        "echo": 10
+      },
+      "authoredSceneTurns": 6,
+      "authoredSceneTurnsFoundVerbatim": 6,
+      "missingSceneTurns": [],
+      "partnerLinesAssignedToLearner": [],
+      "guidedBuilderTargets": 10,
+      "bridges": [
+        {
+          "id": "eto",
+          "title": "«است» در جملهٔ سادهٔ حال",
+          "note": "در جملهٔ اسمی سادهٔ زمان حال، معمولاً معادل «است» گفته نمی‌شود: «Это дом» یعنی این خانه است. برای همین نمونه، فعل جداگانه اضافه نکن."
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "id": "ru-pre-13-greeting-name-phrases",
+      "title": "عبارت‌های سلام، احوال‌پرسی و آشنایی",
+      "durationMinutes": 5,
+      "expressions": 8,
+      "tokens": 27,
+      "meanTokensPerExpression": 3.375,
+      "firstSeenSurfaceForms": [
+        "вы",
+        "у",
+        "вас",
+        "зовут",
+        "меня",
+        "али",
+        "амир",
+        "очень",
+        "приятно"
+      ],
+      "authoredChecks": 3,
+      "renderedChecks": 5,
+      "room": {
+        "exchange": 3,
+        "echo": 8
+      },
+      "authoredSceneTurns": 6,
+      "authoredSceneTurnsFoundVerbatim": 6,
+      "missingSceneTurns": [],
+      "partnerLinesAssignedToLearner": [],
+      "guidedBuilderTargets": 8,
+      "bridges": [
+        {
+          "id": "kak-dela",
+          "title": "عین فارسی",
+          "note": "«Как ты?» خودمانی و «Как вы?» محترمانه است. برای پاسخ می‌توانی بگویی «Хорошо́, спаси́бо»؛ خوبم، ممنون."
+        },
+        {
+          "id": "have-short",
+          "title": "داشتن با «У меня»",
+          "note": "«У меня» در این عبارت‌ها یعنی نزد من / برای من. گاهی در بیان داشتن، «есть» گفته نمی‌شود؛ معنی را از کل جمله بگیر، نه از ترجمهٔ جداگانهٔ هر واژه."
+        },
+        {
+          "id": "zovut",
+          "title": "اسم من…",
+          "note": "روسی نمی‌گوید «اسم من … است». می‌گوید «مرا … صدا می‌زنند». پس «меня» همان «مرا» است و فعل جمعِ بی‌فاعل آمده؛ دنبال «است» نگرد."
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "id": "ru-pre-14-polite-phrases",
+      "title": "عبارت‌های ثابت: ادب، کمک و تکرار",
+      "durationMinutes": 6,
+      "expressions": 10,
+      "tokens": 32,
+      "meanTokensPerExpression": 3.2,
+      "firstSeenSurfaceForms": [
+        "не",
+        "за",
+        "помогите",
+        "я",
+        "понимаю",
+        "повторите",
+        "конечно",
+        "надо",
+        "хочу",
+        "мне",
+        "нравится",
+        "до",
+        "свидания",
+        "понимаете"
+      ],
+      "authoredChecks": 4,
+      "renderedChecks": 5,
+      "room": {
+        "exchange": 3,
+        "echo": 10
+      },
+      "authoredSceneTurns": 6,
+      "authoredSceneTurnsFoundVerbatim": 6,
+      "missingSceneTurns": [],
+      "partnerLinesAssignedToLearner": [],
+      "guidedBuilderTargets": 10,
+      "bridges": [
+        {
+          "id": "negation",
+          "title": "نفی با واژهٔ جداگانهٔ «не»",
+          "note": "در نمونهٔ «Я не знаю»، «не» واژه‌ای جدا و پیش از فعل است؛ برخلاف پیشوند «نـ» فارسی به فعل نمی‌چسبد. «Нет» یعنی نه و در بعضی الگوها معنی نیست / ندارم می‌دهد."
+        },
+        {
+          "id": "pozhaluysta",
+          "title": "یک کلمه، سه معنی",
+          "note": "«пожалуйста» در روسی سه کار می‌کند: «لطفاً» (در خواهش)، «خواهش می‌کنم» (در جواب تشکر) و «بفرمایید» (وقتی چیزی می‌دهی). فارسی برای هر سه کلمهٔ جدا دارد؛ روسی یکی."
+        },
+        {
+          "id": "izvinite",
+          "title": "عین فارسی",
+          "note": "«Извините / Простите» مثل «ببخشید» فارسی هم برای عذرخواهی است هم برای صدا زدن غریبه. «извините» کمی رسمی‌تر و «прости» خودمانی است."
+        },
+        {
+          "id": "nado",
+          "title": "عین فارسی",
+          "note": "«надо / нужно» بدون فاعل مثل «باید…» فارسی است و بعدش مصدر می‌آید: «надо идти» = «باید رفت». اگر بخواهی بگویی چه کسی باید، او را «به من»ی می‌کنی: «мне надо»."
+        },
+        {
+          "id": "dative-feel",
+          "title": "علاقه و نیاز با «Мне»",
+          "note": "«Мне нравится чай» یعنی از چای خوشم می‌آید؛ «Мне нужен чай» یعنی چای لازم دارم. فعلاً این دو عبارت را یک‌جا یاد بگیر. در این مثال‌ها «чай» فاعل دستوری است و «мне» به کسی اشاره می‌کند که علاقه یا نیاز دارد؛ همهٔ جمله‌های احساس و نیاز یک ساخت ندارند."
+        },
+        {
+          "id": "question-intonation",
+          "title": "پرسش مثل فارسی",
+          "note": "در روسی مثل فارسی برای سؤالی کردن جای کلمه‌ها عوض نمی‌شود (برخلاف انگلیسی). همان جملهٔ خبری را با آهنگ بالا بگو. اگر دیدی «ли» آمده، همان «آیا» است."
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "id": "ru-pre-15-combos-pronoun-demo",
+      "title": "واژه‌های مستقل: آدم‌ها و اشیا",
+      "durationMinutes": 6,
+      "expressions": 10,
+      "tokens": 15,
+      "meanTokensPerExpression": 1.5,
+      "firstSeenSurfaceForms": [
+        "девочка",
+        "женщина",
+        "мужчина",
+        "сосед",
+        "зонт",
+        "кошелек",
+        "мыло",
+        "расческа",
+        "твой",
+        "мой"
+      ],
+      "authoredChecks": 4,
+      "renderedChecks": 5,
+      "room": {
+        "exchange": 3,
+        "echo": 10
+      },
+      "authoredSceneTurns": 6,
+      "authoredSceneTurnsFoundVerbatim": 6,
+      "missingSceneTurns": [],
+      "partnerLinesAssignedToLearner": [],
+      "guidedBuilderTargets": 10,
+      "bridges": [
+        {
+          "id": "eto",
+          "title": "«است» در جملهٔ سادهٔ حال",
+          "note": "در جملهٔ اسمی سادهٔ زمان حال، معمولاً معادل «است» گفته نمی‌شود: «Это дом» یعنی این خانه است. برای همین نمونه، فعل جداگانه اضافه نکن."
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "id": "ru-pre-16-combos-adj-verb",
+      "title": "واژه‌های مستقل: خانه، کلاس و توصیف",
+      "durationMinutes": 6,
+      "expressions": 10,
+      "tokens": 12,
+      "meanTokensPerExpression": 1.2,
+      "firstSeenSurfaceForms": [
+        "комната",
+        "кухня",
+        "шкаф",
+        "диван",
+        "лампа",
+        "ковер",
+        "зеркало",
+        "занавеска"
+      ],
+      "authoredChecks": 4,
+      "renderedChecks": 5,
+      "room": {
+        "exchange": 3,
+        "echo": 10
+      },
+      "authoredSceneTurns": 6,
+      "authoredSceneTurnsFoundVerbatim": 6,
+      "missingSceneTurns": [],
+      "partnerLinesAssignedToLearner": [],
+      "guidedBuilderTargets": 10,
+      "bridges": [
+        {
+          "id": "articles",
+          "title": "خبری از a / the نیست",
+          "note": "روسی حرف تعریف ندارد. «текст» می‌تواند یک متن یا متن مشخص باشد؛ معنی دقیق از جمله فهمیده می‌شود."
+        }
+      ]
+    },
+    {
+      "order": 20,
+      "id": "ru-pre-17-sentences-be-have",
+      "title": "جمله‌های کاربردی: مکان و اشیا",
+      "durationMinutes": 6,
+      "expressions": 10,
+      "tokens": 47,
+      "meanTokensPerExpression": 4.7,
+      "firstSeenSurfaceForms": [
+        "из",
+        "ирана",
+        "живу",
+        "в",
+        "городе",
+        "он",
+        "светлый",
+        "есть",
+        "тебя"
+      ],
+      "authoredChecks": 4,
+      "renderedChecks": 5,
+      "room": {
+        "exchange": 3,
+        "echo": 10
+      },
+      "authoredSceneTurns": 6,
+      "authoredSceneTurnsFoundVerbatim": 6,
+      "missingSceneTurns": [],
+      "partnerLinesAssignedToLearner": [],
+      "guidedBuilderTargets": 10,
+      "bridges": [
+        {
+          "id": "zovut",
+          "title": "اسم من…",
+          "note": "روسی نمی‌گوید «اسم من … است». می‌گوید «مرا … صدا می‌زنند». پس «меня» همان «مرا» است و فعل جمعِ بی‌فاعل آمده؛ دنبال «است» نگرد."
+        },
+        {
+          "id": "copula",
+          "title": "«هستم / هستی» در معرفی ساده",
+          "note": "«Я студент» یعنی من دانشجو هستم. در این نوع معرفی در زمان حال، معمولاً فعلِ ربطی گفته نمی‌شود؛ این قاعده به معنی نبودن فعل «بودن» در روسی نیست."
+        },
+        {
+          "id": "eto",
+          "title": "«است» در جملهٔ سادهٔ حال",
+          "note": "در جملهٔ اسمی سادهٔ زمان حال، معمولاً معادل «است» گفته نمی‌شود: «Это дом» یعنی این خانه است. برای همین نمونه، فعل جداگانه اضافه نکن."
+        },
+        {
+          "id": "prep-place",
+          "title": "«در» اسم را تغییر می‌دهد",
+          "note": "بعد از «в / на» برای بیان مکان، شکل اسم عوض می‌شود: «класс → в кла́ссе» و «стол → на столе́»."
+        },
+        {
+          "id": "have",
+          "title": "داشتن با «У меня есть»",
+          "note": "برای گفتن «دارم» در این الگوی روزمره از «У меня есть» استفاده کن: «У меня есть текст» یعنی متن دارم. این به معنی نبودن فعل «داشتن» در زبان روسی نیست."
+        }
+      ]
+    },
+    {
+      "order": 21,
+      "id": "ru-pre-18-sentences-verbs",
+      "title": "جمله‌های کاربردی روزمره",
+      "durationMinutes": 6,
+      "expressions": 10,
+      "tokens": 40,
+      "meanTokensPerExpression": 4,
+      "firstSeenSurfaceForms": [
+        "люблю",
+        "папу",
+        "брата",
+        "могу",
+        "читать",
+        "помочь",
+        "знаю",
+        "этот",
+        "работаю",
+        "дома",
+        "читаю",
+        "хочешь"
+      ],
+      "authoredChecks": 4,
+      "renderedChecks": 5,
+      "room": {
+        "exchange": 3,
+        "echo": 10
+      },
+      "authoredSceneTurns": 6,
+      "authoredSceneTurnsFoundVerbatim": 6,
+      "missingSceneTurns": [],
+      "partnerLinesAssignedToLearner": [],
+      "guidedBuilderTargets": 10,
+      "bridges": [
+        {
+          "id": "hochu",
+          "title": "بعد از «می‌خواهم» مصدر می‌آید",
+          "note": "فارسی می‌گوید «می‌خواهم بروم» (دو فعل صرف‌شده)؛ روسی می‌گوید «хочу пойти» = «می‌خواهم رفتن». فعل دوم همیشه مصدر است و صرف نمی‌شود."
+        },
+        {
+          "id": "negation",
+          "title": "نفی با واژهٔ جداگانهٔ «не»",
+          "note": "در نمونهٔ «Я не знаю»، «не» واژه‌ای جدا و پیش از فعل است؛ برخلاف پیشوند «نـ» فارسی به فعل نمی‌چسبد. «Нет» یعنی نه و در بعضی الگوها معنی نیست / ندارم می‌دهد."
+        },
+        {
+          "id": "articles",
+          "title": "خبری از a / the نیست",
+          "note": "روسی حرف تعریف ندارد. «текст» می‌تواند یک متن یا متن مشخص باشد؛ معنی دقیق از جمله فهمیده می‌شود."
+        }
+      ]
+    },
+    {
+      "order": 22,
+      "id": "ru-pre-22-daily-likes-needs-wants",
+      "title": "نیاز، خواستن و دوست داشتن",
+      "durationMinutes": 6,
+      "expressions": 10,
+      "tokens": 13,
+      "meanTokensPerExpression": 1.3,
+      "firstSeenSurfaceForms": [
+        "каша",
+        "рыба",
+        "яйцо",
+        "масло",
+        "полотенце",
+        "тапочки",
+        "вешалка",
+        "корзина"
+      ],
+      "authoredChecks": 4,
+      "renderedChecks": 5,
+      "room": {
+        "exchange": 3,
+        "echo": 10
+      },
+      "authoredSceneTurns": 6,
+      "authoredSceneTurnsFoundVerbatim": 6,
+      "missingSceneTurns": [],
+      "partnerLinesAssignedToLearner": [],
+      "guidedBuilderTargets": 10,
+      "bridges": [
+        {
+          "id": "pozhaluysta",
+          "title": "یک کلمه، سه معنی",
+          "note": "«пожалуйста» در روسی سه کار می‌کند: «لطفاً» (در خواهش)، «خواهش می‌کنم» (در جواب تشکر) و «بفرمایید» (وقتی چیزی می‌دهی). فارسی برای هر سه کلمهٔ جدا دارد؛ روسی یکی."
+        }
+      ]
+    },
+    {
+      "order": 23,
+      "id": "ru-pre-21-daily-identity-family-age",
+      "title": "نام‌ها، خانواده، سن و ملیت",
+      "durationMinutes": 6,
+      "expressions": 10,
+      "tokens": 16,
+      "meanTokensPerExpression": 1.6,
+      "firstSeenSurfaceForms": [
+        "иран",
+        "россия",
+        "иранцы",
+        "русские",
+        "имя",
+        "фамилия",
+        "год",
+        "возраст"
+      ],
+      "authoredChecks": 4,
+      "renderedChecks": 5,
+      "room": {
+        "exchange": 3,
+        "echo": 10
+      },
+      "authoredSceneTurns": 6,
+      "authoredSceneTurnsFoundVerbatim": 6,
+      "missingSceneTurns": [],
+      "partnerLinesAssignedToLearner": [],
+      "guidedBuilderTargets": 10,
+      "bridges": [
+        {
+          "id": "zovut",
+          "title": "اسم من…",
+          "note": "روسی نمی‌گوید «اسم من … است». می‌گوید «مرا … صدا می‌زنند». پس «меня» همان «مرا» است و فعل جمعِ بی‌فاعل آمده؛ دنبال «است» نگرد."
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "id": "ru-pre-19-questions-basic",
+      "title": "واژه‌های پرسشی مستقل",
+      "durationMinutes": 6,
+      "expressions": 10,
+      "tokens": 12,
+      "meanTokensPerExpression": 1.2,
+      "firstSeenSurfaceForms": [
+        "куда",
+        "когда",
+        "почему",
+        "какой",
+        "сколько"
+      ],
+      "authoredChecks": 4,
+      "renderedChecks": 5,
+      "room": {
+        "exchange": 3,
+        "echo": 10
+      },
+      "authoredSceneTurns": 6,
+      "authoredSceneTurnsFoundVerbatim": 6,
+      "missingSceneTurns": [],
+      "partnerLinesAssignedToLearner": [],
+      "guidedBuilderTargets": 10,
+      "bridges": [
+        {
+          "id": "kuda-gde",
+          "title": "دو تا «کجا»",
+          "note": "فارسی برای «کجا می‌روی؟» و «کجا هستی؟» یک کلمه دارد؛ روسی دو تا: «куда» = به کجا (حرکت)، «где» = در کجا (جا). جواب هم همین‌طور: «туда / там»، «сюда / здесь»."
+        },
+        {
+          "id": "articles",
+          "title": "خبری از a / the نیست",
+          "note": "روسی حرف تعریف ندارد. «текст» می‌تواند یک متن یا متن مشخص باشد؛ معنی دقیق از جمله فهمیده می‌شود."
+        },
+        {
+          "id": "copula",
+          "title": "«هستم / هستی» در معرفی ساده",
+          "note": "«Я студент» یعنی من دانشجو هستم. در این نوع معرفی در زمان حال، معمولاً فعلِ ربطی گفته نمی‌شود؛ این قاعده به معنی نبودن فعل «بودن» در روسی نیست."
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "id": "ru-pre-20-questions-whose-yesno-count",
+      "title": "اسم‌های روزمره",
+      "durationMinutes": 6,
+      "expressions": 10,
+      "tokens": 12,
+      "meanTokensPerExpression": 1.2,
+      "firstSeenSurfaceForms": [
+        "яблоко",
+        "банан",
+        "апельсин",
+        "кот",
+        "торт",
+        "печенье",
+        "цена"
+      ],
+      "authoredChecks": 4,
+      "renderedChecks": 5,
+      "room": {
+        "exchange": 3,
+        "echo": 10
+      },
+      "authoredSceneTurns": 6,
+      "authoredSceneTurnsFoundVerbatim": 6,
+      "missingSceneTurns": [],
+      "partnerLinesAssignedToLearner": [],
+      "guidedBuilderTargets": 10,
+      "bridges": [
+        {
+          "id": "eto",
+          "title": "«است» در جملهٔ سادهٔ حال",
+          "note": "در جملهٔ اسمی سادهٔ زمان حال، معمولاً معادل «است» گفته نمی‌شود: «Это дом» یعنی این خانه است. برای همین نمونه، فعل جداگانه اضافه نکن."
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "id": "ru-pre-30-question-words-2",
+      "title": "واژه‌های پرسشی مستقل",
+      "durationMinutes": 6,
+      "expressions": 10,
+      "tokens": 13,
+      "meanTokensPerExpression": 1.3,
+      "firstSeenSurfaceForms": [
+        "откуда",
+        "чей",
+        "который",
+        "зачем",
+        "почем",
+        "отчего",
+        "разве",
+        "неужели"
+      ],
+      "authoredChecks": 4,
+      "renderedChecks": 5,
+      "room": {
+        "exchange": 3,
+        "echo": 10
+      },
+      "authoredSceneTurns": 6,
+      "authoredSceneTurnsFoundVerbatim": 6,
+      "missingSceneTurns": [],
+      "partnerLinesAssignedToLearner": [],
+      "guidedBuilderTargets": 10,
+      "bridges": [
+        {
+          "id": "kuda-gde",
+          "title": "دو تا «کجا»",
+          "note": "فارسی برای «کجا می‌روی؟» و «کجا هستی؟» یک کلمه دارد؛ روسی دو تا: «куда» = به کجا (حرکت)، «где» = در کجا (جا). جواب هم همین‌طور: «туда / там»، «сюда / здесь»."
+        },
+        {
+          "id": "copula",
+          "title": "«هستم / هستی» در معرفی ساده",
+          "note": "«Я студент» یعنی من دانشجو هستم. در این نوع معرفی در زمان حال، معمولاً فعلِ ربطی گفته نمی‌شود؛ این قاعده به معنی نبودن فعل «بودن» در روسی نیست."
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "id": "ru-pre-24-conv-greeting-intro",
+      "title": "مکالمه: سلام، احوال‌پرسی و آشنایی",
+      "durationMinutes": 6,
+      "expressions": 10,
+      "tokens": 40,
+      "meanTokensPerExpression": 4,
+      "firstSeenSurfaceForms": [
+        "немного",
+        "говорю",
+        "по",
+        "русски",
+        "встречи"
+      ],
+      "authoredChecks": 4,
+      "renderedChecks": 5,
+      "room": {
+        "exchange": 4,
+        "echo": 10
+      },
+      "authoredSceneTurns": 8,
+      "authoredSceneTurnsFoundVerbatim": 8,
+      "missingSceneTurns": [],
+      "partnerLinesAssignedToLearner": [],
+      "guidedBuilderTargets": 10,
+      "bridges": [
+        {
+          "id": "kak-dela",
+          "title": "عین فارسی",
+          "note": "«Как ты?» خودمانی و «Как вы?» محترمانه است. برای پاسخ می‌توانی بگویی «Хорошо́, спаси́бо»؛ خوبم، ممنون."
+        },
+        {
+          "id": "have-short",
+          "title": "داشتن با «У меня»",
+          "note": "«У меня» در این عبارت‌ها یعنی نزد من / برای من. گاهی در بیان داشتن، «есть» گفته نمی‌شود؛ معنی را از کل جمله بگیر، نه از ترجمهٔ جداگانهٔ هر واژه."
+        },
+        {
+          "id": "zovut",
+          "title": "اسم من…",
+          "note": "روسی نمی‌گوید «اسم من … است». می‌گوید «مرا … صدا می‌زنند». پس «меня» همان «مرا» است و فعل جمعِ بی‌فاعل آمده؛ دنبال «است» نگرد."
+        },
+        {
+          "id": "ochen",
+          "title": "عین فارسی",
+          "note": "«очень» = «خیلی» و درست مثل فارسی قبل از صفت می‌آید: «очень хорошо» = «خیلی خوب». برای اسم «очень» نمی‌گویند؛ می‌گویند «много»."
+        },
+        {
+          "id": "copula",
+          "title": "«هستم / هستی» در معرفی ساده",
+          "note": "«Я студент» یعنی من دانشجو هستم. در این نوع معرفی در زمان حال، معمولاً فعلِ ربطی گفته نمی‌شود؛ این قاعده به معنی نبودن فعل «بودن» در روسی نیست."
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "id": "ru-pre-25-conv-family-home",
+      "title": "مکالمه: خانواده و خانه",
+      "durationMinutes": 6,
+      "expressions": 10,
+      "tokens": 45,
+      "meanTokensPerExpression": 4.5,
+      "firstSeenSurfaceForms": [
+        "живут",
+        "стола",
+        "моего",
+        "еще",
+        "тихий"
+      ],
+      "authoredChecks": 4,
+      "renderedChecks": 5,
+      "room": {
+        "exchange": 3,
+        "echo": 10
+      },
+      "authoredSceneTurns": 6,
+      "authoredSceneTurnsFoundVerbatim": 6,
+      "missingSceneTurns": [],
+      "partnerLinesAssignedToLearner": [],
+      "guidedBuilderTargets": 10,
+      "bridges": [
+        {
+          "id": "eto",
+          "title": "«است» در جملهٔ سادهٔ حال",
+          "note": "در جملهٔ اسمی سادهٔ زمان حال، معمولاً معادل «است» گفته نمی‌شود: «Это дом» یعنی این خانه است. برای همین نمونه، فعل جداگانه اضافه نکن."
+        },
+        {
+          "id": "count",
+          "title": "بعد از عدد، اسم تغییر می‌کند",
+          "note": "بعد از عدد، شکل اسم روسی تغییر می‌کند: «оди́н текст»، «три те́кста»، «пять те́кстов». اسم پایهٔ این نمونه‌ها «текст» است."
+        },
+        {
+          "id": "have",
+          "title": "داشتن با «У меня есть»",
+          "note": "برای گفتن «دارم» در این الگوی روزمره از «У меня есть» استفاده کن: «У меня есть текст» یعنی متن دارم. این به معنی نبودن فعل «داشتن» در زبان روسی نیست."
+        },
+        {
+          "id": "uzhe-eshche",
+          "title": "«دیگر» و «هنوز»",
+          "note": "«уже» = «دیگر / حالا دیگر» و «ещё» = «هنوز / باز هم». در جملهٔ منفی: «ещё не» = «هنوز نه»، «уже не» = «دیگر نه». جای این دو را عوض نکن."
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "id": "ru-pre-26-conv-objects",
+      "title": "مکالمه: اشیا و مکان",
+      "durationMinutes": 6,
+      "expressions": 10,
+      "tokens": 45,
+      "meanTokensPerExpression": 4.5,
+      "firstSeenSurfaceForms": [
+        "рюкзаке",
+        "идешь",
+        "туда",
+        "вот"
+      ],
+      "authoredChecks": 4,
+      "renderedChecks": 5,
+      "room": {
+        "exchange": 4,
+        "echo": 10
+      },
+      "authoredSceneTurns": 8,
+      "authoredSceneTurnsFoundVerbatim": 8,
+      "missingSceneTurns": [],
+      "partnerLinesAssignedToLearner": [],
+      "guidedBuilderTargets": 10,
+      "bridges": [
+        {
+          "id": "eto",
+          "title": "«است» در جملهٔ سادهٔ حال",
+          "note": "در جملهٔ اسمی سادهٔ زمان حال، معمولاً معادل «است» گفته نمی‌شود: «Это дом» یعنی این خانه است. برای همین نمونه، فعل جداگانه اضافه نکن."
+        },
+        {
+          "id": "articles",
+          "title": "خبری از a / the نیست",
+          "note": "روسی حرف تعریف ندارد. «текст» می‌تواند یک متن یا متن مشخص باشد؛ معنی دقیق از جمله فهمیده می‌شود."
+        },
+        {
+          "id": "prep-place",
+          "title": "«در» اسم را تغییر می‌دهد",
+          "note": "بعد از «в / на» برای بیان مکان، شکل اسم عوض می‌شود: «класс → в кла́ссе» و «стол → на столе́»."
+        },
+        {
+          "id": "kuda-gde",
+          "title": "دو تا «کجا»",
+          "note": "فارسی برای «کجا می‌روی؟» و «کجا هستی؟» یک کلمه دارد؛ روسی دو تا: «куда» = به کجا (حرکت)، «где» = در کجا (جا). جواب هم همین‌طور: «туда / там»، «сюда / здесь»."
+        },
+        {
+          "id": "have",
+          "title": "داشتن با «У меня есть»",
+          "note": "برای گفتن «دارم» در این الگوی روزمره از «У меня есть» استفاده کن: «У меня есть текст» یعنی متن دارم. این به معنی نبودن فعل «داشتن» در زبان روسی نیست."
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "id": "ru-pre-27-conv-food-shopping",
+      "title": "مکالمه: غذا و خرید ساده",
+      "durationMinutes": 6,
+      "expressions": 10,
+      "tokens": 43,
+      "meanTokensPerExpression": 4.3,
+      "firstSeenSurfaceForms": [
+        "хотите",
+        "с",
+        "медом",
+        "свежий",
+        "стоит",
+        "рублей",
+        "возьмите"
+      ],
+      "authoredChecks": 4,
+      "renderedChecks": 5,
+      "room": {
+        "exchange": 4,
+        "echo": 10
+      },
+      "authoredSceneTurns": 8,
+      "authoredSceneTurnsFoundVerbatim": 8,
+      "missingSceneTurns": [],
+      "partnerLinesAssignedToLearner": [],
+      "guidedBuilderTargets": 10,
+      "bridges": [
+        {
+          "id": "vy",
+          "title": "«شما»ی احترام",
+          "note": "«Вы» دقیقاً مثل «شما» فارسی هم جمع است هم محترمانه. با غریبه و بزرگ‌تر «Вы» و با دوست و بچه «ты». در نامه با حرف بزرگ می‌نویسند."
+        },
+        {
+          "id": "pozhaluysta",
+          "title": "یک کلمه، سه معنی",
+          "note": "«пожалуйста» در روسی سه کار می‌کند: «لطفاً» (در خواهش)، «خواهش می‌کنم» (در جواب تشکر) و «بفرمایید» (وقتی چیزی می‌دهی). فارسی برای هر سه کلمهٔ جدا دارد؛ روسی یکی."
+        },
+        {
+          "id": "have",
+          "title": "داشتن با «У меня есть»",
+          "note": "برای گفتن «دارم» در این الگوی روزمره از «У меня есть» استفاده کن: «У меня есть текст» یعنی متن دارم. این به معنی نبودن فعل «داشتن» در زبان روسی نیست."
+        },
+        {
+          "id": "count",
+          "title": "بعد از عدد، اسم تغییر می‌کند",
+          "note": "بعد از عدد، شکل اسم روسی تغییر می‌کند: «оди́н текст»، «три те́кста»، «пять те́кстов». اسم پایهٔ این نمونه‌ها «текст» است."
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "id": "ru-pre-28-conv-classroom",
+      "title": "مکالمه: گفت‌وگو در کلاس",
+      "durationMinutes": 6,
+      "expressions": 10,
+      "tokens": 39,
+      "meanTokensPerExpression": 3.9,
+      "firstSeenSurfaceForms": [
+        "откройте",
+        "учебник",
+        "читаем",
+        "пишем",
+        "нужен",
+        "окончен",
+        "мы"
+      ],
+      "authoredChecks": 4,
+      "renderedChecks": 5,
+      "room": {
+        "exchange": 4,
+        "echo": 10
+      },
+      "authoredSceneTurns": 8,
+      "authoredSceneTurnsFoundVerbatim": 8,
+      "missingSceneTurns": [],
+      "partnerLinesAssignedToLearner": [],
+      "guidedBuilderTargets": 10,
+      "bridges": [
+        {
+          "id": "pozhaluysta",
+          "title": "یک کلمه، سه معنی",
+          "note": "«пожалуйста» در روسی سه کار می‌کند: «لطفاً» (در خواهش)، «خواهش می‌کنم» (در جواب تشکر) و «بفرمایید» (وقتی چیزی می‌دهی). فارسی برای هر سه کلمهٔ جدا دارد؛ روسی یکی."
+        },
+        {
+          "id": "izvinite",
+          "title": "عین فارسی",
+          "note": "«Извините / Простите» مثل «ببخشید» فارسی هم برای عذرخواهی است هم برای صدا زدن غریبه. «извините» کمی رسمی‌تر و «прости» خودمانی است."
+        },
+        {
+          "id": "dative-feel",
+          "title": "علاقه و نیاز با «Мне»",
+          "note": "«Мне нравится чай» یعنی از چای خوشم می‌آید؛ «Мне нужен чай» یعنی چای لازم دارم. فعلاً این دو عبارت را یک‌جا یاد بگیر. در این مثال‌ها «чай» فاعل دستوری است و «мне» به کسی اشاره می‌کند که علاقه یا نیاز دارد؛ همهٔ جمله‌های احساس و نیاز یک ساخت ندارند."
+        },
+        {
+          "id": "articles",
+          "title": "خبری از a / the نیست",
+          "note": "روسی حرف تعریف ندارد. «текст» می‌تواند یک متن یا متن مشخص باشد؛ معنی دقیق از جمله فهمیده می‌شود."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+[
+ {
+  "name": "en",
+  "total": 87,
+  "cum": 104,
+  "repeats": 14
+ },
+ {
+  "name": "de",
+  "total": 180,
+  "cum": 227,
+  "repeats": 34
+ },
+ {
+  "name": "fr",
+  "total": 154,
+  "cum": 228,
+  "repeats": 39
+ },
+ {
+  "name": "es",
+  "total": 188,
+  "cum": 236,
+  "repeats": 37
+ },
+ {
+  "name": "tr",
+  "total": 145,
+  "cum": 264,
+  "repeats": 67
+ },
+ {
+  "name": "ar",
+  "total": 174,
+  "cum": 188,
+  "repeats": 14
+ },
+ {
+  "name": "iq",
+  "total": 194,
+  "cum": 201,
+  "repeats": 6
+ }
+]

@@ -1,0 +1,1529 @@
+{
+ "bankRepeats": [
+  {
+   "word": "текст",
+   "lessons": [
+    {
+     "n": 4,
+     "id": "ru-pre-04-food-study-daily",
+     "raw": "текст",
+     "meaning": "متن",
+     "track": "word"
+    },
+    {
+     "n": 12,
+     "id": "ru-pre-12-verbs",
+     "raw": "Текст",
+     "meaning": "متن",
+     "track": "word"
+    },
+    {
+     "n": 15,
+     "id": "ru-pre-15-combos-pronoun-demo",
+     "raw": "Текст",
+     "meaning": "متن",
+     "track": "word"
+    },
+    {
+     "n": 16,
+     "id": "ru-pre-16-combos-adj-verb",
+     "raw": "Текст",
+     "meaning": "متن",
+     "track": "word"
+    },
+    {
+     "n": 20,
+     "id": "ru-pre-20-questions-whose-yesno-count",
+     "raw": "Текст",
+     "meaning": "متن",
+     "track": "word"
+    },
+    {
+     "n": 22,
+     "id": "ru-pre-22-daily-likes-needs-wants",
+     "raw": "Текст",
+     "meaning": "متن",
+     "track": "word"
+    },
+    {
+     "n": 23,
+     "id": "ru-pre-23-daily-descriptions",
+     "raw": "Текст",
+     "meaning": "متن",
+     "track": "word"
+    },
+    {
+     "n": 29,
+     "id": "ru-pre-26-conv-objects",
+     "raw": "текст",
+     "meaning": "متن",
+     "track": "phrase"
+    },
+    {
+     "n": 31,
+     "id": "ru-pre-28-conv-classroom",
+     "raw": "текст",
+     "meaning": "متن",
+     "track": "phrase"
+    }
+   ]
+  },
+  {
+   "word": "класс",
+   "lessons": [
+    {
+     "n": 2,
+     "id": "ru-pre-02-i-you-this-that",
+     "raw": "Класс",
+     "meaning": "کلاس",
+     "track": "word"
+    },
+    {
+     "n": 10,
+     "id": "ru-pre-10-days-places",
+     "raw": "Класс",
+     "meaning": "کلاس",
+     "track": "word"
+    },
+    {
+     "n": 12,
+     "id": "ru-pre-12-verbs",
+     "raw": "Класс",
+     "meaning": "کلاس",
+     "track": "word"
+    },
+    {
+     "n": 16,
+     "id": "ru-pre-16-combos-adj-verb",
+     "raw": "Класс",
+     "meaning": "کلاس",
+     "track": "word"
+    },
+    {
+     "n": 23,
+     "id": "ru-pre-23-daily-descriptions",
+     "raw": "Класс",
+     "meaning": "کلاس",
+     "track": "word"
+    },
+    {
+     "n": 28,
+     "id": "ru-pre-25-conv-family-home",
+     "raw": "класс",
+     "meaning": "کلاس",
+     "track": "phrase"
+    },
+    {
+     "n": 29,
+     "id": "ru-pre-26-conv-objects",
+     "raw": "класс",
+     "meaning": "کلاس",
+     "track": "phrase"
+    }
+   ]
+  },
+  {
+   "word": "дом",
+   "lessons": [
+    {
+     "n": 2,
+     "id": "ru-pre-02-i-you-this-that",
+     "raw": "Дом",
+     "meaning": "خانه",
+     "track": "word"
+    },
+    {
+     "n": 3,
+     "id": "ru-pre-03-family-home",
+     "raw": "Дом",
+     "meaning": "خانه",
+     "track": "word"
+    },
+    {
+     "n": 15,
+     "id": "ru-pre-15-combos-pronoun-demo",
+     "raw": "Дом",
+     "meaning": "خانه",
+     "track": "word"
+    },
+    {
+     "n": 16,
+     "id": "ru-pre-16-combos-adj-verb",
+     "raw": "Дом",
+     "meaning": "خانه",
+     "track": "word"
+    },
+    {
+     "n": 20,
+     "id": "ru-pre-20-questions-whose-yesno-count",
+     "raw": "Дом",
+     "meaning": "خانه",
+     "track": "word"
+    },
+    {
+     "n": 28,
+     "id": "ru-pre-25-conv-family-home",
+     "raw": "дом",
+     "meaning": "خانه",
+     "track": "phrase"
+    }
+   ]
+  },
+  {
+   "word": "карандаш",
+   "lessons": [
+    {
+     "n": 4,
+     "id": "ru-pre-04-food-study-daily",
+     "raw": "каранда́ш",
+     "meaning": "مداد",
+     "track": "word"
+    },
+    {
+     "n": 12,
+     "id": "ru-pre-12-verbs",
+     "raw": "Каранда́ш",
+     "meaning": "مداد",
+     "track": "word"
+    },
+    {
+     "n": 22,
+     "id": "ru-pre-22-daily-likes-needs-wants",
+     "raw": "Каранда́ш",
+     "meaning": "مداد",
+     "track": "word"
+    },
+    {
+     "n": 23,
+     "id": "ru-pre-23-daily-descriptions",
+     "raw": "Каранда́ш",
+     "meaning": "مداد",
+     "track": "word"
+    },
+    {
+     "n": 29,
+     "id": "ru-pre-26-conv-objects",
+     "raw": "каранда́ш",
+     "meaning": "مداد",
+     "track": "phrase"
+    },
+    {
+     "n": 31,
+     "id": "ru-pre-28-conv-classroom",
+     "raw": "каранда́ш",
+     "meaning": "مداد",
+     "track": "phrase"
+    }
+   ]
+  },
+  {
+   "word": "ключ",
+   "lessons": [
+    {
+     "n": 2,
+     "id": "ru-pre-02-i-you-this-that",
+     "raw": "Ключ",
+     "meaning": "کلید",
+     "track": "word"
+    },
+    {
+     "n": 6,
+     "id": "ru-pre-06-people-objects",
+     "raw": "Ключ",
+     "meaning": "کلید",
+     "track": "word"
+    },
+    {
+     "n": 20,
+     "id": "ru-pre-20-questions-whose-yesno-count",
+     "raw": "Ключ",
+     "meaning": "کلید",
+     "track": "word"
+    },
+    {
+     "n": 22,
+     "id": "ru-pre-22-daily-likes-needs-wants",
+     "raw": "Ключ",
+     "meaning": "کلید",
+     "track": "word"
+    },
+    {
+     "n": 29,
+     "id": "ru-pre-26-conv-objects",
+     "raw": "ключ",
+     "meaning": "کلید",
+     "track": "phrase"
+    }
+   ]
+  },
+  {
+   "word": "стол",
+   "lessons": [
+    {
+     "n": 2,
+     "id": "ru-pre-02-i-you-this-that",
+     "raw": "Стол",
+     "meaning": "میز",
+     "track": "word"
+    },
+    {
+     "n": 3,
+     "id": "ru-pre-03-family-home",
+     "raw": "Стол",
+     "meaning": "میز",
+     "track": "word"
+    },
+    {
+     "n": 15,
+     "id": "ru-pre-15-combos-pronoun-demo",
+     "raw": "Стол",
+     "meaning": "میز",
+     "track": "word"
+    },
+    {
+     "n": 16,
+     "id": "ru-pre-16-combos-adj-verb",
+     "raw": "Стол",
+     "meaning": "میز",
+     "track": "word"
+    },
+    {
+     "n": 23,
+     "id": "ru-pre-23-daily-descriptions",
+     "raw": "Стол",
+     "meaning": "میز",
+     "track": "word"
+    }
+   ]
+  },
+  {
+   "word": "учитель",
+   "lessons": [
+    {
+     "n": 6,
+     "id": "ru-pre-06-people-objects",
+     "raw": "Учи́тель",
+     "meaning": "معلم",
+     "track": "word"
+    },
+    {
+     "n": 12,
+     "id": "ru-pre-12-verbs",
+     "raw": "Учи́тель",
+     "meaning": "معلم",
+     "track": "word"
+    },
+    {
+     "n": 15,
+     "id": "ru-pre-15-combos-pronoun-demo",
+     "raw": "Учи́тель",
+     "meaning": "معلم",
+     "track": "word"
+    },
+    {
+     "n": 23,
+     "id": "ru-pre-23-daily-descriptions",
+     "raw": "Учи́тель",
+     "meaning": "معلم",
+     "track": "word"
+    },
+    {
+     "n": 26,
+     "id": "ru-pre-31-more-descriptions",
+     "raw": "Учи́тель",
+     "meaning": "معلم",
+     "track": "word"
+    }
+   ]
+  },
+  {
+   "word": "чай",
+   "lessons": [
+    {
+     "n": 4,
+     "id": "ru-pre-04-food-study-daily",
+     "raw": "Чай",
+     "meaning": "چای",
+     "track": "word"
+    },
+    {
+     "n": 7,
+     "id": "ru-pre-07-food-drinks",
+     "raw": "Чай",
+     "meaning": "چای",
+     "track": "word"
+    },
+    {
+     "n": 16,
+     "id": "ru-pre-16-combos-adj-verb",
+     "raw": "Чай",
+     "meaning": "چای",
+     "track": "word"
+    },
+    {
+     "n": 20,
+     "id": "ru-pre-20-questions-whose-yesno-count",
+     "raw": "Чай",
+     "meaning": "چای",
+     "track": "word"
+    },
+    {
+     "n": 22,
+     "id": "ru-pre-22-daily-likes-needs-wants",
+     "raw": "Чай",
+     "meaning": "چای",
+     "track": "word"
+    }
+   ]
+  },
+  {
+   "word": "брат",
+   "lessons": [
+    {
+     "n": 3,
+     "id": "ru-pre-03-family-home",
+     "raw": "Брат",
+     "meaning": "برادر",
+     "track": "word"
+    },
+    {
+     "n": 5,
+     "id": "ru-pre-05-pronouns-family",
+     "raw": "Брат",
+     "meaning": "برادر",
+     "track": "word"
+    },
+    {
+     "n": 21,
+     "id": "ru-pre-21-daily-identity-family-age",
+     "raw": "Брат",
+     "meaning": "برادر",
+     "track": "word"
+    },
+    {
+     "n": 28,
+     "id": "ru-pre-25-conv-family-home",
+     "raw": "брат",
+     "meaning": "برادر",
+     "track": "phrase"
+    }
+   ]
+  },
+  {
+   "word": "новый",
+   "lessons": [
+    {
+     "n": 11,
+     "id": "ru-pre-11-adjectives",
+     "raw": "Но́вый",
+     "meaning": "نو",
+     "track": "word"
+    },
+    {
+     "n": 15,
+     "id": "ru-pre-15-combos-pronoun-demo",
+     "raw": "Но́вый",
+     "meaning": "نو",
+     "track": "word"
+    },
+    {
+     "n": 16,
+     "id": "ru-pre-16-combos-adj-verb",
+     "raw": "Но́вый",
+     "meaning": "نو",
+     "track": "word"
+    },
+    {
+     "n": 22,
+     "id": "ru-pre-22-daily-likes-needs-wants",
+     "raw": "Но́вый",
+     "meaning": "نو",
+     "track": "word"
+    }
+   ]
+  },
+  {
+   "word": "папа",
+   "lessons": [
+    {
+     "n": 3,
+     "id": "ru-pre-03-family-home",
+     "raw": "Па́па",
+     "meaning": "پدر",
+     "track": "word"
+    },
+    {
+     "n": 5,
+     "id": "ru-pre-05-pronouns-family",
+     "raw": "Па́па",
+     "meaning": "پدر",
+     "track": "word"
+    },
+    {
+     "n": 21,
+     "id": "ru-pre-21-daily-identity-family-age",
+     "raw": "Па́па",
+     "meaning": "پدر",
+     "track": "word"
+    },
+    {
+     "n": 28,
+     "id": "ru-pre-25-conv-family-home",
+     "raw": "па́па",
+     "meaning": "پدر",
+     "track": "phrase"
+    }
+   ]
+  },
+  {
+   "word": "студент",
+   "lessons": [
+    {
+     "n": 6,
+     "id": "ru-pre-06-people-objects",
+     "raw": "Студе́нт",
+     "meaning": "دانشجو",
+     "track": "word"
+    },
+    {
+     "n": 12,
+     "id": "ru-pre-12-verbs",
+     "raw": "Студе́нт",
+     "meaning": "دانشجو",
+     "track": "word"
+    },
+    {
+     "n": 15,
+     "id": "ru-pre-15-combos-pronoun-demo",
+     "raw": "Студе́нт",
+     "meaning": "دانشجو",
+     "track": "word"
+    },
+    {
+     "n": 27,
+     "id": "ru-pre-24-conv-greeting-intro",
+     "raw": "Студе́нт",
+     "meaning": "دانشجو",
+     "track": "phrase"
+    }
+   ]
+  },
+  {
+   "word": "телефон",
+   "lessons": [
+    {
+     "n": 2,
+     "id": "ru-pre-02-i-you-this-that",
+     "raw": "Телефо́н",
+     "meaning": "تلفن",
+     "track": "word"
+    },
+    {
+     "n": 6,
+     "id": "ru-pre-06-people-objects",
+     "raw": "Телефо́н",
+     "meaning": "تلفن",
+     "track": "word"
+    },
+    {
+     "n": 22,
+     "id": "ru-pre-22-daily-likes-needs-wants",
+     "raw": "Телефо́н",
+     "meaning": "تلفن",
+     "track": "word"
+    },
+    {
+     "n": 29,
+     "id": "ru-pre-26-conv-objects",
+     "raw": "телефо́н",
+     "meaning": "گوشی",
+     "track": "phrase"
+    }
+   ]
+  },
+  {
+   "word": "хлеб",
+   "lessons": [
+    {
+     "n": 4,
+     "id": "ru-pre-04-food-study-daily",
+     "raw": "Хлеб",
+     "meaning": "نان",
+     "track": "word"
+    },
+    {
+     "n": 7,
+     "id": "ru-pre-07-food-drinks",
+     "raw": "Хлеб",
+     "meaning": "نان",
+     "track": "word"
+    },
+    {
+     "n": 20,
+     "id": "ru-pre-20-questions-whose-yesno-count",
+     "raw": "Хлеб",
+     "meaning": "نان",
+     "track": "word"
+    },
+    {
+     "n": 30,
+     "id": "ru-pre-27-conv-food-shopping",
+     "raw": "хлеб",
+     "meaning": "نان",
+     "track": "phrase"
+    }
+   ]
+  },
+  {
+   "word": "кофе",
+   "lessons": [
+    {
+     "n": 7,
+     "id": "ru-pre-07-food-drinks",
+     "raw": "Ко́фе",
+     "meaning": "قهوه",
+     "track": "word"
+    },
+    {
+     "n": 22,
+     "id": "ru-pre-22-daily-likes-needs-wants",
+     "raw": "Ко́фе",
+     "meaning": "قهوه",
+     "track": "word"
+    },
+    {
+     "n": 30,
+     "id": "ru-pre-27-conv-food-shopping",
+     "raw": "Ко́фе",
+     "meaning": "قهوه",
+     "track": "phrase"
+    }
+   ]
+  },
+  {
+   "word": "стул",
+   "lessons": [
+    {
+     "n": 2,
+     "id": "ru-pre-02-i-you-this-that",
+     "raw": "Стул",
+     "meaning": "صندلی",
+     "track": "word"
+    },
+    {
+     "n": 3,
+     "id": "ru-pre-03-family-home",
+     "raw": "Стул",
+     "meaning": "صندلی",
+     "track": "word"
+    },
+    {
+     "n": 6,
+     "id": "ru-pre-06-people-objects",
+     "raw": "Стул",
+     "meaning": "صندلی",
+     "track": "word"
+    }
+   ]
+  },
+  {
+   "word": "суп",
+   "lessons": [
+    {
+     "n": 7,
+     "id": "ru-pre-07-food-drinks",
+     "raw": "Суп",
+     "meaning": "سوپ",
+     "track": "word"
+    },
+    {
+     "n": 23,
+     "id": "ru-pre-23-daily-descriptions",
+     "raw": "Суп",
+     "meaning": "سوپ",
+     "track": "word"
+    },
+    {
+     "n": 30,
+     "id": "ru-pre-27-conv-food-shopping",
+     "raw": "суп",
+     "meaning": "سوپ",
+     "track": "phrase"
+    }
+   ]
+  },
+  {
+   "word": "амир",
+   "lessons": [
+    {
+     "n": 21,
+     "id": "ru-pre-21-daily-identity-family-age",
+     "raw": "Ами́р",
+     "meaning": "امیر",
+     "track": "word"
+    },
+    {
+     "n": 27,
+     "id": "ru-pre-24-conv-greeting-intro",
+     "raw": "Ами́р",
+     "meaning": "امیر",
+     "track": "phrase"
+    }
+   ]
+  },
+  {
+   "word": "белый",
+   "lessons": [
+    {
+     "n": 8,
+     "id": "ru-pre-08-animals-colors",
+     "raw": "Бе́лый",
+     "meaning": "سفید",
+     "track": "word"
+    },
+    {
+     "n": 26,
+     "id": "ru-pre-31-more-descriptions",
+     "raw": "Бе́лый",
+     "meaning": "سفید",
+     "track": "word"
+    }
+   ]
+  },
+  {
+   "word": "большой",
+   "lessons": [
+    {
+     "n": 11,
+     "id": "ru-pre-11-adjectives",
+     "raw": "Большо́й",
+     "meaning": "بزرگ",
+     "track": "word"
+    },
+    {
+     "n": 16,
+     "id": "ru-pre-16-combos-adj-verb",
+     "raw": "Большо́й",
+     "meaning": "بزرگ",
+     "track": "word"
+    }
+   ]
+  },
+  {
+   "word": "где",
+   "lessons": [
+    {
+     "n": 19,
+     "id": "ru-pre-19-questions-basic",
+     "raw": "Где",
+     "meaning": "کجا",
+     "track": "word"
+    },
+    {
+     "n": 25,
+     "id": "ru-pre-30-question-words-2",
+     "raw": "Где",
+     "meaning": "کجا",
+     "track": "word"
+    }
+   ]
+  },
+  {
+   "word": "два",
+   "lessons": [
+    {
+     "n": 9,
+     "id": "ru-pre-09-numbers",
+     "raw": "два",
+     "meaning": "دو",
+     "track": "word"
+    },
+    {
+     "n": 15,
+     "id": "ru-pre-15-combos-pronoun-demo",
+     "raw": "Два",
+     "meaning": "دو",
+     "track": "word"
+    }
+   ]
+  },
+  {
+   "word": "день",
+   "lessons": [
+    {
+     "n": 4,
+     "id": "ru-pre-04-food-study-daily",
+     "raw": "День",
+     "meaning": "روز",
+     "track": "word"
+    },
+    {
+     "n": 16,
+     "id": "ru-pre-16-combos-adj-verb",
+     "raw": "День",
+     "meaning": "روز",
+     "track": "word"
+    }
+   ]
+  },
+  {
+   "word": "друг",
+   "lessons": [
+    {
+     "n": 6,
+     "id": "ru-pre-06-people-objects",
+     "raw": "Друг",
+     "meaning": "دوست",
+     "track": "word"
+    },
+    {
+     "n": 23,
+     "id": "ru-pre-23-daily-descriptions",
+     "raw": "Друг",
+     "meaning": "دوست",
+     "track": "word"
+    }
+   ]
+  },
+  {
+   "word": "зеленый",
+   "lessons": [
+    {
+     "n": 8,
+     "id": "ru-pre-08-animals-colors",
+     "raw": "Зелёный",
+     "meaning": "سبز",
+     "track": "word"
+    },
+    {
+     "n": 26,
+     "id": "ru-pre-31-more-descriptions",
+     "raw": "Зелёный",
+     "meaning": "سبز",
+     "track": "word"
+    }
+   ]
+  },
+  {
+   "word": "как",
+   "lessons": [
+    {
+     "n": 1,
+     "id": "ru-pre-01-hello",
+     "raw": "Как",
+     "meaning": "چطور؛ در پرسیدن حال",
+     "track": "phrase"
+    },
+    {
+     "n": 19,
+     "id": "ru-pre-19-questions-basic",
+     "raw": "Как",
+     "meaning": "چطور",
+     "track": "word"
+    }
+   ]
+  },
+  {
+   "word": "какой",
+   "lessons": [
+    {
+     "n": 19,
+     "id": "ru-pre-19-questions-basic",
+     "raw": "Како́й",
+     "meaning": "کدام / چه‌جور",
+     "track": "word"
+    },
+    {
+     "n": 25,
+     "id": "ru-pre-30-question-words-2",
+     "raw": "Како́й",
+     "meaning": "کدام / چه‌جور",
+     "track": "word"
+    }
+   ]
+  },
+  {
+   "word": "когда",
+   "lessons": [
+    {
+     "n": 19,
+     "id": "ru-pre-19-questions-basic",
+     "raw": "Когда́",
+     "meaning": "چه‌وقت",
+     "track": "word"
+    },
+    {
+     "n": 25,
+     "id": "ru-pre-30-question-words-2",
+     "raw": "Когда́",
+     "meaning": "چه‌وقت",
+     "track": "word"
+    }
+   ]
+  },
+  {
+   "word": "красный",
+   "lessons": [
+    {
+     "n": 8,
+     "id": "ru-pre-08-animals-colors",
+     "raw": "Кра́сный",
+     "meaning": "قرمز",
+     "track": "word"
+    },
+    {
+     "n": 26,
+     "id": "ru-pre-31-more-descriptions",
+     "raw": "Кра́сный",
+     "meaning": "قرمز",
+     "track": "word"
+    }
+   ]
+  },
+  {
+   "word": "кто",
+   "lessons": [
+    {
+     "n": 19,
+     "id": "ru-pre-19-questions-basic",
+     "raw": "Кто",
+     "meaning": "کی",
+     "track": "word"
+    },
+    {
+     "n": 25,
+     "id": "ru-pre-30-question-words-2",
+     "raw": "Кто",
+     "meaning": "کی",
+     "track": "word"
+    }
+   ]
+  },
+  {
+   "word": "мама",
+   "lessons": [
+    {
+     "n": 3,
+     "id": "ru-pre-03-family-home",
+     "raw": "Ма́ма",
+     "meaning": "مادر",
+     "track": "word"
+    },
+    {
+     "n": 5,
+     "id": "ru-pre-05-pronouns-family",
+     "raw": "Ма́ма",
+     "meaning": "مادر",
+     "track": "word"
+    }
+   ]
+  },
+  {
+   "word": "пожалуйста",
+   "lessons": [
+    {
+     "n": 1,
+     "id": "ru-pre-01-hello",
+     "raw": "Пожа́луйста",
+     "meaning": "خواهش می‌کنم؛ در درخواست: لطفاً",
+     "track": "phrase"
+    },
+    {
+     "n": 4,
+     "id": "ru-pre-04-food-study-daily",
+     "raw": "Пожа́луйста",
+     "meaning": "لطفاً / خواهش می‌کنم",
+     "track": "word"
+    }
+   ]
+  },
+  {
+   "word": "почему",
+   "lessons": [
+    {
+     "n": 19,
+     "id": "ru-pre-19-questions-basic",
+     "raw": "Почему́",
+     "meaning": "چرا",
+     "track": "word"
+    },
+    {
+     "n": 25,
+     "id": "ru-pre-30-question-words-2",
+     "raw": "Почему́",
+     "meaning": "چرا",
+     "track": "word"
+    }
+   ]
+  },
+  {
+   "word": "сахар",
+   "lessons": [
+    {
+     "n": 7,
+     "id": "ru-pre-07-food-drinks",
+     "raw": "Са́хар",
+     "meaning": "شکر",
+     "track": "word"
+    },
+    {
+     "n": 22,
+     "id": "ru-pre-22-daily-likes-needs-wants",
+     "raw": "Са́хар",
+     "meaning": "شکر",
+     "track": "word"
+    }
+   ]
+  },
+  {
+   "word": "семья",
+   "lessons": [
+    {
+     "n": 3,
+     "id": "ru-pre-03-family-home",
+     "raw": "Семья́",
+     "meaning": "خانواده",
+     "track": "word"
+    },
+    {
+     "n": 5,
+     "id": "ru-pre-05-pronouns-family",
+     "raw": "Семья́",
+     "meaning": "خانواده",
+     "track": "word"
+    }
+   ]
+  },
+  {
+   "word": "сестра",
+   "lessons": [
+    {
+     "n": 3,
+     "id": "ru-pre-03-family-home",
+     "raw": "Сестра́",
+     "meaning": "خواهر",
+     "track": "word"
+    },
+    {
+     "n": 5,
+     "id": "ru-pre-05-pronouns-family",
+     "raw": "Сестра́",
+     "meaning": "خواهر",
+     "track": "word"
+    }
+   ]
+  },
+  {
+   "word": "сколько",
+   "lessons": [
+    {
+     "n": 19,
+     "id": "ru-pre-19-questions-basic",
+     "raw": "Ско́лько",
+     "meaning": "چند / چقدر",
+     "track": "word"
+    },
+    {
+     "n": 25,
+     "id": "ru-pre-30-question-words-2",
+     "raw": "Ско́лько",
+     "meaning": "چند / چقدر",
+     "track": "word"
+    }
+   ]
+  },
+  {
+   "word": "сыр",
+   "lessons": [
+    {
+     "n": 7,
+     "id": "ru-pre-07-food-drinks",
+     "raw": "Сыр",
+     "meaning": "پنیر",
+     "track": "word"
+    },
+    {
+     "n": 30,
+     "id": "ru-pre-27-conv-food-shopping",
+     "raw": "сыр",
+     "meaning": "پنیر",
+     "track": "phrase"
+    }
+   ]
+  },
+  {
+   "word": "три",
+   "lessons": [
+    {
+     "n": 9,
+     "id": "ru-pre-09-numbers",
+     "raw": "Три",
+     "meaning": "سه",
+     "track": "word"
+    },
+    {
+     "n": 15,
+     "id": "ru-pre-15-combos-pronoun-demo",
+     "raw": "Три",
+     "meaning": "سه",
+     "track": "word"
+    }
+   ]
+  },
+  {
+   "word": "урок",
+   "lessons": [
+    {
+     "n": 4,
+     "id": "ru-pre-04-food-study-daily",
+     "raw": "уро́к",
+     "meaning": "درس",
+     "track": "word"
+    },
+    {
+     "n": 31,
+     "id": "ru-pre-28-conv-classroom",
+     "raw": "Уро́к",
+     "meaning": "درس",
+     "track": "phrase"
+    }
+   ]
+  },
+  {
+   "word": "хорошо",
+   "lessons": [
+    {
+     "n": 1,
+     "id": "ru-pre-01-hello",
+     "raw": "Хорошо́",
+     "meaning": "خوب؛ در پاسخ به احوال‌پرسی",
+     "track": "phrase"
+    },
+    {
+     "n": 4,
+     "id": "ru-pre-04-food-study-daily",
+     "raw": "Хорошо́",
+     "meaning": "خوب است / باشه (مشترک)",
+     "track": "word"
+    }
+   ]
+  },
+  {
+   "word": "человек",
+   "lessons": [
+    {
+     "n": 6,
+     "id": "ru-pre-06-people-objects",
+     "raw": "Челове́к",
+     "meaning": "آدم / شخص",
+     "track": "word"
+    },
+    {
+     "n": 23,
+     "id": "ru-pre-23-daily-descriptions",
+     "raw": "Челове́к",
+     "meaning": "آدم / شخص",
+     "track": "word"
+    }
+   ]
+  },
+  {
+   "word": "черный",
+   "lessons": [
+    {
+     "n": 8,
+     "id": "ru-pre-08-animals-colors",
+     "raw": "Чёрный",
+     "meaning": "سیاه",
+     "track": "word"
+    },
+    {
+     "n": 26,
+     "id": "ru-pre-31-more-descriptions",
+     "raw": "Чёрный",
+     "meaning": "سیاه",
+     "track": "word"
+    }
+   ]
+  },
+  {
+   "word": "что",
+   "lessons": [
+    {
+     "n": 19,
+     "id": "ru-pre-19-questions-basic",
+     "raw": "Что",
+     "meaning": "چی",
+     "track": "word"
+    },
+    {
+     "n": 25,
+     "id": "ru-pre-30-question-words-2",
+     "raw": "Что",
+     "meaning": "چی",
+     "track": "word"
+    }
+   ]
+  }
+ ],
+ "sentenceRepeats": [
+  {
+   "text": "Текст.",
+   "lessons": [
+    4,
+    12,
+    15,
+    16,
+    20,
+    22,
+    23
+   ]
+  },
+  {
+   "text": "Дом.",
+   "lessons": [
+    2,
+    3,
+    15,
+    16,
+    20
+   ]
+  },
+  {
+   "text": "Стол.",
+   "lessons": [
+    2,
+    3,
+    15,
+    16,
+    23
+   ]
+  },
+  {
+   "text": "Чай.",
+   "lessons": [
+    4,
+    7,
+    16,
+    20,
+    22
+   ]
+  },
+  {
+   "text": "Учи́тель.",
+   "lessons": [
+    6,
+    12,
+    15,
+    23,
+    26
+   ]
+  },
+  {
+   "text": "Ключ.",
+   "lessons": [
+    2,
+    6,
+    20,
+    22
+   ]
+  },
+  {
+   "text": "Класс.",
+   "lessons": [
+    2,
+    12,
+    16,
+    23
+   ]
+  },
+  {
+   "text": "Каранда́ш.",
+   "lessons": [
+    4,
+    12,
+    22,
+    23
+   ]
+  },
+  {
+   "text": "Но́вый.",
+   "lessons": [
+    11,
+    15,
+    16,
+    22
+   ]
+  },
+  {
+   "text": "Стул.",
+   "lessons": [
+    2,
+    3,
+    6
+   ]
+  },
+  {
+   "text": "Телефо́н.",
+   "lessons": [
+    2,
+    6,
+    22
+   ]
+  },
+  {
+   "text": "Па́па.",
+   "lessons": [
+    3,
+    5,
+    21
+   ]
+  },
+  {
+   "text": "Брат.",
+   "lessons": [
+    3,
+    5,
+    21
+   ]
+  },
+  {
+   "text": "Хлеб.",
+   "lessons": [
+    4,
+    7,
+    20
+   ]
+  },
+  {
+   "text": "Студе́нт.",
+   "lessons": [
+    6,
+    12,
+    15
+   ]
+  },
+  {
+   "text": "Пока́! Уви́димся!",
+   "lessons": [
+    13,
+    14,
+    27
+   ]
+  },
+  {
+   "text": "Спаси́бо. Пожа́луйста.",
+   "lessons": [
+    1,
+    14
+   ]
+  },
+  {
+   "text": "Нет, спаси́бо.",
+   "lessons": [
+    1,
+    14
+   ]
+  },
+  {
+   "text": "Ма́ма.",
+   "lessons": [
+    3,
+    5
+   ]
+  },
+  {
+   "text": "Сестра́.",
+   "lessons": [
+    3,
+    5
+   ]
+  },
+  {
+   "text": "Семья́.",
+   "lessons": [
+    3,
+    5
+   ]
+  },
+  {
+   "text": "Челове́к.",
+   "lessons": [
+    6,
+    23
+   ]
+  },
+  {
+   "text": "Друг.",
+   "lessons": [
+    6,
+    23
+   ]
+  },
+  {
+   "text": "Суп.",
+   "lessons": [
+    7,
+    23
+   ]
+  },
+  {
+   "text": "Са́хар.",
+   "lessons": [
+    7,
+    22
+   ]
+  },
+  {
+   "text": "Ко́фе.",
+   "lessons": [
+    7,
+    22
+   ]
+  },
+  {
+   "text": "Бе́лый.",
+   "lessons": [
+    8,
+    26
+   ]
+  },
+  {
+   "text": "Чёрный.",
+   "lessons": [
+    8,
+    26
+   ]
+  },
+  {
+   "text": "Кра́сный.",
+   "lessons": [
+    8,
+    26
+   ]
+  },
+  {
+   "text": "Зелёный.",
+   "lessons": [
+    8,
+    26
+   ]
+  },
+  {
+   "text": "Три.",
+   "lessons": [
+    9,
+    15
+   ]
+  },
+  {
+   "text": "Большо́й.",
+   "lessons": [
+    11,
+    16
+   ]
+  },
+  {
+   "text": "Что?",
+   "lessons": [
+    19,
+    25
+   ]
+  },
+  {
+   "text": "Кто?",
+   "lessons": [
+    19,
+    25
+   ]
+  },
+  {
+   "text": "Где?",
+   "lessons": [
+    19,
+    25
+   ]
+  },
+  {
+   "text": "Когда́?",
+   "lessons": [
+    19,
+    25
+   ]
+  },
+  {
+   "text": "Почему́?",
+   "lessons": [
+    19,
+    25
+   ]
+  },
+  {
+   "text": "Како́й?",
+   "lessons": [
+    19,
+    25
+   ]
+  },
+  {
+   "text": "Ско́лько?",
+   "lessons": [
+    19,
+    25
+   ]
+  }
+ ],
+ "dialogueRepeats": [
+  {
+   "text": "Спаси́бо!",
+   "lessons": [
+    4,
+    18,
+    29,
+    30
+   ]
+  },
+  {
+   "text": "Чай и́ли ко́фе?",
+   "lessons": [
+    7,
+    14
+   ]
+  },
+  {
+   "text": "Красный, зелёный.",
+   "lessons": [
+    8,
+    26
+   ]
+  },
+  {
+   "text": "Белый, чёрный.",
+   "lessons": [
+    8,
+    26
+   ]
+  },
+  {
+   "text": "Извини́те, я не понима́ю. Повтори́те, пожа́луйста.",
+   "lessons": [
+    14,
+    31
+   ]
+  },
+  {
+   "text": "Чай? Ко́фе?",
+   "lessons": [
+    14,
+    22
+   ]
+  },
+  {
+   "text": "Э́то твой дом?",
+   "lessons": [
+    15,
+    28
+   ]
+  }
+ ]
+}

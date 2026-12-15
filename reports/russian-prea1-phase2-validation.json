@@ -1,0 +1,45 @@
+{
+  "scope": "Russian Pre-A1 phase 2 only",
+  "date": "2026-12-12",
+  "lesson12": {
+    "beforeTokens": 12,
+    "afterTokens": 12,
+    "beforeNewSurfaceForms": [
+      "книга",
+      "доска",
+      "парта",
+      "ручка",
+      "тетрадь",
+      "мел",
+      "линейка",
+      "словарь"
+    ],
+    "afterNewSurfaceForms": [
+      "книга",
+      "доска",
+      "парта",
+      "ручка",
+      "тетрадь",
+      "мел",
+      "линейка",
+      "словарь"
+    ],
+    "targets": 10,
+    "microsteps": 8
+  },
+  "reading": {
+    "cards": 31,
+    "introducedLettersAndSigns": 32,
+    "persianAidInitiallyShown": 6,
+    "persianAidInitiallyHidden": 25,
+    "deferred": "ъ"
+  },
+  "webNativeSessionRestores": 186,
+  "wordLab": {
+    "ruCore": 111,
+    "ruCards": 1461,
+    "idsAndOrderPreserved": true
+  },
+  "otherLessonsUnchanged": true,
+  "limitations": "Native views, speech and storage boundaries are simulated. No real device audio, learner trial or CEFR certification."
+}
