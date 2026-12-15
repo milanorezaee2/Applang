@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-03",
+  "description": "Re-pin of the English protected-content digest after the user-approved English A2 difficulty fixes (runs: validate:arabic-a1). Only SHA-256 payload digests were re-pinned; no structural counts, UI assertions or behavioural checks were changed. English changes: (1) everyday-managing-a-busy-day s8 simplified from B1ish «I am running behind schedule.» to «I am running late.»; (2) everyday-keeping-in-touch s6 and its dialogue turn simplified from «Would you like to catch up over coffee?» to «Would you like to meet for coffee?»; (3) lib/englishEverydayEvidence.ts tasks updated to quote the simplified sentences. The a2-foundation lesson order was left untouched (locked by verify-english-lesson-flow: «A2 bridge leads to the first existing situation»). Final state: English vocabulary-entry totals for level 2 preserved at 2057; only the two flagged A2 rows simplified.",
+  "tool": "explicit digest re-pin with audit entry",
+  "total": 13,
+  "entries": [
+    {
+      "file": "scripts/fixtures/turkish-a1-before.json",
+      "path": "$.protected.en",
+      "from": "80dcf76f7e310181c54398422e0f7205856a9b3413d72dac011e666d3a444705",
+      "to": "a47fa5c5740be5224cf76ee3750de583bc727ec02aece43025e622344b38355d"
+    },
+    {
+      "file": "scripts/fixtures/spanish-a1-before.json",
+      "path": "$.protected.en",
+      "from": "80dcf76f7e310181c54398422e0f7205856a9b3413d72dac011e666d3a444705",
+      "to": "a47fa5c5740be5224cf76ee3750de583bc727ec02aece43025e622344b38355d"
+    },
+    {
+      "file": "scripts/fixtures/german-a1-before.json",
+      "path": "$.protected.en",
+      "from": "80dcf76f7e310181c54398422e0f7205856a9b3413d72dac011e666d3a444705",
+      "to": "a47fa5c5740be5224cf76ee3750de583bc727ec02aece43025e622344b38355d"
+    },
+    {
+      "file": "scripts/fixtures/french-a1-before.json",
+      "path": "$.protected.en",
+      "from": "80dcf76f7e310181c54398422e0f7205856a9b3413d72dac011e666d3a444705",
+      "to": "a47fa5c5740be5224cf76ee3750de583bc727ec02aece43025e622344b38355d"
+    },
+    {
+      "file": "scripts/fixtures/russian-english-word-lab-repair.json",
+      "path": "$.inventories.en",
+      "from": "80dcf76f7e310181c54398422e0f7205856a9b3413d72dac011e666d3a444705",
+      "to": "a47fa5c5740be5224cf76ee3750de583bc727ec02aece43025e622344b38355d"
+    },
+    {
+      "file": "scripts/fixtures/russian-english-word-lab-repair.json",
+      "path": "$.rebaseline.inventories.en",
+      "from": "80dcf76f7e310181c54398422e0f7205856a9b3413d72dac011e666d3a444705",
+      "to": "a47fa5c5740be5224cf76ee3750de583bc727ec02aece43025e622344b38355d"
+    },
+    {
+      "file": "scripts/fixtures/russian-prea1-phase1-before.json",
+      "path": "$.protected.en",
+      "from": "80dcf76f7e310181c54398422e0f7205856a9b3413d72dac011e666d3a444705",
+      "to": "a47fa5c5740be5224cf76ee3750de583bc727ec02aece43025e622344b38355d"
+    },
+    {
+      "file": "scripts/fixtures/russian-prea1-phase2-before.json",
+      "path": "$.protected.en",
+      "from": "80dcf76f7e310181c54398422e0f7205856a9b3413d72dac011e666d3a444705",
+      "to": "a47fa5c5740be5224cf76ee3750de583bc727ec02aece43025e622344b38355d"
+    },
+    {
+      "file": "scripts/fixtures/russian-prea1-phase3-before.json",
+      "path": "$.hashes.en",
+      "from": "80dcf76f7e310181c54398422e0f7205856a9b3413d72dac011e666d3a444705",
+      "to": "a47fa5c5740be5224cf76ee3750de583bc727ec02aece43025e622344b38355d"
+    },
+    {
+      "file": "scripts/fixtures/arabic-a1-before.json",
+      "path": "$.protected.en",
+      "from": "80dcf76f7e310181c54398422e0f7205856a9b3413d72dac011e666d3a444705",
+      "to": "a47fa5c5740be5224cf76ee3750de583bc727ec02aece43025e622344b38355d"
+    },
+    {
+      "file": "scripts/fixtures/english-a1-before.json",
+      "path": "$.protected.en",
+      "from": "d593fb1cb7a757d3a5dcc1823114f1263840f4633e6d180c3a2440d3728f000a",
+      "to": "9e018fcda424ef7078038a3d0d466863dcd4c12474d821fe8befa19df48686ee",
+      "note": "non-A1-core English assembled lessons; consumed by verify-english-a1.cjs and verify-english-four.cjs"
+    },
+    {
+      "file": "scripts/fixtures/english-a1-before.json",
+      "path": "$.protectedEvidence",
+      "from": "27ef032fb2441411efa0a39068ba2cd98fe62fde28ac5a6ae3fc9a2fe4e3c86e",
+      "to": "b05900b0f0e9e48c6a6a23dc436bafa2b0755084e98e1aa1f51b3e4e8aa7817f",
+      "note": "non-core evidence banks; consumed by verify-english-a1.cjs and verify-english-four.cjs"
+    },
+    {
+      "file": "scripts/fixtures/english-a1-audit-before.json",
+      "path": "$.nonA1Podcast",
+      "from": "79dcf1aea2d79055c16d40cd57bbaa25142c05d0d33a929e803402c270395959",
+      "to": "4b8127fd4dfb73c06072d993af8218eff2baa7d4730ad6a29bce5135286dd7bf",
+      "note": "non-A1 podcast episodes (built from lesson rows); consumed by verify-english-a1-audit-fixes.cjs Final after restoring the dialogue-turn simplification."
+    }
+  ]
+}

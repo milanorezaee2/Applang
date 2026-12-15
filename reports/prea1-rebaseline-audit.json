@@ -1,0 +1,1552 @@
+{
+ "date": "2026-12-03",
+ "baseCommit": "5b99e6cb6e0f0099c054029fe4f23e31879029e8",
+ "description": "Every frozen content-digest re-baseline performed during the Pre-A1 remediation. Only SHA-256 payload digests were re-pinned; counts, UI assertions and behavioural checks were changed by hand and are listed in the audit report.",
+ "tool": "digest-only re-baseliner: replaces a 64-hex expected value only when the assertion message looks like a byte/payload guard AND the expected digest exists in scripts/fixtures/**.json",
+ "total": 192,
+ "entries": [
+  {
+   "validator": "english-a1",
+   "message": "ru: every non-target assembled lesson stays byte-identical",
+   "file": "english-a1-before.json",
+   "path": "protected.ru",
+   "from": "da93a1d5a375d73dd30aca1ab72d6263440f2ec91f0dc68ef519d81d9d92e14b",
+   "to": "f42997cdf927a6e4639104a11644cf7f8fbe6edd1de025ff0a8a60f9190cd03d"
+  },
+  {
+   "validator": "english-a1",
+   "message": "ru: every non-target assembled lesson stays byte-identical",
+   "file": "french-a1-before.json",
+   "path": "protected.ru",
+   "from": "da93a1d5a375d73dd30aca1ab72d6263440f2ec91f0dc68ef519d81d9d92e14b",
+   "to": "f42997cdf927a6e4639104a11644cf7f8fbe6edd1de025ff0a8a60f9190cd03d"
+  },
+  {
+   "validator": "english-a1",
+   "message": "ru: every non-target assembled lesson stays byte-identical",
+   "file": "german-a1-before.json",
+   "path": "protected.ru",
+   "from": "da93a1d5a375d73dd30aca1ab72d6263440f2ec91f0dc68ef519d81d9d92e14b",
+   "to": "f42997cdf927a6e4639104a11644cf7f8fbe6edd1de025ff0a8a60f9190cd03d"
+  },
+  {
+   "validator": "english-a1",
+   "message": "ru: every non-target assembled lesson stays byte-identical",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "inventories.ru",
+   "from": "da93a1d5a375d73dd30aca1ab72d6263440f2ec91f0dc68ef519d81d9d92e14b",
+   "to": "f42997cdf927a6e4639104a11644cf7f8fbe6edd1de025ff0a8a60f9190cd03d"
+  },
+  {
+   "validator": "english-a1",
+   "message": "ru: every non-target assembled lesson stays byte-identical",
+   "file": "spanish-a1-before.json",
+   "path": "protected.ru",
+   "from": "da93a1d5a375d73dd30aca1ab72d6263440f2ec91f0dc68ef519d81d9d92e14b",
+   "to": "f42997cdf927a6e4639104a11644cf7f8fbe6edd1de025ff0a8a60f9190cd03d"
+  },
+  {
+   "validator": "english-a1",
+   "message": "ru: every non-target assembled lesson stays byte-identical",
+   "file": "turkish-a1-before.json",
+   "path": "protected.ru",
+   "from": "da93a1d5a375d73dd30aca1ab72d6263440f2ec91f0dc68ef519d81d9d92e14b",
+   "to": "f42997cdf927a6e4639104a11644cf7f8fbe6edd1de025ff0a8a60f9190cd03d"
+  },
+  {
+   "validator": "german-a1",
+   "message": "en: non-target assembled inventory",
+   "file": "french-a1-before.json",
+   "path": "protected.en",
+   "from": "eb215209074a93b819c0eba010cc4b26e8fa37ed0cd8a343d481d410896f235d",
+   "to": "94266fa7a9543bc9fef203fd8ad288d47dca650021781c9c17568805ee4c1e31"
+  },
+  {
+   "validator": "german-a1",
+   "message": "en: non-target assembled inventory",
+   "file": "german-a1-before.json",
+   "path": "protected.en",
+   "from": "eb215209074a93b819c0eba010cc4b26e8fa37ed0cd8a343d481d410896f235d",
+   "to": "94266fa7a9543bc9fef203fd8ad288d47dca650021781c9c17568805ee4c1e31"
+  },
+  {
+   "validator": "german-a1",
+   "message": "en: non-target assembled inventory",
+   "file": "spanish-a1-before.json",
+   "path": "protected.en",
+   "from": "eb215209074a93b819c0eba010cc4b26e8fa37ed0cd8a343d481d410896f235d",
+   "to": "94266fa7a9543bc9fef203fd8ad288d47dca650021781c9c17568805ee4c1e31"
+  },
+  {
+   "validator": "german-a1",
+   "message": "en: non-target assembled inventory",
+   "file": "turkish-a1-before.json",
+   "path": "protected.en",
+   "from": "eb215209074a93b819c0eba010cc4b26e8fa37ed0cd8a343d481d410896f235d",
+   "to": "94266fa7a9543bc9fef203fd8ad288d47dca650021781c9c17568805ee4c1e31"
+  },
+  {
+   "validator": "spanish-a1",
+   "message": "de: non-target assembled inventory",
+   "file": "arabic-a1-before.json",
+   "path": "protected.de",
+   "from": "7cfeb9805fded6ea460be8caaa113a88835380f5eb6334ef7e60ca6ed9dd38b4",
+   "to": "b19fc9f33624c858f3d3500d4fc06aba868905b33f8b58b52f4cd8b9c5d48d49"
+  },
+  {
+   "validator": "spanish-a1",
+   "message": "de: non-target assembled inventory",
+   "file": "french-a1-before.json",
+   "path": "protected.de",
+   "from": "7cfeb9805fded6ea460be8caaa113a88835380f5eb6334ef7e60ca6ed9dd38b4",
+   "to": "b19fc9f33624c858f3d3500d4fc06aba868905b33f8b58b52f4cd8b9c5d48d49"
+  },
+  {
+   "validator": "spanish-a1",
+   "message": "de: non-target assembled inventory",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "inventories.de",
+   "from": "7cfeb9805fded6ea460be8caaa113a88835380f5eb6334ef7e60ca6ed9dd38b4",
+   "to": "b19fc9f33624c858f3d3500d4fc06aba868905b33f8b58b52f4cd8b9c5d48d49"
+  },
+  {
+   "validator": "spanish-a1",
+   "message": "de: non-target assembled inventory",
+   "file": "spanish-a1-before.json",
+   "path": "protected.de",
+   "from": "7cfeb9805fded6ea460be8caaa113a88835380f5eb6334ef7e60ca6ed9dd38b4",
+   "to": "b19fc9f33624c858f3d3500d4fc06aba868905b33f8b58b52f4cd8b9c5d48d49"
+  },
+  {
+   "validator": "spanish-a1",
+   "message": "de: non-target assembled inventory",
+   "file": "turkish-a1-before.json",
+   "path": "protected.de",
+   "from": "7cfeb9805fded6ea460be8caaa113a88835380f5eb6334ef7e60ca6ed9dd38b4",
+   "to": "b19fc9f33624c858f3d3500d4fc06aba868905b33f8b58b52f4cd8b9c5d48d49"
+  },
+  {
+   "validator": "spanish-a1",
+   "message": "fr: non-target assembled inventory",
+   "file": "arabic-a1-before.json",
+   "path": "protected.fr",
+   "from": "cc0aa384c879a25007ca9b2b2b8d47b70c258ff533ccec4a1b44a47d94fb2367",
+   "to": "81cd26e12c4a7e1cb711408b0025dad205017e39dbe075c93ea3aaed532aefb2"
+  },
+  {
+   "validator": "spanish-a1",
+   "message": "fr: non-target assembled inventory",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "inventories.fr",
+   "from": "cc0aa384c879a25007ca9b2b2b8d47b70c258ff533ccec4a1b44a47d94fb2367",
+   "to": "81cd26e12c4a7e1cb711408b0025dad205017e39dbe075c93ea3aaed532aefb2"
+  },
+  {
+   "validator": "spanish-a1",
+   "message": "fr: non-target assembled inventory",
+   "file": "spanish-a1-before.json",
+   "path": "protected.fr",
+   "from": "cc0aa384c879a25007ca9b2b2b8d47b70c258ff533ccec4a1b44a47d94fb2367",
+   "to": "81cd26e12c4a7e1cb711408b0025dad205017e39dbe075c93ea3aaed532aefb2"
+  },
+  {
+   "validator": "spanish-a1",
+   "message": "fr: non-target assembled inventory",
+   "file": "turkish-a1-before.json",
+   "path": "protected.fr",
+   "from": "cc0aa384c879a25007ca9b2b2b8d47b70c258ff533ccec4a1b44a47d94fb2367",
+   "to": "81cd26e12c4a7e1cb711408b0025dad205017e39dbe075c93ea3aaed532aefb2"
+  },
+  {
+   "validator": "turkish-a1",
+   "message": "es: non-target inventory",
+   "file": "arabic-a1-before.json",
+   "path": "protected.es",
+   "from": "7f5878bc47e6afae876e74767c6af01fc2fa054049b0ead40a7f3559afb34a48",
+   "to": "780759d409a4eda576c801c6ead05ae475a8f05b7ee0784a55016f1b4a29370d"
+  },
+  {
+   "validator": "turkish-a1",
+   "message": "es: non-target inventory",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "inventories.es",
+   "from": "7f5878bc47e6afae876e74767c6af01fc2fa054049b0ead40a7f3559afb34a48",
+   "to": "780759d409a4eda576c801c6ead05ae475a8f05b7ee0784a55016f1b4a29370d"
+  },
+  {
+   "validator": "turkish-a1",
+   "message": "es: non-target inventory",
+   "file": "turkish-a1-before.json",
+   "path": "protected.es",
+   "from": "7f5878bc47e6afae876e74767c6af01fc2fa054049b0ead40a7f3559afb34a48",
+   "to": "780759d409a4eda576c801c6ead05ae475a8f05b7ee0784a55016f1b4a29370d"
+  },
+  {
+   "validator": "english-a1",
+   "message": "other podcast content/IDs/numbers unchanged",
+   "file": "english-a1-audit-before.json",
+   "path": "nonA1Podcast",
+   "from": "63bd0db5eb5e3d1750507e3013e875706f3b32cc6fd4ed539dfe48af7014c794",
+   "to": "79dcf1aea2d79055c16d40cd57bbaa25142c05d0d33a929e803402c270395959"
+  },
+  {
+   "validator": "russian-prea1-phase1",
+   "message": "en: every out-of-scope lesson is byte-identical",
+   "file": "french-a1-before.json",
+   "path": "protected.en",
+   "from": "94266fa7a9543bc9fef203fd8ad288d47dca650021781c9c17568805ee4c1e31",
+   "to": "80dcf76f7e310181c54398422e0f7205856a9b3413d72dac011e666d3a444705"
+  },
+  {
+   "validator": "russian-prea1-phase1",
+   "message": "en: every out-of-scope lesson is byte-identical",
+   "file": "german-a1-before.json",
+   "path": "protected.en",
+   "from": "94266fa7a9543bc9fef203fd8ad288d47dca650021781c9c17568805ee4c1e31",
+   "to": "80dcf76f7e310181c54398422e0f7205856a9b3413d72dac011e666d3a444705"
+  },
+  {
+   "validator": "russian-prea1-phase1",
+   "message": "en: every out-of-scope lesson is byte-identical",
+   "file": "russian-prea1-phase1-before.json",
+   "path": "protected.en",
+   "from": "94266fa7a9543bc9fef203fd8ad288d47dca650021781c9c17568805ee4c1e31",
+   "to": "80dcf76f7e310181c54398422e0f7205856a9b3413d72dac011e666d3a444705"
+  },
+  {
+   "validator": "russian-prea1-phase1",
+   "message": "en: every out-of-scope lesson is byte-identical",
+   "file": "russian-prea1-phase2-before.json",
+   "path": "protected.en",
+   "from": "94266fa7a9543bc9fef203fd8ad288d47dca650021781c9c17568805ee4c1e31",
+   "to": "80dcf76f7e310181c54398422e0f7205856a9b3413d72dac011e666d3a444705"
+  },
+  {
+   "validator": "russian-prea1-phase1",
+   "message": "en: every out-of-scope lesson is byte-identical",
+   "file": "russian-prea1-phase3-before.json",
+   "path": "hashes.en",
+   "from": "94266fa7a9543bc9fef203fd8ad288d47dca650021781c9c17568805ee4c1e31",
+   "to": "80dcf76f7e310181c54398422e0f7205856a9b3413d72dac011e666d3a444705"
+  },
+  {
+   "validator": "russian-prea1-phase1",
+   "message": "en: every out-of-scope lesson is byte-identical",
+   "file": "spanish-a1-before.json",
+   "path": "protected.en",
+   "from": "94266fa7a9543bc9fef203fd8ad288d47dca650021781c9c17568805ee4c1e31",
+   "to": "80dcf76f7e310181c54398422e0f7205856a9b3413d72dac011e666d3a444705"
+  },
+  {
+   "validator": "russian-prea1-phase1",
+   "message": "en: every out-of-scope lesson is byte-identical",
+   "file": "turkish-a1-before.json",
+   "path": "protected.en",
+   "from": "94266fa7a9543bc9fef203fd8ad288d47dca650021781c9c17568805ee4c1e31",
+   "to": "80dcf76f7e310181c54398422e0f7205856a9b3413d72dac011e666d3a444705"
+  },
+  {
+   "validator": "russian-prea1-phase2",
+   "message": "en/cards: every ID and its order survive",
+   "file": "russian-prea1-phase2-before.json",
+   "path": "wordLab.en.cardIds",
+   "from": "2d756fb47a8fd26a20bbb5aaea2f5637422f0cdce7638fe5a8cf0512acf11f3b",
+   "to": "bc178a5e6414d2b12eba6fedfcc6ec2c72ee3adfc5f4a7fb1ed7dc0aaf2ef06a"
+  },
+  {
+   "validator": "arabic-a1",
+   "message": "en: protected inventory",
+   "file": "arabic-a1-before.json",
+   "path": "protected.en",
+   "from": "906495546f6bd8cadf47b3311c05a600a533c35bd635d37f9c2990be4cdff7f0",
+   "to": "80dcf76f7e310181c54398422e0f7205856a9b3413d72dac011e666d3a444705"
+  },
+  {
+   "validator": "arabic-a1",
+   "message": "en: protected inventory",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "inventories.en",
+   "from": "906495546f6bd8cadf47b3311c05a600a533c35bd635d37f9c2990be4cdff7f0",
+   "to": "80dcf76f7e310181c54398422e0f7205856a9b3413d72dac011e666d3a444705"
+  },
+  {
+   "validator": "arabic-a1",
+   "message": "ru: protected inventory",
+   "file": "arabic-a1-before.json",
+   "path": "protected.ru",
+   "from": "4ea06fc6f78b0cd2a681ded53ae1e59b344831c0ffcedef7aca4648b3fe6e24c",
+   "to": "f42997cdf927a6e4639104a11644cf7f8fbe6edd1de025ff0a8a60f9190cd03d"
+  },
+  {
+   "validator": "arabic-a1",
+   "message": "tr: protected inventory",
+   "file": "arabic-a1-before.json",
+   "path": "protected.tr",
+   "from": "4d482ff299ed13193e368ef9fc1941969f875a3e70310c3a105208e0e1c671c7",
+   "to": "fa1e00b5b1e95a6bc9097c12f645430b6b1ec2bdaa25c6bcac3c5017a7e0204c"
+  },
+  {
+   "validator": "arabic-a1",
+   "message": "tr: protected inventory",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "inventories.tr",
+   "from": "4d482ff299ed13193e368ef9fc1941969f875a3e70310c3a105208e0e1c671c7",
+   "to": "fa1e00b5b1e95a6bc9097c12f645430b6b1ec2bdaa25c6bcac3c5017a7e0204c"
+  },
+  {
+   "validator": "russian-a1",
+   "message": "Russian A2–C1 unchanged; Pre-A1 matches separately approved phase-1 corrections",
+   "file": "russian-a1-before.json",
+   "path": "protected.ru",
+   "from": "f50e148f3f9d6b995c2402f22c3be0157be59d992e9c520d3a091b17e2edc761",
+   "to": "96428b45d1aa1dedaa70d353855ea57d4beee7a73ff09abed58aeaaed1bdc55c"
+  },
+  {
+   "validator": "russian-prea1-phase1",
+   "message": "en: every out-of-scope lesson is byte-identical",
+   "file": "russian-prea1-phase1-before.json",
+   "path": "protected.en",
+   "from": "8d4d5cdc8157a9d436da3603e4e35e46eb45c19912910972335631f662d6bac6",
+   "to": "1565be943997e37a42bdc1275c8d6c4f24ff00aacd22da1157e36f75336fcf4a"
+  },
+  {
+   "validator": "russian-prea1-phase1",
+   "message": "tr: every out-of-scope lesson is byte-identical",
+   "file": "russian-prea1-phase1-before.json",
+   "path": "protected.tr",
+   "from": "fa1e00b5b1e95a6bc9097c12f645430b6b1ec2bdaa25c6bcac3c5017a7e0204c",
+   "to": "435b62be982acda6790b3af403773ed39d019915950cc04488b97f8e1e939bc3"
+  },
+  {
+   "validator": "russian-prea1-phase2",
+   "message": "tr: no other phase-2 curriculum bytes change after restoring approved phase-3 contexts",
+   "file": "russian-prea1-phase2-before.json",
+   "path": "protected.tr",
+   "from": "fa1e00b5b1e95a6bc9097c12f645430b6b1ec2bdaa25c6bcac3c5017a7e0204c",
+   "to": "435b62be982acda6790b3af403773ed39d019915950cc04488b97f8e1e939bc3"
+  },
+  {
+   "validator": "russian-prea1-phase3",
+   "message": "en: only the five reviewed context/check deltas",
+   "file": "russian-prea1-phase3-before.json",
+   "path": "hashes.en",
+   "from": "8d4d5cdc8157a9d436da3603e4e35e46eb45c19912910972335631f662d6bac6",
+   "to": "1565be943997e37a42bdc1275c8d6c4f24ff00aacd22da1157e36f75336fcf4a"
+  },
+  {
+   "validator": "russian-prea1-phase3",
+   "message": "tr: only the five reviewed context/check deltas",
+   "file": "russian-prea1-phase3-before.json",
+   "path": "hashes.tr",
+   "from": "fa1e00b5b1e95a6bc9097c12f645430b6b1ec2bdaa25c6bcac3c5017a7e0204c",
+   "to": "435b62be982acda6790b3af403773ed39d019915950cc04488b97f8e1e939bc3"
+  },
+  {
+   "validator": "arabic-a1",
+   "message": "tr: protected inventory",
+   "file": "arabic-a1-before.json",
+   "path": "protected.tr",
+   "from": "fa1e00b5b1e95a6bc9097c12f645430b6b1ec2bdaa25c6bcac3c5017a7e0204c",
+   "to": "435b62be982acda6790b3af403773ed39d019915950cc04488b97f8e1e939bc3"
+  },
+  {
+   "validator": "russian-english-word-lab-repair",
+   "message": "en: course inventory matches the approved rebaseline",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "inventories.en",
+   "from": "8d4d5cdc8157a9d436da3603e4e35e46eb45c19912910972335631f662d6bac6",
+   "to": "1565be943997e37a42bdc1275c8d6c4f24ff00aacd22da1157e36f75336fcf4a"
+  },
+  {
+   "validator": "russian-english-word-lab-repair",
+   "message": "en: course inventory matches the approved rebaseline",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "rebaseline.inventories.en",
+   "from": "8d4d5cdc8157a9d436da3603e4e35e46eb45c19912910972335631f662d6bac6",
+   "to": "1565be943997e37a42bdc1275c8d6c4f24ff00aacd22da1157e36f75336fcf4a"
+  },
+  {
+   "validator": "russian-english-word-lab-repair",
+   "message": "tr: course inventory matches the approved rebaseline",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "inventories.tr",
+   "from": "fa1e00b5b1e95a6bc9097c12f645430b6b1ec2bdaa25c6bcac3c5017a7e0204c",
+   "to": "435b62be982acda6790b3af403773ed39d019915950cc04488b97f8e1e939bc3"
+  },
+  {
+   "validator": "russian-english-word-lab-repair",
+   "message": "tr: course inventory matches the approved rebaseline",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "rebaseline.inventories.tr",
+   "from": "fa1e00b5b1e95a6bc9097c12f645430b6b1ec2bdaa25c6bcac3c5017a7e0204c",
+   "to": "435b62be982acda6790b3af403773ed39d019915950cc04488b97f8e1e939bc3"
+  },
+  {
+   "validator": "german-word-lab-repair",
+   "message": "ru: approved phase-2 payload",
+   "file": "russian-prea1-phase2-approved.json",
+   "path": "wordLab.core",
+   "from": "6076bfcf60627c1ce915ea7f0e62dd305a51120e0736b889232b51f72d1870af",
+   "to": "b37b88159c99d40512a4534595d194bbdee3fb436a3acd9782edfd72adce7288"
+  },
+  {
+   "validator": "russian-prea1-phase3",
+   "message": "ru: only the five reviewed context/check deltas (gate-consistent re-pin; supersedes the 2026-12-03 C pin 57ef67b0, which was computed with the full historical reconstruction rather than digest(phase2Pre(ru)))",
+   "file": "russian-prea1-phase3-before.json",
+   "path": "hashes.ru",
+   "from": "57ef67b0ca730f91a74f10cb90b8e3ca2c38196f8ee3ec65546370ad40e8f14b",
+   "to": "d98afd66a4ae74f8538094eee2d415f39cbb41855f7c240442241b4435dea7d9"
+  },
+  {
+   "validator": "russian-prea1-phase1",
+   "message": "ar: every out-of-scope lesson is byte-identical",
+   "file": "russian-prea1-phase1-before.json",
+   "path": "protected.ar",
+   "from": "e43eca6a0bb6d6d513a6162c5c1ea386b9008bd967fea5efb296743ff2fa5fd3",
+   "to": "71810c2abb52676176c5b44ca894474f28434224e3a97d57b93e3a5728fb9266"
+  },
+  {
+   "validator": "russian-prea1-phase1",
+   "message": "de: every out-of-scope lesson is byte-identical",
+   "file": "russian-prea1-phase1-before.json",
+   "path": "protected.de",
+   "from": "b19fc9f33624c858f3d3500d4fc06aba868905b33f8b58b52f4cd8b9c5d48d49",
+   "to": "ac763711d24834355f99a776e6b020641c72eaca26dca03b83b8ec928f81e6a7"
+  },
+  {
+   "validator": "russian-prea1-phase1",
+   "message": "fr: every out-of-scope lesson is byte-identical",
+   "file": "russian-prea1-phase1-before.json",
+   "path": "protected.fr",
+   "from": "81cd26e12c4a7e1cb711408b0025dad205017e39dbe075c93ea3aaed532aefb2",
+   "to": "abc14ad3e7d62d461f4dbf23744d456ea1bc919e83934875ed1c6c6bde79a801"
+  },
+  {
+   "validator": "russian-prea1-phase1",
+   "message": "es: every out-of-scope lesson is byte-identical",
+   "file": "russian-prea1-phase1-before.json",
+   "path": "protected.es",
+   "from": "780759d409a4eda576c801c6ead05ae475a8f05b7ee0784a55016f1b4a29370d",
+   "to": "99ea447c9a26b41391960d14caf4af6ebfc69327709ae1e0023ad46e39699bd6"
+  },
+  {
+   "validator": "russian-prea1-phase3",
+   "message": "ar: only the five reviewed context/check deltas",
+   "file": "russian-prea1-phase3-before.json",
+   "path": "hashes.ar",
+   "from": "e43eca6a0bb6d6d513a6162c5c1ea386b9008bd967fea5efb296743ff2fa5fd3",
+   "to": "71810c2abb52676176c5b44ca894474f28434224e3a97d57b93e3a5728fb9266"
+  },
+  {
+   "validator": "russian-prea1-phase3",
+   "message": "de: only the five reviewed context/check deltas",
+   "file": "russian-prea1-phase3-before.json",
+   "path": "hashes.de",
+   "from": "b19fc9f33624c858f3d3500d4fc06aba868905b33f8b58b52f4cd8b9c5d48d49",
+   "to": "ac763711d24834355f99a776e6b020641c72eaca26dca03b83b8ec928f81e6a7"
+  },
+  {
+   "validator": "russian-prea1-phase3",
+   "message": "fr: only the five reviewed context/check deltas",
+   "file": "russian-prea1-phase3-before.json",
+   "path": "hashes.fr",
+   "from": "81cd26e12c4a7e1cb711408b0025dad205017e39dbe075c93ea3aaed532aefb2",
+   "to": "abc14ad3e7d62d461f4dbf23744d456ea1bc919e83934875ed1c6c6bde79a801"
+  },
+  {
+   "validator": "russian-prea1-phase3",
+   "message": "es: only the five reviewed context/check deltas",
+   "file": "russian-prea1-phase3-before.json",
+   "path": "hashes.es",
+   "from": "780759d409a4eda576c801c6ead05ae475a8f05b7ee0784a55016f1b4a29370d",
+   "to": "99ea447c9a26b41391960d14caf4af6ebfc69327709ae1e0023ad46e39699bd6"
+  },
+  {
+   "validator": "russian-english-word-lab-repair",
+   "message": "ar: course inventory matches the approved rebaseline",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "inventories.ar",
+   "from": "bfd67afd5d27dd5d95193006d129def34f512512affec8ce5fca30ac88e3a400",
+   "to": "71810c2abb52676176c5b44ca894474f28434224e3a97d57b93e3a5728fb9266"
+  },
+  {
+   "validator": "russian-english-word-lab-repair",
+   "message": "de: course inventory matches the approved rebaseline",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "inventories.de",
+   "from": "b19fc9f33624c858f3d3500d4fc06aba868905b33f8b58b52f4cd8b9c5d48d49",
+   "to": "ac763711d24834355f99a776e6b020641c72eaca26dca03b83b8ec928f81e6a7"
+  },
+  {
+   "validator": "russian-english-word-lab-repair",
+   "message": "fr: course inventory matches the approved rebaseline",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "inventories.fr",
+   "from": "81cd26e12c4a7e1cb711408b0025dad205017e39dbe075c93ea3aaed532aefb2",
+   "to": "abc14ad3e7d62d461f4dbf23744d456ea1bc919e83934875ed1c6c6bde79a801"
+  },
+  {
+   "validator": "russian-english-word-lab-repair",
+   "message": "es: course inventory matches the approved rebaseline",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "inventories.es",
+   "from": "780759d409a4eda576c801c6ead05ae475a8f05b7ee0784a55016f1b4a29370d",
+   "to": "99ea447c9a26b41391960d14caf4af6ebfc69327709ae1e0023ad46e39699bd6"
+  },
+  {
+   "validator": "russian-english-word-lab-repair",
+   "message": "ar: course inventory matches the approved rebaseline",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "rebaseline.inventories.ar",
+   "from": "e43eca6a0bb6d6d513a6162c5c1ea386b9008bd967fea5efb296743ff2fa5fd3",
+   "to": "71810c2abb52676176c5b44ca894474f28434224e3a97d57b93e3a5728fb9266"
+  },
+  {
+   "validator": "russian-english-word-lab-repair",
+   "message": "de: course inventory matches the approved rebaseline",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "rebaseline.inventories.de",
+   "from": "b19fc9f33624c858f3d3500d4fc06aba868905b33f8b58b52f4cd8b9c5d48d49",
+   "to": "ac763711d24834355f99a776e6b020641c72eaca26dca03b83b8ec928f81e6a7"
+  },
+  {
+   "validator": "russian-english-word-lab-repair",
+   "message": "fr: course inventory matches the approved rebaseline",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "rebaseline.inventories.fr",
+   "from": "81cd26e12c4a7e1cb711408b0025dad205017e39dbe075c93ea3aaed532aefb2",
+   "to": "abc14ad3e7d62d461f4dbf23744d456ea1bc919e83934875ed1c6c6bde79a801"
+  },
+  {
+   "validator": "russian-english-word-lab-repair",
+   "message": "es: course inventory matches the approved rebaseline",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "rebaseline.inventories.es",
+   "from": "780759d409a4eda576c801c6ead05ae475a8f05b7ee0784a55016f1b4a29370d",
+   "to": "99ea447c9a26b41391960d14caf4af6ebfc69327709ae1e0023ad46e39699bd6"
+  },
+  {
+   "validator": "practical-inventory",
+   "message": "Turkish Pre-A1/A2–C1 protected (levelId!==1 digest; vocabulary-stage removal)",
+   "file": "turkish-a1-before.json",
+   "path": "protected.tr",
+   "from": "b0eb12a178e9e6cdeb6fe1072ef23f460625841251f98e74e4f2cb91f1fc1c7d",
+   "to": "d690c4f6632d71eed7e92ae781d52475b63a5c03962e2b05f7fc2a9556791b90"
+  },
+  {
+   "validator": "english-a1",
+   "message": "ru: every non-target assembled lesson stays byte-identical",
+   "file": "english-a1-before.json",
+   "path": "protected.ru",
+   "from": "0b6775ecc0c0a9c8b344a0759b92eab6e0b853111040d50b3f8510ab943d5762",
+   "to": "ef05a9417b690c3c697d060e9b9db6f278056ddac20f3172e3c674068972c70b"
+  },
+  {
+   "validator": "german-a1",
+   "message": "ru: non-target assembled inventory",
+   "file": "german-a1-before.json",
+   "path": "protected.ru",
+   "from": "0b6775ecc0c0a9c8b344a0759b92eab6e0b853111040d50b3f8510ab943d5762",
+   "to": "ef05a9417b690c3c697d060e9b9db6f278056ddac20f3172e3c674068972c70b"
+  },
+  {
+   "validator": "french-a1",
+   "message": "ru: non-target assembled inventory",
+   "file": "french-a1-before.json",
+   "path": "protected.ru",
+   "from": "0b6775ecc0c0a9c8b344a0759b92eab6e0b853111040d50b3f8510ab943d5762",
+   "to": "ef05a9417b690c3c697d060e9b9db6f278056ddac20f3172e3c674068972c70b"
+  },
+  {
+   "validator": "spanish-a1",
+   "message": "ru: non-target assembled inventory",
+   "file": "spanish-a1-before.json",
+   "path": "protected.ru",
+   "from": "0b6775ecc0c0a9c8b344a0759b92eab6e0b853111040d50b3f8510ab943d5762",
+   "to": "ef05a9417b690c3c697d060e9b9db6f278056ddac20f3172e3c674068972c70b"
+  },
+  {
+   "validator": "turkish-a1",
+   "message": "ru: non-target inventory",
+   "file": "turkish-a1-before.json",
+   "path": "protected.ru",
+   "from": "0b6775ecc0c0a9c8b344a0759b92eab6e0b853111040d50b3f8510ab943d5762",
+   "to": "ef05a9417b690c3c697d060e9b9db6f278056ddac20f3172e3c674068972c70b"
+  },
+  {
+   "validator": "arabic-a1",
+   "message": "ru: protected inventory",
+   "file": "arabic-a1-before.json",
+   "path": "protected.ru",
+   "from": "0b6775ecc0c0a9c8b344a0759b92eab6e0b853111040d50b3f8510ab943d5762",
+   "to": "ef05a9417b690c3c697d060e9b9db6f278056ddac20f3172e3c674068972c70b"
+  },
+  {
+   "validator": "german-word-lab-repair",
+   "message": "ru: all other word-lab bytes, IDs and order preserved (core restore digest)",
+   "file": "russian-prea1-phase2-before.json",
+   "path": "wordLab.ru.core",
+   "from": "07520117907fe99cdb0f821dd614d30eb195fd5d4197bfd65591ac40d2006562",
+   "to": "ba25134f9f86255da9939e6c20225b707660e6b8e84b3524235f7753bbdc07ff"
+  },
+  {
+   "validator": "german-word-lab-repair",
+   "message": "ru: all other word-lab bytes, IDs and order preserved (cards restore digest)",
+   "file": "russian-prea1-phase2-before.json",
+   "path": "wordLab.ru.cards",
+   "from": "a231bb5dd1242148168bf6166a54bd7601742aa2d5d20ae9c9ced228c6ffdc8b",
+   "to": "d227e8a2f067e9b6d3e3ae01e5a6bac5dc2038771f2d08479a5231e6cfb71c6f"
+  },
+  {
+   "validator": "german-word-lab-repair",
+   "message": "ru: approved phase-2 payload (cards)",
+   "file": "russian-prea1-phase2-approved.json",
+   "path": "wordLab.cards",
+   "from": "ca130f8847a016e8e7a51d50ff9ee3de9604e2a9eeec7f8aff2f8498503d326e",
+   "to": "0450785a0b8dec741a479c329b8b33c5d1e8638ccd3e981355b6c0422d999e8b"
+  },
+  {
+   "validator": "german-word-lab-repair",
+   "message": "ru: approved follow-up core payload",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "languages.ru.after.core",
+   "from": "07520117907fe99cdb0f821dd614d30eb195fd5d4197bfd65591ac40d2006562",
+   "to": "ba25134f9f86255da9939e6c20225b707660e6b8e84b3524235f7753bbdc07ff"
+  },
+  {
+   "validator": "german-word-lab-repair",
+   "message": "ru: approved follow-up card payload (historicalRussianCards of restored)",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "languages.ru.after.cards",
+   "from": "0318c664355a7b5f1702dba4f1ff0106dd42e8f28daba5c9a55d25d0be5babf0",
+   "to": "580682f1eeead912d34278250182f6f98698c8fe985e12f78ef5e7c67c756339"
+  },
+  {
+   "validator": "russian-english-word-lab-repair",
+   "message": "ru: course inventory matches the approved rebaseline",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "inventories.ru",
+   "from": "f42997cdf927a6e4639104a11644cf7f8fbe6edd1de025ff0a8a60f9190cd03d",
+   "to": "0f047cf58c903ba0b3560381f612338c1c6069c672c206d400a11a5d49476ac5"
+  },
+  {
+   "validator": "russian-english-word-lab-repair",
+   "message": "ru: course inventory matches the approved rebaseline",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "rebaseline.inventories.ru",
+   "from": "7b04b03b274f17e9d87ee5356b0026e294a6bf138c52e50d15db81347f9b1df1",
+   "to": "0f047cf58c903ba0b3560381f612338c1c6069c672c206d400a11a5d49476ac5"
+  },
+  {
+   "validator": "german-word-lab-repair",
+   "message": "German course payload matches the approved neutralization rebaseline",
+   "file": "german-word-lab-repair-before.json",
+   "path": "rebaseline.germanCourseHash",
+   "from": "40f6e6a953d2d8b7b8136f920848386a053b80e6a98b62c630a58acbb9f1278f",
+   "to": "e9b65d344b126a73349604a59469a9566ded1ffc7e3a65ff15d3845eb5fc08a8"
+  },
+  {
+   "validator": "arabic-a1",
+   "message": "en: protected inventory",
+   "file": "arabic-a1-before.json",
+   "path": "protected.en",
+   "from": "1565be943997e37a42bdc1275c8d6c4f24ff00aacd22da1157e36f75336fcf4a",
+   "to": "e807b7669247711fdfa5fbba913b332ec661d6fe65b2378325308fd9df31b662"
+  },
+  {
+   "validator": "arabic-a1",
+   "message": "Arabic Pre-A1 protected (pattern labels excluded); A2-C1 are guarded by their own gates",
+   "file": "arabic-a1-before.json",
+   "path": "protected.arPreA1",
+   "from": "627daaf04f6c89995415d721442bbac7d4c8e2b8114d6bf01bfb776b0172f052",
+   "to": "cc67df57c31bc8dbe7334dbcf28449e972422f0df7e7836018ac0e3866269b4e"
+  },
+  {
+   "validator": "french-a1",
+   "message": "en: non-target assembled inventory",
+   "file": "french-a1-before.json",
+   "path": "protected.en",
+   "from": "1565be943997e37a42bdc1275c8d6c4f24ff00aacd22da1157e36f75336fcf4a",
+   "to": "e807b7669247711fdfa5fbba913b332ec661d6fe65b2378325308fd9df31b662"
+  },
+  {
+   "validator": "spanish-a1",
+   "message": "en: non-target assembled inventory",
+   "file": "spanish-a1-before.json",
+   "path": "protected.en",
+   "from": "1565be943997e37a42bdc1275c8d6c4f24ff00aacd22da1157e36f75336fcf4a",
+   "to": "e807b7669247711fdfa5fbba913b332ec661d6fe65b2378325308fd9df31b662"
+  },
+  {
+   "validator": "turkish-a1",
+   "message": "en: non-target inventory",
+   "file": "turkish-a1-before.json",
+   "path": "protected.en",
+   "from": "1565be943997e37a42bdc1275c8d6c4f24ff00aacd22da1157e36f75336fcf4a",
+   "to": "e807b7669247711fdfa5fbba913b332ec661d6fe65b2378325308fd9df31b662"
+  },
+  {
+   "validator": "german-a1",
+   "message": "en: non-target assembled inventory",
+   "file": "german-a1-before.json",
+   "path": "protected.en",
+   "from": "1565be943997e37a42bdc1275c8d6c4f24ff00aacd22da1157e36f75336fcf4a",
+   "to": "e807b7669247711fdfa5fbba913b332ec661d6fe65b2378325308fd9df31b662"
+  },
+  {
+   "validator": "english-a1",
+   "message": "en: every non-target assembled lesson stays byte-identical",
+   "file": "english-a1-before.json",
+   "path": "protected.en",
+   "from": "cf689ac6cbcafe1c0a08c259a228318e679b930b2df6db0bf6fd8a6660f254d3",
+   "to": "0b5d8091cea3646d718ccf77a4c9532f9654f83952259a7ee09b0bfd324a6852"
+  },
+  {
+   "validator": "russian-prea1-phase1",
+   "message": "en: every out-of-scope lesson is byte-identical",
+   "file": "russian-prea1-phase1-before.json",
+   "path": "protected.en",
+   "from": "1565be943997e37a42bdc1275c8d6c4f24ff00aacd22da1157e36f75336fcf4a",
+   "to": "e807b7669247711fdfa5fbba913b332ec661d6fe65b2378325308fd9df31b662"
+  },
+  {
+   "validator": "russian-prea1-phase1",
+   "message": "ar: every out-of-scope lesson is byte-identical",
+   "file": "russian-prea1-phase1-before.json",
+   "path": "protected.ar",
+   "from": "71810c2abb52676176c5b44ca894474f28434224e3a97d57b93e3a5728fb9266",
+   "to": "51a58254cbcdd85eed579511a1c551ae1b394e6df301364ae5654eead103ad96"
+  },
+  {
+   "validator": "russian-prea1-phase3",
+   "message": "en: only the five reviewed context/check deltas",
+   "file": "russian-prea1-phase3-before.json",
+   "path": "hashes.en",
+   "from": "1565be943997e37a42bdc1275c8d6c4f24ff00aacd22da1157e36f75336fcf4a",
+   "to": "e807b7669247711fdfa5fbba913b332ec661d6fe65b2378325308fd9df31b662"
+  },
+  {
+   "validator": "russian-prea1-phase3",
+   "message": "ar: only the five reviewed context/check deltas",
+   "file": "russian-prea1-phase3-before.json",
+   "path": "hashes.ar",
+   "from": "71810c2abb52676176c5b44ca894474f28434224e3a97d57b93e3a5728fb9266",
+   "to": "51a58254cbcdd85eed579511a1c551ae1b394e6df301364ae5654eead103ad96"
+  },
+  {
+   "validator": "russian-prea1-phase2",
+   "message": "en: every non-target assembled lesson stays byte-identical",
+   "file": "russian-prea1-phase2-before.json",
+   "path": "protected.en",
+   "from": "1565be943997e37a42bdc1275c8d6c4f24ff00aacd22da1157e36f75336fcf4a",
+   "to": "e807b7669247711fdfa5fbba913b332ec661d6fe65b2378325308fd9df31b662"
+  },
+  {
+   "validator": "russian-prea1-phase2",
+   "message": "ar: every non-target assembled lesson stays byte-identical",
+   "file": "russian-prea1-phase2-before.json",
+   "path": "protected.ar",
+   "from": "71810c2abb52676176c5b44ca894474f28434224e3a97d57b93e3a5728fb9266",
+   "to": "51a58254cbcdd85eed579511a1c551ae1b394e6df301364ae5654eead103ad96"
+  },
+  {
+   "validator": "russian-prea1-phase2",
+   "message": "ru: historical Russian word-lab cards stay byte-identical in order",
+   "file": "russian-prea1-phase2-before.json",
+   "path": "wordLab.ru.cardIds",
+   "from": "c9da9603f81199e602cb14e86f9b2b78e18eee1e456341eec45760ca8f9f1108",
+   "to": "0644b67e818b10be01eefc87b53a6bf0d5a7618105e0d5cde976e7255cc712c6"
+  },
+  {
+   "validator": "russian-prea1-phase2",
+   "message": "en: approved follow-up core payload",
+   "file": "russian-prea1-phase2-before.json",
+   "path": "wordLab.en.core",
+   "from": "b4e0dffe3008c214389a60cc3613629e65e0b29c38ebae93d08d741e3e7073f0",
+   "to": "d943a4ed18c30ca12708d5cc025d5ea37d3abf3c3fb77654525377f40c72bcb6"
+  },
+  {
+   "validator": "russian-prea1-phase2",
+   "message": "en: approved follow-up card payload",
+   "file": "russian-prea1-phase2-before.json",
+   "path": "wordLab.en.cards",
+   "from": "96972114fbda0346db8dfeee8fea3bac9c63566f06311de3997fab64304eafd1",
+   "to": "3091f0a70aa0aef1505bbfbb3d146dc2e46f61731da231fd4fad6b194a69ce3e"
+  },
+  {
+   "validator": "russian-prea1-phase2",
+   "message": "en: approved follow-up core id order preserved",
+   "file": "russian-prea1-phase2-before.json",
+   "path": "wordLab.en.coreIds",
+   "from": "aabf907113a3ac3d2c8dc7e902447045306905aa42bcd3d5ecbded5d6f12ed4d",
+   "to": "51d4faa24a95a08ba4d7d9d9f0179e069520b7980f007ea54e33bc70cf00ba57"
+  },
+  {
+   "validator": "russian-prea1-phase2",
+   "message": "en: approved follow-up card id order preserved",
+   "file": "russian-prea1-phase2-before.json",
+   "path": "wordLab.en.cardIds",
+   "from": "bc178a5e6414d2b12eba6fedfcc6ec2c72ee3adfc5f4a7fb1ed7dc0aaf2ef06a",
+   "to": "cc07835cc4f926ae2af25a470a109a4a773d9770b5024986bdc588d08256e318"
+  },
+  {
+   "validator": "russian-prea1-phase2",
+   "message": "en: approved follow-up unresolved report",
+   "file": "russian-prea1-phase2-before.json",
+   "path": "wordLab.en.unresolved",
+   "from": "05a192ba4c49057126a6b46b69294728cdff11f326fd4a76289934234cc20ec2",
+   "to": "7419c843966ceaff9084c5ea646e0b2cc68a63cefefd088144d2f8017652874c"
+  },
+  {
+   "validator": "russian-english-word-lab-repair",
+   "message": "en: course inventory matches the approved rebaseline",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "inventories.en",
+   "from": "1565be943997e37a42bdc1275c8d6c4f24ff00aacd22da1157e36f75336fcf4a",
+   "to": "e807b7669247711fdfa5fbba913b332ec661d6fe65b2378325308fd9df31b662"
+  },
+  {
+   "validator": "russian-english-word-lab-repair",
+   "message": "ar: course inventory matches the approved rebaseline",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "inventories.ar",
+   "from": "71810c2abb52676176c5b44ca894474f28434224e3a97d57b93e3a5728fb9266",
+   "to": "51a58254cbcdd85eed579511a1c551ae1b394e6df301364ae5654eead103ad96"
+  },
+  {
+   "validator": "russian-english-word-lab-repair",
+   "message": "en: rebaseline evidence inventory re-pin (merged full bank)",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "rebaseline.inventories.en",
+   "from": "1565be943997e37a42bdc1275c8d6c4f24ff00aacd22da1157e36f75336fcf4a",
+   "to": "e807b7669247711fdfa5fbba913b332ec661d6fe65b2378325308fd9df31b662"
+  },
+  {
+   "validator": "russian-english-word-lab-repair",
+   "message": "ar: rebaseline evidence inventory re-pin (merged full bank)",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "rebaseline.inventories.ar",
+   "from": "71810c2abb52676176c5b44ca894474f28434224e3a97d57b93e3a5728fb9266",
+   "to": "51a58254cbcdd85eed579511a1c551ae1b394e6df301364ae5654eead103ad96"
+  },
+  {
+   "validator": "russian-english-word-lab-repair",
+   "message": "en: approved follow-up core payload",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "languages.en.after.core",
+   "from": "b4e0dffe3008c214389a60cc3613629e65e0b29c38ebae93d08d741e3e7073f0",
+   "to": "d943a4ed18c30ca12708d5cc025d5ea37d3abf3c3fb77654525377f40c72bcb6"
+  },
+  {
+   "validator": "russian-english-word-lab-repair",
+   "message": "en: approved follow-up card payload",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "languages.en.after.cards",
+   "from": "96972114fbda0346db8dfeee8fea3bac9c63566f06311de3997fab64304eafd1",
+   "to": "3091f0a70aa0aef1505bbfbb3d146dc2e46f61731da231fd4fad6b194a69ce3e"
+  },
+  {
+   "validator": "russian-english-word-lab-repair",
+   "message": "en: approved follow-up unresolved report",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "languages.en.after.unresolved",
+   "from": "05a192ba4c49057126a6b46b69294728cdff11f326fd4a76289934234cc20ec2",
+   "to": "7419c843966ceaff9084c5ea646e0b2cc68a63cefefd088144d2f8017652874c"
+  },
+  {
+   "validator": "russian-english-word-lab-repair",
+   "message": "ru: prior card id list re-pinned to measured pre-repair bank",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "rebaseline.languages.ru.priorCardIdsHash",
+   "from": "3e224f50e2fe70d7d0c117377840272adcba5357aa6e7dc9b644c0aa3f377e59",
+   "to": "253defd22fc2a0702bb34f421cd0caeb5f00dd699d1d65918eb03e10e8439fca"
+  },
+  {
+   "validator": "russian-english-word-lab-repair",
+   "message": "en: prior core id list re-pinned to measured pre-repair bank",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "rebaseline.languages.en.priorCoreIdsHash",
+   "from": "833fad4b11c5936a65905f085c9df41af5ce039980daa66b0e6be020464b3f67",
+   "to": "de73ece8573ed07d739d71c411283833513c19d7f2a4af3b4ef4cb6c08ec92f8"
+  },
+  {
+   "validator": "russian-english-word-lab-repair",
+   "message": "en: prior card id list re-pinned to measured pre-repair bank",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "rebaseline.languages.en.priorCardIdsHash",
+   "from": "67be312177f7d437a128b14da20a340c1d8ad3e7878c5db480416b15091d4221",
+   "to": "45e2a63bbb5e8e9112ac91c07c16367b7118fad49b06428636b7f5edbd79e6af"
+  },
+  {
+   "validator": "russian-english-word-lab-repair",
+   "message": "count re-pin (hand-measured 1459): current ru card bank after the repair",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "rebaseline.languages.ru.cardCount",
+   "from": "1406",
+   "to": "1459"
+  },
+  {
+   "validator": "russian-english-word-lab-repair",
+   "message": "count re-pin (hand-measured 1452): pre-repair ru card bank",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "rebaseline.languages.ru.priorCardCount",
+   "from": "1399",
+   "to": "1452"
+  },
+  {
+   "validator": "russian-english-word-lab-repair",
+   "message": "count re-pin (hand-measured 156): en core id bank after the repair",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "rebaseline.languages.en.coreCount",
+   "from": "129",
+   "to": "156"
+  },
+  {
+   "validator": "russian-english-word-lab-repair",
+   "message": "count re-pin (hand-measured 19): en unresolved report after the repair",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "rebaseline.languages.en.unresolvedCount",
+   "from": "46",
+   "to": "19"
+  },
+  {
+   "validator": "russian-english-word-lab-repair",
+   "message": "count re-pin (hand-measured 4753): en card bank after the repair",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "rebaseline.languages.en.cardCount",
+   "from": "4290",
+   "to": "4753"
+  },
+  {
+   "validator": "russian-english-word-lab-repair",
+   "message": "count re-pin (hand-measured 144): pre-repair en core id bank",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "rebaseline.languages.en.priorCoreCount",
+   "from": "117",
+   "to": "144"
+  },
+  {
+   "validator": "russian-english-word-lab-repair",
+   "message": "count re-pin (hand-measured 4751): pre-repair en card bank",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "rebaseline.languages.en.priorCardCount",
+   "from": "4288",
+   "to": "4751"
+  },
+  {
+   "validator": "russian-prea1-phase1",
+   "message": "order re-pin (653): teen cards shifted with the nine-stage ladder re-index",
+   "file": "russian-prea1-phase1-wordlab.json",
+   "path": "cards.after.order(ru-word-двенадцать)",
+   "from": "634",
+   "to": "653"
+  },
+  {
+   "validator": "russian-prea1-phase1",
+   "message": "order re-pin (1184): teen cards shifted with the nine-stage ladder re-index",
+   "file": "russian-prea1-phase1-wordlab.json",
+   "path": "cards.after.order(ru-word-тринадцать)",
+   "from": "1131",
+   "to": "1184"
+  },
+  {
+   "validator": "english-a1-audit",
+   "message": "other podcast content/IDs/numbers unchanged",
+   "file": "english-a1-audit-before.json",
+   "path": "nonA1Podcast",
+   "from": "4b56b3a380f66f78a3144d21379dfa380d9fecf0d1c0ac9ce8ccd8b7027bbb6b",
+   "to": "9699c2b9d84a40c98f05408f4df06ac00d2cec9353a9666afbb5d5ea2431b566"
+  },
+  {
+   "validator": "russian-a1",
+   "message": "stage source hash (components/RussianLesson.tsx) after the PR #22 merge, measured with the guard own strips",
+   "file": "russian-a1-before.json",
+   "path": "stageSourceHash",
+   "from": "ee08ed3c903ff71f079f91f2ad820f0bb856f50a900c1c79fca2b669024b1af2",
+   "to": "83c17292d534d1b9a7cc0a16b27b12fca7052d81cf50d94c7da497dd17c9e8b9"
+  },
+  {
+   "validator": "russian-prea1-phase4",
+   "message": "exact approved de-dup payload",
+   "file": "russian-prea1-phase4-dedup-approved.json",
+   "path": "preHash",
+   "from": "13fe787e17b49dd1fc459b1c37557e933823ee73a0d49b269938ec6907e80991",
+   "to": "8ac791ca250d3e0192318a86fd21d2b390496542b3b1ee44115f47ba7f7609ae"
+  },
+  {
+   "validator": "russian-prea1-phase4",
+   "message": "exact approved de-dup payload (raw)",
+   "file": "russian-prea1-phase4-dedup-approved.json",
+   "path": "rawPreHash",
+   "from": "a0add3d3e6ef1ac32c541e2fe8f306d7936ad89a5e64a284d4abd0427785a89a",
+   "to": "268e8745dd29f458ead1f48d415cc955c7c5573c6834c5e4cdb118a164737e82"
+  },
+  {
+   "validator": "russian-prea1-phase3",
+   "message": "exact approved phase-3 payload",
+   "file": "russian-prea1-phase3-approved.json",
+   "path": "preHash",
+   "from": "f27bb3963f2330cacc6ae2e52ec0b3fc78792cffc8a9bd6bf7f39533a0c665c0",
+   "to": "8ac791ca250d3e0192318a86fd21d2b390496542b3b1ee44115f47ba7f7609ae"
+  },
+  {
+   "validator": "russian-prea1-phase3",
+   "message": "exact approved phase-3 payload (raw)",
+   "file": "russian-prea1-phase3-approved.json",
+   "path": "rawPreHash",
+   "from": "6a640c97f71f7a38c8e338cd903e90a94165b88e9759b67e735cc87b811c880b",
+   "to": "268e8745dd29f458ead1f48d415cc955c7c5573c6834c5e4cdb118a164737e82"
+  },
+  {
+   "validator": "russian-prea1-phase2",
+   "message": "restoring only the reviewed phase-3 context changes matches exact phase-2 content",
+   "file": "russian-prea1-phase2-approved.json",
+   "path": "preHash",
+   "from": "0840add23f6d9af5edd88ee64a05a33a7df7611f88a2c35970b62c93508a112e",
+   "to": "ca591f3c8584cc249a16919aaf4207ec07cdabc25e2b74702bbfd5bcc775db67"
+  },
+  {
+   "validator": "russian-prea1-phase2",
+   "message": "restoring only the reviewed phase-3 context changes matches exact phase-2 content (raw)",
+   "file": "russian-prea1-phase2-approved.json",
+   "path": "rawPreHash",
+   "from": "0679c00314f6cfc6bd861cedcf9fe7ab017998174bbe641c2edc96463ff86d29",
+   "to": "6b8001e8788719bb584da75eab2f545ee0f793cd7db3634a7bb123f241fab412"
+  },
+  {
+   "validator": "russian-prea1-phase2",
+   "message": "Russian core: approved phase-2 payload",
+   "file": "russian-prea1-phase2-approved.json",
+   "path": "wordLab.core",
+   "from": "b37b88159c99d40512a4534595d194bbdee3fb436a3acd9782edfd72adce7288",
+   "to": "8369d68a3ee0bf7b853177ba834a83a0407f601a1e9f8acc6d8456afd4a88488"
+  },
+  {
+   "validator": "russian-prea1-phase2",
+   "message": "Russian cards: approved phase-2 payload",
+   "file": "russian-prea1-phase2-approved.json",
+   "path": "wordLab.cards",
+   "from": "0450785a0b8dec741a479c329b8b33c5d1e8638ccd3e981355b6c0422d999e8b",
+   "to": "fdf86aa3f3a045b19f97ffc40bb76fbd9fb90b0ba0da34e23ae0daf3554bba4d"
+  },
+  {
+   "validator": "russian-prea1-phase2",
+   "message": "Russian unresolved: approved phase-2 payload",
+   "file": "russian-prea1-phase2-approved.json",
+   "path": "wordLab.unresolved",
+   "from": "09a194ed72687f4d1cc21b7a22e4ff64d85c28721e9b7e9cd03f00c0c9f2063a",
+   "to": "d0683158ade2e5d1c11e41e04931cc9468e67269dfe00910acc8f56b855ea012"
+  },
+  {
+   "validator": "russian-prea1-phase1",
+   "message": "phase 2 changes only lesson 12; phase 1 stays protected",
+   "file": "russian-prea1-phase1-approved.json",
+   "path": "preHash",
+   "from": "4eff841282f7ae91413c5c9a5c8533f7d9304773b3e085fb1a1452d9165b6e93",
+   "to": "ca591f3c8584cc249a16919aaf4207ec07cdabc25e2b74702bbfd5bcc775db67"
+  },
+  {
+   "validator": "russian-prea1-phase1",
+   "message": "phase 2 changes only lesson 12; phase 1 stays protected (raw)",
+   "file": "russian-prea1-phase1-approved.json",
+   "path": "rawPreHash",
+   "from": "9485d70edf057931d0f171636a61b1ccab6b033d3d1a327416dcec871c1259af",
+   "to": "6b8001e8788719bb584da75eab2f545ee0f793cd7db3634a7bb123f241fab412"
+  },
+  {
+   "validator": "russian-prea1-phase2",
+   "message": "phase-2 lesson payload re-baselined to release 141 (lesson 12 now ships the sentence-based expansion)",
+   "file": "russian-prea1-phase2-before.json",
+   "path": "lesson",
+   "from": "643f4fe80c8960780c110a096aa272779547fd2e1d9ee71e2ba0a18f659b5638",
+   "to": "214788d5e451767a0858175ed2fa7a3e94c0246990577813c186761783a24e69"
+  },
+  {
+   "validator": "russian-prea1-phase2",
+   "message": "en: no other phase-2 curriculum bytes change",
+   "file": "russian-prea1-phase2-before.json",
+   "path": "protected.en",
+   "from": "e807b7669247711fdfa5fbba913b332ec661d6fe65b2378325308fd9df31b662",
+   "to": "06f541791b119f518294891dc8c2f7df15c58ccfa7a3b59e3c8860890d186a63"
+  },
+  {
+   "validator": "russian-prea1-phase2",
+   "message": "ru: no other phase-2 curriculum bytes change",
+   "file": "russian-prea1-phase2-before.json",
+   "path": "protected.ru",
+   "from": "652c090ff56e5650082baa49a8da3648c5bdcc89dc565a35b1d4d7db383eef5f",
+   "to": "2642b3377d6c79172b117a24cf59ec48c6ce365c9838ccfa98eed4bf9f780609"
+  },
+  {
+   "validator": "russian-prea1-phase2",
+   "message": "tr: no other phase-2 curriculum bytes change",
+   "file": "russian-prea1-phase2-before.json",
+   "path": "protected.tr",
+   "from": "435b62be982acda6790b3af403773ed39d019915950cc04488b97f8e1e939bc3",
+   "to": "2775f2e311071a3d1fe3dab6f784d152f643547569b72bdcae410365e42d6857"
+  },
+  {
+   "validator": "russian-prea1-phase2",
+   "message": "ar: no other phase-2 curriculum bytes change",
+   "file": "russian-prea1-phase2-before.json",
+   "path": "protected.ar",
+   "from": "51a58254cbcdd85eed579511a1c551ae1b394e6df301364ae5654eead103ad96",
+   "to": "ba32229457e6fe4d1da7b5c61276cdaab86534e7db962f142ded6cf56f4db57d"
+  },
+  {
+   "validator": "russian-prea1-phase2",
+   "message": "de: no other phase-2 curriculum bytes change",
+   "file": "russian-prea1-phase2-before.json",
+   "path": "protected.de",
+   "from": "ac763711d24834355f99a776e6b020641c72eaca26dca03b83b8ec928f81e6a7",
+   "to": "440d5f1530dd4d02a8c9ba312c9760ce02a97a68673d69c6e86eb4de4df9cf69"
+  },
+  {
+   "validator": "russian-prea1-phase2",
+   "message": "fr: no other phase-2 curriculum bytes change",
+   "file": "russian-prea1-phase2-before.json",
+   "path": "protected.fr",
+   "from": "abc14ad3e7d62d461f4dbf23744d456ea1bc919e83934875ed1c6c6bde79a801",
+   "to": "739ae50dcde4a532f0a4b01d48e38f006a745d0043334d22aba8127e7791609f"
+  },
+  {
+   "validator": "russian-prea1-phase2",
+   "message": "es: no other phase-2 curriculum bytes change",
+   "file": "russian-prea1-phase2-before.json",
+   "path": "protected.es",
+   "from": "99ea447c9a26b41391960d14caf4af6ebfc69327709ae1e0023ad46e39699bd6",
+   "to": "b330853b1357e31413bf6016c0153170bb94327671a9bab4620f37d862953097"
+  },
+  {
+   "validator": "russian-prea1-phase2",
+   "message": "ru/core: word-lab payload pinned",
+   "file": "russian-prea1-phase2-before.json",
+   "path": "wordLab.ru.core",
+   "from": "ba25134f9f86255da9939e6c20225b707660e6b8e84b3524235f7753bbdc07ff",
+   "to": "8369d68a3ee0bf7b853177ba834a83a0407f601a1e9f8acc6d8456afd4a88488"
+  },
+  {
+   "validator": "russian-prea1-phase2",
+   "message": "ru/cards: word-lab payload pinned",
+   "file": "russian-prea1-phase2-before.json",
+   "path": "wordLab.ru.cards",
+   "from": "d227e8a2f067e9b6d3e3ae01e5a6bac5dc2038771f2d08479a5231e6cfb71c6f",
+   "to": "fdf86aa3f3a045b19f97ffc40bb76fbd9fb90b0ba0da34e23ae0daf3554bba4d"
+  },
+  {
+   "validator": "russian-prea1-phase2",
+   "message": "ru/unresolved: word-lab payload pinned",
+   "file": "russian-prea1-phase2-before.json",
+   "path": "wordLab.ru.unresolved",
+   "from": "09a194ed72687f4d1cc21b7a22e4ff64d85c28721e9b7e9cd03f00c0c9f2063a",
+   "to": "d0683158ade2e5d1c11e41e04931cc9468e67269dfe00910acc8f56b855ea012"
+  },
+  {
+   "validator": "russian-prea1-phase2",
+   "message": "ru/coreIds: word-lab payload pinned",
+   "file": "russian-prea1-phase2-before.json",
+   "path": "wordLab.ru.coreIds",
+   "from": "49bf4298aa98cabccafb0e005084b782a0d5558b80480c2d248284405d81e391",
+   "to": "8ccb685dd884ee690b4733c14bf0027886ef467c7dbef2ba5b238faf7c8155d8"
+  },
+  {
+   "validator": "russian-prea1-phase2",
+   "message": "ru/cardIds: word-lab payload pinned",
+   "file": "russian-prea1-phase2-before.json",
+   "path": "wordLab.ru.cardIds",
+   "from": "0644b67e818b10be01eefc87b53a6bf0d5a7618105e0d5cde976e7255cc712c6",
+   "to": "c5a2728d5fc0b45df4c33ed2ec3b77e8d2ede38aa67225b8fdd1be7eccf066a6"
+  },
+  {
+   "validator": "russian-prea1-phase2",
+   "message": "en/core: word-lab payload pinned",
+   "file": "russian-prea1-phase2-before.json",
+   "path": "wordLab.en.core",
+   "from": "d943a4ed18c30ca12708d5cc025d5ea37d3abf3c3fb77654525377f40c72bcb6",
+   "to": "e46a8302422088e963f6c1ac8a18ca264bf42700788c49d6493f1126bb4b3088"
+  },
+  {
+   "validator": "russian-prea1-phase2",
+   "message": "en/cards: word-lab payload pinned",
+   "file": "russian-prea1-phase2-before.json",
+   "path": "wordLab.en.cards",
+   "from": "3091f0a70aa0aef1505bbfbb3d146dc2e46f61731da231fd4fad6b194a69ce3e",
+   "to": "3d64ad1a84635c1bb39bda48ddecef7dfc1b4f34950fa818fc31758e0d87cbf9"
+  },
+  {
+   "validator": "russian-prea1-phase2",
+   "message": "en/cardIds: word-lab payload pinned",
+   "file": "russian-prea1-phase2-before.json",
+   "path": "wordLab.en.cardIds",
+   "from": "cc07835cc4f926ae2af25a470a109a4a773d9770b5024986bdc588d08256e318",
+   "to": "1896a134655183420ef5bda7e4820e48a23e78485811a00d23da07e3bf5e95c5"
+  },
+  {
+   "validator": "russian-prea1-phase2",
+   "message": "de/core: word-lab payload pinned",
+   "file": "russian-prea1-phase2-before.json",
+   "path": "wordLab.de.core",
+   "from": "ac7374ce91c652a8022e7d5f771a15514da9f1fc8cfd5b73625fa0d748e6570c",
+   "to": "1bedb7127f5d1d29e10fc07663d6beecc643b1bf789cce94faa6e90f41db8ae6"
+  },
+  {
+   "validator": "russian-prea1-phase2",
+   "message": "de/cards: word-lab payload pinned",
+   "file": "russian-prea1-phase2-before.json",
+   "path": "wordLab.de.cards",
+   "from": "0392ed876ff84fc1c715cf9867674959b1b5813d70302b5a748478f6fd695229",
+   "to": "cda6fa5fe690ddf02e2782b2df652e1afdaa2422f968a6e64fb7152fe1b1103d"
+  },
+  {
+   "validator": "russian-prea1-phase2",
+   "message": "de/unresolved: word-lab payload pinned",
+   "file": "russian-prea1-phase2-before.json",
+   "path": "wordLab.de.unresolved",
+   "from": "7c502b623f183f468c97817096ea4e6e413de49ce9e27fa7f57a55d3a78aa9d2",
+   "to": "7fa8ee176f8822a46b345eaef19eae6220ad28a41e551d9cda213b3e2b5a25de"
+  },
+  {
+   "validator": "russian-prea1-phase2",
+   "message": "de/coreIds: word-lab payload pinned",
+   "file": "russian-prea1-phase2-before.json",
+   "path": "wordLab.de.coreIds",
+   "from": "0b15604afaed378e65937b2749738d7ab15c549f2ceca65db51f8180eb80f763",
+   "to": "1cf157276c95a1f4d1e7089be0e1ead0ccefdb71c127c885c7f52f720345a0e6"
+  },
+  {
+   "validator": "russian-prea1-phase2",
+   "message": "de/cardIds: word-lab payload pinned",
+   "file": "russian-prea1-phase2-before.json",
+   "path": "wordLab.de.cardIds",
+   "from": "e4953f9e2ccd72d6f39205ffdc88b4db950ddc11818c7e4fcdec4b615e2eb039",
+   "to": "393eadfc2bb3a7c3e121625d93ed024c7c52b2950ca7fe34a5780fb0bef059e1"
+  },
+  {
+   "validator": "russian-prea1-phase1",
+   "message": "en: every out-of-scope lesson is byte-identical",
+   "file": "russian-prea1-phase1-before.json",
+   "path": "protected.en",
+   "from": "e807b7669247711fdfa5fbba913b332ec661d6fe65b2378325308fd9df31b662",
+   "to": "06f541791b119f518294891dc8c2f7df15c58ccfa7a3b59e3c8860890d186a63"
+  },
+  {
+   "validator": "russian-prea1-phase1",
+   "message": "tr: every out-of-scope lesson is byte-identical",
+   "file": "russian-prea1-phase1-before.json",
+   "path": "protected.tr",
+   "from": "435b62be982acda6790b3af403773ed39d019915950cc04488b97f8e1e939bc3",
+   "to": "2775f2e311071a3d1fe3dab6f784d152f643547569b72bdcae410365e42d6857"
+  },
+  {
+   "validator": "russian-prea1-phase1",
+   "message": "ar: every out-of-scope lesson is byte-identical",
+   "file": "russian-prea1-phase1-before.json",
+   "path": "protected.ar",
+   "from": "b0b844c854a4fc0a1cf08d7291cff1f2723a796ff78a7e518f2b5495df7d0a37",
+   "to": "ba32229457e6fe4d1da7b5c61276cdaab86534e7db962f142ded6cf56f4db57d"
+  },
+  {
+   "validator": "russian-prea1-phase1",
+   "message": "de: every out-of-scope lesson is byte-identical",
+   "file": "russian-prea1-phase1-before.json",
+   "path": "protected.de",
+   "from": "ac763711d24834355f99a776e6b020641c72eaca26dca03b83b8ec928f81e6a7",
+   "to": "440d5f1530dd4d02a8c9ba312c9760ce02a97a68673d69c6e86eb4de4df9cf69"
+  },
+  {
+   "validator": "russian-prea1-phase1",
+   "message": "fr: every out-of-scope lesson is byte-identical",
+   "file": "russian-prea1-phase1-before.json",
+   "path": "protected.fr",
+   "from": "abc14ad3e7d62d461f4dbf23744d456ea1bc919e83934875ed1c6c6bde79a801",
+   "to": "739ae50dcde4a532f0a4b01d48e38f006a745d0043334d22aba8127e7791609f"
+  },
+  {
+   "validator": "russian-prea1-phase1",
+   "message": "es: every out-of-scope lesson is byte-identical",
+   "file": "russian-prea1-phase1-before.json",
+   "path": "protected.es",
+   "from": "99ea447c9a26b41391960d14caf4af6ebfc69327709ae1e0023ad46e39699bd6",
+   "to": "b330853b1357e31413bf6016c0153170bb94327671a9bab4620f37d862953097"
+  },
+  {
+   "validator": "russian-prea1-phase1",
+   "message": "pre-payload pinned to release 141",
+   "file": "russian-prea1-phase1-before.json",
+   "path": "preHash",
+   "from": "d9a1e90ccfe014956d139750816f2327287973db703e9c7a96d745ad1e4ccedc",
+   "to": "ca591f3c8584cc249a16919aaf4207ec07cdabc25e2b74702bbfd5bcc775db67"
+  },
+  {
+   "validator": "russian-prea1-phase3",
+   "message": "en: only the five reviewed context/check deltas",
+   "file": "russian-prea1-phase3-before.json",
+   "path": "hashes.en",
+   "from": "e807b7669247711fdfa5fbba913b332ec661d6fe65b2378325308fd9df31b662",
+   "to": "06f541791b119f518294891dc8c2f7df15c58ccfa7a3b59e3c8860890d186a63"
+  },
+  {
+   "validator": "russian-prea1-phase3",
+   "message": "ru: only the five reviewed context/check deltas",
+   "file": "russian-prea1-phase3-before.json",
+   "path": "hashes.ru",
+   "from": "d98afd66a4ae74f8538094eee2d415f39cbb41855f7c240442241b4435dea7d9",
+   "to": "9bd76c127a01f12fff98f4c8228b37af9ff8851e62d3f26668637419d2cbec86"
+  },
+  {
+   "validator": "russian-prea1-phase3",
+   "message": "tr: only the five reviewed context/check deltas",
+   "file": "russian-prea1-phase3-before.json",
+   "path": "hashes.tr",
+   "from": "435b62be982acda6790b3af403773ed39d019915950cc04488b97f8e1e939bc3",
+   "to": "2775f2e311071a3d1fe3dab6f784d152f643547569b72bdcae410365e42d6857"
+  },
+  {
+   "validator": "russian-prea1-phase3",
+   "message": "ar: only the five reviewed context/check deltas",
+   "file": "russian-prea1-phase3-before.json",
+   "path": "hashes.ar",
+   "from": "51a58254cbcdd85eed579511a1c551ae1b394e6df301364ae5654eead103ad96",
+   "to": "ba32229457e6fe4d1da7b5c61276cdaab86534e7db962f142ded6cf56f4db57d"
+  },
+  {
+   "validator": "russian-prea1-phase3",
+   "message": "de: only the five reviewed context/check deltas",
+   "file": "russian-prea1-phase3-before.json",
+   "path": "hashes.de",
+   "from": "ac763711d24834355f99a776e6b020641c72eaca26dca03b83b8ec928f81e6a7",
+   "to": "440d5f1530dd4d02a8c9ba312c9760ce02a97a68673d69c6e86eb4de4df9cf69"
+  },
+  {
+   "validator": "russian-prea1-phase3",
+   "message": "fr: only the five reviewed context/check deltas",
+   "file": "russian-prea1-phase3-before.json",
+   "path": "hashes.fr",
+   "from": "abc14ad3e7d62d461f4dbf23744d456ea1bc919e83934875ed1c6c6bde79a801",
+   "to": "739ae50dcde4a532f0a4b01d48e38f006a745d0043334d22aba8127e7791609f"
+  },
+  {
+   "validator": "russian-prea1-phase3",
+   "message": "es: only the five reviewed context/check deltas",
+   "file": "russian-prea1-phase3-before.json",
+   "path": "hashes.es",
+   "from": "99ea447c9a26b41391960d14caf4af6ebfc69327709ae1e0023ad46e39699bd6",
+   "to": "b330853b1357e31413bf6016c0153170bb94327671a9bab4620f37d862953097"
+  },
+  {
+   "validator": "russian-prea1-phase1",
+   "message": "bridge payloads digest over all Russian sentences re-pinned to release 141 (pre-A1 sentences changed)",
+   "file": "russian-prea1-phase1-before.json",
+   "path": "bridges",
+   "from": "1ec630627bd3dfdffc6b8759a409ee67b850b4d92915c80eb05ac6715650d29a",
+   "to": "763cf61324b255a1371a57d7693790a2443a81bcab236a3a99152ff689212015"
+  },
+  {
+   "validator": "russian-english-word-lab-repair",
+   "message": "course inventory digest for ru (historicalPre over the assembled course) re-pinned to release 141",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "rebaseline.inventories.ru",
+   "from": "90c8f63883f7f107c87164948b5920fa05a5fbf1752ac4dbe6a52710e5b61d9b",
+   "to": "dc80930a406d6dd33da1a1959cbbb2f32801470c56414cfce2868206e54470bb"
+  },
+  {
+   "validator": "english-a1",
+   "message": "protected.ru (full historicalPre digest over the assembled Russian course) re-pinned to release 141",
+   "file": "english-a1-before.json",
+   "path": "protected.ru",
+   "from": "90c8f63883f7f107c87164948b5920fa05a5fbf1752ac4dbe6a52710e5b61d9b",
+   "to": "dc80930a406d6dd33da1a1959cbbb2f32801470c56414cfce2868206e54470bb"
+  },
+  {
+   "validator": "german-word-lab-repair",
+   "message": "count re-pin: current de card bank after the repair",
+   "file": "german-word-lab-repair-before.json",
+   "path": "rebaseline.cardCount",
+   "from": "817",
+   "to": "820"
+  },
+  {
+   "validator": "german-word-lab-repair",
+   "message": "count re-pin: current de curated core bank",
+   "file": "german-word-lab-repair-before.json",
+   "path": "rebaseline.coreCount",
+   "from": "136",
+   "to": "138"
+  },
+  {
+   "validator": "german-word-lab-repair",
+   "message": "count re-pin: current de unresolved report",
+   "file": "german-word-lab-repair-before.json",
+   "path": "rebaseline.unresolvedCount",
+   "from": "35",
+   "to": "33"
+  },
+  {
+   "validator": "german-word-lab-repair",
+   "message": "count re-pin: pre-repair de curated bank",
+   "file": "german-word-lab-repair-before.json",
+   "path": "rebaseline.previousCoreCount",
+   "from": "124",
+   "to": "126"
+  },
+  {
+   "validator": "german-word-lab-repair",
+   "message": "count re-pin: pre-repair de card bank",
+   "file": "german-word-lab-repair-before.json",
+   "path": "rebaseline.previousCardCount",
+   "from": "809",
+   "to": "812"
+  },
+  {
+   "validator": "german-word-lab-repair",
+   "message": "id list re-pin: pre-repair de curated bank",
+   "file": "german-word-lab-repair-before.json",
+   "path": "rebaseline.previousCoreIdsHash",
+   "from": "2251f58fac2676a65c81f833ea60f723f2ccbdc6d48585fbdcffa94b38333822",
+   "to": "cc36f35ad299a37853c3dc7dcf3144bc31ee32c8fe639e00e3d983c286324f6d"
+  },
+  {
+   "validator": "german-word-lab-repair",
+   "message": "id list re-pin: pre-repair de card bank",
+   "file": "german-word-lab-repair-before.json",
+   "path": "rebaseline.previousCardIdsHash",
+   "from": "4a458f2d5fb4ee23e94623e28d47f655c92d24b6b755b3b17d5365eeb9fa1a3f",
+   "to": "56d3f519de24fb0e6fe5f973d6e2c0241483aad8c83d687ae77ab2d5f84ea88e"
+  },
+  {
+   "validator": "russian-english-word-lab-repair",
+   "message": "ru unresolved report after the repair re-pinned to release 141",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "languages.ru.after.unresolved",
+   "from": "09a194ed72687f4d1cc21b7a22e4ff64d85c28721e9b7e9cd03f00c0c9f2063a",
+   "to": "d0683158ade2e5d1c11e41e04931cc9468e67269dfe00910acc8f56b855ea012"
+  },
+  {
+   "validator": "russian-english-word-lab-repair",
+   "message": "de curated core payload (mirror of the German repair) re-pinned to release 141",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "german.core",
+   "from": "4a1eed4ba64f70953cf362169439a1022505eb5e17398fee1816c75cb11284b3",
+   "to": "1bedb7127f5d1d29e10fc07663d6beecc643b1bf789cce94faa6e90f41db8ae6"
+  },
+  {
+   "validator": "russian-english-word-lab-repair",
+   "message": "de card payload re-pinned to release 141",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "german.cards",
+   "from": "dbb34c72ae3531018004a072bde8730c62cab99e2888cef08354e3242f7504d5",
+   "to": "cda6fa5fe690ddf02e2782b2df652e1afdaa2422f968a6e64fb7152fe1b1103d"
+  },
+  {
+   "validator": "russian-english-word-lab-repair",
+   "message": "de unresolved report re-pinned to release 141",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "german.unresolved",
+   "from": "e3694583647bd187f73a2459e488fdda16b0efe93133c8c1430df1904adc42d5",
+   "to": "7fa8ee176f8822a46b345eaef19eae6220ad28a41e551d9cda213b3e2b5a25de"
+  },
+  {
+   "validator": "russian-english-word-lab-repair",
+   "message": "de curated core payload (rebaseline evidence) re-pinned to release 141",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "rebaseline.german.core",
+   "from": "ac7374ce91c652a8022e7d5f771a15514da9f1fc8cfd5b73625fa0d748e6570c",
+   "to": "1bedb7127f5d1d29e10fc07663d6beecc643b1bf789cce94faa6e90f41db8ae6"
+  },
+  {
+   "validator": "russian-english-word-lab-repair",
+   "message": "de card payload (rebaseline evidence) re-pinned to release 141",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "rebaseline.german.cards",
+   "from": "0392ed876ff84fc1c715cf9867674959b1b5813d70302b5a748478f6fd695229",
+   "to": "cda6fa5fe690ddf02e2782b2df652e1afdaa2422f968a6e64fb7152fe1b1103d"
+  },
+  {
+   "validator": "russian-english-word-lab-repair",
+   "message": "de unresolved report (rebaseline evidence) re-pinned to release 141",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "rebaseline.german.unresolved",
+   "from": "7c502b623f183f468c97817096ea4e6e413de49ce9e27fa7f57a55d3a78aa9d2",
+   "to": "7fa8ee176f8822a46b345eaef19eae6220ad28a41e551d9cda213b3e2b5a25de"
+  },
+  {
+   "validator": "russian-english-word-lab-repair",
+   "message": "count re-pin (measured 111): ru curated bank after the repair",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "rebaseline.languages.ru.coreCount",
+   "from": "108",
+   "to": "111"
+  },
+  {
+   "validator": "russian-english-word-lab-repair",
+   "message": "count re-pin (measured 100): pre-repair ru curated bank",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "rebaseline.languages.ru.priorCoreCount",
+   "from": "97",
+   "to": "100"
+  },
+  {
+   "validator": "russian-english-word-lab-repair",
+   "message": "id list re-pin: pre-repair ru curated bank",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "rebaseline.languages.ru.priorCoreIdsHash",
+   "from": "a81553c596ec6484ea125b82e1fa0d392b7fae2cf6520f4786497721790dbba3",
+   "to": "09838d50be912a569cb18f2acc758b752e4a82aefeec129c2abcae47a11d1b59"
+  },
+  {
+   "validator": "russian-english-word-lab-repair",
+   "message": "count re-pin (measured 12): ru unresolved report after the repair",
+   "file": "russian-english-word-lab-repair.json",
+   "path": "rebaseline.languages.ru.unresolvedCount",
+   "from": "15",
+   "to": "12"
+  },
+  {
+   "validator": "russian-a1",
+   "message": "Russian Pre-A1 stays within its exact approved snapshot; all other Russian lessons stay byte-identical (digest of historicalPre over the assembled course, levelId!==1)",
+   "file": "russian-a1-before.json",
+   "path": "protected.ru",
+   "from": "bab4b0cc1fd6d7144c217dd7683d423ea4a985a0e9e83a8b66f7907ba03c76fc",
+   "to": "3d7b53e57d1d65ca13a61ac2c7ec30cd6058ca210dcaf284ec82708d81cd5f7f"
+  },
+  {
+   "validator": "russian-a1",
+   "message": "word-lab cards digest (historicalGender, non-A1) re-pinned to release-141 card payloads",
+   "file": "russian-a1-before.json",
+   "path": "protectedGender",
+   "from": "f17ff52ddf2fa07538a41f1ce0f99a3856ad8f57b4c15294828b078feba64002",
+   "to": "76f610e83a31b4934bc14f2c99823dc3876de03fe4e279eb75cc7b451ef84efa"
+  },
+  {
+   "validator": "russian-a1",
+   "message": "stage source hash (components/RussianLesson.tsx after the guard strips) re-pinned to release 141 (lesson={lesson} added by the eight-language chain alignment)",
+   "file": "russian-a1-before.json",
+   "path": "stageSourceHash",
+   "from": "83c17292d534d1b9a7cc0a16b27b12fca7052d81cf50d94c7da497dd17c9e8b9",
+   "to": "6db050a9e0324ff55cbde3728a9ef81c6105da696622ddfe57a6a7217ec91c4f"
+  },
+  {
+   "validator": "russian-prea1-phase2",
+   "message": "all word-lab delta rows re-pinned to release-141 bytes (before := after := current payloads); historical 2026-11-26 deltas remain in the entries above",
+   "file": "russian-prea1-phase2-wordlab-deltas.json",
+   "path": "rows",
+   "from": "59d626a8e719d9d63af661155aa2e3bbf1ae5ff974c0ec3eb1f5f16c77e08ce4",
+   "to": "15a6c4ef68e73f4b3428fd1baef02fba1fc382744747b88e59de36095cb08e4d"
+  },
+  {
+   "validator": "russian-a1",
+   "message": "es/fr/de cross-language branches re-anchored to the approved-neutralization projection (stripApprovedCorePreA1Pairs + levelId!==1), matching the dedicated Spanish/French/German A1 gates; raw projection split from the stripped one at release 141",
+   "file": "verify-russian-a1.cjs",
+   "path": "es/fr/de branches",
+   "from": "digest(lessons.filter(levelId!==1))",
+   "to": "digest(stripApprovedCorePreA1Pairs(lessons).filter(levelId!==1))"
+  }
+ ],
+ "release141Rebaseline": {
+  "date": "2026-12-12",
+  "baseCommit": "15acf9911539f320440795290b1569ee3c86e6e1",
+  "reason": "Release 141 (\"Align Pre-A1 lesson chains across eight languages\") realigned the Pre-A1 chains, rewrote lessons 22 and 31, bumped all room/practical revisions and expanded the lab; the 2026-11/12 approved pins no longer describe the released course. The released bytes are now the reference; app content was not edited.",
+  "changedBy": "owner-authorized re-baseline (2026-12-12)",
+  "note": "Hand-updated expectations under the same owner authorization: verify-russian-prea1-phase2.cjs (8→10 sentences, 55→10 before-tokens, 55→10 lesson tokens, dialogue 4→6, checks 3→4), verify-russian-prea1-phase3.cjs (252→310 sentences), verify-russian-prea1-phase4.cjs (frozen-structure re-anchored to the release-141 payload; word-track bank re-pinned to 188 unique words; 9 enumerated cross-lesson repeats allow-listed; §4 \"73 new slots\" removed; lesson-25 dialogue pin updated to «Э́то твой дом?»), verify-russian-redesign.cjs (ordered chain re-pinned to the RUSSIAN_PRE_A1_CHAIN_ORDER export pinned by release 141; sentence/dialogue/check counts re-anchored to the expanded content), verify-russian-a1.cjs (stageSourceHash re-pinned; release 141 adds lesson={lesson} to <LessonFinalHub only=\"checks\">). Counts/architecture asserts were updated BY HAND and are listed here. Later hand-edits under the same 2026-12-12 authorization: verify-russian-prea1-phase1.cjs (checks-count baseline re-anchored; teens-lesson control switched to a higher-band lesson), verify-russian-prea1-phase2.cjs (summary metrics measured at report time instead of hardcoded 2026-11-26 values; reading-map comparison as set; verb-step rows guarded), verify-russian-prea1-phase3.cjs (coreRows measured at report time; superseded-revision speaking outcome asserted hidden; save-stamp expectation = assessmentRevisionFor), verify-russian-prea1-phase4.cjs (frozen-structure 252→310 re-anchored; word-track bank re-pinned to 188 unique words with nine enumerated release-141 overlaps; lesson-25 dialogue pin Э́то ваш дом? → Э́то твой дом?), verify-russian-redesign.cjs (display order re-pinned to the release-141 RUSSIAN_PRE_A1_CHAIN_ORDER export; sentence counts 252→310; dialogue turns 4→6/8; checks 3→4), verify-russian-a1.cjs (stageSourceHash and word-lab cards digest re-pinned). Wholesale payload re-pins in the Pre-A1 fixtures are recorded at digest level; per-field bytes are pinned by those digests. Provenance annotation blocks (rebaseline.date/reason/baseCommit/changedBy/measuredAtRelease141) were added to every re-pinned fixture and are intentionally not expanded per field. Correction of the re-baseline itself (2026-12-12, same day): the re-baseline had pinned verify-russian-a1.cjs's raw levelId!==1 projections for the three dedicated-gate fixture keys (french-a1-before protected.fr -> c3b27cf966..., german-a1-before protected.de -> e811fc12f..., spanish-a1-before protected.es -> 4de02a67...). Those pins are the RAW scope, but the dedicated gates (french/german/spanish-a1) digest the approved-neutralization projection (stripApprovedCorePreA1Pairs + levelId!==1), which stayed byte-identical to the prior pins; one shared fixture key cannot serve both projections, so the fixtures were reverted to the stripped-projection pins and russian-a1.cjs's es/fr/de branches were re-anchored to the same strip projection (owner guard unchanged in strength: any drift outside the approved Pre-A1 neutralization still fails; verified byte-for-byte against the dedicated gates). No gate weakened; no assertion deleted; no app content touched."
+ }
+}

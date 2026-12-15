@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>مکالمهٔ دونفره — تغییر رفتار، ساختار دست‌نخورده</title>
+<style>
+  @font-face{font-family:'Vazirmatn';src:url('fonts/Vazirmatn-Regular.woff2') format('woff2');font-weight:400;font-display:swap}
+  @font-face{font-family:'Vazirmatn';src:url('fonts/Vazirmatn-Medium.woff2') format('woff2');font-weight:500;font-display:swap}
+  @font-face{font-family:'Vazirmatn';src:url('fonts/Vazirmatn-Bold.woff2') format('woff2');font-weight:700;font-display:swap}
+  :root{
+    /* exact app tokens (DESIGN_VARIANT=learner-v2) */
+    --p500:#5146E5; --p400:#635BFF; --p600:#4338CA; --p700:#3730A3; --p100:#E9E7FF;
+    --w500:#f59e0b; --w700:#b45309;
+    --s500:#22c55e; --s700:#15803d;
+    --e300:#b91c1c;
+    --n0:#111827; --n200:#475569; --n300:#64748B; --n500:#A8B2C4;
+    --root:#F7F8FC; --line:#E8EAF2; --track:#EEF0F6;
+    --rmd:13px; --rlg:18px; --spmd:13px;
+    --latin:'Times New Roman',Times,serif;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{font-family:'Vazirmatn',Tahoma,sans-serif;color:var(--n0);background:#EDEFF6;
+       display:flex;flex-direction:column;align-items:center;padding:26px 14px 60px;min-height:100vh}
+
+  .head{text-align:center;max-width:520px;margin-bottom:18px}
+  .head .k{display:inline-block;font-size:11.5px;font-weight:700;color:var(--p600);background:var(--p100);padding:4px 13px;border-radius:999px}
+  .head h1{font-size:20px;margin:11px 0 6px}
+  .head p{font-size:12.5px;color:var(--n200);margin:0;line-height:1.95}
+  .head b{color:var(--p700)}
+
+  /* mockup-only controls (outside the phone) */
+  .ctl{width:390px;max-width:100%;background:#fff;border:1px solid #DFE3EE;border-radius:16px;padding:12px;margin-bottom:16px;display:flex;flex-direction:column;gap:9px}
+  .ctl .row{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+  .ctl .lbl{font-size:10.5px;color:var(--n300);font-weight:700;min-width:52px}
+  .seg{display:flex;background:#F2F4FA;border-radius:999px;padding:3px;gap:3px;flex:1}
+  .seg button{flex:1;border:none;background:transparent;font-family:inherit;font-size:11px;font-weight:700;color:var(--n300);padding:7px 6px;border-radius:999px;cursor:pointer}
+  .seg button.on{background:#fff;color:var(--p600);box-shadow:0 1px 3px rgba(30,27,75,.12)}
+  .seg.mode button.on{background:var(--p500);color:#fff}
+  .mini{border:1px solid #DFE3EE;background:#fff;font-family:inherit;font-size:10.5px;font-weight:700;color:var(--n200);padding:7px 10px;border-radius:999px;cursor:pointer}
+  .mini.warn{border-color:#FDE68A;color:var(--w700);background:#FFFBEB}
+  .mini.good{border-color:#BBF7D0;color:var(--s700);background:#F0FDF4}
+  .note{font-size:10.5px;line-height:1.9;color:var(--n200);background:#F7F8FC;border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+  .note b{color:var(--p700)}
+
+  /* phone */
+  .phone{width:390px;max-width:100%;height:812px;background:var(--root);border-radius:40px;border:10px solid #14162b;
+         box-shadow:0 24px 56px rgba(20,22,43,.28);overflow:hidden;position:relative;display:flex;flex-direction:column}
+  .notch{position:absolute;top:0;left:50%;transform:translateX(-50%);width:132px;height:23px;background:#14162b;border-radius:0 0 16px 16px;z-index:60}
+  .screen{flex:1;display:flex;flex-direction:column;overflow:hidden;padding-top:26px}
+
+  /* ---- header (unchanged) ---- */
+  .hdr{background:#fff;border-bottom:1px solid var(--line);padding:9px var(--spmd);display:flex;flex-direction:row-reverse;align-items:center;gap:7px;min-height:56px}
+  .back{display:flex;flex-direction:row-reverse;align-items:center;gap:5px;background:var(--p100);border:none;border-radius:999px;padding:8px 13px;font-family:inherit;font-size:12px;font-weight:700;color:var(--p700);cursor:pointer}
+  .ava{width:40px;height:40px;border-radius:20px;background:rgba(81,70,229,.08);border:1px solid rgba(81,70,229,.19);display:flex;align-items:center;justify-content:center;color:var(--p400);flex-shrink:0}
+  .htxt{flex:1;min-width:0;text-align:right}
+  .hname{font-size:15px;font-weight:700}
+  .hstat{display:flex;flex-direction:row-reverse;align-items:center;gap:5px;margin-top:2px}
+  .dot{width:7px;height:7px;border-radius:4px;background:var(--n500)}
+  .dot.on{background:var(--s500)}
+  .hstat span{font-size:10px;color:var(--n300)}
+
+  /* ---- top stage: status card + mission card (unchanged) ---- */
+  .stage{background:var(--root);border-bottom:1px solid #E6E9F2;padding-bottom:6px;display:flex;flex-direction:column;gap:5px}
+  .scard{margin:5px var(--spmd) 0;background:#fff;border:1px solid var(--line);border-top:2.5px solid var(--p500);border-radius:var(--rmd);padding:6px 10px;display:flex;flex-direction:column;gap:4px}
+  .srow{display:flex;flex-direction:row-reverse;align-items:center;justify-content:space-between;gap:6px}
+  .smain{display:flex;flex-direction:row-reverse;align-items:center;gap:6px;flex:1;min-width:0}
+  .tpill{display:flex;flex-direction:row-reverse;align-items:center;gap:4px;padding:2.5px 8px;border-radius:999px;background:rgba(34,197,94,.07);flex-shrink:0}
+  .tpill.mine{background:rgba(81,70,229,.08)}
+  .tpill i{width:6px;height:6px;border-radius:3px;background:var(--s500);display:block}
+  .tpill.mine i{background:var(--p500)}
+  .tpill span{font-size:10px;font-weight:700;color:var(--s700)}
+  .tpill.mine span{color:var(--p600)}
+  .lvl{padding:2px 8px;border-radius:6px;background:var(--p500);color:#fff;font-size:9.5px;font-weight:700;font-family:var(--latin);flex-shrink:0}
+  .topic{font-size:10.5px;color:var(--n200);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1;text-align:right}
+  .smeta{display:flex;flex-direction:row-reverse;align-items:center;gap:6px;flex-shrink:0}
+  .tcount{font-size:11px;font-weight:700;color:var(--n200)}
+  .chg{padding:3px 8px;border-radius:999px;background:rgba(81,70,229,.07);border:1px solid rgba(81,70,229,.15);font-size:9px;font-weight:700;color:var(--p600);cursor:pointer;font-family:inherit}
+  .prow{display:flex;align-items:center;gap:7px}
+  .ptrack{flex:1;height:4px;border-radius:2px;background:var(--track);overflow:hidden}
+  .pfill{height:100%;border-radius:2px;background:var(--p400);transition:width .4s cubic-bezier(.22,1,.36,1)}
+  .ptxt{font-size:10px;font-weight:700;color:var(--p600);min-width:36px;text-align:left}
+
+  .mcard{margin:0 var(--spmd);background:#FFFCF5;border:1px solid rgba(245,158,11,.25);border-radius:var(--rmd);padding:7px 10px;display:flex;flex-direction:column;gap:4px}
+  .mhdr{display:flex;flex-direction:row-reverse;align-items:center;justify-content:space-between;gap:6px;cursor:pointer}
+  .mright{display:flex;flex-direction:row-reverse;align-items:center;gap:5px;flex-wrap:wrap}
+  .mkick{font-size:10px;font-weight:700;color:var(--w700)}
+  .mpill{padding:2px 7px;border-radius:999px;background:rgba(245,158,11,.09);font-size:9px;color:var(--w700)}
+  /* the ONLY new visual: a role pill, inside the existing pill row */
+  .rolepill{padding:2px 7px;border-radius:999px;background:rgba(81,70,229,.10);font-size:9px;font-weight:700;color:var(--p700)}
+  .mtog{display:flex;flex-direction:row-reverse;align-items:center;gap:2px;padding:2px 6px;border-radius:999px;background:rgba(245,158,11,.08);font-size:9px;color:var(--w700);flex-shrink:0}
+  .mtext{font-family:var(--latin);font-size:14px;line-height:20px;font-weight:700;color:#1F2937;text-align:left;direction:ltr}
+  .mtext.rtl{font-family:'Vazirmatn';direction:rtl;text-align:right}
+  .mhint{font-size:11px;line-height:16px;color:var(--n200);text-align:right}
+  .cues{display:flex;flex-wrap:wrap;gap:5px;margin-top:1px}
+  .cue{padding:2px 8px;border-radius:999px;background:#fff;border:1px solid #E6DEC8;font-family:var(--latin);font-size:10px;font-weight:600;color:#334155;direction:ltr}
+  .cue.rtl{font-family:'Vazirmatn';direction:rtl}
+  /* scaffold lives INSIDE the existing mission card */
+  .scaf{margin-top:3px;border-top:1px dashed #E6DEC8;padding-top:6px;display:flex;flex-direction:column;gap:5px}
+  .scaf .t{font-size:10px;color:var(--w700);font-weight:700;text-align:right}
+  .scaf .ex{font-family:var(--latin);font-size:12.5px;direction:ltr;text-align:left;background:#fff;border:1px solid #E6DEC8;border-radius:9px;padding:6px 9px;color:#1F2937;font-weight:700}
+  .scaf .ex.rtl{font-family:'Vazirmatn';direction:rtl;text-align:right}
+  .scaf .fa{font-size:10.5px;color:var(--n200);text-align:right}
+
+  /* ---- transcript (unchanged) ---- */
+  .msgs{flex:1;overflow-y:auto;overflow-x:hidden;padding:16px var(--spmd);display:flex;flex-direction:column;gap:12px;scrollbar-width:none}
+  .msgs::-webkit-scrollbar{display:none}
+  .intro{background:#fff;border:1px solid var(--line);border-radius:var(--rmd);padding:8px 11px;font-size:11px;line-height:18px;color:var(--n300);text-align:right}
+  .divider{align-self:center;padding:4px 10px;border-radius:999px;background:var(--track);font-size:9px;color:var(--n300)}
+  .bub{max-width:84%;border-radius:20px;padding:11px 14px;border:1px solid;display:flex;flex-direction:column;gap:4px}
+  .bub.theirs{align-self:flex-start;background:#fff;border-color:#E5E7EF;border-bottom-left-radius:6px}
+  .bub.mine{align-self:flex-end;background:#EEF0FF;border-color:#DCDFFF;border-bottom-right-radius:6px}
+  .bname{font-size:9px;color:var(--n300);text-align:right}
+  .btxt{font-size:15px;line-height:23px;color:#1F2937}
+  .btxt.ltr{font-family:var(--latin);font-weight:700;text-align:left;direction:ltr}
+  .btxt.rtl{font-family:'Vazirmatn';text-align:right;direction:rtl}
+  .btime{font-size:10px;color:#6B7280;margin-top:5px;text-align:left}
+  .w-ok{color:var(--s700)} .w-bad{color:var(--e300);text-decoration:underline wavy rgba(185,28,28,.5)}
+
+  .fb{display:flex;flex-direction:row-reverse;align-items:flex-start;gap:7px;padding:10px;border-radius:var(--rlg);background:#fff;border:1px solid rgba(81,70,229,.15)}
+  .badge{min-width:48px;min-height:34px;border-radius:17px;padding:4px 8px;display:flex;align-items:center;justify-content:center;background:rgba(81,70,229,.07);font-size:12px;font-weight:700;color:var(--p600);flex-shrink:0}
+  .fbc{flex:1;display:flex;flex-direction:column;gap:2px;min-width:0}
+  .fbk{font-size:9px;color:var(--n300);text-align:right}
+  .fbp{font-size:11px;line-height:17px;color:var(--s700);text-align:right}
+  .fbn{font-size:11px;line-height:17px;color:var(--w700);text-align:right}
+  /* honest sub-metrics inside the SAME feedback card */
+  .mets{display:flex;gap:5px;margin-top:4px}
+  .met{flex:1;background:#F7F8FC;border:1px solid var(--line);border-radius:9px;padding:4px 5px;text-align:center}
+  .met .v{font-size:11px;font-weight:700;color:var(--p600)}
+  .met .l{font-size:8px;color:var(--n300);margin-top:1px}
+  .met.na .v{color:var(--n500)}
+
+  .fin{padding:var(--spmd);border-radius:var(--rlg);background:rgba(34,197,94,.05);border:1px solid rgba(34,197,94,.15);display:flex;flex-direction:column;gap:3px}
+  .fin .t{font-size:13px;font-weight:700;color:var(--s700);text-align:right}
+  .fin .d{font-size:11px;color:var(--n300);text-align:right}
+
+  /* ---- composer (unchanged) ---- */
+  .comp{flex-shrink:0;background:#fff;border-top:1px solid var(--line);padding:8px 12px 6px;display:flex;flex-direction:column;gap:6px}
+  .mrow{display:flex;flex-direction:row-reverse;align-items:center;justify-content:space-between;gap:6px}
+  .mgrp{display:flex;flex-direction:row-reverse;align-items:center;gap:6px}
+  .mlbl{font-size:11px;color:var(--n300)}
+  .mbtn{min-height:28px;border-radius:999px;padding:0 11px;background:#F5F6FB;border:1px solid transparent;font-family:inherit;font-size:10px;color:var(--n300);cursor:pointer}
+  .mbtn.on{background:rgba(81,70,229,.09);border-color:rgba(81,70,229,.21);color:var(--p600);font-weight:700}
+  .end{padding:4px 8px;border:none;background:transparent;font-family:inherit;font-size:10px;color:var(--e300);cursor:pointer}
+  .err{font-size:10.5px;line-height:17px;color:var(--e300);text-align:right}
+  .inp{min-height:42px;border-radius:var(--rmd);background:var(--root);border:1px solid #E3E7F3;padding:8px var(--spmd);font-family:var(--latin);font-size:13px;font-weight:700;color:var(--n0);width:100%;resize:none;direction:ltr;text-align:left;outline:none}
+  .inp.rtl{font-family:'Vazirmatn';direction:rtl;text-align:right;font-weight:400}
+  .send{min-height:40px;border-radius:var(--rmd);background:var(--p500);border:none;color:#fff;font-family:inherit;font-size:12px;font-weight:700;cursor:pointer;display:flex;flex-direction:row-reverse;align-items:center;justify-content:center;gap:7px}
+  .send:disabled{opacity:.45;cursor:default}
+  .wait{min-height:52px;border-radius:var(--rmd);background:var(--root);border:1px solid #E3E7F3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;padding:9px}
+  .wait .wr{display:flex;flex-direction:row-reverse;align-items:center;gap:7px;font-size:11px;color:var(--n300)}
+  .spin{width:13px;height:13px;border:2px solid var(--p100);border-top-color:var(--p500);border-radius:50%;animation:sp .8s linear infinite}
+  @keyframes sp{to{transform:rotate(360deg)}}
+  .solo{border:1px solid rgba(81,70,229,.25);background:rgba(81,70,229,.07);color:var(--p600);font-family:inherit;font-size:10.5px;font-weight:700;padding:7px 12px;border-radius:999px;cursor:pointer}
+  .ended{display:flex;flex-direction:row-reverse;align-items:center;gap:7px}
+  .ecopy{flex:1;display:flex;flex-direction:column;gap:2px}
+  .et{font-size:13px;font-weight:700;color:var(--n200);text-align:right}
+  .ed{font-size:10px;color:var(--n300);text-align:right}
+  .rbtn{min-height:40px;padding:0 12px;border-radius:var(--rmd);background:var(--p500);border:none;color:#fff;font-family:inherit;font-size:11px;font-weight:700;cursor:pointer;display:flex;flex-direction:row-reverse;align-items:center;gap:6px}
+
+  /* ---- report sheet (unchanged structure) ---- */
+  .ov{position:absolute;inset:0;background:rgba(17,24,39,.45);display:flex;align-items:flex-end;z-index:70}
+  .sheet{background:#fff;border-radius:22px 22px 0 0;width:100%;max-height:88%;overflow-y:auto;padding:16px var(--spmd) 20px;display:flex;flex-direction:column;gap:12px;scrollbar-width:none}
+  .sheet::-webkit-scrollbar{display:none}
+  .shdr{display:flex;flex-direction:row-reverse;align-items:flex-start;justify-content:space-between;gap:8px}
+  .sk{font-size:10px;color:var(--p600);font-weight:700;text-align:right}
+  .st{font-size:16px;font-weight:700;text-align:right}
+  .x{width:30px;height:30px;border-radius:15px;border:1px solid var(--line);background:#fff;color:var(--n300);cursor:pointer;font-size:15px}
+  .orow{display:flex;flex-direction:row-reverse;align-items:center;gap:11px}
+  .oc{width:66px;height:66px;border-radius:33px;background:rgba(81,70,229,.08);display:flex;flex-direction:column;align-items:center;justify-content:center;flex-shrink:0}
+  .oc .v{font-size:21px;font-weight:700;color:var(--p600);line-height:1}
+  .oc .u{font-size:9px;color:var(--p600)}
+  .ocopy{flex:1}
+  .ol{font-size:12px;font-weight:700;text-align:right}
+  .od{font-size:10.5px;color:var(--n300);line-height:17px;text-align:right;margin-top:2px}
+  .mrow2{display:flex;flex-direction:column;gap:7px}
+  .m1{display:flex;flex-direction:row-reverse;align-items:center;gap:8px}
+  .m1 .l{font-size:11px;color:var(--n200);min-width:74px;text-align:right}
+  .m1 .t{flex:1;height:6px;border-radius:3px;background:var(--track);overflow:hidden}
+  .m1 .f{height:100%;background:var(--p400);border-radius:3px}
+  .m1 .v{font-size:10.5px;font-weight:700;color:var(--p600);min-width:34px;text-align:left}
+  .m1.na .f{background:var(--n500)} .m1.na .v{color:var(--n500)}
+  .blk{display:flex;flex-direction:column;gap:6px}
+  .bh{font-size:12px;font-weight:700;text-align:right}
+  .honesty{font-size:10px;color:var(--n300);line-height:17px;text-align:right;background:#F7F8FC;border:1px solid var(--line);border-radius:10px;padding:7px 9px}
+  .er{background:#FFFBEB;border:1px solid #FDE68A;border-radius:11px;padding:8px 10px;display:flex;flex-direction:column;gap:2px}
+  .er .t{font-size:11px;font-weight:700;color:var(--w700);text-align:right}
+  .er .d{font-size:10.5px;color:var(--n200);line-height:17px;text-align:right}
+  .np{display:flex;flex-direction:row-reverse;align-items:center;gap:7px;background:rgba(81,70,229,.06);border-radius:11px;padding:9px 10px;font-size:10.5px;color:var(--p700);line-height:17px;text-align:right}
+  .acts{display:flex;flex-direction:row-reverse;gap:8px}
+  .acts button{flex:1;min-height:40px;border-radius:var(--rmd);font-family:inherit;font-size:11.5px;font-weight:700;cursor:pointer}
+  .a1{background:var(--p500);border:none;color:#fff}
+  .a2{background:#fff;border:1px solid var(--line);color:var(--n200)}
+
+  /* picker dead-end (existing structure) */
+  .pick{flex:1;overflow-y:auto;padding:var(--spmd);display:flex;flex-direction:column;gap:7px;scrollbar-width:none}
+  .pick::-webkit-scrollbar{display:none}
+  .pcard{background:#fff;border:1px solid #E4E7F2;border-top:3px solid var(--p500);border-radius:var(--rlg);padding:var(--spmd);display:flex;flex-direction:column;gap:9px}
+  .dead{background:#FFFBEB;border:1px solid #FDE68A;border-radius:var(--rmd);padding:11px;font-size:11px;line-height:19px;color:var(--w700);text-align:right}
+  .lcard{background:#fff;border:1px solid var(--line);border-radius:var(--rlg);padding:var(--spmd);display:flex;flex-direction:column;gap:5px;cursor:pointer}
+  .lcard .lt{font-size:12.5px;font-weight:700;text-align:right}
+  .lcard .ls{font-size:10.5px;color:var(--n300);text-align:right;line-height:17px}
+
+  .cap{font-size:11.5px;color:var(--n200);text-align:center;margin-top:20px;line-height:2.05;max-width:470px}
+  .cap b{color:var(--p700)}
+  .hidden{display:none!important}
+</style>
+</head>
+<body>
+  <div class="head">
+    <span class="k">ماکت رفتار — ساختار دست‌نخورده</span>
+    <h1>مکالمه با زبان‌آموز دیگر</h1>
+    <p>همان صفحه، همان کارت‌ها، همان چیدمان. فقط <b>رفتار</b> عوض شده است.<br>با کلید زیر بین «رفتار فعلی» و «رفتار جدید» جابه‌جا شو و تفاوت را ببین.</p>
+  </div>
+
+  <div class="ctl">
+    <div class="row">
+      <span class="lbl">رفتار</span>
+      <div class="seg mode" id="segMode">
+        <button data-mode="old">فعلی</button>
+        <button data-mode="new" class="on">جدید</button>
+      </div>
+    </div>
+    <div class="row">
+      <span class="lbl">زبان</span>
+      <div class="seg" id="segLang">
+        <button data-lang="en" class="on">انگلیسی</button>
+        <button data-lang="iq">عراقی</button>
+      </div>
+      <span class="lbl" style="min-width:34px">سطح</span>
+      <div class="seg" id="segLevel">
+        <button data-level="0" class="on">Pre-A1</button>
+        <button data-level="2">A2</button>
+      </div>
+    </div>
+    <div class="row">
+      <span class="lbl">آزمون</span>
+      <button class="mini warn" id="btnJunk">پاسخ بی‌ربط</button>
+      <button class="mini warn" id="btnCopy">کپی مأموریت</button>
+      <button class="mini good" id="btnGood">پاسخ درست</button>
+      <button class="mini" id="btnPartner">پاسخ مخاطب</button>
+    </div>
+    <div class="note" id="ctlNote"></div>
+  </div>
+
+  <div class="phone">
+    <div class="notch"></div>
+    <div class="screen">
+      <div class="hdr">
+        <button class="back">بازگشت
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+        <div class="ava"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg></div>
+        <div class="htxt">
+          <div class="hname">زبان‌آموز</div>
+          <div class="hstat"><i class="dot" id="hDot"></i><span id="hStat">آخرین بازدید ۱۸ دقیقه پیش</span></div>
+        </div>
+      </div>
+
+      <div id="chatView" style="flex:1;display:flex;flex-direction:column;overflow:hidden">
+        <div class="stage">
+          <div class="scard">
+            <div class="srow">
+              <div class="smain">
+                <div class="tpill" id="turnPill"><i></i><span id="turnPillText">نوبت شماست</span></div>
+                <div class="lvl" id="lvlBadge">Pre-A1</div>
+                <div class="topic" id="topicLine">انگلیسی · سلام کردن</div>
+              </div>
+              <div class="smeta">
+                <div class="tcount" id="turnCount">۰/۳</div>
+                <button class="chg">تغییر درس</button>
+              </div>
+            </div>
+            <div class="prow"><div class="ptrack"><div class="pfill" id="pFill" style="width:3%"></div></div><div class="ptxt" id="pTxt">۰٪</div></div>
+          </div>
+
+          <div class="mcard" id="mCard">
+            <div class="mhdr" id="mHdr">
+              <div class="mright">
+                <span class="mkick">مأموریت این نوبت</span>
+                <span class="mpill" id="mFocus">شروع گفت‌وگو</span>
+                <span class="rolepill hidden" id="mRole">نقش شما: پرسشگر</span>
+              </div>
+              <div class="mtog"><span id="mTogTxt">جمع‌کردن</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 15l-6-6-6 6"/></svg></div>
+            </div>
+            <div id="mBody">
+              <div class="mtext" id="mText">Hello! What is your name?</div>
+              <div class="mhint" id="mHint">سلام کن و نام او را بپرس.</div>
+              <div class="cues" id="mCues"></div>
+              <div class="scaf hidden" id="mScaf">
+                <div class="t">راهنمای این نوبت — نمونهٔ درس</div>
+                <div class="ex" id="scafEx"></div>
+                <div class="fa" id="scafFa"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="msgs" id="msgs"></div>
+
+        <div class="comp">
+          <div id="compActive">
+            <div class="mrow">
+              <div class="mgrp">
+                <span class="mlbl">پاسخ:</span>
+                <button class="mbtn on" id="modeText">نوشتاری</button>
+                <button class="mbtn" id="modeVoice">گفتاری</button>
+              </div>
+              <button class="end">پایان مکالمه</button>
+            </div>
+            <div class="err hidden" id="errLine" style="margin-top:6px"></div>
+            <div id="inputWrap" style="margin-top:6px;display:flex;flex-direction:column;gap:6px">
+              <textarea class="inp" id="inp" rows="1" placeholder="پاسخ انگلیسی این نوبت را بنویس…"></textarea>
+              <button class="send" id="btnSend">ثبت پاسخ
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+              </button>
+            </div>
+            <div class="wait hidden" id="waitWrap" style="margin-top:6px">
+              <div class="wr"><span class="spin"></span><span id="waitTxt">نوبت مخاطب است؛ منتظر پاسخ او بمان.</span></div>
+              <button class="solo hidden" id="btnSolo">تمرین تنها در اتاق مکالمه</button>
+            </div>
+          </div>
+          <div class="ended hidden" id="compEnded">
+            <div class="ecopy"><div class="et">تمرین کامل شد</div><div class="ed">برای دیدن گزارش، دکمهٔ زیر را بزن.</div></div>
+            <button class="rbtn" id="btnReport">گزارش مکالمه
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 3v18h18M8 17V9M13 17V5M18 17v-6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pick hidden" id="pickView"></div>
+
+      <div class="ov hidden" id="reportOv">
+        <div class="sheet">
+          <div class="shdr">
+            <div><div class="sk">گزارش پایان مکالمه</div><div class="st" id="rTitle">سلام کردن</div></div>
+            <button class="x" id="rClose">✕</button>
+          </div>
+          <div class="orow">
+            <div class="oc"><div class="v" id="rOverall">۰</div><div class="u">٪</div></div>
+            <div class="ocopy"><div class="ol">امتیاز کلی</div><div class="od" id="rDetail"></div></div>
+          </div>
+          <div class="mrow2" id="rMetrics"></div>
+          <div class="blk">
+            <div class="bh" id="rErrHead">نکته‌های قابل بهبود</div>
+            <div class="honesty hidden" id="rHonesty"></div>
+            <div id="rErrors" style="display:flex;flex-direction:column;gap:6px"></div>
+          </div>
+          <div class="np"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><path d="M12 3l1.9 5.8H20l-4.9 3.6 1.9 5.8-5-3.6-5 3.6 1.9-5.8L4 8.8h6.1z"/></svg><span id="rNext"></span></div>
+          <div class="acts"><button class="a1" id="rBack">بازگشت به گفت‌وگو</button><button class="a2">مکالمه‌ها</button></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="cap">
+    <b>ساختار:</b> هدر، کارت وضعیت، کارت مأموریت، حباب‌ها، بازخورد، کامپوزر و گزارش — همه دقیقاً مثل الان.<br>
+    <b>رفتار:</b> نوبت نقش‌دار، گیت زندهٔ مأموریت + راهنما، امتیاز صادقانه، و راه فرار از بن‌بست انتظار.
+  </div>
+
+<script>
+const fa = n => String(n).replace(/\d/g, d => '۰۱۲۳۴۵۶۷۸۹'[d]);
+const $ = id => document.getElementById(id);
+
+/* ---------------- content: role-based turns from the lesson ---------------- */
+/* NEW: first and second are DIFFERENT (question → answer + ask-back).
+   OLD: first and second are the SAME sentence (today's behaviour). */
+const LESSONS = {
+  en: {
+    0: {
+      title:'سلام کردن', situation:'با کسی سلام می‌کنی، نام می‌پرسی و احوال‌پرسی می‌کنی.',
+      old:['Hello, Sara.','Good afternoon.','Good morning, Sara.'],
+      cues:['hello','name','morning','fine'],
+      turns:[
+        {focus:'شروع گفت‌وگو',
+         a:{t:"Hello! What is your name?", h:'سلام کن و نام او را بپرس.', role:'پرسشگر', fa:'سلام! اسمت چیه؟', cues:['hello','name']},
+         b:{t:"My name is Ali. And you?", h:'نامت را بگو و از او هم بپرس.', role:'پاسخ‌دهنده', fa:'اسم من علی است. تو چطور؟', cues:['name','and','you']},
+         good:{a:"Hello! What is your name?", b:"My name is Ali. And you?"}},
+        {focus:'تمرین جمله',
+         a:{t:"Good morning! How are you?", h:'صبح‌بخیر بگو و حال او را بپرس.', role:'پرسشگر', fa:'صبح بخیر! حالت چطوره؟', cues:['morning','how']},
+         b:{t:"I'm fine, thanks. And you?", h:'جواب بده، تشکر کن و از او هم بپرس.', role:'پاسخ‌دهنده', fa:'خوبم، ممنون. تو چطور؟', cues:['fine','thanks']},
+         good:{a:"Good morning! How are you today?", b:"I'm fine, thanks. And you?"}},
+        {focus:'جمع‌بندی',
+         a:{t:"Nice to meet you. Goodbye!", h:'از آشنایی خوشحالی بگو و خداحافظی کن.', role:'شروع‌کنندهٔ پایان', fa:'از آشنایی خوشحالم. خداحافظ!', cues:['nice','meet','goodbye']},
+         b:{t:"Goodbye! See you tomorrow.", h:'خداحافظی کن و یک قرار بعدی پیشنهاد بده.', role:'پاسخ‌دهنده', fa:'خداحافظ! فردا می‌بینمت.', cues:['goodbye','tomorrow']},
+         good:{a:"Nice to meet you too. Goodbye!", b:"Goodbye! See you tomorrow."}},
+      ]
+    },
+    2: {
+      title:'سفر و مسیر', situation:'دربارهٔ یک سفر واقعی حرف می‌زنی و پیشنهاد می‌گیری.',
+      old:['I went to Shiraz last year.','The weather was very nice.','I want to travel again.'],
+      cues:['trip','travel','went','because'],
+      turns:[
+        {focus:'شروع گفت‌وگو',
+         a:{t:"Where did you go on your last trip?", h:'دربارهٔ آخرین سفرش بپرس.', role:'پرسشگر', fa:'آخرین سفر کجا رفتی؟', cues:['where','trip']},
+         b:{t:"I went to Shiraz. Have you been there?", h:'مقصد را بگو و از او هم بپرس.', role:'پاسخ‌دهنده', fa:'شیراز رفتم. تو آنجا بوده‌ای؟', cues:['went','there']},
+         good:{a:"Where did you go on your last trip?", b:"I went to Shiraz. Have you been there?"}},
+        {focus:'تمرین جمله',
+         a:{t:"What did you like most there?", h:'بپرس چه چیزی را بیشتر دوست داشت.', role:'پرسشگر', fa:'آنجا چه چیز را بیشتر دوست داشتی؟', cues:['what','like']},
+         b:{t:"I liked the gardens because they were quiet.", h:'یک دلیل واقعی بیاور.', role:'پاسخ‌دهنده', fa:'باغ‌ها را دوست داشتم چون آرام بودند.', cues:['liked','because']},
+         good:{a:"What did you like most there?", b:"I liked the gardens because they were quiet."}},
+        {focus:'گفت‌وگو با جمله‌های درس',
+         a:{t:"How was the weather in spring?", h:'دربارهٔ هوا بپرس.', role:'پرسشگر', fa:'هوای بهار چطور بود؟', cues:['weather','spring']},
+         b:{t:"It was warm and sunny every day.", h:'با یک جزئیات پاسخ بده.', role:'پاسخ‌دهنده', fa:'هر روز گرم و آفتابی بود.', cues:['warm','sunny']},
+         good:{a:"How was the weather in spring?", b:"It was warm and sunny every day."}},
+        {focus:'ادامهٔ تمرین',
+         a:{t:"I want to travel again. Any advice?", h:'یک مشکل یا خواسته بگو و راهنمایی بخواه.', role:'درخواست‌کننده', fa:'می‌خواهم دوباره سفر کنم. پیشنهادی داری؟', cues:['want','advice']},
+         b:{t:"You should book early because prices go up.", h:'یک راه‌حل عملی با دلیل بده.', role:'پیشنهاددهنده', fa:'زود رزرو کن چون قیمت‌ها بالا می‌رود.', cues:['should','because']},
+         good:{a:"I want to travel again. Any advice?", b:"You should book early because prices go up."}},
+        {focus:'جمع‌بندی',
+         a:{t:"So we both like quiet places.", h:'گفت‌وگو را جمع‌بندی کن.', role:'جمع‌بندی‌کننده', fa:'پس هر دو جاهای آرام را دوست داریم.', cues:['both','quiet']},
+         b:{t:"Let's plan a trip together next spring.", h:'یک قدم بعدی پیشنهاد بده.', role:'پاسخ‌دهنده', fa:'بیا بهار آینده با هم سفر برنامه‌ریزی کنیم.', cues:['let','plan']},
+         good:{a:"So we both like quiet places.", b:"Let's plan a trip together next spring."}},
+      ]
+    }
+  },
+  iq: {
+    0: {
+      title:'سلام و احوال‌پرسی', situation:'به بغدادی سلام می‌کنی و نام و حال می‌پرسی.',
+      old:['هلا بيك.','شلونك؟','مع السلامة.'],
+      cues:['هلا','اسم','شلون','زين'],
+      turns:[
+        {focus:'شروع گفت‌وگو',
+         a:{t:"هلا! شسمك؟", h:'سلام کن و نامش را بپرس.', role:'پرسشگر', fa:'سلام! اسمت چیه؟', cues:['هلا','شسمك']},
+         b:{t:"اسمي علي. وانت؟", h:'نامت را بگو و از او هم بپرس.', role:'پاسخ‌دهنده', fa:'اسم من علی است. تو چطور؟', cues:['اسمي','وانت']},
+         good:{a:"هلا بيك! شسمك؟", b:"اسمي علي. وانت شسمك؟"}},
+        {focus:'تمرین جمله',
+         a:{t:"شلونك اليوم؟", h:'حال او را بپرس.', role:'پرسشگر', fa:'امروز حالت چطوره؟', cues:['شلونك']},
+         b:{t:"زين، شكراً. وانت؟", h:'جواب بده، تشکر کن و از او هم بپرس.', role:'پاسخ‌دهنده', fa:'خوبم، ممنون. تو چطور؟', cues:['زين','شكراً']},
+         good:{a:"شلونك اليوم؟ زين؟", b:"زين الحمدلله، شكراً. وانت؟"}},
+        {focus:'جمع‌بندی',
+         a:{t:"تشرفنا. مع السلامة!", h:'خوشحالی بگو و خداحافظی کن.', role:'شروع‌کنندهٔ پایان', fa:'خوشوقتم. خداحافظ!', cues:['تشرفنا','السلامة']},
+         b:{t:"مع السلامة، نشوفك باجر.", h:'خداحافظی کن و قرار بعدی بده.', role:'پاسخ‌دهنده', fa:'خداحافظ، فردا می‌بینمت.', cues:['السلامة','باجر']},
+         good:{a:"تشرفنا بيك. مع السلامة!", b:"مع السلامة، نشوفك باجر."}},
+      ]
+    },
+    2: {
+      title:'تاکسی و مسیر', situation:'مسیر می‌پرسی و کرایه را چانه می‌زنی.',
+      old:['وين رايح؟','بكم الاجرة؟','وديني للمطار.'],
+      cues:['وين','بكم','المطار','رايح'],
+      turns:[
+        {focus:'شروع گفت‌وگو',
+         a:{t:"وين رايح اليوم؟", h:'مقصدش را بپرس.', role:'پرسشگر', fa:'امروز کجا می‌روی؟', cues:['وين','رايح']},
+         b:{t:"رايح للمطار. وانت؟", h:'مقصد را بگو و از او هم بپرس.', role:'پاسخ‌دهنده', fa:'می‌روم فرودگاه. تو چطور؟', cues:['رايح','المطار']},
+         good:{a:"وين رايح اليوم؟", b:"رايح للمطار. وانت وين؟"}},
+        {focus:'تمرین جمله',
+         a:{t:"بكم الاجرة للمطار؟", h:'کرایه را بپرس.', role:'پرسشگر', fa:'کرایه تا فرودگاه چند است؟', cues:['بكم','الاجرة']},
+         b:{t:"بعشرة آلاف. هذا سعر زين.", h:'قیمت بده و نظرت را بگو.', role:'پاسخ‌دهنده', fa:'ده هزار. قیمت خوبی است.', cues:['آلاف','سعر']},
+         good:{a:"بكم الاجرة للمطار؟", b:"بعشرة آلاف. هذا سعر زين."}},
+        {focus:'گفت‌وگو با جمله‌های درس',
+         a:{t:"الطريق طويل؟", h:'دربارهٔ راه بپرس.', role:'پرسشگر', fa:'راه طولانی است؟', cues:['الطريق','طويل']},
+         b:{t:"لا، نص ساعة بس بالزحمة.", h:'با جزئیات پاسخ بده.', role:'پاسخ‌دهنده', fa:'نه، فقط نیم ساعت با ترافیک.', cues:['نص','ساعة']},
+         good:{a:"الطريق طويل لهناك؟", b:"لا، نص ساعة بس بالزحمة."}},
+        {focus:'ادامهٔ تمرین',
+         a:{t:"أريد أوفر فلوس. شتنصحني؟", h:'یک خواسته بگو و راهنمایی بخواه.', role:'درخواست‌کننده', fa:'می‌خواهم پول کمتری بدهم. چه پیشنهادی داری؟', cues:['أريد','شتنصحني']},
+         b:{t:"اخذ الباص، أرخص بهواي.", h:'راه‌حل عملی پیشنهاد بده.', role:'پیشنهاددهنده', fa:'اتوبوس بگیر، خیلی ارزان‌تر است.', cues:['الباص','أرخص']},
+         good:{a:"أريد أوفر فلوس. شتنصحني؟", b:"اخذ الباص، أرخص بهواي."}},
+        {focus:'جمع‌بندی',
+         a:{t:"إحنا الاثنين نريد نوفر.", h:'جمع‌بندی کن.', role:'جمع‌بندی‌کننده', fa:'هر دو می‌خواهیم صرفه‌جویی کنیم.', cues:['إحنا','نوفر']},
+         b:{t:"خل نروح سوا باجر.", h:'قدم بعدی پیشنهاد بده.', role:'پاسخ‌دهنده', fa:'بیا فردا با هم برویم.', cues:['خل','باجر']},
+         good:{a:"إحنا الاثنين نريد نوفر.", b:"خل نروح سوا باجر."}},
+      ]
+    }
+  }
+};
+
+const LANG_FA = {en:'انگلیسی', iq:'عربی عراقی'};
+const CEFR = {0:'Pre-A1', 2:'A2'};
+const GENERIC = /^(?:hi|hello|hey|ok|okay|thanks|thank you|bye|good|cool|هلا|زين|تمام|مرسی|خداحافظ)$/i;
+
+let S = {mode:'new', lang:'en', level:0, msgs:[], inputMode:'text', missionOpen:true, help:false, report:false, waiting:false, nudge:false, soloUsed:false};
+let waitTimer = null;
+
+const L = () => LESSONS[S.lang][S.level];
+const isRtl = () => S.lang === 'iq';
+const slots = () => L().turns.length * 2;
+const answers = () => S.msgs.filter(m => m.kind === 'answer');
+const missionIndex = () => Math.floor(answers().length / 2);
+const slot = () => answers().length % 2;
+const finished = () => answers().length >= slots();
+const myTurn = () => !finished() && slot() === 1;   // partner opens, learner answers
+const progress = () => Math.min(100, Math.round(answers().length / slots() * 100));
+
+/* the prompt for the CURRENT slot — this is where old/new differ most */
+function currentPrompt(){
+  const t = L().turns[missionIndex()];
+  if (!t) return null;
+  if (S.mode === 'old') {
+    // today: both sides get the SAME sentence, no role
+    const same = L().old[missionIndex()] ?? t.a.t;
+    return {t:same, h:'این جملهٔ کوتاه را با کلمه‌های خودت بگو.', role:null, fa:t.a.fa, cues:L().cues.slice(0,4), good:same};
+  }
+  const p = slot() === 0 ? t.a : t.b;
+  return {t:p.t, h:p.h, role:p.role, fa:p.fa, cues:p.cues, good:t.good[slot()===0?'a':'b']};
+}
+
+const tokens = s => s.toLowerCase().normalize('NFC').replace(/[^\p{L}\p{N}\s]/gu,' ').split(/\s+/).filter(Boolean);
+const overlap = (a,b) => {const B=new Set(tokens(b)); return tokens(a).filter(w=>B.has(w)).length;};
+
+/* ---------------- gate + scoring ---------------- */
+function gate(text){
+  if (S.mode === 'old') return {ok:true};                 // today: nothing is enforced
+  const p = currentPrompt(); const w = tokens(text);
+  if (!text.trim()) return {ok:false, why:'پاسخ خالی است.'};
+  if (GENERIC.test(text.trim())) return {ok:false, why:'این یک پاسخ کوتاه عمومی است و نوبت را جلو نمی‌برد. از راهنمای زیر استفاده کن.'};
+  if (w.length < 2) return {ok:false, why:'پاسخ برای این نوبت خیلی کوتاه است. یک جزئیات اضافه کن.'};
+  const hit = overlap(text, p.t) + p.cues.reduce((n,c)=>n+(tokens(text).includes(c.toLowerCase())?1:0),0);
+  const asks = /[?؟]/.test(text);
+  if (hit === 0 && !asks) return {ok:false, why:'پاسخ به مأموریت این نوبت مربوط نبود. نمونهٔ درس را ببین و دوباره بگو.'};
+  return {ok:true};
+}
+
+function scoreOf(text){
+  const p = currentPrompt(); const w = tokens(text); const uniq = new Set(w);
+  const sim = Math.min(100, Math.round(overlap(text, p.t) / Math.max(2, tokens(p.t).length) * 100));
+  const copied = text.trim().toLowerCase() === p.t.trim().toLowerCase();
+  if (S.mode === 'old') {
+    // today's formula: length + cue + concept + variety + structure + 25 base; copy scores well
+    const len = Math.min(20, w.length*3), cue = Math.min(20, overlap(text,p.t)*7);
+    const con = Math.min(20, overlap(text,p.t)*8), var_ = Math.min(10, Math.round(uniq.size/Math.max(1,w.length)*10));
+    const st = /[.!?؟]/.test(text) && w.length>=4 ? 10 : w.length>=3 ? 5 : 0;
+    return {score:Math.min(100, 25+len+cue+con+var_+st), sim, pron:null, inter:null, copied, novelty:null};
+  }
+  // NEW: novelty vs the mission sentence is measured; copying is not rewarded
+  const novelty = copied ? 0 : Math.min(100, Math.round((uniq.size - overlap(text,p.t)) / Math.max(1,uniq.size) * 100) + 25);
+  const asks = /[?؟]/.test(text);
+  const partnerLast = [...answers()].reverse().find(m=>m.mine===false);
+  const follows = partnerLast ? overlap(text, partnerLast.text) > 0 : false;
+  const inter = Math.min(100, (asks?45:0) + (follows?35:0) + (w.length>=4?20:0));
+  const pron = S.inputMode==='voice' ? Math.max(35, Math.min(100, 62 + w.length*4 + (copied?10:0))) : null;
+  const base = Math.round(sim*0.3 + Math.min(100,novelty)*0.35 + inter*0.35);
+  const score = Math.max(0, Math.min(100, copied ? Math.round(base*0.55) : base));
+  return {score, sim, pron, inter, copied, novelty:Math.min(100,novelty)};
+}
+
+/* ---------------- render ---------------- */
+function render(){
+  const l = L(), p = currentPrompt(), done = finished();
+  $('lvlBadge').textContent = CEFR[S.level];
+  $('topicLine').textContent = `${LANG_FA[S.lang]} · ${l.title}`;
+  $('turnCount').textContent = `${fa(Math.min(missionIndex(), l.turns.length))}/${fa(l.turns.length)}`;
+  $('pFill').style.width = Math.max(3, progress())+'%';
+  $('pTxt').textContent = fa(progress())+'٪';
+  const mine = myTurn();
+  $('turnPill').className = 'tpill'+(mine&&!done?' mine':'');
+  $('turnPillText').textContent = done ? 'کامل شد' : mine ? 'نوبت شماست' : 'نوبت مخاطب';
+
+  // mission card
+  if (p) {
+    $('mFocus').textContent = l.turns[missionIndex()].focus;
+    $('mText').textContent = p.t;
+    $('mText').className = 'mtext'+(isRtl()?' rtl':'');
+    $('mHint').textContent = p.h;
+    $('mCues').innerHTML = p.cues.map(c=>`<span class="cue${isRtl()?' rtl':''}">${c}</span>`).join('');
+    if (S.mode==='new' && p.role) { $('mRole').classList.remove('hidden'); $('mRole').textContent = 'نقش شما: '+p.role; }
+    else $('mRole').classList.add('hidden');
+    $('mScaf').classList.toggle('hidden', !(S.mode==='new' && S.help));
+    $('scafEx').textContent = p.good; $('scafEx').className='ex'+(isRtl()?' rtl':'');
+    $('scafFa').textContent = p.fa;
+  } else {
+    $('mFocus').textContent = 'پایان';
+    $('mText').textContent = 'همهٔ نوبت‌های این تمرین انجام شد. با «گزارش مکالمه» نتیجه را ببین.';
+    $('mText').className='mtext rtl'; $('mHint').textContent=''; $('mCues').innerHTML='';
+    $('mRole').classList.add('hidden'); $('mScaf').classList.add('hidden');
+  }
+  $('mBody').classList.toggle('hidden', !S.missionOpen);
+  $('mTogTxt').textContent = S.missionOpen ? 'جمع‌کردن' : 'جزئیات';
+
+  // transcript
+  let html = `<div class="intro">${l.situation}</div>`;
+  const ans = answers();
+  ans.forEach((m,i)=>{
+    if (i%2===0 && l.turns[Math.floor(i/2)]) html += `<div class="divider">نوبت ${fa(Math.floor(i/2)+1)} · ${l.turns[Math.floor(i/2)].focus}</div>`;
+    const rtl = /[\u0600-\u06FF]/.test(m.text);
+    let body = m.text;
+    if (m.pronWords) body = m.pronWords.map(w=>`<span class="${w.ok?'w-ok':'w-bad'}">${w.t}</span>`).join(' ');
+    html += `<div class="bub ${m.mine?'mine':'theirs'}"><div class="bname">${m.mine?'شما':'زبان‌آموز'}</div>
+      <div class="btxt ${rtl?'rtl':'ltr'}">${body}</div><div class="btime">${m.time}</div></div>`;
+    if (m.mine && m.fb && i===ans.length-1 && !done) {
+      const f=m.fb;
+      const mets = S.mode==='new'
+        ? `<div class="mets">
+             <div class="met"><div class="v">${fa(f.sim)}٪</div><div class="l">شباهت به درس</div></div>
+             <div class="met${f.pron===null?' na':''}"><div class="v">${f.pron===null?'—':fa(f.pron)+'٪'}</div><div class="l">تلفظ</div></div>
+             <div class="met"><div class="v">${fa(f.inter)}٪</div><div class="l">تعامل</div></div>
+           </div>` : '';
+      html += `<div class="fb"><div class="badge">${fa(f.score)}٪</div><div class="fbc">
+        <div class="fbk">بازخورد آخرین پاسخ شما</div>
+        <div class="fbp">✓ ${f.pos}</div><div class="fbn">✎ ${f.note}</div>${mets}</div></div>`;
+    }
+  });
+  if (!ans.length) html += `<div style="text-align:center;padding:26px 0"><div style="font-size:15px;font-weight:700;color:var(--n200)">گفت‌وگو هنوز شروع نشده</div><div style="font-size:11px;color:var(--n300);margin-top:4px">نوبت مخاطب است؛ او شروع می‌کند.</div></div>`;
+  if (done) html += `<div class="fin"><div class="t">همهٔ نوبت‌ها انجام شد</div><div class="d">گزارش کامل مکالمه آماده است.</div></div>`;
+  $('msgs').innerHTML = html;
+  $('msgs').scrollTop = $('msgs').scrollHeight;
+
+  // composer
+  $('compActive').classList.toggle('hidden', done);
+  $('compEnded').classList.toggle('hidden', !done);
+  $('inputWrap').classList.toggle('hidden', !mine);
+  $('waitWrap').classList.toggle('hidden', mine);
+  $('btnSolo').classList.toggle('hidden', !(S.mode==='new' && S.nudge && !S.soloUsed));
+  $('waitTxt').textContent = S.soloUsed
+    ? 'در اپ واقعی این دکمه به «اتاق مکالمهٔ تنها» می‌رود: همان درس، بدون انتظار.'
+    : (S.mode==='new' && S.nudge ? 'مخاطب هنوز پاسخ نداده. می‌توانی منتظر بمانی یا تنها تمرین کنی.' : 'نوبت مخاطب است؛ منتظر پاسخ او بمان.');
+  $('inp').className = 'inp'+(isRtl()?' rtl':'');
+  $('inp').placeholder = S.lang==='iq' ? 'پاسخ عراقی این نوبت را به عربی بنویس…' : 'پاسخ انگلیسی این نوبت را بنویس…';
+  $('modeText').classList.toggle('on', S.inputMode==='text');
+  $('modeVoice').classList.toggle('on', S.inputMode==='voice');
+
+  // iq coverage: today A2 has no lessons at all
+  const dead = S.mode==='old' && S.lang==='iq' && S.level===2;
+  $('chatView').classList.toggle('hidden', dead);
+  $('pickView').classList.toggle('hidden', !dead);
+  if (dead) {
+    $('pickView').innerHTML = `<div class="pcard"><div class="sk">سطح مشترک شما</div>
+      <div class="st">A2 · عربی عراقی</div>
+      <div class="dead">در رفتار فعلی، منبع درس‌های عراقی استارتر ۸ درسی است؛ برای A2 <b>۰ درس</b> وجود دارد و مکالمه شروع نمی‌شود.</div></div>
+      <div style="font-size:12px;font-weight:700">درس‌های عربی عراقی سطح A2</div>
+      <div style="font-size:10.5px;color:var(--n300)">۰ درس</div>`;
+  }
+
+  // control note
+  const notes = {
+    old:'<b>رفتار فعلی:</b> دو طرف یک جملهٔ یکسان می‌گیرند، گیت مأموریت اعمال نمی‌شود، پاسخ بی‌ربط نوبت را جلو می‌برد و کپی مأموریت امتیاز می‌گیرد.',
+    new:'<b>رفتار جدید:</b> نوبت‌ها نقش‌دار و متفاوت‌اند، گیت زنده است و به‌جای رد کردن، نمونهٔ درس را نشان می‌دهد، امتیاز شباهت/تلفظ/تعامل را جدا می‌کند و کپی امتیاز کامل نمی‌گیرد.'
+  };
+  let extra = '';
+  if (S.lang==='iq' && S.mode==='old' && S.level===0) extra = '<br><b>باگ عراقی:</b> در رفتار فعلی مأموریت انگلیسی است ولی پاسخ باید عربی باشد.';
+  if (S.lang==='iq' && S.mode==='new') extra = '<br><b>اصلاح عراقی:</b> مأموریت‌ها از دورهٔ واقعی عراقی و به خط عربی‌اند؛ A2 هم درس دارد.';
+  $('ctlNote').innerHTML = notes[S.mode] + extra;
+
+  // OLD-mode iq bug: English mission while the gate wants Arabic
+  if (S.lang==='iq' && S.mode==='old' && S.level===0 && p) {
+    const en = LESSONS.en[0].old[missionIndex()] ?? 'What is the best trip you have ever taken?';
+    $('mText').textContent = en; $('mText').className='mtext';
+  }
+  $('reportOv').classList.toggle('hidden', !S.report);
+  if (S.report) renderReport();
+}
+
+function renderReport(){
+  const l=L(); const mineAns = answers().filter(m=>m.mine && m.fb);
+  const avg = mineAns.length ? Math.round(mineAns.reduce((s,m)=>s+m.fb.score,0)/mineAns.length) : 0;
+  const words = mineAns.reduce((s,m)=>s+tokens(m.text).length,0);
+  $('rTitle').textContent = l.title;
+  let rows, overall, detail;
+  if (S.mode==='old') {
+    const inter = Math.min(100, 25 + Math.min(35, mineAns.length*7) + Math.min(20, answers().filter(m=>!m.mine).length*5) + (progress()>=100?20:0));
+    const flu = Math.min(100, 35 + Math.round(words/Math.max(1,mineAns.length))*3.5);
+    const voc = Math.min(100, 30 + new Set(mineAns.flatMap(m=>tokens(m.text))).size*2);
+    overall = Math.round(avg*0.5 + flu*0.17 + voc*0.16 + inter*0.17);
+    rows = [['روانی',flu,false],['واژگان',voc,false],['تعامل',inter,false]];
+    detail = `${fa(mineAns.length)} پاسخ و ${fa(words)} واژه تحلیل شد · ${fa(Math.min(missionIndex(),l.turns.length))} از ${fa(l.turns.length)} نوبت`;
+    $('rErrHead').textContent = 'خطاهای مهم';
+    $('rHonesty').classList.add('hidden');
+  } else {
+    const sim = mineAns.length ? Math.round(mineAns.reduce((s,m)=>s+m.fb.sim,0)/mineAns.length) : 0;
+    const prons = mineAns.filter(m=>m.fb.pron!==null);
+    const pron = prons.length ? Math.round(prons.reduce((s,m)=>s+m.fb.pron,0)/prons.length) : null;
+    const inter = mineAns.length ? Math.round(mineAns.reduce((s,m)=>s+m.fb.inter,0)/mineAns.length) : 0;
+    overall = Math.round(avg*0.6 + inter*0.4);
+    rows = [['شباهت به درس',sim,false],['تلفظ',pron,true],['تعامل',inter,false]];
+    detail = `${fa(mineAns.length)} پاسخ و ${fa(words)} واژه تحلیل شد · ${fa(Math.min(missionIndex(),l.turns.length))} از ${fa(l.turns.length)} نوبت`;
+    $('rErrHead').textContent = 'نکته‌های قابل بهبود';
+    $('rHonesty').classList.remove('hidden');
+    $('rHonesty').innerHTML = 'این گزارش <b>شباهت به جملهٔ درس</b>، <b>تلفظ</b> (فقط پاسخ گفتاری) و <b>تعامل</b> را جدا اندازه می‌گیرد. دستور زبان سنجیده نمی‌شود و برای پاسخ نوشتاری امتیاز تلفظ ساخته نمی‌شود.';
+  }
+  $('rOverall').textContent = fa(overall);
+  $('rDetail').textContent = detail;
+  $('rMetrics').innerHTML = rows.map(([lab,val,na])=>{
+    const isNa = na && val===null;
+    return `<div class="m1${isNa?' na':''}"><span class="l">${lab}</span><span class="t"><span class="f" style="width:${isNa?0:Math.max(4,val)}%"></span></span><span class="v">${isNa?'—':fa(val)+'٪'}</span></div>`;
+  }).join('');
+  const errs=[];
+  if (mineAns.some(m=>m.fb.copied)) errs.push(['رونویسی از مأموریت','پاسخ عین جملهٔ مأموریت بود؛ جملهٔ خودت را بساز.','یک جزئیات شخصی اضافه کن.']);
+  if (mineAns.some(m=>tokens(m.text).length<3)) errs.push(['کوتاهی پاسخ','پاسخ برای یک نوبت کامل به جزئیات بیشتری نیاز دارد.','یک دلیل یا مثال کوتاه اضافه کن.']);
+  if (S.mode==='new' && mineAns.length && !mineAns.some(m=>/[?؟]/.test(m.text))) errs.push(['پرسش متقابل','در هیچ نوبتی از مخاطب سؤال نپرسیدی.','در پایان پاسخ، یک سؤال کوتاه بپرس.']);
+  if (!mineAns.length) errs.push(['پاسخی ثبت نشده','هنوز پاسخ قابل تحلیلی نداری.','اولین نوبت را کامل کن.']);
+  $('rErrors').innerHTML = errs.slice(0,3).map(([t,d,c])=>`<div class="er"><div class="t">${t}</div><div class="d">${d} ${c}</div></div>`).join('');
+  $('rNext').textContent = avg<60 ? 'در تمرین بعدی جملهٔ خودت را بساز و به مأموریت نوبت پاسخ بده.' : 'همین درس را با حالت گفتاری تکرار کن تا تلفظ هم سنجیده شود.';
+}
+
+/* ---------------- actions ---------------- */
+function push(text, mine){
+  const p = currentPrompt();
+  const now = new Date(); const time = fa(String(now.getHours()).padStart(2,'0'))+':'+fa(String(now.getMinutes()).padStart(2,'0'));
+  const m = {kind:'answer', text, mine, time};
+  if (mine) {
+    const sc = scoreOf(text);
+    m.fb = {...sc,
+      pos: sc.copied ? 'پاسخ ارسال شد، اما عین جملهٔ مأموریت بود.' : sc.score>=70 ? 'پاسخ به مأموریت این نوبت مربوط بود.' : 'پاسخ ارسال شد.',
+      note: sc.copied ? 'جملهٔ خودت را بساز؛ رونویسی امتیاز کامل نمی‌گیرد.' : sc.inter!==null && sc.inter<40 ? 'یک سؤال متقابل بپرس تا گفت‌وگو ادامه پیدا کند.' : 'برای بهتر شدن یک جزئیات تازه اضافه کن.'};
+    if (S.inputMode==='voice' && S.mode==='new') {
+      m.pronWords = tokens(text).map((w,i)=>({t:w, ok: !(w.length>3 && i%4===3)}));
+    }
+  }
+  S.msgs.push(m); S.help=false; $('errLine').classList.add('hidden');
+  if (!mine) { S.nudge=false; clearTimeout(waitTimer); }
+  render();
+  if (mine && !finished() && S.mode==='new') {
+    clearTimeout(waitTimer);
+    waitTimer = setTimeout(()=>{ S.nudge=true; render(); }, 6000);
+  }
+}
+
+function submit(text){
+  if (finished() || !myTurn()) return;
+  const g = gate(text);
+  if (!g.ok) {
+    $('errLine').textContent = g.why; $('errLine').classList.remove('hidden');
+    S.help = true; render(); $('errLine').textContent = g.why; $('errLine').classList.remove('hidden');
+    return;
+  }
+  push(text, true); $('inp').value='';
+}
+
+function partnerReply(){
+  if (finished() || myTurn()) return;
+  const t = L().turns[missionIndex()];
+  const txt = S.mode==='old' ? (L().old[missionIndex()] ?? t.a.t) : t.good.a;
+  push(txt, false);
+}
+
+$('btnSend').onclick = ()=>submit($('inp').value);
+$('btnJunk').onclick = ()=>{ if(!myTurn()) partnerReply(); submit(S.lang==='iq'?'هلا':'hello'); };
+$('btnCopy').onclick = ()=>{ if(!myTurn()) partnerReply(); const p=currentPrompt(); $('inp').value=p.t; submit(p.t); };
+$('btnGood').onclick = ()=>{ if(!myTurn()) partnerReply(); const p=currentPrompt(); $('inp').value=p.good; submit(p.good); };
+$('btnPartner').onclick = ()=>partnerReply();
+$('btnSolo').onclick = ()=>{ S.soloUsed=true; S.nudge=false; clearTimeout(waitTimer); render(); };
+$('mHdr').onclick = ()=>{ S.missionOpen=!S.missionOpen; render(); };
+$('modeText').onclick = ()=>{ S.inputMode='text'; render(); };
+$('modeVoice').onclick = ()=>{ S.inputMode='voice'; render(); };
+$('btnReport').onclick = ()=>{ S.report=true; render(); };
+$('rClose').onclick = $('rBack').onclick = ()=>{ S.report=false; render(); };
+
+function reset(){ S.msgs=[]; S.help=false; S.report=false; S.nudge=false; S.soloUsed=false; S.inputMode='text'; S.missionOpen=true; $('inp').value=''; $('errLine').classList.add('hidden'); clearTimeout(waitTimer); render(); }
+$('segMode').onclick = e=>{ const b=e.target.closest('button'); if(!b)return; S.mode=b.dataset.mode;
+  [...$('segMode').children].forEach(x=>x.classList.toggle('on',x===b)); reset(); };
+$('segLang').onclick = e=>{ const b=e.target.closest('button'); if(!b)return; S.lang=b.dataset.lang;
+  [...$('segLang').children].forEach(x=>x.classList.toggle('on',x===b)); reset(); };
+$('segLevel').onclick = e=>{ const b=e.target.closest('button'); if(!b)return; S.level=Number(b.dataset.level);
+  [...$('segLevel').children].forEach(x=>x.classList.toggle('on',x===b)); reset(); };
+
+reset();
+</script>
+</body>
+</html>
