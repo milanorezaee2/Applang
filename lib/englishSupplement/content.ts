@@ -1,0 +1,171 @@
+/** Additive learning material. Never edits/reorders the existing sentence curriculum. */
+import { ENGLISH_A1_UNITS } from './a1Content';
+
+export type Skill = 'reading' | 'listening' | 'writing' | 'grammar';
+export type EnglishUnitLevel = 'Foundation' | 'A1';
+export const SKILLS: Record<Skill,string> = {reading:'درک مطلب',listening:'درک شنیداری',writing:'نوشتن هدایت‌شده',grammar:'دستور و واژگان پایه'};
+export interface Task { id:string; skill:Skill; prompt:string; source?:string; audio?:string; options?:string[]; caseSensitive?:boolean; answers:string[]; explanation:string }
+export interface Unit {id:string; level:EnglishUnitLevel; title:string; goal:string; teaching:{title:string; text:string; example:string; audio?:string}[]; practice:Task[]; checkpoint:Task[]}
+const t=(skill:Skill,prompt:string,answer:string,explanation:string,extra:Partial<Task>={}):Task=>({id:'',skill,prompt,answers:[answer],explanation,...extra});
+const units:Omit<Unit,'id'|'level'>[]=[
+ {title:'الفبا و هجی',goal:'حروف را بشناسید و نام خیالی را هجی کنید.',teaching:[
+ {title:'۲۶ حرف',text:'انگلیسی ۲۶ حرف دارد. شکل بزرگ و کوچک یک حرف‌اند. نام شخص با حرف بزرگ شروع می‌شود.',example:'Aa Bb Cc Dd Ee Ff Gg Hh Ii Jj Kk Ll Mm Nn Oo Pp Qq Rr Ss Tt Uu Vv Ww Xx Yy Zz',audio:'A. B. C. D. E. F. G. H. I. J. K. L. M. N. O. P. Q. R. S. T. U. V. W. X. Y. Z.'},
+ {title:'نام حرف با صدای آن فرق دارد',text:'نام A در الفبا /eɪ/ است؛ اما در cat صدای /æ/ دارد. نام حروف برای هجی به کار می‌رود؛ برای خواندن باید صدای کلمه را هم یاد بگیریم.',example:'A — cat; B — bag; C — cup'},
+ {title:'هجی نام',text:'برای پرسیدن املای نام از این سؤال استفاده کنید. حرف‌ها را یکی‌یکی بگویید؛ بین آن‌ها مکث کنید.',example:'How do you spell your name? Sam: S, A, M.'}],
+ practice:[t('grammar','حرف کوچک B کدام است؟','b','شکل کوچک B، حرف b است.',{options:['d','b','p']}),t('reading','این نام چند حرف دارد؟','3','Sam از S و a و m ساخته شده است.',{source:'Sam',options:['2','3','4']}),t('listening','کدام نام هجی شد؟','Sam','S + A + M = Sam.',{audio:'S. A. M.',options:['Pam','Sam','Tom']}),t('writing','نام «sam» را با حرف اول بزرگ بنویسید.','Sam','نام شخص با حرف بزرگ شروع می‌شود.',{caseSensitive:true})],
+ checkpoint:[t('grammar','حرف کوچک R کدام است؟','r','R و r یک حرف‌اند.',{options:['n','r','p']}),t('reading','حرف آخر نام را بنویسید.','a','حرف آخر Mia، a است.',{source:'Mia'}),t('listening','کدام نام هجی شد؟','Tom','T + O + M = Tom.',{audio:'T. O. M.',options:['Tim','Tom','Sam']}),t('writing','نام «lina» را با حرف اول بزرگ بنویسید.','Lina','در نوشتن نام، حرف اول بزرگ است.',{caseSensitive:true})]},
+ {title:'صداها و تلفظ پایه',goal:'تفاوت نام حرف، صدای کوتاه و ترکیب دو حرف را تشخیص دهید.',teaching:[
+ {title:'واکه‌ها',text:'A E I O U حروف واکه‌اند، اما هر کدام می‌توانند چند صدا داشته باشند. ابتدا صداهای کوتاه را در کلمه گوش کنید و تکرار کنید.',example:'cat /kæt/; bed /bed/; sit /sɪt/; hot /hɑːt/; cup /kʌp/'},
+ {title:'کوتاه و بلند',text:'در ship واکه کوتاه /ɪ/ و در sheep واکه /iː/ است. فقط کشیدن صدا کافی نیست؛ شکل دهان هم فرق دارد. به الگو گوش کنید و با صدای خود مقایسه کنید.',example:'ship — sheep; sit — seat'},
+ {title:'دو حرف، یک صدا',text:'sh معمولاً /ʃ/، ch معمولاً /tʃ/ و th در think برابر /θ/ است. برای th نوک زبان نزدیک لبه دندان‌ها قرار می‌گیرد. این برنامه تلفظ شما را خودکار نمره نمی‌دهد.',example:'shop; chair; think'}],
+ practice:[t('grammar','در shop کدام دو حرف یک صدا دارند؟','sh','sh صدای /ʃ/ می‌دهد.',{options:['op','sh','ho']}),t('reading','کلمه با /ɪ/ را انتخاب کنید.','ship','ship واکه کوتاه /ɪ/ دارد.',{source:'ship /ʃɪp/ — sheep /ʃiːp/',options:['sheep','ship']}),t('listening','کدام کلمه را شنیدید؟','sheep','sheep واکه /iː/ دارد.',{audio:'sheep',options:['ship','sheep','shop']}),t('writing','حروف s h o p را به یک کلمه تبدیل کنید.','shop','shop یعنی مغازه.')],
+ checkpoint:[t('grammar','صدای آغاز chair با کدام ترکیب نوشته می‌شود؟','ch','ch در chair برابر /tʃ/ است.',{options:['sh','th','ch']}),t('reading','کلمه با /iː/ را انتخاب کنید.','seat','seat واکه /iː/ دارد.',{source:'sit /sɪt/ — seat /siːt/',options:['sit','seat']}),t('listening','کدام کلمه را شنیدید؟','ship','ship با sheep فرق دارد.',{audio:'ship',options:['sheep','ship','shop']}),t('writing','حروف c h a i r را به یک کلمه تبدیل کنید.','chair','chair یعنی صندلی.')]},
+ {title:'ضمیر و فعل بودن',goal:'خود و دیگران را با am / is / are معرفی کنید.',teaching:[
+ {title:'فاعل',text:'I یعنی من، you یعنی تو/شما، he یعنی او (مرد)، she یعنی او (زن)، it برای چیز یا حیوان، we یعنی ما و they یعنی آن‌ها.',example:'I; you; he; she; it; we; they'},
+ {title:'فعل بودن',text:'با I از am؛ با he/she/it از is؛ با you/we/they از are استفاده کنید. برخلاف فارسی فعل معمولاً پس از فاعل می‌آید.',example:'I am a student. She is a teacher. We are friends.'},
+ {title:'منفی و پرسش',text:'برای منفی‌کردن not بعد از فعل می‌آید. در سؤال، فعل بودن پیش از فاعل می‌آید.',example:'He is not tired. Are you ready? Yes, I am.'}],
+ practice:[t('grammar','I ___ a student.','am','I با am می‌آید.',{options:['is','are','am']}),t('reading','چه کسی معلم است؟','Mina','She به Mina اشاره می‌کند.',{source:'I am Sam. Mina is my friend. She is a teacher.',options:['Sam','Mina']}),t('listening','گوینده چه حسی دارد؟','خسته','tired یعنی خسته.',{audio:'I am tired.',options:['خوشحال','خسته','آماده']}),t('writing','مرتب کنید: a student / am / I','I am a student.','فاعل + am + بقیه جمله.')],
+ checkpoint:[t('grammar','They ___ friends.','are','they با are می‌آید.',{options:['am','is','are']}),t('reading','آیا لیلا خسته است؟','خیر','not tired یعنی خسته نیست.',{source:'Leila is not tired. She is ready.',options:['بله','خیر']}),t('listening','آیا گوینده معلم است؟','خیر','not a teacher یعنی معلم نیست.',{audio:'I am a student. I am not a teacher.',options:['بله','خیر']}),t('writing','مرتب کنید: you / ready / Are','Are you ready?','در سؤال، are پیش از you می‌آید.')]},
+ {title:'اسم، حرف تعریف و جمع',goal:'یک چیز و چند چیز را با a/an و جمع معرفی کنید.',teaching:[
+ {title:'a و an',text:'برای یک اسم قابل شمارش مفردِ نامشخص a یا an می‌آید. پیش از صدای واکه an می‌آید؛ صدا مهم است، نه فقط حرف.',example:'a book; an apple; an hour'},
+ {title:'جمع',text:'بیشتر اسم‌ها با s جمع می‌شوند. بعضی اسم‌ها شکل نامنظم دارند. برای جمع از a/an استفاده نمی‌کنیم.',example:'one book → two books; one child → two children'},
+ {title:'این و این‌ها',text:'this برای یک چیز نزدیک و these برای چند چیز نزدیک است. بعد از this از is و بعد از these از are استفاده کنید.',example:'This is a bag. These are bags.'}],
+ practice:[t('grammar','___ apple','an','apple با صدای واکه شروع می‌شود.',{options:['a','an']}),t('reading','چند کتاب هست؟','2','two books یعنی دو کتاب.',{source:'These are two books and a pen.',options:['1','2','3']}),t('listening','چند کیف گفته شد؟','3','three bags یعنی سه کیف.',{audio:'These are three bags.',options:['1','2','3']}),t('writing','جمع book را بنویسید.','books','به book، s اضافه می‌شود.')],
+ checkpoint:[t('grammar','___ book','a','book با صدای همخوان شروع می‌شود.',{options:['an','a']}),t('reading','اسم جمع نامنظم متن را بنویسید.','children','جمع child برابر children است.',{source:'Two children have three books.'}),t('listening','گوینده یک چیز معرفی می‌کند یا چند چیز؟','چند چیز','these و are برای جمع هستند.',{audio:'These are bags.',options:['یک چیز','چند چیز']}),t('writing','مرتب کنید: are / These / books','These are books.','these + are + اسم جمع.')]},
+ {title:'عدد و ساعت',goal:'عدد، قیمت و ساعت کامل و نیم‌ساعت را بخوانید و بشنوید.',teaching:[
+ {title:'صفر تا بیست',text:'ابتدا عددهای پایه را یاد بگیرید؛ روی تفاوت thirteen و thirty در بخش بعد دقت کنید.',example:'zero, one, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, twenty'},
+ {title:'دهگان و ترکیب',text:'برای ۲۱ تا ۹۹ بین دهگان و یکان در نوشتار خط تیره می‌آید. قیمت را می‌توان با dollar بیان کرد.',example:'thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred; twenty-one; fifteen dollars'},
+ {title:'ساعت',text:'o’clock برای ساعت کامل و thirty یا half past برای نیم‌ساعت است. at پیش از زمان می‌آید. a.m. پیش از ظهر و p.m. پس از ظهر است.',example:'It is nine o’clock. It is nine thirty. The class is at nine thirty a.m.'}],
+ practice:[t('grammar','عدد fifteen کدام است؟','15','fifteen برابر ۱۵ است.',{options:['50','15','5']}),t('reading','کلاس چه ساعتی است؟','9:30','nine thirty یعنی ۹:۳۰.',{source:'The class is at nine thirty a.m.',options:['9:00','9:30','10:30']}),t('listening','قیمت چقدر است؟','30','thirty برابر ۳۰ است.',{audio:'It is thirty dollars.',options:['13','30','3']}),t('writing','عدد 21 را با حروف انگلیسی بنویسید.','twenty-one','دهگان و یکان با خط تیره ترکیب می‌شوند.')],
+ checkpoint:[t('grammar','عدد forty کدام است؟','40','forty برابر ۴۰ است.',{options:['14','40','4']}),t('reading','قرار صبح است یا بعدازظهر؟','بعدازظهر','p.m. یعنی پس از ظهر.',{source:'Meet me at two p.m.',options:['صبح','بعدازظهر']}),t('listening','زمان حرکت کدام است؟','8:30','eight thirty یعنی ۸:۳۰.',{audio:'The bus leaves at eight thirty.',options:['8:00','8:30','9:30']}),t('writing','مرتب کنید: is / It / ten / o’clock','It is ten o’clock.','ساعت کامل با o’clock بیان می‌شود.')]},
+ {title:'خانواده و مالکیت',goal:'خانواده را معرفی و مالکیت را بیان کنید.',teaching:[
+ {title:'خانواده',text:'واژه‌های خانواده را همراه نسبت آن‌ها یاد بگیرید؛ parents یعنی پدر و مادر.',example:'mother; father; sister; brother; parents; daughter; son'},
+ {title:'مالکیت',text:'my یعنی مال من، your مال تو، his مال او (مرد)، her مال او (زن)، our مال ما و their مال آن‌ها؛ این واژه‌ها پیش از اسم می‌آیند.',example:'my mother; her brother; our family'},
+ {title:'داشتن',text:'با I/you/we/they از have و با he/she/it از has استفاده کنید.',example:'I have a sister. He has two brothers.'}],
+ practice:[t('grammar','She ___ a brother.','has','she با has می‌آید.',{options:['have','has']}),t('reading','خواهر امیر چه نام دارد؟','Sara','Sara خواهر Amir است.',{source:'I am Amir. Sara is my sister. We have a brother.',options:['Amir','Sara']}),t('listening','گوینده چند برادر دارد؟','2','two brothers یعنی دو برادر.',{audio:'I have two brothers and one sister.',options:['1','2','3']}),t('writing','مرتب کنید: a sister / have / I','I have a sister.','I + have + اسم.')],
+ checkpoint:[t('grammar','We ___ a daughter.','have','we با have می‌آید.',{options:['has','have']}),t('reading','والدین لیلا کجا هستند؟','در خانه','at home یعنی در خانه.',{source:'Leila has a son. Her parents are at home.',options:['در مدرسه','در خانه','در پارک']}),t('listening','شخص معرفی‌شده چه نسبتی با گوینده دارد؟','مادر','my mother یعنی مادرم.',{audio:'This is my mother. Her name is Anna.',options:['خواهر','مادر','دختر']}),t('writing','مرتب کنید: two brothers / has / He','He has two brothers.','he با has می‌آید.')]},
+ {title:'زندگی روزمره و حال ساده',goal:'یک روز معمولی را با ترتیب زمانی توصیف کنید.',teaching:[
+ {title:'کارهای روزانه',text:'برای عادت‌ها از حال ساده استفاده می‌کنیم. فعل بعد از فاعل می‌آید.',example:'I get up at seven. I eat breakfast. I go to work. I study English.'},
+ {title:'سوم‌شخص',text:'با he/she/it معمولاً s به فعل اضافه می‌شود؛ go به goes تبدیل می‌شود. I و you این s را نمی‌گیرند.',example:'She works. He goes to school. I work at home.'},
+ {title:'اتصال جمله‌ها',text:'first یعنی اول، then یعنی بعد و after that یعنی پس از آن. از این‌ها برای ساختن متن پیوسته استفاده کنید.',example:'First, I eat breakfast. Then, I go to work. After that, I study English.'}],
+ practice:[t('grammar','He ___ to school.','goes','go با he به goes تبدیل می‌شود.',{options:['go','goes']}),t('reading','سارا بعد از صبحانه چه می‌کند؟','به مدرسه می‌رود','Then ترتیب بعدی را نشان می‌دهد.',{source:'Sara gets up at seven. First, she eats breakfast. Then, she goes to school.',options:['می‌خوابد','به مدرسه می‌رود','شام می‌خورد']}),t('listening','گوینده چه زمانی انگلیسی می‌خواند؟','عصر','in the evening یعنی عصر.',{audio:'I work in the morning. I study English in the evening.',options:['صبح','عصر','ظهر']}),t('writing','مرتب کنید: at seven / get up / I','I get up at seven.','زمان بعد از کار روزانه می‌آید.')],
+ checkpoint:[t('grammar','She ___ at home.','works','برای she به work، s اضافه می‌شود.',{options:['work','works']}),t('reading','اولین کار علی کدام است؟','صبحانه خوردن','First نخستین کار را مشخص می‌کند.',{source:'First, Ali eats breakfast. Then, he goes to work. After work, he studies English.',options:['کار کردن','صبحانه خوردن','درس خواندن']}),t('listening','مینا کجا کار می‌کند؟','در خانه','at home یعنی در خانه.',{audio:'Mina works at home. She gets up at eight.',options:['در خانه','در مدرسه','در مغازه']}),t('writing','مرتب کنید: English / studies / She','She studies English.','study با she به studies تبدیل می‌شود.')]},
+ {title:'پرسش و منفی در حال ساده',goal:'درباره عادت‌ها سؤال کنید و پاسخ مثبت یا منفی بدهید.',teaching:[
+ {title:'do و does',text:'برای سؤال حال ساده از do با I/you/we/they و does با he/she/it استفاده کنید. فعل اصلی در سؤال s نمی‌گیرد.',example:'Do you work? Does she study English?'},
+ {title:'منفی',text:'do not و does not پیش از فعل اصلی می‌آیند. don’t و doesn’t شکل کوتاه آن‌ها هستند.',example:'I do not work on Sunday. He does not drive.'},
+ {title:'کلمه پرسشی',text:'where یعنی کجا، when یعنی چه وقت و what یعنی چه چیزی. کلمه پرسشی در ابتدای سؤال می‌آید.',example:'Where do you live? I live in London. When does she work?'}],
+ practice:[t('grammar','___ she work here?','Does','با she در سؤال از does استفاده می‌شود.',{options:['Do','Does']}),t('reading','آیا بن رانندگی می‌کند؟','خیر','does not drive یعنی رانندگی نمی‌کند.',{source:'Ben does not drive. He walks to work.',options:['بله','خیر']}),t('listening','گوینده کجا زندگی می‌کند؟','London','پاسخ مکان London است.',{audio:'Where do you live? I live in London.',options:['London','Paris','Berlin']}),t('writing','مرتب کنید: you / work / Do','Do you work?','do پیش از فاعل می‌آید.')],
+ checkpoint:[t('grammar','He does not ___.','drive','بعد از does not، شکل ساده فعل می‌آید.',{options:['drives','drive']}),t('reading','کدام روز نینا کار نمی‌کند؟','Sunday','در متن Sunday روز بدون کار است.',{source:'Nina works on Monday. She does not work on Sunday.',options:['Monday','Sunday']}),t('listening','آیا گوینده انگلیسی می‌خواند؟','بله','Yes, I do پاسخ مثبت است.',{audio:'Do you study English? Yes, I do.',options:['بله','خیر']}),t('writing','مرتب کنید: she / Where / work / does','Where does she work?','کلمه پرسشی + does + فاعل + فعل ساده.')]},
+ {title:'خواندن و تکمیل فرم',goal:'اطلاعات یک شخصیت خیالی را از متن به فرم منتقل کنید.',teaching:[
+ {title:'برچسب‌های فرم',text:'first name نام کوچک، last name نام خانوادگی، city شهر و email نشانی ایمیل است. فقط اطلاعات خیالی این تمرین را وارد کنید.',example:'First name: Mina; Last name: Green; City: York; Email: mina@example.com'},
+ {title:'پیداکردن اطلاعات',text:'لازم نیست هر کلمه را ترجمه کنید؛ ابتدا بدانید فرم چه اطلاعاتی می‌خواهد و همان بخش متن را پیدا کنید.',example:'My name is Mina Green. I live in York. My email is mina@example.com.'},
+ {title:'بازخوانی',text:'نام را با حرف بزرگ و ایمیل را بدون فاصله بنویسید. در فرم، city به معنای کشور نیست.',example:'City: York; Country: England'}],
+ practice:[t('grammar','برچسب نام خانوادگی کدام است؟','Last name','Last name یعنی نام خانوادگی.',{options:['First name','Last name','City']}),t('reading','شهر مینا چیست؟','York','I live in York شهر را نشان می‌دهد.',{source:'My name is Mina Green. I live in York.',options:['Green','York','Mina']}),t('listening','نام کوچک چیست؟','Tom','Tom نام کوچک است.',{audio:'My name is Tom Brown.',options:['Tom','Brown']}),t('writing','فیلد Last name را با توجه به متن پر کنید.','Green','Green نام خانوادگی است.',{source:'My name is Mina Green.'})],
+ checkpoint:[t('grammar','برای نشانی ایمیل کدام فیلد مناسب است؟','Email','Email برای نشانی پست الکترونیکی است.',{options:['City','Email','Last name']}),t('reading','شهر تام چیست؟','Bath','Bath نام شهر است.',{source:'Tom Brown lives in Bath. His email is tom@example.com.',options:['Brown','Bath','Tom']}),t('listening','نام خانوادگی چیست؟','White','White نام خانوادگی است.',{audio:'My name is Anna White.',options:['Anna','White']}),t('writing','فیلد Email را دقیقاً از متن پر کنید.','tom@example.com','نشانی ایمیل بدون فاصله منتقل می‌شود.',{source:'Tom lives in Bath. His email is tom@example.com.'})]},
+ {title:'پیام و متن پیوسته',goal:'پیام قرار را بفهمید و یک پیام کوتاه با اطلاعات روشن بسازید.',teaching:[
+ {title:'بخش‌های پیام',text:'سلام، هدف، زمان/مکان و پایان‌بندی به خواننده کمک می‌کند. پیام نمونه را بلند بخوانید؛ بعد با تغییر زمان یک پیام تازه بنویسید.',example:'Hi Sara. Let’s meet at the park at ten. Please reply. Thanks, Mina.'},
+ {title:'خواندن برای معنا',text:'ابتدا موضوع کلی و سپس جزئیات را پیدا کنید. but تضاد و because دلیل را نشان می‌دهد.',example:'I want to meet you, but I work today. Can we meet tomorrow?'},
+ {title:'متن چندجمله‌ای',text:'هر جمله یک ایده روشن داشته باشد. فاعل و فعل را حذف نکنید. نوشتن آزاد را با چک‌لیست بازبینی می‌کنیم، نه نمره‌گذاری ساختگی.',example:'I live in York. I work at home. In the evening, I study English because I enjoy it.'}],
+ practice:[t('grammar','کدام واژه دلیل را نشان می‌دهد؟','because','because یعنی چون.',{options:['but','because','then']}),t('reading','چرا نویسنده امروز نمی‌تواند ملاقات کند؟','کار دارد','I work today دلیل تغییر قرار است.',{source:'Hi Tom. I want to meet you, but I work today. Can we meet tomorrow? Thanks, Mina.',options:['کار دارد','بیمار است','در سفر است']}),t('listening','قرار کجاست؟','پارک','at the park یعنی در پارک.',{audio:'Hi Sara. Let us meet at the park at ten.',options:['پارک','مدرسه','خانه']}),t('writing','جای خالی زمان را با حروف پر کنید: Let’s meet at ___. (10:00)','ten','ten یعنی ساعت ده.')],
+ checkpoint:[t('grammar','کدام واژه تضاد را نشان می‌دهد؟','but','but یعنی اما.',{options:['because','but','then']}),t('reading','نویسنده عصر چه می‌کند؟','انگلیسی می‌خواند','In the evening زمان مطالعه را نشان می‌دهد.',{source:'I live in York. I work at home in the morning. In the evening, I study English because I enjoy it.',options:['کار می‌کند','انگلیسی می‌خواند','می‌خوابد']}),t('listening','قرار چه ساعتی است؟','11:00','eleven یعنی یازده.',{audio:'Hi Tom. Let us meet at the park at eleven. Please reply.',options:['10:00','11:00','12:00']}),t('writing','مرتب کنید: at ten / meet / Let’s','Let’s meet at ten.','Let’s برای پیشنهاد کار مشترک است.')]}
+];
+const originalUnits:Unit[]=units.map((u,i)=>({...u,id:`foundation-${i+1}`,level:i<4?'Foundation':'A1',practice:u.practice.map((x,j)=>({...x,id:`foundation-${i+1}-practice-${j+1}`})),checkpoint:u.checkpoint.map((x,j)=>({...x,id:`foundation-${i+1}-check-${j+1}`}))}));
+const stableA1Units:Unit[]=ENGLISH_A1_UNITS.map(u=>({...u,practice:u.practice.map((x,j)=>({...x,id:x.id || `${u.id}-practice-${j+1}`})),checkpoint:u.checkpoint.map((x,j)=>({...x,id:x.id || `${u.id}-check-${j+1}`}))}));
+/**
+ * Pre-A1 goal checks. They never ask a beginner to type an English sentence: every task is a
+ * choice or a single-word gap fill, and each one is tied to a sentence the lesson already taught.
+ * Listening tasks carry an audio line so the check is 'heard it', not 'guessed it'.
+ */
+const preA1 = (lesson:string,id:string,skill:Skill,prompt:string,answer:string,explanation:string,extra:Partial<Task>={}):Task =>
+  ({ id:`prea1-${lesson}-${id}`, skill, prompt, answers:[answer], explanation, ...extra });
+export const PRE_A1_EVIDENCE: Readonly<Record<string,readonly Task[]>> = {
+  'prea1-01-hello': [
+    preA1('01','listen-morning','listening','کدام سلام را شنیدید؟','Good morning.','Good morning یعنی صبح بخیر؛ در عصر گفته نمی‌شود.',{ audio:'Good morning.', options:['Good evening.','Good morning.','Good night.'] }),
+    preA1('01','pick-evening','grammar','برای ساعت ۸ شب کدام سلام درست است؟','Good evening.','از غروب به بعد Good evening می‌گوییم.',{ options:['Good morning.','Good afternoon.','Good evening.'] }),
+    preA1('01','gap-name','grammar','جای خالی را کامل کنید: ___ , Sara.','Hello','برای سلام کردن با اسم، Hello یا Hi می‌آید.',{ source:'Hello, Sara.', options:['Hello','Goodbye','Sorry'] }),
+    preA1('01','read-meaning','reading','«How are you?» یعنی چه؟','حال شما چطور است؟','How are you? پرسش احوال‌پرسی است.',{ source:'How are you?', options:['خداحافظی می‌کنید؟','حال شما چطور است؟','اسم شما چیست؟'] }),
+  ],
+  'prea1-02-bye': [
+    preA1('02','listen-night','listening','کدام خداحافظی را شنیدید؟','Good night.','Good night مخصوص شب و موقع خواب است.',{ audio:'Good night.', options:['Good morning.','Good night.','See you later.'] }),
+    preA1('02','pick-tomorrow','grammar','«تا فردا» کدام است؟','See you tomorrow.','tomorrow یعنی فردا.',{ options:['See you tomorrow.','See you later.','Goodbye.'] }),
+    preA1('02','gap-goodnight','grammar','جای خالی را کامل کنید: Good ___.','night','night یعنی شب؛ Good night یعنی شب بخیر.',{ source:'Good night.', options:['night','morning','day'] }),
+    preA1('02','read-later','reading','«See you later.» یعنی چه؟','بعداً می‌بینمت.','later یعنی بعداً، نه فردا.',{ source:'See you later.', options:['تا فردا.','بعداً می‌بینمت.','شب بخیر.'] }),
+  ],
+  'prea1-03-yes-no': [
+    preA1('03','listen-yes-please','listening','شنیدید که طرف مقابل چه گفت؟','Yes, please.','Yes, please یعنی قبول می‌کنم، لطفاً.',{ audio:'Yes, please.', options:['No, thank you.','Yes, please.','Sorry.'] }),
+    preA1('03','pick-excuse','grammar','برای جلب توجه یک غریبه چه می‌گویید؟','Excuse me.','Excuse me برای شروع صحبت با غریبه است؛ Sorry برای اشتباه.',{ options:['Sorry.','Excuse me.','Goodbye.'] }),
+    preA1('03','gap-no-thankyou','grammar','جای خالی را کامل کنید: No, ___ you.','thank','No, thank you رد کردن مؤدبانه است.',{ source:'No, thank you.', options:['thank','please','sorry'] }),
+    preA1('03','read-refusal','reading','«No, thank you.» یعنی چه؟','نه، ممنون.','رد کردن همراه با تشکر است.',{ source:'No, thank you.', options:['بله، لطفاً.','نه، ممنون.','ببخشید.'] }),
+  ],
+  'prea1-04-i-am': [
+    preA1('04','listen-origin','listening','گوینده اهل کجاست؟','ترکیه','I am from Turkey یعنی اهل ترکیه‌ام.',{ audio:'I am from Turkey.', options:['تهران','ایران','ترکیه'] }),
+    preA1('04','pick-name','grammar','پاسخ مناسب به «What is your name?» کدام است؟','My name is Ali.','My name is Ali یعنی اسم من علی است.',{ options:['My name is Ali.','Where are you from?','I am from Turkey.'] }),
+    preA1('04','gap-from','grammar','جای خالی را کامل کنید: I am ___ Turkey.','from','from یعنی اهلِ.',{ source:'I am from Turkey.', options:['from','fine','a'] }),
+    preA1('04','read-question','reading','«Where are you from?» چه می‌پرسد؟','اهل کجا هستید؟','این پرسش دربارهٔ کشور یا محل مبدأ است.',{ source:'Where are you from?', options:['اسم شما چیست؟','اهل کجا هستید؟','حال شما چطور است؟'] }),
+  ],
+  'prea1-05-numbers': [
+    preA1('05','listen-seven','listening','کدام عدد را شنیدید؟','seven','seven یعنی هفت.',{ audio:'Seven.', options:['six','seven','ten'] }),
+    preA1('05','pick-three','grammar','عدد «سه» کدام است؟','three','three یعنی سه؛ تلفظ آن «ثری» است.',{ options:['two','three','eight'] }),
+    preA1('05','gap-two','grammar','جای خالی را کامل کنید: One or two? ___, please.','Two','Two, please یعنی دو تا، لطفاً.',{ source:'One or two? Two, please.', options:['One','Two','Ten'] }),
+    preA1('05','read-choice','reading','«One or two? Two, please.» یعنی چه؟','یکی یا دو تا؟ دو تا، لطفاً.','این پرسش دربارهٔ انتخاب تعداد است.',{ source:'One or two? Two, please.', options:['یکی یا دو تا؟ دو تا، لطفاً.','هشت، نه، ده.','ده، نه، هشت.'] }),
+  ],
+  'prea1-06-how-are-you': [
+    preA1('06','listen-question','listening','چه سؤالی پرسیده شد؟','How are you?','How are you? یعنی حال شما چطور است؟',{ audio:'How are you?', options:['What is this?','How are you?','See you later.'] }),
+    preA1('06','pick-andyou','grammar','بعد از جواب دادن، برای برگرداندن سؤال چه می‌گویید؟','And you?','And you? یعنی «و شما؟».',{ options:['And you?','Thank you.','Excuse me.'] }),
+    preA1('06','gap-fine','grammar','جای خالی را کامل کنید: Fine, ___ you.','thank','Fine, thank you یعنی خوبم، ممنون.',{ source:'Fine, thank you.', options:['thank','book','ten'] }),
+    preA1('06','read-ok','reading','«I am OK, thanks.» یعنی چه؟','خوبم، ممنون.','OK یعنی خوب.',{ source:'I am OK, thanks.', options:['من خسته‌ام.','خوبم، ممنون.','من گرسنه‌ام.'] }),
+  ],
+  'prea1-07-i-have': [
+    preA1('07','listen-have','listening','گوینده چه چیزی دارد؟','یک کتاب','I have a book یعنی یک کتاب دارم.',{ audio:'I have a book.', options:['یک خودکار','یک کتاب','یک خانه'] }),
+    preA1('07','pick-do','grammar','سؤال «خودکار داری؟» کدام است؟','Do you have a pen?','در سؤال از Do you have استفاده می‌کنیم.',{ options:['You have a pen?','Do you have a pen?','I have a pen?'] }),
+    preA1('07','gap-book','grammar','جای خالی را کامل کنید: I have a ___.','book','book یعنی کتاب.',{ source:'I have a book.', options:['book','pen','phone'] }),
+    preA1('07','read-answer','reading','«No, I do not.» پاسخ به «Do you have a pen?» چه معنایی دارد؟','نه، ندارم.','No, I do not پاسخ منفی به پرسش داشتن است.',{ source:'Do you have a pen? No, I do not.', options:['بله، دارم.','نه، ندارم.','نه، نیستم.'] }),
+  ],
+  'prea1-08-please-thankyou': [
+    preA1('08','listen-request','listening','شنیدید طرف مقابل چه چیزی خواست؟','آب','A glass of water, please یعنی یک لیوان آب، لطفاً.',{ audio:'A glass of water, please.', options:['چای','آب','کتاب'] }),
+    preA1('08','pick-hereyouare','grammar','وقتی چیزی را به کسی می‌دهید چه می‌گویید؟','Here you are.','Here you are یعنی بفرمایید.',{ options:['Here you are.','You are welcome.','Excuse me.'] }),
+    preA1('08','gap-welcome','grammar','جواب «Thank you» چه می‌شود؟','You are welcome.','You are welcome یعنی خواهش می‌کنم.',{ options:['You are welcome.','Good night.','See you.'] }),
+    preA1('08','read-request','reading','«A glass of water, please.» یعنی چه؟','یک لیوان آب، لطفاً.','این یک درخواست مؤدبانه است.',{ source:'A glass of water, please.', options:['یک لیوان آب، لطفاً.','ممنون از آب.','خواهش می‌کنم.'] }),
+  ],
+  'prea1-09-this-is': [
+    preA1('09','listen-what','listening','چه سؤالی پرسیده شد؟','What is this?','What is this? یعنی این چیست؟',{ audio:'What is this?', options:['How are you?','What is this?','Do you have a pen?'] }),
+    preA1('09','pick-thisis','grammar','پاسخ مناسب به «What is this?» کدام است؟','This is a book.','This is a book یعنی این یک کتاب است.',{ options:['This is a book.','It is a book?','How are you?'] }),
+    preA1('09','gap-my','grammar','جای خالی را کامل کنید: This is ___ phone.','my','my یعنی مال من.',{ source:'This is my phone.', options:['my','a','is'] }),
+    preA1('09','read-thing','reading','«This is a book.» یعنی چه؟','این یک کتاب است.','This is برای معرفی یک چیز به کار می‌رود.',{ source:'This is a book.', options:['او یک کتاب است.','این یک کتاب است.','این چیست؟'] }),
+  ],
+  'prea1-11-at-home': [
+    preA1('11','listen-comein','listening','شنیدید چه گفت؟','Come in.','Come in یعنی «بیا داخل».',{ audio:'Come in.', options:['Sit down.','Come in.','Look at this.'] }),
+    preA1('11','pick-answer','grammar','پاسخ مناسب به «Is this your home?» کدام است؟','Yes, it is.','Yes, it is پاسخ مثبت کوتاه است.',{ options:['Yes, it is.','No, thank you.','Come in.'] }),
+    preA1('11','gap-home','grammar','جای خالی را کامل کنید: Is this your ___?','home','home یعنی خانه یا محل زندگی.',{ source:'Is this your home?', options:['home','book','teacher'] }),
+    preA1('11','read-answer','reading','«Yes, it is.» یعنی چه؟','بله، همین‌طور است.','این پاسخ مثبت به پرسش بله/خیر است.',{ source:'Is this your home? Yes, it is.', options:['بله، همین‌طور است.','نه، ممنون.','خواهش می‌کنم.'] }),
+  ],
+  'prea1-12-people': [
+    preA1('12','listen-sister','listening','چه کسی خواهر گوینده است؟','او','She is my sister یعنی او خواهر من است.',{ audio:'She is my sister.', options:['او','پدر','معلم'] }),
+    preA1('12','pick-she','grammar','جای خالی را کامل کنید: Who is ___?','she','برای پرسیدن دربارهٔ یک زن از she استفاده می‌کنیم.',{ source:'Who is she?', options:['she','book','family'] }),
+    preA1('12','gap-sister','grammar','جای خالی را کامل کنید: She is my ___.','sister','sister یعنی خواهر.',{ source:'She is my sister.', options:['sister','father','teacher'] }),
+    preA1('12','read-answer','reading','«He is my brother.» یعنی چه؟','او برادر من است.','brother یعنی برادر.',{ source:'He is my brother.', options:['او برادر من است.','او معلم من است.','او پدر من است.'] }),
+  ],
+  'prea1-13-every-day': [
+    preA1('13','listen-morning','listening','چه زمانی از روز گفته شد؟','صبح','Is it morning? Yes, it is یعنی الان صبح است؟ بله.',{ audio:'Is it morning? Yes, it is.', options:['صبح','شب','فردا'] }),
+    preA1('13','pick-answer','grammar','پاسخ مناسب به «Is it night?» کدام است؟','No, it is not.','No, it is not یعنی نه، شب نیست.',{ options:['Yes, it is.','No, it is not.','Good morning.'] }),
+    preA1('13','gap-morning','grammar','جای خالی را کامل کنید: Is it ___?','morning','morning یعنی صبح.',{ source:'Is it morning?', options:['morning','phone','sister'] }),
+    preA1('13','read-answer','reading','«No, it is not.» در پاسخ به Is it night? یعنی چه؟','نه، شب نیست.','این پاسخ منفی به پرسش زمان است.',{ source:'Is it night? No, it is not.', options:['بله، صبح است.','نه، شب نیست.','فردا می‌بینمت.'] }),
+  ],
+  'prea1-14-i-like': [
+    preA1('14','listen-like-practical-v1','listening','گوینده چه چیزی را دوست دارد؟','چای','I like tea یعنی چای دوست دارم.',{ audio:'I like tea.', options:['آب','چای','قهوه'] }),
+    preA1('14','pick-like-practical-v1','grammar','برای پرسیدن علاقه به قهوه کدام درست است؟','Do you like coffee?','Do you like … دربارهٔ علاقه می‌پرسد.',{ options:['Do you like coffee?','I like coffee.','Here you are.'] }),
+    preA1('14','gap-like-practical-v1','grammar','جای خالی را کامل کنید: I ___ tea.','like','I like یعنی دوست دارم.',{ source:'I like tea.', options:['do','like','not'] }),
+    preA1('14','read-refusal-practical-v1','reading','در پاسخ به Do you like coffee?، عبارت No, I do not. یعنی چه؟','نه، دوست ندارم.','No, I do not پاسخ منفی به پرسش علاقه است.',{ source:'Do you like coffee? No, I do not.', options:['بله، دوست دارم.','نه، دوست ندارم.','یک قهوه، لطفاً.'] }),
+  ],
+  'prea1-10-review': [
+    preA1('10','listen-greeting','listening','گوینده چه گفت؟','Good morning, Ali.','Good morning یعنی صبح بخیر.',{ audio:'Good morning, Ali.', options:['Good night, Ali.','Good morning, Ali.','See you, Ali.'] }),
+    preA1('10','pick-answer','grammar','پاسخ مناسب به «Do you like tea?» کدام است؟','Yes, I do.','Yes, I do پاسخ مثبت به این سؤال است.',{ options:['Yes, I do.','Here you are.','Good night.'] }),
+    preA1('10','gap-like','grammar','جای خالی را کامل کنید: Do you like tea? ___, I do.','Yes','Yes یعنی بله.',{ source:'Do you like tea? Yes, I do.', options:['Yes','No','Please'] }),
+    preA1('10','read-answer','reading','«Yes, I do.» یعنی چه؟','بله، دوست دارم.','این پاسخ مثبت به پرسش علاقه است.',{ source:'Do you like tea? Yes, I do.', options:['بله، دوست دارم.','نه، ممنون.','به امید دیدار.'] }),
+  ],
+};
+export const ENGLISH_SUPPLEMENT:Unit[]=[...originalUnits,...stableA1Units];
+export const ENGLISH_FOUNDATION_UNITS=ENGLISH_SUPPLEMENT.filter(unit=>unit.level==='Foundation');
+export const ENGLISH_A1_COURSE_UNITS=ENGLISH_SUPPLEMENT.filter(unit=>unit.level==='A1');
+export function normalizeAnswer(value:string){return value.normalize('NFKC').trim().toLowerCase().replace(/[‘’]/g,"'").replace(/[.!?]+$/g,'').replace(/\s+/g,' ');}
+export function isCorrect(task:Task,value:string){return !!value.trim()&&task.answers.some(a=>task.caseSensitive?a===value.trim():normalizeAnswer(a)===normalizeAnswer(value));}
