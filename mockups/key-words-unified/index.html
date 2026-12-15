@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>واژه‌های شاخص — ماکت ساده</title>
+<style>
+  @font-face{font-family:'Vazirmatn';src:url('fonts/Vazirmatn-Light.woff2') format('woff2');font-weight:300;font-display:swap}
+  @font-face{font-family:'Vazirmatn';src:url('fonts/Vazirmatn-Regular.woff2') format('woff2');font-weight:400;font-display:swap}
+  @font-face{font-family:'Vazirmatn';src:url('fonts/Vazirmatn-Medium.woff2') format('woff2');font-weight:500;font-display:swap}
+  @font-face{font-family:'Vazirmatn';src:url('fonts/Vazirmatn-SemiBold.woff2') format('woff2');font-weight:600;font-display:swap}
+  @font-face{font-family:'Vazirmatn';src:url('fonts/Vazirmatn-Bold.woff2') format('woff2');font-weight:700;font-display:swap}
+  :root{
+    --primary:#4338CA; --primary-dark:#3730A3; --primary-soft:#EEF2FF;
+    --sage:#16A34A; --sage-soft:#F0FDF4;
+    --amber:#D97706; --amber-soft:#FFFBEB;
+    --ink:#1E293B; --text:#64748B; --muted:#94A3B8; --border:#E9EDF3;
+    --canvas:#FAFBFD; --surface:#FFFFFF;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{font-family:'Vazirmatn',Tahoma,sans-serif;color:var(--ink);
+    background:#F1F3F9;min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:30px 16px 50px}
+  .head{text-align:center;margin-bottom:24px;max-width:440px}
+  .head .k{display:inline-block;font-size:11.5px;font-weight:600;color:var(--primary);background:var(--primary-soft);padding:4px 13px;border-radius:999px}
+  .head h1{font-size:21px;font-weight:700;margin:11px 0 5px}
+  .head p{font-size:13px;color:var(--text);margin:0;line-height:1.9}
+
+  .phone{width:390px;max-width:100%;height:800px;background:var(--canvas);border-radius:42px;border:11px solid #14162b;
+    box-shadow:0 26px 60px rgba(20,22,43,.30);overflow:hidden;position:relative;display:flex;flex-direction:column}
+  .notch{position:absolute;top:0;left:50%;transform:translateX(-50%);width:140px;height:25px;background:#14162b;border-radius:0 0 17px 17px;z-index:40}
+  .screen{flex:1;overflow-y:auto;overflow-x:hidden;scrollbar-width:none;display:flex;flex-direction:column}
+  .screen::-webkit-scrollbar{display:none}
+
+  /* header */
+  .bar{position:sticky;top:0;z-index:30;background:rgba(250,251,253,.9);backdrop-filter:blur(12px);padding:36px 18px 12px}
+  .bar-row{display:flex;align-items:center;gap:11px}
+  .back{width:36px;height:36px;border-radius:12px;background:var(--surface);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;color:var(--text);cursor:pointer;flex-shrink:0}
+  .bar-title{flex:1;font-size:17px;font-weight:700}
+  .lang{display:flex;align-items:center;gap:5px;background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:6px 12px;font-size:12px;font-weight:600;color:var(--primary-dark);cursor:pointer}
+
+  /* segmented control */
+  .seg{display:flex;margin:6px 18px 0;border-bottom:1.5px solid var(--border)}
+  .seg div{flex:1;text-align:center;padding:11px 0 12px;font-size:13.5px;font-weight:600;color:var(--muted);cursor:pointer;position:relative}
+  .seg div.on{color:var(--primary)}
+  .seg div.on::after{content:'';position:absolute;bottom:-1.5px;left:20%;right:20%;height:2.5px;background:var(--primary);border-radius:99px}
+
+  .body{flex:1;padding:18px;display:flex;flex-direction:column}
+  .hidden{display:none!important}
+
+  /* session progress — the ONLY stat in practice */
+  .prog{display:flex;align-items:center;gap:11px;margin-bottom:18px}
+  .prog .track{flex:1;height:6px;background:var(--border);border-radius:99px;overflow:hidden}
+  .prog .fill{height:100%;background:var(--primary);border-radius:99px;transition:width .45s cubic-bezier(.22,1,.36,1)}
+  .prog .cnt{font-size:12px;color:var(--muted);font-weight:600;flex-shrink:0}
+
+  /* word card — the star, lots of air */
+  .card{background:var(--surface);border:1px solid var(--border);border-radius:26px;padding:34px 26px 30px;
+    box-shadow:0 8px 28px rgba(30,27,75,.06);flex:1;display:flex;flex-direction:column;animation:in .35s ease}
+  @keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+  .lesson-tag{align-self:center;font-size:11px;color:var(--muted);font-weight:500;margin-bottom:20px}
+  .word{font-size:42px;font-weight:700;text-align:center;direction:ltr;line-height:1.25;color:var(--ink)}
+  .pron{text-align:center;font-size:13px;color:var(--muted);direction:ltr;margin-top:6px}
+  .meaning{text-align:center;font-size:20px;font-weight:600;color:var(--primary-dark);margin:16px 0 20px}
+  .audio{align-self:center;display:flex;align-items:center;gap:8px;background:var(--primary-soft);color:var(--primary);
+    border:none;border-radius:999px;padding:11px 22px;font-size:13px;font-weight:600;cursor:pointer;font-family:inherit;transition:.15s}
+  .audio:active{transform:scale(.94)}
+  .divider{height:1px;background:var(--border);margin:26px 0 20px}
+  .ex-label{font-size:10.5px;color:var(--muted);font-weight:600;margin-bottom:9px;text-align:center}
+  .ex{font-size:17px;direction:ltr;text-align:center;line-height:1.7;color:var(--ink);font-weight:500}
+  .ex-fa{font-size:13.5px;color:var(--text);text-align:center;margin-top:9px;line-height:1.8}
+
+  /* two actions — the mark IS the advance */
+  .actions{display:flex;gap:12px;margin-top:18px}
+  .act{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;padding:16px 10px;border-radius:18px;
+    border:1.5px solid;font-family:inherit;font-size:14px;font-weight:600;cursor:pointer;transition:.15s;background:var(--surface)}
+  .act:active{transform:scale(.96)}
+  .act.know{border-color:#BBF7D0;color:var(--sage)}
+  .act.know:hover{background:var(--sage-soft)}
+  .act.rev{border-color:#FDE68A;color:var(--amber)}
+  .act.rev:hover{background:var(--amber-soft)}
+
+  .done{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px}
+  .done .ic{width:76px;height:76px;border-radius:50%;background:var(--sage-soft);color:var(--sage);display:flex;align-items:center;justify-content:center;margin-bottom:20px}
+  .done h3{font-size:19px;font-weight:700;margin:0 0 9px}
+  .done p{font-size:13px;color:var(--text);line-height:2;margin:0}
+
+  /* list view */
+  .sum{display:flex;align-items:center;gap:12px;background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:15px 17px;margin-bottom:16px}
+  .sum .n{font-size:24px;font-weight:700;color:var(--primary)}
+  .sum .t{flex:1;font-size:12.5px;color:var(--text);line-height:1.7}
+  .sum .track{height:6px;background:var(--border);border-radius:99px;overflow:hidden;margin-top:7px}
+  .sum .fill{height:100%;background:var(--sage);border-radius:99px}
+  .search{display:flex;align-items:center;gap:9px;background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:11px 14px;margin-bottom:16px}
+  .search input{flex:1;border:none;outline:none;font-family:inherit;font-size:13.5px;background:transparent;color:var(--ink)}
+  .search svg{color:var(--muted)}
+  .lesson{margin-bottom:18px}
+  .lesson-h{font-size:12px;font-weight:700;color:var(--muted);margin-bottom:9px;display:flex;align-items:center;gap:8px}
+  .lesson-h::after{content:'';flex:1;height:1px;background:var(--border)}
+  .wrow{display:flex;align-items:center;gap:12px;background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:12px 14px;margin-bottom:8px}
+  .wrow .au{width:32px;height:32px;border-radius:10px;background:#F4F6FA;color:var(--text);display:flex;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0;border:none}
+  .wrow .cp{flex:1;min-width:0}
+  .wrow .wt{font-size:15.5px;font-weight:600;direction:ltr;text-align:right}
+  .wrow .wf{font-size:11.5px;color:var(--muted);margin-top:1px}
+  .dot{width:9px;height:9px;border-radius:50%;flex-shrink:0}
+  .dot.known{background:var(--sage)} .dot.review{background:var(--amber)} .dot.new{background:#CBD5E1}
+
+  /* bottom nav */
+  .nav{background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-top:1px solid var(--border);display:flex;padding:9px 6px 20px}
+  .nav div{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:9.5px;color:var(--muted);font-weight:600}
+  .nav div.on{color:var(--primary)}
+  .nav svg{width:21px;height:21px}
+  .caption{font-size:12px;color:var(--text);text-align:center;margin-top:22px;line-height:2.1;max-width:400px}
+  .caption b{color:var(--primary-dark)}
+</style>
+</head>
+<body>
+  <div class="head">
+    <span class="k">ماکت ساده‌شده</span>
+    <h1>واژه‌های شاخص</h1>
+    <p>یک کارت خلوت، فقط دو دکمه. علامه زدن یعنی رفتن به واژهٔ بعد.</p>
+  </div>
+
+  <div class="phone">
+    <div class="notch"></div>
+    <div class="screen">
+      <div class="bar">
+        <div class="bar-row">
+          <div class="back"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></div>
+          <div class="bar-title">واژه‌های شاخص</div>
+          <div class="lang" id="langChip"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 010 20 15 15 0 010-20"/></svg><span id="langName">روسی</span></div>
+        </div>
+        <div class="seg">
+          <div class="on" data-tab="practice">تمرین</div>
+          <div data-tab="list">فهرست واژه‌ها</div>
+        </div>
+      </div>
+
+      <!-- PRACTICE -->
+      <div class="body" id="p-practice">
+        <div class="prog" id="progRow">
+          <div class="track"><div class="fill" id="progFill" style="width:10%"></div></div>
+          <div class="cnt" id="progCnt">۱ از ۸</div>
+        </div>
+        <div id="cardArea" style="flex:1;display:flex;flex-direction:column"></div>
+        <div class="actions" id="actions">
+          <button class="act rev" onclick="mark('review')">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M23 4v6h-6"/><path d="M20.5 15a9 9 0 11-2.1-9.4L23 10"/></svg>
+            نیاز به مرور
+          </button>
+          <button class="act know" onclick="mark('known')">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+            بلدم
+          </button>
+        </div>
+      </div>
+
+      <!-- LIST -->
+      <div class="body hidden" id="p-list">
+        <div class="sum">
+          <div class="n" id="sumN">۱۲۰</div>
+          <div class="t">واژه را بلدم، از <span id="sumTotal">۵۴۰</span> واژهٔ این دوره
+            <div class="track"><div class="fill" id="sumFill" style="width:22%"></div></div>
+          </div>
+        </div>
+        <div class="search">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg>
+          <input id="searchInput" placeholder="جست‌وجوی واژه…" />
+        </div>
+        <div id="lessonList"></div>
+      </div>
+
+      <div class="nav">
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg>یادگیری</div>
+        <div class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.4 7.4H22l-6 4.6 2.3 7.4-6.3-4.6-6.3 4.6L8 14 2 9.4h7.6z"/></svg>واژه‌ها</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>مکالمه</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 016.5 17H20M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg>درس‌ها</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 4v6h-6M1 20v-6h6"/><path d="M3.5 9a9 9 0 0114.9-3.4L23 10M1 14l4.6 4.4A9 9 0 0020.5 15"/></svg>مرور</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="caption">
+    <b>تمرین:</b> یک واژه، شنیدن، جملهٔ نمونه، و فقط «بلدم / نیاز به مرور».<br>
+    <b>فهرست:</b> جست‌وجو + واژه‌ها با یک نقطهٔ رنگی برای وضعیت. همین.
+  </div>
+
+<script>
+const COURSES={
+  ru:{name:'روسی',total:540,known:120,lessons:[
+    {t:'سلام و احوال‌پرسی',words:[
+      {w:'привет',p:'privet',fa:'سلام',ex:'Привет, как дела?',exf:'سلام، حالت چطوره؟',st:'known'},
+      {w:'спасибо',p:'spasiba',fa:'ممنون',ex:'Спасибо за помощь.',exf:'ممنون بابت کمک.',st:'new'},
+      {w:'пока',p:'paka',fa:'خداحافظ',ex:'Пока, до завтра!',exf:'خداحافظ، تا فردا!',st:'review'},
+      {w:'да',p:'da',fa:'بله',ex:'Да, я готов.',exf:'بله، آماده‌ام.',st:'known'},
+    ]},
+    {t:'معرفی خود',words:[
+      {w:'меня зовут',p:'menya zavut',fa:'نام من … است',ex:'Меня зовут Анна.',exf:'نام من آنا است.',st:'new'},
+      {w:'очень приятно',p:'ochen priyatna',fa:'خیلی خوشوقتم',ex:'Очень приятно!',exf:'خیلی خوشوقتم!',st:'new'},
+      {w:'откуда',p:'atkuda',fa:'از کجا',ex:'Откуда ты?',exf:'اهل کجایی؟',st:'review'},
+      {w:'сколько',p:'skolka',fa:'چند / چقدر',ex:'Сколько тебе лет?',exf:'چند سالته؟',st:'new'},
+    ]},
+  ]},
+  iq:{name:'عراقی',total:480,known:95,lessons:[
+    {t:'سلام و احوال‌پرسی',words:[
+      {w:'هلا',p:'hala',fa:'سلام',ex:'هلا بيك، شلونك؟',exf:'سلام، حالت چطوره؟',st:'known'},
+      {w:'شكراً',p:'shukran',fa:'ممنون',ex:'شكراً على المساعدة.',exf:'ممنون بابت کمک.',st:'new'},
+      {w:'مع السلامة',p:'maʿa s-salāma',fa:'خداحافظ',ex:'مع السلامة، نشوفك باجر.',exf:'خداحافظ، فردا می‌بینمت.',st:'review'},
+    ]},
+    {t:'معرفی خود',words:[
+      {w:'اسمي',p:'ismi',fa:'نام من',ex:'اسمي أحمد.',exf:'نام من احمد است.',st:'new'},
+      {w:'تشرفنا',p:'tsharrafna',fa:'خوشوقتم',ex:'تشرفنا بيك.',exf:'از آشنایی خوشحالم.',st:'new'},
+    ]},
+  ]},
+  en:{name:'انگلیسی',total:620,known:210,lessons:[
+    {t:'Greetings',words:[
+      {w:'hello',p:'həˈloʊ',fa:'سلام',ex:'Hello, how are you?',exf:'سلام، حالت چطوره؟',st:'known'},
+      {w:'thank you',p:'θæŋk juː',fa:'ممنون',ex:'Thank you for your help.',exf:'ممنون بابت کمکت.',st:'new'},
+      {w:'goodbye',p:'ɡʊdˈbaɪ',fa:'خداحافظ',ex:'Goodbye, see you tomorrow!',exf:'خداحافظ، فردا می‌بینمت!',st:'review'},
+    ]},
+    {t:'Introductions',words:[
+      {w:'my name is',p:'maɪ neɪm ɪz',fa:'نام من … است',ex:'My name is Anna.',exf:'نام من آنا است.',st:'new'},
+      {w:'nice to meet you',p:'naɪs tə miːt juː',fa:'خوشوقتم',ex:'Nice to meet you!',exf:'از آشنایی خوشحالم!',st:'new'},
+    ]},
+  ]},
+  de:{name:'آلمانی',total:560,known:150,lessons:[
+    {t:'Begrüßung',words:[
+      {w:'hallo',p:'haˈloː',fa:'سلام',ex:'Hallo, wie geht’s?',exf:'سلام، حالت چطوره؟',st:'known'},
+      {w:'danke',p:'ˈdaŋkə',fa:'ممنون',ex:'Danke für deine Hilfe.',exf:'ممنون بابت کمکت.',st:'new'},
+      {w:'tschüss',p:'tʃyːs',fa:'خداحافظ',ex:'Tschüss, bis morgen!',exf:'خداحافظ، تا فردا!',st:'review'},
+    ]},
+    {t:'Vorstellung',words:[
+      {w:'ich heiße',p:'ɪç haɪsə',fa:'نام من … است',ex:'Ich heiße Anna.',exf:'نام من آنا است.',st:'new'},
+      {w:'freut mich',p:'frɔʏt mɪç',fa:'خوشوقتم',ex:'Freut mich!',exf:'خوشوقتم!',st:'new'},
+    ]},
+  ]},
+};
+const ORDER=['ru','iq','en','de'];
+const fa=n=>String(n).replace(/\d/g,d=>'۰۱۲۳۴۵۶۷۸۹'[d]);
+let lang='ru',tab='practice',idx=0,query='';
+const state=JSON.parse(JSON.stringify(COURSES));
+const C=()=>state[lang];
+const words=()=>C().lessons.flatMap(l=>l.words);
+const queue=()=>words().filter(w=>w.st!=='known');
+const initKnown={};ORDER.forEach(k=>initKnown[k]=COURSES[k].lessons.flatMap(l=>l.words).filter(w=>w.st==='known').length);
+
+const VOL='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 010 7M19 5a9 9 0 010 14"/></svg>';
+
+function renderPractice(){
+  const q=queue(),area=document.getElementById('cardArea'),act=document.getElementById('actions'),prog=document.getElementById('progRow');
+  if(idx>=q.length){
+    prog.classList.add('hidden');act.classList.add('hidden');
+    area.innerHTML=`<div class="done"><div class="ic"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></div><h3>تمام شد 🎉</h3><p>همهٔ واژه‌های امروز مرور شد.<br>فردا واژه‌های تازه برمی‌گردند.</p></div>`;
+    return;
+  }
+  prog.classList.remove('hidden');act.classList.remove('hidden');
+  document.getElementById('progFill').style.width=((idx)/q.length*100)+'%';
+  document.getElementById('progCnt').textContent=fa(idx+1)+' از '+fa(q.length);
+  const w=q[idx],lesson=C().lessons.find(l=>l.words.includes(w));
+  area.innerHTML=`<div class="card">
+    <div class="lesson-tag">${lesson.t}</div>
+    <div class="word">${w.w}</div>
+    <div class="pron">[${w.p}]</div>
+    <div class="meaning">${w.fa}</div>
+    <button class="audio" onclick="beep()">${VOL} شنیدن واژه</button>
+    <div class="divider"></div>
+    <div class="ex-label">جملهٔ نمونه</div>
+    <div class="ex">${w.ex}</div>
+    <div class="ex-fa">${w.exf}</div>
+  </div>`;
+}
+function mark(st){
+  const q=queue(),w=q[idx];if(!w)return;
+  w.st=st;
+  if(st==='known'){/* removed from queue; idx now points to next */}
+  else{idx++;}
+  renderPractice();renderList();
+}
+function beep(){}
+
+function renderList(){
+  const known=words().filter(w=>w.st==='known').length;
+  const base=C().known+(known-initKnown[lang]);
+  document.getElementById('sumN').textContent=fa(base);
+  document.getElementById('sumTotal').textContent=fa(C().total);
+  document.getElementById('sumFill').style.width=Math.round(base/C().total*100)+'%';
+  const q=query.trim().toLowerCase();
+  document.getElementById('lessonList').innerHTML=C().lessons.map(l=>{
+    const ws=l.words.filter(w=>!q||w.w.toLowerCase().includes(q)||w.fa.includes(q));
+    if(!ws.length)return '';
+    return `<div class="lesson"><div class="lesson-h">${l.t}</div>${ws.map(w=>`
+      <div class="wrow">
+        <button class="au" onclick="beep()">${VOL}</button>
+        <div class="cp"><div class="wt">${w.w}</div><div class="wf">${w.fa}</div></div>
+        <span class="dot ${w.st}" title="${w.st==='known'?'بلدم':w.st==='review'?'نیاز به مرور':'تازه'}"></span>
+      </div>`).join('')}</div>`;
+  }).join('')||`<div style="text-align:center;color:var(--muted);font-size:13px;padding:24px">واژه‌ای پیدا نشد.</div>`;
+}
+
+document.querySelectorAll('.seg div').forEach(s=>s.addEventListener('click',()=>{
+  tab=s.dataset.tab;
+  document.querySelectorAll('.seg div').forEach(x=>x.classList.toggle('on',x===s));
+  document.getElementById('p-practice').classList.toggle('hidden',tab!=='practice');
+  document.getElementById('p-list').classList.toggle('hidden',tab!=='list');
+  if(tab==='list')renderList();
+}));
+document.getElementById('langChip').addEventListener('click',()=>{
+  lang=ORDER[(ORDER.indexOf(lang)+1)%ORDER.length];idx=0;query='';
+  document.getElementById('searchInput').value='';
+  document.getElementById('langName').textContent=C().name;
+  renderPractice();renderList();
+});
+document.getElementById('searchInput').addEventListener('input',e=>{query=e.target.value;renderList();});
+renderPractice();renderList();
+</script>
+</body>
+</html>
