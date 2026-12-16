@@ -166,6 +166,15 @@ def prepare():
             baselines.append((old, 100 + n, f'published release {tag}'))
         if not baselines and name.startswith('login.'):
             baselines = artifact_baselines(repo, name, count)
+        if not baselines and not history:
+            # Bootstrap: no official release predates this build in this
+            # repository, so signer continuity cannot be compared yet. Install
+            # the exact release APK on the emulator and let it establish the
+            # baseline that every later release must keep.
+            plan.append(dict(name=name, pkg=pkg, old=str(file), old_code=code, new=str(file), code=code,
+                             sdk=sdk, abis=abis, certs=certs, install_only=True,
+                             baseline_source='first official release (signer baseline established here)'))
+            continue
         require(baselines, f'{name}: no official baseline to establish signer continuity')
         for old, old_code, provenance in baselines:
             require(0 < old_code < code, f'{file}: baseline is not an older version')
@@ -189,10 +198,25 @@ def smoke_test():
     device_abis = output(*shell, 'getprop', 'ro.product.cpu.abilist')
     print(f'Disposable Android API {api}, supported ABIs: {device_abis}', flush=True)
     rows = []
-    for p in json.loads(PLAN.read_text()):
+    plan = json.loads(PLAN.read_text())
+    for p in plan:
         pkg = p['pkg']
         marker = f'/data/user/0/{pkg}/.milo-ci-upgrade'
         value = f"progress-fixture-{p['old_code']}"
+        if p.get('install_only'):
+            # First official release: no older build exists to replace. Prove the
+            # exact release APK installs and that app-private data survives a
+            # same-version reinstall, then let the release establish the signer
+            # baseline for later upgrade checks.
+            print(f"Testing {p['name']}: first official install {p['code']}", flush=True)
+            output(*adb, 'install', '--no-streaming', p['new'])
+            output(*shell, f"echo {value} > {marker}")
+            output(*adb, 'install', '--no-streaming', '-r', p['new'])
+            require(re.search(rf"\bversionCode={p['code']}\b", output(*shell, 'dumpsys', 'package', pkg)), f'{pkg}: wrong installed version')
+            require(output(*shell, 'cat', marker) == value, f'{pkg}: app-private data did not survive reinstall')
+            rows.append(f"| `{p['name']}` | first release {p['code']} (baseline) | {p['sdk']} | {', '.join(p['abis'])} | `{' / '.join(p['certs'])}` | {p['baseline_source']} |")
+            output(*adb, 'uninstall', pkg)  # only AFTER the assertion: reset this disposable fixture
+            continue
         print(f"Testing {p['name']}: {p['old_code']} → {p['code']}", flush=True)
         output(*adb, 'install', '--no-streaming', p['old'])
         output(*shell, f"echo {value} > {marker}")
@@ -202,7 +226,14 @@ def smoke_test():
         require(output(*shell, 'cat', marker) == value, f'{pkg}: app-private data did not survive replacement')
         rows.append(f"| `{p['name']}` | {p['old_code']} → {p['code']} | {p['sdk']} | {', '.join(p['abis'])} | `{' / '.join(p['certs'])}` | {p['baseline_source']} |")
         output(*adb, 'uninstall', pkg)  # only AFTER the assertion: reset this disposable fixture
-    report = f"### Android upgrade checks\n\nAndroid API {api} emulator: installed the official baseline, replaced it with the exact release APK and read back a marker in private app data. No uninstall or downgrade during replacement.\n\n"
+    if any(p.get('install_only') for p in plan):
+        intro = (f"Android API {api} emulator: first official release — installed each exact release APK and proved "
+                 "app-private data survives a same-version reinstall. These builds establish the signer baseline "
+                 "every later release must keep.\n\n")
+    else:
+        intro = (f"Android API {api} emulator: installed the official baseline, replaced it with the exact release APK "
+                 "and read back a marker in private app data. No uninstall or downgrade during replacement.\n\n")
+    report = f"### Android upgrade checks\n\n{intro}"
     report += '| APK | In-place upgrade | minSdk | APK ABIs | Signer certificate SHA-256 | Baseline source |\n|---|---|---|---|---|---|\n' + '\n'.join(rows) + '\n'
     Path('upgrade-checks.md').write_text(report)
     with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as summary:
