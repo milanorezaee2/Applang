@@ -48,8 +48,9 @@ jobs:
           if (( sequence <= latest_tag )); then sequence=$((latest_tag + 1)); fi
           # Same versionCode pool as apk-requested.yml: continue the released
           # series (max published versionCode + 1, starting at 248).
-          max_published=$(gh api --paginate --slurp "repos/$GITHUB_REPOSITORY/releases?per_page=100" \
-            --jq '[.[][] | select(.draft | not) | (.body // "") | scan("versionCode: ([0-9]+)") | .[0] | tonumber] | max // 0')
+          releases=$(gh api --paginate --slurp "repos/$GITHUB_REPOSITORY/releases?per_page=100")
+          max_published=$(jq '[.[][] | select(.draft | not) | (.body // "") | scan("versionCode: ([0-9]+)") | .[0] | tonumber] | max // 0' <<< "$releases")
+          [[ "$max_published" =~ ^[0-9]+$ ]] || max_published=0
           version_code=$((max_published + 1))
           if (( version_code < 248 )); then version_code=248; fi
           echo "sequence=$sequence" >> "$GITHUB_OUTPUT"
