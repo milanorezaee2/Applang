@@ -1,5 +1,8 @@
 # Milo APKs — build #2 (versionCode 102 / 1.0.102)
 
+> ⚠️ این بیلد با **[build #3 (versionCode 103)](APK-LINKS-3.md)** جایگزین شده است؛ آن بیلد
+> از مسیر رسمی CI ساخته و منتشر شده و آزمون ارتقای درجا را هم پاس کرده است.
+
 Release page: https://github.com/milanorezaee2/Applang/releases/tag/milo-requested-2
 
 این بیلد از شاخۀ `arena/f544a973-applang` در کامیت `8e295a0` مخزن `milanorezaee2/Applang`
