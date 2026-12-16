@@ -46,7 +46,12 @@ jobs:
           latest_tag=$(jq -r '[.[] | .ref | capture("^refs/tags/milo-requested-(?<n>[0-9]+)$").n | tonumber] | max // 0' <<< "$refs")
           sequence=$latest_run
           if (( sequence <= latest_tag )); then sequence=$((latest_tag + 1)); fi
-          version_code=$((100 + sequence))
+          # Same versionCode pool as apk-requested.yml: continue the released
+          # series (max published versionCode + 1, starting at 248).
+          max_published=$(gh api --paginate --slurp "repos/$GITHUB_REPOSITORY/releases?per_page=100" \
+            --jq '[.[][] | select(.draft | not) | (.body // "") | scan("versionCode: ([0-9]+)") | .[0] | tonumber] | max // 0')
+          version_code=$((max_published + 1))
+          if (( version_code < 248 )); then version_code=248; fi
           echo "sequence=$sequence" >> "$GITHUB_OUTPUT"
           echo "version_code=$version_code" >> "$GITHUB_OUTPUT"
           echo "latest_tag=$latest_tag" >> "$GITHUB_OUTPUT"

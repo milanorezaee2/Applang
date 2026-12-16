@@ -74,6 +74,14 @@ def inspect(file, pkg, code):
     return sdk, abis, certs
 
 
+def version_code_of(file):
+    tools = Path(os.environ['ANDROID_HOME']) / 'build-tools/36.0.0'
+    badging = output(tools / 'aapt', 'dump', 'badging', file)
+    match = re.search(r"^package: .*?versionCode='(\d+)'", badging, re.M)
+    require(match, f'{file}: version code missing')
+    return int(match[1])
+
+
 def trusted_artifact_run(info, repo):
     return (info.get('conclusion') == 'success'
             and info.get('path') == '.github/workflows/apk-requested.yml'
@@ -130,7 +138,7 @@ def artifact_baselines(repo, name, count):
 
 def prepare():
     repo, run = os.environ['GITHUB_REPOSITORY'], int(os.environ['RELEASE_SEQUENCE'])
-    code = 100 + run
+    code = int(os.environ['APP_VERSION_CODE'])
     # Retention keeps the last five requested releases. Don't use GitHub's /latest (a content pack).
     releases = json.loads(output('gh', 'api', f'repos/{repo}/releases?per_page=100'))
     history = []
@@ -163,7 +171,7 @@ def prepare():
             old = directory / baseline_name
             require(old.stat().st_size == asset['size'] and 'sha256:' + digest(old) == asset['digest'],
                     f'{old}: not the bytes in the published release')
-            baselines.append((old, 100 + n, f'published release {tag}'))
+            baselines.append((old, version_code_of(old), f'published release {tag}'))
         if not baselines and name.startswith('login.'):
             baselines = artifact_baselines(repo, name, count)
         if not baselines and not history:

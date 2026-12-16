@@ -1,5 +1,6 @@
 name: Build requested APKs
 
+# rev 124: Android versionCode continues the released series (max published versionCode + 1, starting at 248) instead of 100+run, so in-place upgrades from higher installed builds keep working
 # rev 123: APK delivery stays on the release draft only — the private Actions-artifact fallback (upload-artifact) is removed so the repo's own `validate:apk-filenames` gate (no Actions artifact storage) passes
 # rev 122: peer conversation behaviour — role-split turns, enforced mission gate with a lesson scaffold, separated coverage/pronunciation/interaction scoring, real Iraqi course at every level, solo-room escape (layout unchanged)
 # rev 119: chat composer media tray, copy/edit menu, keyboard-safe message list
@@ -152,6 +153,7 @@ jobs:
       actions: read
     outputs:
       sequence: ${{ steps.slot.outputs.sequence }}
+      version_code: ${{ steps.slot.outputs.version_code }}
     steps:
       - id: slot
         name: Reserve an unused release number and create its private draft (never overwrite a release)
@@ -181,9 +183,17 @@ jobs:
             if (( sequence <= max_tag )); then sequence=$((max_tag + 1)); fi
           fi
           jq -e --argjson n "$sequence" 'all(.[] | .ref | capture("^refs/tags/milo-requested-(?<n>[0-9]+)$").n | tonumber; . < $n)' <<< "$refs" >/dev/null
-          version_code=$((100 + sequence))
+          # Android versionCode continues the released series instead of 100+run:
+          # one number pool shared by the release workflows, starting at 248 and
+          # never below max(published versionCode) + 1, so in-place upgrades from
+          # builds with higher installed codes (e.g. 247) keep working.
+          max_published=$(gh api --paginate --slurp "repos/$GITHUB_REPOSITORY/releases?per_page=100" \
+            --jq '[.[][] | select(.draft | not) | (.body // "") | scan("versionCode: ([0-9]+)") | .[0] | tonumber] | max // 0')
+          version_code=$((max_published + 1))
+          if (( version_code < 248 )); then version_code=248; fi
           tag="${TAG_PREFIX}${sequence}"
           echo "sequence=$sequence" >> "$GITHUB_OUTPUT"
+          echo "version_code=$version_code" >> "$GITHUB_OUTPUT"
           notes=$(sed 's/^[[:space:]]*//' <<EOF
           Installable Android APKs, each built on its own clean runner and uploaded to a private draft; the release is exposed only after signature, package, ABI, and in-place-upgrade checks pass.
 
@@ -238,6 +248,7 @@ jobs:
         name: Read the public app settings into the build environment
         env:
           RELEASE_SEQUENCE: ${{ needs.release-number.outputs.sequence }}
+          APP_VERSION_CODE: ${{ needs.release-number.outputs.version_code }}
         shell: bash
         run: |
           node <<'NODE'
@@ -251,7 +262,7 @@ jobs:
           fs.appendFileSync(process.env.GITHUB_ENV,
             `EXPO_PUBLIC_SUPABASE_URL=${url}\nEXPO_PUBLIC_SUPABASE_ANON_KEY=${key}\n`);
           NODE
-          echo "MILO_VERSION_CODE=$((100 + RELEASE_SEQUENCE))" >> "$GITHUB_ENV"
+          echo "MILO_VERSION_CODE=$APP_VERSION_CODE" >> "$GITHUB_ENV"
       - &java
         name: Set up Java
         uses: actions/setup-java@v5
@@ -635,6 +646,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           MILO_ANDROID_ABIS: ${{ inputs.abis || 'arm64-v8a,armeabi-v7a' }}
           RELEASE_SEQUENCE: ${{ needs.release-number.outputs.sequence }}
+          APP_VERSION_CODE: ${{ needs.release-number.outputs.version_code }}
           INCLUDE_LOGIN: ${{ (github.event_name == 'push' || inputs.learner_login) && 'true' || 'false' }}
         run: python3 .github/scripts/verify-apk-upgrades.py prepare
       - name: Enable KVM for the disposable emulator
@@ -666,6 +678,7 @@ jobs:
     timeout-minutes: 15
     env:
       RELEASE_SEQUENCE: ${{ needs.release-number.outputs.sequence }}
+      APP_VERSION_CODE: ${{ needs.release-number.outputs.version_code }}
     steps:
       - name: Read only the public connection config for release registration
         uses: actions/checkout@v5
@@ -701,7 +714,7 @@ jobs:
           set -euo pipefail
           find out -type f | sort
           du -h out/*/*.apk
-          echo "MILO_VERSION_CODE=$((100 + RELEASE_SEQUENCE))" >> "$GITHUB_ENV"
+          echo "MILO_VERSION_CODE=$APP_VERSION_CODE" >> "$GITHUB_ENV"
           # Only reached after every required build, artifact check, signature check,
           # and emulator in-place upgrade has succeeded.
           gh release edit "$TAG" --repo "$GITHUB_REPOSITORY" --draft=false --prerelease
@@ -721,7 +734,7 @@ jobs:
         run: |
           if [ -z "$SUPABASE_SERVICE_ROLE_KEY" ]; then echo "SUPABASE_SERVICE_ROLE_KEY secret not set; skipping in-app update publish."; exit 0; fi
           URL="${SUPABASE_URL:-$(node -p "require('./config/supabase.public.json').EXPO_PUBLIC_SUPABASE_URL")}"
-          CODE=$((100 + RELEASE_SEQUENCE))
+          CODE=$APP_VERSION_CODE
           FIRST_LINE="$(printf '%s' "$NOTES" | head -n 1 | cut -c1-300)"
           FIRST_LINE="${FIRST_LINE:-سازگاری نصب روی نسخهٔ قبلی بررسی شده است. برنامهٔ فعلی را حذف نکنید.}"
           rows=""
