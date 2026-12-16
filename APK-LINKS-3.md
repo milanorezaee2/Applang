@@ -1,5 +1,8 @@
 # Milo APKs — build #3 (versionCode 103 / 1.0.103) ✅
 
+> ⚠️ این بیلد با **[build #5 (versionCode 248)](APK-LINKS-5.md)** جایگزین شده است؛ شمارهٔ
+> نسخهٔ جدید از ۲۴۸ ادامه می‌یابد تا روی نسخه‌های بالاتر نصب‌شده (مثلاً ۲۴۷) درجا نصب شود.
+
 Release page: https://github.com/milanorezaee2/Applang/releases/tag/milo-requested-3
 
 این بیلد از شاخۀ `arena/f544a973-applang` مخزن `milanorezaee2/Applang` با workflow_dispatch
