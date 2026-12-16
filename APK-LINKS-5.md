@@ -1,5 +1,9 @@
 # Milo APKs — build #5 (versionCode 248 / 1.0.248) ✅
 
+> ⚠️ این بیلد با **[build #6 (versionCode 249)](APK-LINKS-6.md)** جایگزین شده است؛ شمارهٔ
+> نسخهٔ جدید از سری منتشرشده ادامه می‌یابد (۲۴۹، ۲۵۰، …) تا روی نسخه‌های بالاتر نصب‌شده
+> (مثلاً ۲۴۷) درجا نصب شود.
+
 Release page: https://github.com/milanorezaee2/Applang/releases/tag/milo-requested-5
 
 این بیلد از شاخۀ `arena/f544a973-applang` مخزن `milanorezaee2/Applang` با workflow_dispatch
