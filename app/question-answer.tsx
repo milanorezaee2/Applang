@@ -2,30 +2,87 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, View } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useLocalSearchParams, useRouter } from 'expo-router';
-import { ArrowLeft, CheckCircle2, CircleHelp, MessageCircleQuestion, RotateCcw, Send, Sparkles, Volume2, Globe, LockKeyhole, Clock3 } from 'lucide-react-native';
+import {
+  BookOpenCheck,
+  CheckCircle2,
+  ChevronLeft,
+  CircleHelp,
+  ClipboardCheck,
+  Globe,
+  ListChecks,
+  Play,
+  RotateCcw,
+  Sparkles,
+  Target,
+  Timer,
+  Trophy,
+  Volume2,
+  XCircle,
+} from 'lucide-react-native';
 import { Colors, Radius, Spacing, Typography } from '@/lib/theme';
 import { narrationRate } from '@/lib/narration';
-import { playResponsiveSpeech, stopResponsiveSpeech, warmSpeech } from '@/lib/responsiveSpeech';
-import { playRussianSpeech, stopRussianSpeech, warmRussianSpeech } from '@/lib/russianSpeech';
-import { playTurkishSpeech, stopTurkishSpeech, warmTurkishSpeech } from '@/lib/turkishSpeech';
-import { playStarterSpeech, stopStarterSpeech, warmStarterSpeech } from '@/lib/starterSpeech';
-import { playArabicSpeech, stopArabicSpeech, warmArabicSpeech } from '@/lib/arabic/speech';
-import { playIraqiSpeech, stopIraqiSpeech, warmIraqiSpeech } from '@/lib/iraqi/speech';
-import { LocalizedText as Text, LocalizedTextInput as TextInput } from '@/components/LocalizedText';
+import {
+  playResponsiveSpeech,
+  stopResponsiveSpeech,
+  warmSpeech,
+} from '@/lib/responsiveSpeech';
+import {
+  playRussianSpeech,
+  stopRussianSpeech,
+  warmRussianSpeech,
+} from '@/lib/russianSpeech';
+import {
+  playTurkishSpeech,
+  stopTurkishSpeech,
+  warmTurkishSpeech,
+} from '@/lib/turkishSpeech';
+import {
+  playStarterSpeech,
+  stopStarterSpeech,
+  warmStarterSpeech,
+} from '@/lib/starterSpeech';
+import {
+  playArabicSpeech,
+  stopArabicSpeech,
+  warmArabicSpeech,
+} from '@/lib/arabic/speech';
+import {
+  playIraqiSpeech,
+  stopIraqiSpeech,
+  warmIraqiSpeech,
+} from '@/lib/iraqi/speech';
+import { LocalizedText as Text } from '@/components/LocalizedText';
 import { PageNavigation } from '@/components/PageNavigation';
 import { RussianBottomNav } from '@/components/RussianBottomNav';
 import { TurkishBottomNav } from '@/components/TurkishBottomNav';
-import { evaluateQA, evaluateQAConversation, getQAPack, qaLanguages, type QAActivity, type QASection } from '@/lib/questionAnswerEngine';
-import { loadQAProgress, qaAverageResponseMs, qaOverallPercent, qaSkillPercent, recordQA, type QAProgress } from '@/lib/questionAnswerProgress';
-import { getQATopic, QA_DIFFICULTIES, QA_LEVELS, qaTopicsForLevel, type QADifficulty, type QALevel } from '@/lib/questionAnswerCurriculum';
-
-const sections: Array<{id: QASection; title: string; detail: string}> = [
-  {id:'questionComprehension',title:'درک سؤال',detail:'هدف سؤال را پیدا کن'},
-  {id:'questionFormation',title:'سؤال‌سازی',detail:'سؤال را خودت بساز'},
-  {id:'answerComprehension',title:'درک پاسخ',detail:'پاسخ مرتبط را انتخاب کن'},
-  {id:'answerFormation',title:'پاسخ‌سازی',detail:'پاسخ طبیعی تولید کن'},
-  {id:'conversation',title:'مکالمه دوطرفه',detail:'هر دو نقش را تمرین کن'},
-];
+import {
+  lessonQaLessons,
+  qaLevelsOf,
+  QA_LANGUAGES,
+  QA_LANGUAGE_LOCALE,
+  QA_LANGUAGE_NAMES_FA,
+  QA_LANGUAGE_NATIVE,
+  QA_KIND_HINTS_FA,
+  QA_KIND_LABELS_FA,
+  type LessonQa,
+  type LessonQaItem,
+  type QaLanguage,
+  type QaItemKind,
+} from '@/lib/lessonQa';
+import {
+  QA_AUTO_ADVANCE_MS,
+  buildQaReport,
+  loadQaReports,
+  missedItems,
+  qaAverageResponseMs,
+  qaLessonAttempts,
+  qaLessonBestPercent,
+  qaOverallPercent,
+  saveQaReport,
+  type QaItemResult,
+  type QaReportsState,
+  type QaSessionReport,
+} from '@/lib/lessonQaReports';
 
 function warmQAAudio(language: string, locale: string) {
   if (language === 'en') warmSpeech('en-US');
@@ -45,248 +102,1709 @@ function stopQAAudio(language: string) {
   return stopStarterSpeech();
 }
 
-function playQAAudio(language: string, locale: string, text: string, onError: () => void, onDone: () => void) {
+function playQAAudio(
+  language: string,
+  locale: string,
+  text: string,
+  onError: () => void,
+  onDone: () => void,
+) {
   const rate = narrationRate(locale, 'listen');
-  if (language === 'en') playResponsiveSpeech({text, locale:'en-US', rate, onError, onDone});
-  else if (language === 'ru') void playRussianSpeech(text, rate, onError, onDone);
-  else if (language === 'tr') void playTurkishSpeech(text, rate, onError, onDone);
-  else if (language === 'ar') playArabicSpeech(text, {rate, onError, onDone});
-  else if (language === 'iq') playIraqiSpeech(text, {rate, onError, onDone});
+  if (language === 'en')
+    playResponsiveSpeech({ text, locale: 'en-US', rate, onError, onDone });
+  else if (language === 'ru')
+    void playRussianSpeech(text, rate, onError, onDone);
+  else if (language === 'tr')
+    void playTurkishSpeech(text, rate, onError, onDone);
+  else if (language === 'ar') playArabicSpeech(text, { rate, onError, onDone });
+  else if (language === 'iq') playIraqiSpeech(text, { rate, onError, onDone });
   else void playStarterSpeech(locale, text, rate, onError, undefined, onDone);
 }
 
+const C = {
+  canvas: Colors.neutral[950],
+  surface: Colors.neutral[850],
+  ink: Colors.primary[900],
+  text: Colors.neutral[100],
+  muted: Colors.neutral[400],
+  line: Colors.neutral[700],
+  primary: Colors.primary[500],
+  primaryDeep: Colors.primary[800],
+  primarySoft: Colors.primary[100],
+  accent: Colors.accent[500],
+  accentDeep: Colors.accent[700],
+  accentSoft: Colors.accent[50],
+  success: Colors.success[600],
+  successSoft: Colors.success[50],
+  amber: Colors.warning[600],
+  amberSoft: Colors.warning[50],
+  gold: Colors.primary[400],
+};
+
+type SessionState = {
+  lesson: LessonQa;
+  items: LessonQaItem[];
+  startedAt: number;
+  reviewMode: boolean;
+};
+
 export default function QuestionAnswerCenter() {
   const router = useRouter();
-  const params = useLocalSearchParams<{language?: string}>();
-  const language = typeof params.language === 'string' ? params.language : 'en';
-  const pack = useMemo(() => getQAPack(language), [language]);
-  const languagePacks = useMemo(() => qaLanguages(), []);
-  const [section, setSection] = useState<QASection>('questionComprehension');
-  const [level, setLevel] = useState<QALevel>('Pre-A1');
-  const [difficulty, setDifficulty] = useState<QADifficulty>('easy');
-  const [topicId, setTopicId] = useState('recognize-question');
-  const [progress, setProgress] = useState<QAProgress | null>(null);
-  const [draft, setDraft] = useState('');
-  const [selected, setSelected] = useState<string | null>(null);
-  const [feedback, setFeedback] = useState<{correct:boolean;text:string} | null>(null);
-  const [hintUsed, setHintUsed] = useState(false);
-  const [conversationIndex, setConversationIndex] = useState(0);
+  const params = useLocalSearchParams<{ language?: string; lesson?: string }>();
+  const language: QaLanguage = (QA_LANGUAGES as readonly string[]).includes(
+    typeof params.language === 'string' ? params.language : '',
+  )
+    ? (params.language as QaLanguage)
+    : 'en';
+  const locale = QA_LANGUAGE_LOCALE[language];
+
+  const [lessons, setLessons] = useState<LessonQa[] | null>(null);
+  const [reports, setReports] = useState<QaReportsState | null>(null);
+  const [levelFilter, setLevelFilter] = useState<number | null>(null);
+  const [view, setView] = useState<'lessons' | 'session' | 'report'>('lessons');
+  const [session, setSession] = useState<SessionState | null>(null);
+  const [itemIndex, setItemIndex] = useState(0);
+  const [selected, setSelected] = useState<number | null>(null);
+  const [feedback, setFeedback] = useState<{ correct: boolean } | null>(null);
+  const [hintOpen, setHintOpen] = useState(false);
+  const [finalReport, setFinalReport] = useState<QaSessionReport | null>(null);
   const [speechError, setSpeechError] = useState<string | null>(null);
   const [speakingText, setSpeakingText] = useState<string | null>(null);
   const responseStartedAt = useRef(Date.now());
+  const resultsRef = useRef<QaItemResult[]>([]);
+  const startedAtRef = useRef(Date.now());
 
-  useEffect(() => { void loadQAProgress().then(setProgress); }, [language]);
   useEffect(() => {
-    warmQAAudio(pack.id, pack.locale);
-    return () => { void stopQAAudio(pack.id); };
-  }, [pack.id, pack.locale]);
-  useEffect(() => { setSection('questionComprehension'); setLevel('Pre-A1'); setDifficulty('easy'); setTopicId('recognize-question'); setConversationIndex(0); resetRound(); }, [language]);
-  const topics = qaTopicsForLevel(level);
-  const selectedTopic = getQATopic(topicId);
-  const lessonId = `${pack.id}-qa-${topicId}`;
-  const lessonComplete = (id:string) => { const items=pack.activities.filter(item=>item.lessonId===`${pack.id}-qa-${id}`);return items.length===4&&items.every(item=>progress?.answered[`${pack.id}:${item.id}`]===true); };
-  const prerequisitesComplete = (item:{prerequisites:string[]}) => item.prerequisites.every(lessonComplete);
-  const topicUnlocked = !!selectedTopic && selectedTopic.contentStatus==='authored' && prerequisitesComplete(selectedTopic);
-  const activities = pack.activities.filter(item => item.lessonId === lessonId && item.section === section);
-  const activity = activities[0];
-  const conversationTurns = pack.conversation.filter(item => item.lessonId === lessonId);
-  const turn = conversationTurns[conversationIndex % Math.max(conversationTurns.length,1)];
-  const conversationCount = 1;
-  const percent = progress ? (section === 'conversation' ? qaSkillPercent(progress, pack.id, 'conversation') : qaSkillPercent(progress, pack.id, section)) : 0;
-  const answerUnlocked = topicUnlocked && !!progress && ['questionComprehension','questionFormation'].every(skill => {
-    const item = pack.activities.find(candidate => candidate.lessonId === lessonId && candidate.section === skill);
-    return !!item && progress.answered[`${pack.id}:${item.id}`] === true;
-  });
-  const conversationUnlocked = answerUnlocked && !!progress && ['answerComprehension','answerFormation'].every(skill => {
-    const item = pack.activities.find(candidate => candidate.lessonId === lessonId && candidate.section === skill);
-    return !!item && progress.answered[`${pack.id}:${item.id}`] === true;
-  });
-  const rtl = pack.id === 'ar' || pack.id === 'iq';
-  const questionPercent = progress ? Math.round((qaSkillPercent(progress,pack.id,'questionComprehension')+qaSkillPercent(progress,pack.id,'questionFormation'))/2) : 0;
-  const answerPercent = progress ? Math.round((qaSkillPercent(progress,pack.id,'answerComprehension')+qaSkillPercent(progress,pack.id,'answerFormation'))/2) : 0;
-  const missedActivity = progress ? pack.activities.find(item => item.lessonId===lessonId && item.section!=='conversation' && progress.answered[`${pack.id}:${item.id}`]===false) : undefined;
+    setLessons(null);
+    void lessonQaLessons(language).then(setLessons);
+    void loadQaReports().then(setReports);
+  }, [language]);
 
-  function resetRound() { void stopQAAudio(pack.id); setSpeakingText(null); setSpeechError(null); responseStartedAt.current=Date.now(); setDraft(''); setSelected(null); setFeedback(null); setHintUsed(false); }
-  const advance = () => { resetRound(); if (section === 'conversation') setConversationIndex(value => (value + 1) % Math.max(conversationTurns.length,1)); };
-  const submit = async () => {
-    if (feedback || !progress) return;
-    if (section === 'conversation') {
-      if (!turn || turn.speaker !== 'learner' || !draft.trim()) return;
-      const result = evaluateQAConversation(turn, draft);
-      await recordQA(pack.id, 'conversation', turn.id, result.correct, true, hintUsed,Date.now()-responseStartedAt.current); setFeedback({correct:result.correct, text:result.feedbackFa}); setProgress(await loadQAProgress()); return;
-    }
-    if (!activity) return;
-    const value = activity.kind === 'choice' ? selected ?? '' : draft;
-    if (!value.trim()) return;
-    const result = evaluateQA(activity, value);
-    await recordQA(pack.id, activity.section as Exclude<QASection,'conversation'>, activity.id, result.correct, activity.kind === 'free' || activity.kind === 'order', hintUsed,Date.now()-responseStartedAt.current);
-    setFeedback({correct: result.correct, text: result.feedbackFa}); setProgress(await loadQAProgress());
-  };
-  const playAudio = (text?: string) => {
+  useEffect(() => {
+    warmQAAudio(language, locale);
+    return () => {
+      void stopQAAudio(language);
+    };
+  }, [language, locale]);
+
+  // Deep link: /question-answer?language=ru&lesson=ru-pre-1 opens that lesson's session.
+  useEffect(() => {
+    if (!lessons || typeof params.lesson !== 'string' || !params.lesson) return;
+    const lesson = lessons.find((item) => item.lessonId === params.lesson);
+    if (lesson && view === 'lessons' && !session) startSession(lesson);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [lessons, params.lesson]);
+
+  const item: LessonQaItem | undefined = session?.items[itemIndex];
+  const groups = useMemo(() => qaLevelsOf(lessons ?? []), [lessons]);
+  const visibleGroups = useMemo(
+    () =>
+      groups.filter(
+        (group) => levelFilter === null || group.levelId === levelFilter,
+      ),
+    [groups, levelFilter],
+  );
+  const levelOptions = useMemo(
+    () =>
+      groups.map((group) => ({
+        levelId: group.levelId,
+        title: group.levelTitle,
+        cefr: group.levelCefr,
+      })),
+    [groups],
+  );
+
+  function playAudio(text?: string) {
     if (!text?.trim()) return;
     setSpeechError(null);
     setSpeakingText(text);
-    playQAAudio(pack.id, pack.locale, text, () => {
-      setSpeakingText(null);
-      setSpeechError('صدای این زبان در دسترس نیست؛ تنظیمات گفتار دستگاه را بررسی کنید.');
-    }, () => setSpeakingText(null));
-  };
+    playQAAudio(
+      language,
+      locale,
+      text,
+      () => {
+        setSpeakingText(null);
+        setSpeechError(
+          'صدای این زبان در دسترس نیست؛ تنظیمات گفتار دستگاه را بررسی کنید.',
+        );
+      },
+      () => setSpeakingText(null),
+    );
+  }
 
-  const home = language === 'en' ? '/lang' : `/learn/${pack.id}`;
-  const activeSection = sections.find(item => item.id === section);
-  const levelSummary = level === 'Pre-A1' ? 'آغاز مطمئن' : level === 'A1' ? 'گفت‌وگوی روزمره' : 'پاسخ‌های گسترده‌تر';
+  function startSession(lesson: LessonQa, onlyItems?: LessonQaItem[]) {
+    void stopQAAudio(language);
+    const items = onlyItems && onlyItems.length ? onlyItems : lesson.items;
+    startedAtRef.current = Date.now();
+    resultsRef.current = [];
+    setSession({
+      lesson,
+      items,
+      startedAt: startedAtRef.current,
+      reviewMode: !!onlyItems && onlyItems.length > 0,
+    });
+    setItemIndex(0);
+    setSelected(null);
+    setFeedback(null);
+    setHintOpen(false);
+    setFinalReport(null);
+    setView('session');
+    responseStartedAt.current = Date.now();
+  }
 
-  return <View style={styles.root}>
-    <View style={styles.topBar}>
-      <PageNavigation tone="light" backFallback={home} />
-      <View style={styles.topTitleWrap}>
-        <Text style={styles.topKicker}>MILO · LEARNING STUDIO</Text>
-        <Text style={styles.topTitle}>آکادمی پرسش‌وپاسخ</Text>
-      </View>
-      <View style={styles.topMark}><CircleHelp size={19} color={Colors.onColor} /></View>
-    </View>
-    <ScrollView style={styles.scroll} contentContainerStyle={styles.page} showsVerticalScrollIndicator={false} keyboardShouldPersistTaps="handled">
-      <LinearGradient colors={[C.primaryDeep, Colors.primary[600], C.primary]} start={{x:1,y:0}} end={{x:0,y:1}} style={styles.hero}>
-        <View style={styles.heroTopline}><View style={styles.independentBadge}><LockKeyhole size={12} color={Colors.primary[100]}/><Text style={styles.independentBadgeText}>مسیر مستقل</Text></View><Text style={styles.heroEyebrow}>ASK WITH PURPOSE · ANSWER WITH CONFIDENCE</Text></View>
-        <Text style={styles.heroTitle}>یاد بگیر سؤال بسازی،{ '\n' }و پاسخ درست را پیدا کنی.</Text>
-        <Text style={styles.heroDescription}>تمرین مرحله‌به‌مرحلهٔ درک، ساختن و گفت‌وگوی واقعی؛ پیشرفت این آکادمی جدا از درس‌های اصلی ذخیره می‌شود.</Text>
-        <View style={styles.heroBottom}><View style={styles.heroLanguage}><Globe size={15} color={Colors.primary[100]}/><Text style={styles.heroLanguageText}>{pack.nativeName}</Text></View><Text style={styles.heroLevel}>{level} · {levelSummary}</Text></View>
-        <View pointerEvents="none" style={styles.heroOrb} />
-      </LinearGradient>
+  function finishSession() {
+    if (!session) return;
+    const report = buildQaReport({
+      language,
+      lessonId: session.lesson.lessonId,
+      lessonTitle: session.lesson.title,
+      levelTitle: session.lesson.levelTitle,
+      startedAt: session.startedAt,
+      results: resultsRef.current,
+    });
+    resultsRef.current = [];
+    setFinalReport(report);
+    setView('report');
+    void saveQaReport(report)
+      .then(() => loadQaReports())
+      .then(setReports);
+  }
 
-      <View style={styles.statsRow}>
-        <View style={styles.statCard}><Text style={styles.statValue}>{progress ? qaOverallPercent(progress, pack.id) : 0}٪</Text><Text style={styles.statLabel}>تسلط کلی</Text><View style={styles.miniTrack}><View style={[styles.miniFill,{width:`${progress ? qaOverallPercent(progress,pack.id) : 0}%`}]} /></View></View>
-        <View style={styles.statCard}><Text style={styles.statValue}>{questionPercent}٪</Text><Text style={styles.statLabel}>مهارت پرسیدن · Q</Text><View style={styles.miniTrack}><View style={[styles.miniFill,styles.miniFillCoral,{width:`${questionPercent}%`}]} /></View></View>
-        <View style={styles.statCard}><Text style={styles.statValue}>{answerPercent}٪</Text><Text style={styles.statLabel}>مهارت پاسخ · A</Text><View style={styles.miniTrack}><View style={[styles.miniFill,styles.miniFillGold,{width:`${answerPercent}%`}]} /></View></View>
-      </View>
-      <View style={styles.responseStat}><View style={styles.responseIcon}><Clock3 size={14} color={C.primary}/></View><Text style={styles.responseText}>میانگین زمان پاسخ</Text><Text style={styles.responseValue}>{progress ? `${(qaAverageResponseMs(progress,pack.id)/1000).toFixed(1)} ثانیه` : '—'}</Text></View>
+  function goNext() {
+    if (!session) return;
+    if (itemIndex + 1 >= session.items.length) {
+      finishSession();
+      return;
+    }
+    setItemIndex((value) => value + 1);
+    setSelected(null);
+    setFeedback(null);
+    setHintOpen(false);
+    responseStartedAt.current = Date.now();
+  }
 
-      <View style={styles.sectionHeading}><View><Text style={styles.sectionEyebrow}>YOUR PRACTICE LANGUAGE</Text><Text style={styles.sectionTitle}>زبان آکادمی</Text></View><View style={styles.headingIcon}><Globe size={17} color={C.primary}/></View></View>
-      <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.languageChoices}>
-        {languagePacks.map(item => <Pressable key={item.id} accessibilityRole="button" accessibilityLabel={`تمرین ${item.nameFa}`} accessibilityState={{selected:language===item.id}} onPress={() => router.replace({pathname:'/question-answer',params:{language:item.id}} as never)} style={[styles.languageChoice,language===item.id&&styles.languageChoiceActive]}><Text style={[styles.languageChoiceText,language===item.id&&styles.languageChoiceTextActive]}>{item.nativeName}</Text>{language===item.id?<View style={styles.activeDot}/>:null}</Pressable>)}
-      </ScrollView>
+  function choose(index: number) {
+    if (!item || feedback) return;
+    const correct = index === item.correctIndex;
+    setSelected(index);
+    setFeedback({ correct });
+    const result: QaItemResult = {
+      itemId: item.id,
+      promptFa: item.promptFa,
+      correctAnswer: item.choices[item.correctIndex],
+      givenAnswer: item.choices[index] ?? null,
+      correct,
+      hintUsed: hintOpen,
+      responseMs: Date.now() - responseStartedAt.current,
+    };
+    resultsRef.current = [...resultsRef.current, result];
+  }
 
-      <View style={styles.sectionHeading}><View><Text style={styles.sectionEyebrow}>CEFR LEARNING PATH</Text><Text style={styles.sectionTitle}>سطح و نقشهٔ یادگیری</Text></View><View style={styles.headingIcon}><Sparkles size={17} color={C.primary}/></View></View>
-      <View style={styles.levelGrid}>
-        {QA_LEVELS.slice(0,3).map((item,index) => <Pressable key={item} accessibilityRole="button" accessibilityState={{selected:level===item}} onPress={() => {setLevel(item);const next=qaTopicsForLevel(item)[0];setTopicId(next.id);setDifficulty(next.difficulty);setSection('questionComprehension');setConversationIndex(0);resetRound();}} style={[styles.levelChoice,level===item&&styles.levelChoiceActive]}><View style={[styles.levelNumber,level===item&&styles.levelNumberActive]}><Text style={[styles.levelNumberText,level===item&&styles.levelNumberTextActive]}>0{index+1}</Text></View><View style={styles.levelCopy}><Text style={[styles.levelName,level===item&&styles.levelNameActive]}>{item}</Text><Text style={styles.levelDetail}>{item==='Pre-A1'?'پایه و شناسایی':item==='A1'?'پرسش‌های روزمره':'پاسخ و گسترش مکالمه'}</Text></View>{level===item?<View style={styles.levelCheck}><Text style={styles.levelCheckText}>✓</Text></View>:null}</Pressable>)}
-      </View>
+  // پاسخ درست ← پیشروی خودکار به پرسش بعدی (یا پایان جلسه و کارنامه).
+  useEffect(() => {
+    if (!feedback?.correct) return;
+    const timer = setTimeout(goNext, QA_AUTO_ADVANCE_MS);
+    return () => clearTimeout(timer);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [feedback, itemIndex, session]);
 
-      <View style={styles.controlRow}><View><Text style={styles.sectionEyebrow}>TOPIC DIFFICULTY</Text><Text style={styles.sectionTitleSmall}>دشواری در {level}</Text></View><View style={styles.difficultyRow}>{QA_DIFFICULTIES.map(item=><Pressable key={item.id} accessibilityRole="button" accessibilityState={{selected:difficulty===item.id}} onPress={()=>{setDifficulty(item.id);const next=topics.find(topic=>topic.difficulty===item.id&&topic.contentStatus==='authored'&&prerequisitesComplete(topic))??topics.find(topic=>topic.difficulty===item.id);if(next){setTopicId(next.id);setSection('questionComprehension');resetRound();setConversationIndex(0);}}} style={[styles.difficultyChoice,difficulty===item.id&&styles.difficultyActive]}><Text style={[styles.difficultyText,difficulty===item.id&&styles.difficultyTextActive]}>{item.titleFa}</Text></Pressable>)}</View></View>
+  const best = session
+    ? qaLessonBestPercent(
+        reports ?? { version: 1, reports: [] },
+        language,
+        session.lesson.lessonId,
+      )
+    : null;
+  const missed = finalReport
+    ? missedItems(finalReport.items, session?.items ?? [])
+    : [];
+  const nextLesson = useMemo(() => {
+    if (!finalReport || !lessons) return null;
+    const index = lessons.findIndex(
+      (lesson) => lesson.lessonId === finalReport.lessonId,
+    );
+    return index >= 0 && index + 1 < lessons.length ? lessons[index + 1] : null;
+  }, [finalReport, lessons]);
 
-      <View style={styles.topicHead}><View><Text style={styles.sectionEyebrow}>CURRICULUM · {level}</Text><Text style={styles.sectionTitle}>موضوع‌های این مسیر</Text></View><View style={styles.topicCount}><Text style={styles.topicCountText}>{topics.filter(item=>item.difficulty===difficulty).length} درس</Text></View></View>
-      <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.topicRail}>
-        {topics.filter(item=>item.difficulty===difficulty).map(item=>{const ready=item.contentStatus==='authored'&&prerequisitesComplete(item);const active=item.id===topicId;return <Pressable key={item.id} accessibilityRole="button" accessibilityState={{selected:active,disabled:!ready}} onPress={()=>{setTopicId(item.id);setSection('questionComprehension');setConversationIndex(0);resetRound();}} style={[styles.topicCard,active&&styles.topicCardActive,!ready&&styles.topicCardLocked]}><View style={styles.topicTop}><Text style={[styles.topicOrder,active&&styles.topicOrderActive]}>{String(item.order).padStart(2,'0')}</Text><View style={[styles.topicStatus,ready?styles.topicStatusReady:styles.topicStatusLocked]}>{ready?<Text style={styles.topicStatusReadyText}>آماده</Text>:<Text style={styles.topicStatusLockedText}>نقشه</Text>}</View></View><Text style={[styles.topicTitle,active&&styles.topicTitleActive]}>{item.titleFa}</Text>{active ? <Text style={styles.topicGoal}>{item.goalFa}</Text> : null}</Pressable>;})}
-      </ScrollView>
+  const home = language === 'en' ? '/lang' : `/learn/${language}`;
+  const rtl = language === 'ar' || language === 'iq';
+  const kindLabel = item
+    ? (QA_KIND_LABELS_FA[item.kind as QaItemKind] ?? QA_KIND_LABELS_FA.authored)
+    : '';
+  const kindHint = item
+    ? (QA_KIND_HINTS_FA[item.kind as QaItemKind] ?? QA_KIND_HINTS_FA.authored)
+    : '';
 
-      {selectedTopic?.contentStatus==='planned' ? <View style={styles.noticeCard}><View style={styles.noticeIcon}><LockKeyhole size={18} color={C.amber}/></View><Text style={styles.noticeTitle}>{selectedTopic.titleFa} · {level}</Text><Text style={styles.noticeCopy}>{selectedTopic.goalFa}{'\n'}این موضوع در نقشهٔ آموزشی ثبت شده، اما محتوای مستقل و طبیعی آن هنوز برای زبان {pack.nameFa} تألیف و ممیزی نشده؛ بنابراین تمرین ساختگی یا ترجمه‌ای نمایش داده نمی‌شود.</Text></View> : !topicUnlocked ? <View style={styles.noticeCard}><View style={styles.noticeIcon}><LockKeyhole size={18} color={C.amber}/></View><Text style={styles.noticeTitle}>پیش‌نیاز این درس</Text><Text style={styles.noticeCopy}>{selectedTopic?.prerequisites.map(id=>getQATopic(id)?.titleFa).join(' ← ')}{'\n'}ابتدا سؤال‌سازی و پاسخ‌سازی درس قبلی را با پاسخ درست کامل کن؛ سپس این درس باز می‌شود.</Text></View> : <>
-        <View style={styles.pathSwitcher}>
-          <Pressable accessibilityRole="button" accessibilityState={{selected:section.startsWith('question'),disabled:false}} onPress={()=>{if(!section.startsWith('question')){setSection('questionComprehension');resetRound();}}} style={[styles.pathChoice,section.startsWith('question')&&styles.pathChoiceQuestion]}>
-            <Text style={[styles.pathCode,section.startsWith('question')&&styles.pathCodeActive]}>Q</Text><Text style={[styles.pathName,section.startsWith('question')&&styles.pathNameActive]}>مسیر پرسیدن</Text>
-          </Pressable>
-          <Pressable accessibilityRole="button" accessibilityState={{selected:section.startsWith('answer'),disabled:!answerUnlocked}} onPress={()=>{if(answerUnlocked&&!section.startsWith('answer')){setSection('answerComprehension');resetRound();}}} style={[styles.pathChoice,section.startsWith('answer')&&styles.pathChoiceAnswer,!answerUnlocked&&styles.pathChoiceLocked]}>
-            <Text style={[styles.pathCode,section.startsWith('answer')&&styles.pathCodeAnswer]}>A</Text><Text style={[styles.pathName,section.startsWith('answer')&&styles.pathNameActive]}>مسیر پاسخ‌دادن</Text>{!answerUnlocked?<LockKeyhole size={13} color={C.muted}/>:null}
-          </Pressable>
-          <Pressable accessibilityRole="button" accessibilityState={{selected:section==='conversation',disabled:!conversationUnlocked}} onPress={()=>{if(conversationUnlocked){setSection('conversation');setConversationIndex(0);resetRound();}}} style={[styles.pathChoice,section==='conversation'&&styles.pathChoiceTalk,!conversationUnlocked&&styles.pathChoiceLocked]}>
-            <MessageCircleQuestion size={14} color={section==='conversation'?C.primary:C.muted}/><Text style={[styles.pathName,section==='conversation'&&styles.pathNameActive]}>مکالمه</Text>{!conversationUnlocked?<LockKeyhole size={13} color={C.muted}/>:null}
-          </Pressable>
+  return (
+    <View style={styles.root}>
+      <View style={styles.topBar}>
+        <PageNavigation tone="light" backFallback={home} />
+        <View style={styles.topTitleWrap}>
+          <Text style={styles.topKicker}>MILO · LEARNING STUDIO</Text>
+          <Text style={styles.topTitle}>آکادمی پرسش‌وپاسخ</Text>
         </View>
-        {section!=='conversation'?<View style={styles.skillSwitcher}>{(section.startsWith('question')?sections.slice(0,2):sections.slice(2,4)).map(item=>{const active=section===item.id;const locked=section.startsWith('answer')&&!answerUnlocked;return <Pressable key={item.id} accessibilityRole="button" accessibilityState={{selected:active,disabled:locked}} onPress={()=>{if(!locked&&!active){setSection(item.id);resetRound();}}} style={[styles.skillChoice,active&&styles.skillChoiceActive,active&&section.startsWith('answer')&&styles.skillChoiceAnswer,locked&&styles.skillChoiceLocked]}><Text style={[styles.skillTitle,active&&styles.skillTitleActive]}>{item.title}</Text><Text style={styles.skillDetail}>{item.detail}</Text></Pressable>;})}</View>:null}
-        {missedActivity?<Pressable accessibilityRole="button" style={styles.reviewButton} onPress={()=>{setSection(missedActivity.section as QASection);resetRound();}}><RotateCcw size={15} color={C.amber}/><Text style={styles.reviewText}>مرور جبرانی همین موضوع: {selectedTopic?.titleFa}</Text></Pressable>:null}
-      </>}
-
-      {topicUnlocked && (section === 'conversation' ? (
-        <View style={styles.exerciseCard}>
-          <View style={styles.exerciseHeader}>
-            <View style={styles.exerciseIcon}><MessageCircleQuestion size={17} color={C.primary}/></View>
-            <View style={styles.exerciseHeaderCopy}><Text style={styles.exerciseEyebrow}>مکالمه · {activeSection?.title}</Text><Text style={styles.exerciseTitle}>گفت‌وگوی دوطرفه</Text></View>
-            <Text style={styles.exercisePercent}>{percent}٪</Text>
-          </View>
-          <View style={styles.exerciseMeta}><Text style={styles.progressText}>نوبت {turn?.turnNumber ?? 1} از {turn?.turnsPerScenario ?? 6} · تسلط {percent}٪</Text></View>
-          <View style={styles.promptPanel}>
-            <Text style={styles.promptCaption}>موقعیت مکالمه</Text>
-            <Text style={styles.scenarioTitle}>{turn?.scenarioTitleFa}</Text>
-            {turn?.speaker === 'coach' ? (
-              <View style={styles.coachBubble}>
-                <Text style={rtl ? styles.targetRtl : styles.target}>{turn.text}</Text>
-                <View style={styles.audioRow}><Pressable accessibilityRole="button" accessibilityLabel="شنیدن جملهٔ مکالمه" style={styles.audioButton} onPress={() => playAudio(turn.text)}><Volume2 size={14} color={C.primary}/><Text style={styles.audioLabel}>{speakingText === turn.text ? 'در حال پخش' : 'شنیدن جمله'}</Text></Pressable></View>
-                <Text style={styles.fa}>{turn.fa}</Text>
-                <Pressable style={styles.primary} onPress={advance}><Text style={styles.primaryText}>ادامه</Text><ArrowLeft size={14} color={Colors.onColor}/></Pressable>
-              </View>
-            ) : (
-              <View style={{gap:7}}>
-                <Text style={styles.prompt}>{turn?.fa}</Text>
-                <View style={styles.inputRow}><TextInput value={draft} onChangeText={setDraft} placeholder="پاسخ را به زبان مقصد بنویسید" placeholderTextColor={C.muted} style={[styles.input,rtl&&styles.inputRtl]} autoCapitalize="none"/><Pressable accessibilityRole="button" accessibilityLabel="شنیدن پاسخ نوشته‌شده" disabled={!draft.trim()} style={[styles.optionAudio,speakingText===draft&&styles.optionAudioActive,!draft.trim()&&styles.disabled]} onPress={()=>playAudio(draft)}><Volume2 size={15} color={speakingText===draft?Colors.onColor:C.primary}/></Pressable></View>
-                {speechError ? <Text style={styles.audioError}>{speechError}</Text> : null}
-                <Pressable style={[styles.primary,!draft.trim()&&styles.disabled]} disabled={!draft.trim()||!!feedback} onPress={()=>void submit()}><Send size={14} color={Colors.onColor}/><Text style={styles.primaryText}>بررسی پاسخ</Text></Pressable>
-                {feedback&&<Feedback correct={feedback.correct} text={feedback.text} onNext={advance}/>}
-              </View>
-            )}
-          </View>
+        <View style={styles.topMark}>
+          <CircleHelp size={19} color={Colors.onColor} />
         </View>
-      ) : (
-        <View style={styles.exerciseCard}>
-          <View style={styles.exerciseHeader}>
-            <View style={[styles.exerciseIcon,styles.exerciseIconWarm]}><Sparkles size={16} color={C.accent}/></View>
-            <View style={styles.exerciseHeaderCopy}><Text style={styles.exerciseEyebrow}>{selectedTopic?.titleFa} · {difficulty === 'easy' ? 'آسان' : difficulty === 'medium' ? 'متوسط' : 'سخت'}</Text><Text style={styles.exerciseTitle}>{activeSection?.title}</Text></View>
-            <Text style={styles.exercisePercent}>{percent}٪</Text>
-          </View>
-          {activity ? <>
-            <View style={styles.promptPanel}>
-              <Text style={styles.promptCaption}>{activity.promptFa}</Text>
-              {activity.prompt ? <Text style={rtl ? styles.targetRtl : styles.target}>{activity.prompt}</Text> : null}
-              <View style={styles.audioRow}>
-                {activity.prompt ? <Pressable accessibilityRole="button" accessibilityLabel="شنیدن سؤال به زبان مقصد" style={styles.audioButton} onPress={() => playAudio(activity.prompt)}><Volume2 size={14} color={C.primary}/><Text style={styles.audioLabel}>{speakingText === activity.prompt ? 'در حال پخش' : 'شنیدن سؤال'}</Text></Pressable> : null}
-                {!activity.prompt && activity.audioText ? <Pressable accessibilityRole="button" accessibilityLabel="گوش‌دادن به سؤال و تشخیص آن" style={styles.audioButton} onPress={() => playAudio(activity.audioText)}><Volume2 size={14} color={C.primary}/><Text style={styles.audioLabel}>شنیدن سؤال</Text></Pressable> : null}
-                {section === 'answerFormation' && activity.answer ? <Pressable accessibilityRole="button" accessibilityLabel="شنیدن نمونهٔ پاسخ" style={[styles.audioButton,styles.answerAudioButton]} onPress={() => playAudio(activity.answer)}><Volume2 size={14} color={C.accentDeep}/><Text style={[styles.audioLabel,styles.answerAudioLabel]}>نمونهٔ پاسخ</Text></Pressable> : null}
+      </View>
+
+      {view === 'lessons' ? (
+        <ScrollView
+          style={styles.scroll}
+          contentContainerStyle={styles.page}
+          showsVerticalScrollIndicator={false}
+        >
+          <LinearGradient
+            colors={[C.primaryDeep, Colors.primary[600], C.primary]}
+            start={{ x: 1, y: 0 }}
+            end={{ x: 0, y: 1 }}
+            style={styles.hero}
+          >
+            <View style={styles.heroTopline}>
+              <View style={styles.heroBadge}>
+                <Target size={12} color={Colors.primary[100]} />
+                <Text style={styles.heroBadgeText}>تمرین درس‌به‌درس</Text>
+              </View>
+              <Text style={styles.heroEyebrow}>
+                ONE LESSON · ONE DEDICATED Q&A
+              </Text>
+            </View>
+            <Text style={styles.heroTitle}>
+              برای هر درس،{'\n'}پرسش‌وپاسخ اختصاصیِ خودش.
+            </Text>
+            <Text style={styles.heroDescription}>
+              فهرست درس‌های همین زبان؛ هر جلسه فقط از محتوای همان درس ساخته
+              می‌شود و پاسخ درست، خودکار به پرسش بعدی می‌برد.
+            </Text>
+            <View style={styles.heroBottom}>
+              <View style={styles.heroLanguage}>
+                <Globe size={15} color={Colors.primary[100]} />
+                <Text style={styles.heroLanguageText}>
+                  {QA_LANGUAGE_NAMES_FA[language]} ·{' '}
+                  {QA_LANGUAGE_NATIVE[language]}
+                </Text>
+              </View>
+              <Text style={styles.heroLevel}>
+                {lessons ? `${lessons.length} درس` : 'در حال آماده‌سازی…'}
+              </Text>
+            </View>
+            <View pointerEvents="none" style={styles.heroOrb} />
+          </LinearGradient>
+
+          <View style={styles.statsRow}>
+            <View style={styles.statCard}>
+              <Text style={styles.statValue}>
+                {reports ? qaOverallPercent(reports, language) : 0}٪
+              </Text>
+              <Text style={styles.statLabel}>دقت کلی جلسه‌ها</Text>
+              <View style={styles.miniTrack}>
+                <View
+                  style={[
+                    styles.miniFill,
+                    {
+                      width: `${reports ? qaOverallPercent(reports, language) : 0}%`,
+                    },
+                  ]}
+                />
               </View>
             </View>
-            {activity.options ? (
-              <View style={styles.options}>
-                {activity.options.map((option,index) => <View key={option} style={styles.optionRow}>
-                  <Pressable accessibilityRole="button" accessibilityState={{selected:selected===option}} disabled={!!feedback} onPress={() => setSelected(option)} style={[styles.option,selected===option&&styles.optionSelected]}>
-                    <View style={[styles.optionIndex,selected===option&&styles.optionIndexSelected]}><Text style={[styles.optionIndexText,selected===option&&styles.optionIndexTextSelected]}>{String.fromCharCode(65+index)}</Text></View>
-                    <Text style={[rtl?styles.optionTextRtl:styles.optionText,selected===option&&styles.optionTextSelected]}>{option}</Text>
-                    {selected===option ? <CheckCircle2 size={15} color={C.primary}/> : null}
+            <View style={styles.statCard}>
+              <Text style={styles.statValue}>
+                {reports
+                  ? reports.reports.filter((item) => item.language === language)
+                      .length
+                  : 0}
+              </Text>
+              <Text style={styles.statLabel}>جلسهٔ انجام‌شده</Text>
+              <View style={styles.miniTrack}>
+                <View
+                  style={[
+                    styles.miniFill,
+                    styles.miniFillCoral,
+                    {
+                      width: `${Math.min(100, (reports?.reports.filter((item) => item.language === language).length ?? 0) * 10)}%`,
+                    },
+                  ]}
+                />
+              </View>
+            </View>
+            <View style={styles.statCard}>
+              <Text style={styles.statValue}>
+                {reports && qaAverageResponseMs(reports, language)
+                  ? `${(qaAverageResponseMs(reports, language) / 1000).toFixed(1)}s`
+                  : '—'}
+              </Text>
+              <Text style={styles.statLabel}>میانگین زمان پاسخ</Text>
+              <View style={styles.miniTrack}>
+                <View
+                  style={[
+                    styles.miniFill,
+                    styles.miniFillGold,
+                    { width: '40%' },
+                  ]}
+                />
+              </View>
+            </View>
+          </View>
+
+          <View style={styles.sectionHeading}>
+            <View>
+              <Text style={styles.sectionEyebrow}>PRACTICE LANGUAGE</Text>
+              <Text style={styles.sectionTitle}>زبان تمرین</Text>
+            </View>
+            <View style={styles.headingIcon}>
+              <Globe size={17} color={C.primary} />
+            </View>
+          </View>
+          <ScrollView
+            horizontal
+            showsHorizontalScrollIndicator={false}
+            contentContainerStyle={styles.chipRow}
+          >
+            {QA_LANGUAGES.map((item) => (
+              <Pressable
+                key={item}
+                accessibilityRole="button"
+                accessibilityLabel={`تمرین پرسش‌وپاسخ ${QA_LANGUAGE_NAMES_FA[item]}`}
+                accessibilityState={{ selected: language === item }}
+                onPress={() => {
+                  if (language !== item)
+                    router.replace({
+                      pathname: '/question-answer',
+                      params: { language: item },
+                    } as never);
+                }}
+                style={[styles.chip, language === item && styles.chipActive]}
+              >
+                <Text
+                  style={[
+                    styles.chipText,
+                    language === item && styles.chipTextActive,
+                  ]}
+                >
+                  {QA_LANGUAGE_NATIVE[item]}
+                </Text>
+                {language === item ? <View style={styles.activeDot} /> : null}
+              </Pressable>
+            ))}
+          </ScrollView>
+
+          <View style={styles.sectionHeading}>
+            <View>
+              <Text style={styles.sectionEyebrow}>COURSE LEVELS</Text>
+              <Text style={styles.sectionTitle}>سطح‌های همین دوره</Text>
+            </View>
+            <View style={styles.headingIcon}>
+              <ListChecks size={17} color={C.primary} />
+            </View>
+          </View>
+          <ScrollView
+            horizontal
+            showsHorizontalScrollIndicator={false}
+            contentContainerStyle={styles.chipRow}
+          >
+            <Pressable
+              accessibilityRole="button"
+              accessibilityState={{ selected: levelFilter === null }}
+              onPress={() => setLevelFilter(null)}
+              style={[styles.chip, levelFilter === null && styles.chipActive]}
+            >
+              <Text
+                style={[
+                  styles.chipText,
+                  levelFilter === null && styles.chipTextActive,
+                ]}
+              >
+                همه
+              </Text>
+            </Pressable>
+            {levelOptions.map((option) => (
+              <Pressable
+                key={option.levelId}
+                accessibilityRole="button"
+                accessibilityLabel={`فیلتر ${option.title}`}
+                accessibilityState={{
+                  selected: levelFilter === option.levelId,
+                }}
+                onPress={() =>
+                  setLevelFilter(
+                    levelFilter === option.levelId ? null : option.levelId,
+                  )
+                }
+                style={[
+                  styles.chip,
+                  levelFilter === option.levelId && styles.chipActive,
+                ]}
+              >
+                <Text
+                  style={[
+                    styles.chipText,
+                    levelFilter === option.levelId && styles.chipTextActive,
+                  ]}
+                >
+                  {option.title}
+                  {option.cefr ? ` · ${option.cefr}` : ''}
+                </Text>
+              </Pressable>
+            ))}
+          </ScrollView>
+
+          {!lessons ? (
+            <View style={styles.loadingCard}>
+              <Text style={styles.loadingText}>
+                در حال آماده‌سازی پرسش‌های درس‌ها…
+              </Text>
+            </View>
+          ) : (
+            visibleGroups.map((group) => (
+              <View key={group.levelId} style={styles.levelBlock}>
+                <View style={styles.levelHeader}>
+                  <View style={styles.levelHeaderBadge}>
+                    <Text style={styles.levelHeaderText}>
+                      {group.levelCefr || `L${group.levelId + 1}`}
+                    </Text>
+                  </View>
+                  <Text style={styles.levelHeaderTitle}>
+                    {group.levelTitle}
+                  </Text>
+                  <Text style={styles.levelHeaderCount}>
+                    {group.lessons.length} درس
+                  </Text>
+                </View>
+                {group.lessons.map((lesson) => {
+                  const bestScore = qaLessonBestPercent(
+                    reports ?? { version: 1, reports: [] },
+                    language,
+                    lesson.lessonId,
+                  );
+                  const attempts = qaLessonAttempts(
+                    reports ?? { version: 1, reports: [] },
+                    language,
+                    lesson.lessonId,
+                  );
+                  return (
+                    <Pressable
+                      key={lesson.lessonId}
+                      accessibilityRole="button"
+                      accessibilityLabel={`شروع پرسش‌وپاسخ ${lesson.title}`}
+                      onPress={() => startSession(lesson)}
+                      style={styles.lessonCard}
+                    >
+                      <View style={styles.lessonIndex}>
+                        <Text style={styles.lessonIndexText}>
+                          {lesson.indexInLevel}
+                        </Text>
+                      </View>
+                      <View style={styles.lessonCopy}>
+                        <Text style={styles.lessonTitle}>{lesson.title}</Text>
+                        <Text style={styles.lessonMeta}>
+                          {lesson.items.length} پرسش اختصاصی
+                          {attempts ? ` · ${attempts} جلسه` : ''}
+                        </Text>
+                        {bestScore !== null ? (
+                          <View style={styles.bestRow}>
+                            <Trophy size={11} color={C.amber} />
+                            <Text style={styles.bestText}>
+                              بهترین امتیاز: {bestScore}٪
+                            </Text>
+                          </View>
+                        ) : (
+                          <Text style={styles.lessonNew}>
+                            هنوز انجام نشده — اولین جلسه را شروع کن
+                          </Text>
+                        )}
+                      </View>
+                      <View style={styles.lessonGo}>
+                        <Play size={15} color={Colors.onColor} />
+                      </View>
+                    </Pressable>
+                  );
+                })}
+              </View>
+            ))
+          )}
+
+          <View style={styles.footerNote}>
+            <BookOpenCheck size={13} color={C.muted} />
+            <Text style={styles.footerNoteText}>
+              پرسش‌های هر درس فقط از متن همان درس و به همان زبان ساخته می‌شوند.
+            </Text>
+          </View>
+        </ScrollView>
+      ) : view === 'session' && session && item ? (
+        <ScrollView
+          style={styles.scroll}
+          contentContainerStyle={styles.page}
+          showsVerticalScrollIndicator={false}
+          keyboardShouldPersistTaps="handled"
+        >
+          <View style={styles.sessionHeader}>
+            <Pressable
+              accessibilityRole="button"
+              accessibilityLabel="بازگشت به فهرست درس‌ها"
+              onPress={() => {
+                void stopQAAudio(language);
+                setView('lessons');
+                setSession(null);
+              }}
+              style={styles.backPill}
+            >
+              <ChevronLeft size={14} color={C.primary} />
+              <Text style={styles.backPillText}>فهرست درس‌ها</Text>
+            </Pressable>
+            <View style={styles.sessionHeaderCopy}>
+              <Text style={styles.sessionLesson}>{session.lesson.title}</Text>
+              <Text style={styles.sessionLevel}>
+                {session.lesson.levelTitle}
+                {session.reviewMode ? ' · مرور اشتباه‌ها' : ''}
+              </Text>
+            </View>
+            <View style={styles.sessionCounter}>
+              <Text style={styles.sessionCounterText}>
+                {itemIndex + 1} / {session.items.length}
+              </Text>
+            </View>
+          </View>
+
+          <View style={styles.progressTrack}>
+            <View
+              style={[
+                styles.progressFill,
+                {
+                  width: `${Math.round(((itemIndex + (feedback ? 1 : 0)) / Math.max(session.items.length, 1)) * 100)}%`,
+                },
+              ]}
+            />
+          </View>
+
+          <View style={styles.kindRow}>
+            <View style={styles.kindChip}>
+              <Sparkles size={12} color={C.primary} />
+              <Text style={styles.kindChipText}>{kindLabel}</Text>
+            </View>
+            <Text style={styles.kindHint}>{kindHint}</Text>
+          </View>
+
+          <View style={styles.questionCard}>
+            <View style={styles.questionTopline}>
+              <Text style={styles.questionEyebrow}>
+                QUESTION {String(itemIndex + 1).padStart(2, '0')}
+              </Text>
+              <Pressable
+                accessibilityRole="button"
+                accessibilityLabel="پخش صدای پرسش"
+                onPress={() =>
+                  playAudio(item.audioText ?? item.choices[item.correctIndex])
+                }
+                style={[
+                  styles.audioButton,
+                  speakingText ? styles.audioButtonActive : null,
+                ]}
+              >
+                <Volume2 size={14} color={C.primary} />
+                <Text style={styles.audioLabel}>
+                  {speakingText ? 'در حال پخش…' : 'گوش بده'}
+                </Text>
+              </Pressable>
+            </View>
+            <Text style={styles.questionPrompt}>{item.promptFa}</Text>
+            {hintOpen ? (
+              <View style={styles.hintBox}>
+                <Text style={styles.hintText}>
+                  {kindHint} — {item.explanationFa}
+                </Text>
+              </View>
+            ) : null}
+          </View>
+
+          <View style={styles.options}>
+            {item.choices.map((choice, index) => {
+              const isCorrect = index === item.correctIndex;
+              const isSelected = selected === index;
+              const revealed = !!feedback;
+              return (
+                <Pressable
+                  key={`${item.id}:${index}`}
+                  accessibilityRole="button"
+                  accessibilityLabel={`گزینه ${index + 1}: ${choice}`}
+                  accessibilityState={{ disabled: revealed }}
+                  onPress={() => choose(index)}
+                  style={[
+                    styles.option,
+                    isSelected && !feedback && styles.optionSelected,
+                    revealed && isCorrect && styles.optionCorrect,
+                    revealed && isSelected && !isCorrect && styles.optionWrong,
+                    revealed && !isCorrect && !isSelected && styles.optionDim,
+                  ]}
+                >
+                  <View
+                    style={[
+                      styles.optionIndex,
+                      revealed && isCorrect && styles.optionIndexCorrect,
+                      revealed &&
+                        isSelected &&
+                        !isCorrect &&
+                        styles.optionIndexWrong,
+                    ]}
+                  >
+                    {revealed && isCorrect ? (
+                      <CheckCircle2 size={14} color={Colors.onColor} />
+                    ) : revealed && isSelected ? (
+                      <XCircle size={14} color={Colors.onColor} />
+                    ) : (
+                      <Text style={styles.optionIndexText}>{index + 1}</Text>
+                    )}
+                  </View>
+                  <Text
+                    style={[
+                      styles.optionText,
+                      rtl && styles.optionTextRtl,
+                      revealed && isCorrect && styles.optionTextStrong,
+                    ]}
+                  >
+                    {choice}
+                  </Text>
+                  <Pressable
+                    accessibilityRole="button"
+                    accessibilityLabel={`پخش صدای گزینه ${index + 1}`}
+                    onPress={() => playAudio(choice)}
+                    style={styles.optionAudio}
+                    hitSlop={6}
+                  >
+                    <Volume2 size={13} color={C.primary} />
                   </Pressable>
-                  <Pressable accessibilityRole="button" accessibilityLabel={`شنیدن گزینهٔ پاسخ ${index+1}`} style={[styles.optionAudio,speakingText===option&&styles.optionAudioActive]} onPress={() => playAudio(option)}><Volume2 size={14} color={speakingText===option?Colors.onColor:C.primary}/></Pressable>
-                </View>)}
-              </View>
-            ) : (
-              <View style={styles.inputRow}>
-                <TextInput value={draft} onChangeText={setDraft} placeholder={section.startsWith('question') ? 'سؤال را بنویسید یا مرتب کنید' : 'پاسخ را به زبان مقصد بنویسید'} placeholderTextColor={C.muted} style={[styles.input,rtl&&styles.inputRtl]} autoCapitalize="none"/>
-                <Pressable accessibilityRole="button" accessibilityLabel={section.startsWith('question') ? 'شنیدن سؤال نوشته‌شده' : 'شنیدن پاسخ نوشته‌شده'} disabled={!draft.trim()} style={[styles.optionAudio,speakingText===draft&&styles.optionAudioActive,!draft.trim()&&styles.disabled]} onPress={() => playAudio(draft)}><Volume2 size={15} color={speakingText===draft?Colors.onColor:C.primary}/></Pressable>
-              </View>
-            )}
-            {speechError ? <Text style={styles.audioError}>{speechError}</Text> : null}
-            <View style={styles.actions}>
-              {!hintUsed && activity.hint ? <Pressable style={styles.hint} onPress={() => setHintUsed(true)}><Text style={styles.hintText}>راهنما</Text></Pressable> : null}
-              <Pressable style={[styles.primary,((activity.options?!selected:!draft.trim())||!!feedback)&&styles.disabled]} disabled={(activity.options?!selected:!draft.trim())||!!feedback} onPress={() => void submit()}><CheckCircle2 size={14} color={Colors.onColor}/><Text style={styles.primaryText}>بررسی پاسخ</Text></Pressable>
+                </Pressable>
+              );
+            })}
+          </View>
+
+          {speechError ? (
+            <Text style={styles.audioError}>{speechError}</Text>
+          ) : null}
+
+          {feedback ? (
+            <View
+              style={[
+                styles.feedback,
+                feedback.correct ? styles.feedbackOk : styles.feedbackNo,
+              ]}
+            >
+              {feedback.correct ? (
+                <Text style={styles.feedbackTitleOk}>
+                  آفرین! پاسخ درست بود ✓
+                </Text>
+              ) : (
+                <>
+                  <Text style={styles.feedbackTitleNo}>این یکی درست نبود</Text>
+                  <Text style={styles.feedbackText}>
+                    پاسخ درست:{' '}
+                    <Text style={styles.feedbackStrong}>
+                      {item.choices[item.correctIndex]}
+                    </Text>
+                  </Text>
+                </>
+              )}
+              <Text style={styles.feedbackExplain}>{item.explanationFa}</Text>
+              {!feedback.correct ? (
+                <Pressable
+                  accessibilityRole="button"
+                  accessibilityLabel="رفتن به پرسش بعدی"
+                  onPress={goNext}
+                  style={styles.primary}
+                >
+                  <Text style={styles.primaryText}>پرسش بعدی</Text>
+                </Pressable>
+              ) : (
+                <Text style={styles.autoAdvance}>
+                  در حال رفتن به پرسش بعدی…
+                </Text>
+              )}
             </View>
-            {hintUsed&&!feedback ? <Text style={styles.hintCopy}>{activity.hint}</Text> : null}
-            {feedback&&<Feedback correct={feedback.correct} text={feedback.text} onNext={advance}/>}
-          </> : null}
+          ) : (
+            <View style={styles.actions}>
+              <Pressable
+                accessibilityRole="button"
+                accessibilityLabel="نمایش راهنما"
+                onPress={() => setHintOpen(true)}
+                style={[styles.hint, hintOpen && styles.disabled]}
+                disabled={hintOpen}
+              >
+                <Text style={styles.hintText}>راهنما</Text>
+              </Pressable>
+            </View>
+          )}
+        </ScrollView>
+      ) : finalReport ? (
+        <ScrollView
+          style={styles.scroll}
+          contentContainerStyle={styles.page}
+          showsVerticalScrollIndicator={false}
+        >
+          <View style={styles.reportHero}>
+            <View style={styles.reportBadge}>
+              <Trophy size={16} color={Colors.onColor} />
+            </View>
+            <Text style={styles.reportTitle}>کارنامهٔ این جلسه</Text>
+            <Text style={styles.reportSubtitle}>
+              {finalReport.lessonTitle} · {finalReport.levelTitle}
+            </Text>
+            <View style={styles.scoreRing}>
+              <Text style={styles.scorePercent}>
+                {finalReport.total
+                  ? Math.round((finalReport.correct / finalReport.total) * 100)
+                  : 0}
+                ٪
+              </Text>
+              <Text style={styles.scoreCaption}>
+                {finalReport.correct} از {finalReport.total} پاسخ درست
+              </Text>
+            </View>
+            {best !== null &&
+            finalReport &&
+            finalReport.total > 0 &&
+            Math.round((finalReport.correct / finalReport.total) * 100) >=
+              best ? (
+              <Text style={styles.reportRecord}>
+                🏆 رکورد تازه برای این درس!
+              </Text>
+            ) : null}
+          </View>
+
+          <View style={styles.reportGrid}>
+            <View style={styles.reportStat}>
+              <CheckCircle2 size={15} color={C.success} />
+              <Text style={styles.reportStatValue}>{finalReport.correct}</Text>
+              <Text style={styles.reportStatLabel}>پاسخ درست</Text>
+            </View>
+            <View style={styles.reportStat}>
+              <XCircle size={15} color={C.accent} />
+              <Text style={styles.reportStatValue}>{finalReport.wrong}</Text>
+              <Text style={styles.reportStatLabel}>پاسخ نادرست</Text>
+            </View>
+            <View style={styles.reportStat}>
+              <Timer size={15} color={C.primary} />
+              <Text style={styles.reportStatValue}>
+                {(finalReport.avgResponseMs / 1000).toFixed(1)}s
+              </Text>
+              <Text style={styles.reportStatLabel}>میانگین زمان پاسخ</Text>
+            </View>
+            <View style={styles.reportStat}>
+              <ClipboardCheck size={15} color={C.amber} />
+              <Text style={styles.reportStatValue}>{finalReport.hints}</Text>
+              <Text style={styles.reportStatLabel}>راهنما استفاده‌شده</Text>
+            </View>
+          </View>
+
+          <View style={styles.sectionHeading}>
+            <View>
+              <Text style={styles.sectionEyebrow}>SESSION REVIEW</Text>
+              <Text style={styles.sectionTitle}>مرور همهٔ اتفاقات</Text>
+            </View>
+            <View style={styles.headingIcon}>
+              <ListChecks size={17} color={C.primary} />
+            </View>
+          </View>
+          <View style={styles.reviewList}>
+            {finalReport.items.map((result, index) => (
+              <View
+                key={`${result.itemId}:${index}`}
+                style={[
+                  styles.reviewItem,
+                  result.correct ? styles.reviewItemOk : styles.reviewItemNo,
+                ]}
+              >
+                <View
+                  style={[
+                    styles.reviewMark,
+                    result.correct ? styles.reviewMarkOk : styles.reviewMarkNo,
+                  ]}
+                >
+                  {result.correct ? (
+                    <CheckCircle2 size={14} color={Colors.onColor} />
+                  ) : (
+                    <XCircle size={14} color={Colors.onColor} />
+                  )}
+                </View>
+                <View style={styles.reviewCopy}>
+                  <Text style={styles.reviewPrompt}>
+                    {index + 1}. {result.promptFa}
+                  </Text>
+                  <Text style={styles.reviewAnswer}>
+                    پاسخ شما: {result.givenAnswer ?? '—'}
+                  </Text>
+                  {!result.correct ? (
+                    <Text style={styles.reviewCorrect}>
+                      پاسخ درست: {result.correctAnswer}
+                    </Text>
+                  ) : null}
+                  {result.hintUsed ? (
+                    <Text style={styles.reviewHint}>با راهنما</Text>
+                  ) : null}
+                </View>
+              </View>
+            ))}
+          </View>
+
+          <View style={styles.reportActions}>
+            {missed.length ? (
+              <Pressable
+                accessibilityRole="button"
+                accessibilityLabel="مرور اشتباه‌ها"
+                onPress={() => startSession(session!.lesson, missed)}
+                style={styles.primary}
+              >
+                <RotateCcw size={14} color={Colors.onColor} />
+                <Text style={styles.primaryText}>
+                  مرور اشتباه‌ها ({missed.length})
+                </Text>
+              </Pressable>
+            ) : null}
+            {nextLesson ? (
+              <Pressable
+                accessibilityRole="button"
+                accessibilityLabel="رفتن به درس بعدی"
+                onPress={() => startSession(nextLesson)}
+                style={styles.secondary}
+              >
+                <Text style={styles.secondaryText}>
+                  درس بعدی: {nextLesson.title}
+                </Text>
+              </Pressable>
+            ) : null}
+            <Pressable
+              accessibilityRole="button"
+              accessibilityLabel="بازگشت به فهرست درس‌ها"
+              onPress={() => {
+                setView('lessons');
+                setSession(null);
+                setFinalReport(null);
+              }}
+              style={styles.ghost}
+            >
+              <Text style={styles.ghostText}>فهرست درس‌ها</Text>
+            </Pressable>
+          </View>
+        </ScrollView>
+      ) : (
+        <View style={styles.loadingCard}>
+          <Text style={styles.loadingText}>در حال آماده‌سازی…</Text>
         </View>
-      ))}
-      {topicUnlocked?<Pressable style={styles.reset} onPress={()=>{setConversationIndex(0);resetRound();}}><RotateCcw size={15} color={C.primary}/><Text style={styles.resetText}>از اول همین بخش</Text></Pressable>:null}
-      <View style={styles.footerNote}><LockKeyhole size={14} color={C.muted}/><Text style={styles.footerNoteText}>پیشرفت آکادمی مستقل از درس‌های اصلی ذخیره می‌شود.</Text></View>
-    </ScrollView>
-    {pack.id==='ru'?<RussianBottomNav/>:pack.id==='tr'?<TurkishBottomNav/>:null}
-  </View>;
+      )}
+
+      {language === 'ru' ? (
+        <RussianBottomNav />
+      ) : language === 'tr' ? (
+        <TurkishBottomNav />
+      ) : null}
+    </View>
+  );
 }
-function Feedback({correct,text,onNext}:{correct:boolean;text:string;onNext:()=>void}) { return <View style={[styles.feedback, correct ? styles.feedbackOk : styles.feedbackNo]}><Text style={styles.feedbackText}>{correct ? 'آفرین، درست است.' : 'هنوز نیاز به تمرین دارد.'} {text}</Text><Pressable onPress={onNext}><Text style={styles.next}>تمرین بعدی ←</Text></Pressable></View>; }
-const C={canvas:Colors.neutral[950],surface:Colors.neutral[850],ink:Colors.primary[900],text:Colors.neutral[100],muted:Colors.neutral[400],line:Colors.neutral[700],primary:Colors.primary[500],primaryDeep:Colors.primary[800],primarySoft:Colors.primary[100],accent:Colors.accent[500],accentDeep:Colors.accent[700],accentSoft:Colors.accent[50],success:Colors.success[600],successSoft:Colors.success[50],amber:Colors.warning[600],amberSoft:Colors.warning[50],gold:Colors.primary[400]};
+
 const styles = StyleSheet.create({
-  root:{flex:1,backgroundColor:C.canvas},
-  topBar:{minHeight:66,paddingHorizontal:14,paddingVertical:8,flexDirection:'row-reverse',alignItems:'center',gap:9,backgroundColor:C.surface,borderBottomWidth:1,borderBottomColor:C.line},
-  topTitleWrap:{flex:1,alignItems:'flex-end'},topKicker:{fontFamily:Typography.latinFontFamily,fontSize:7.5,fontWeight:'700',letterSpacing:1,color:C.muted},topTitle:{fontFamily:Typography.boldFontFamily,fontSize:16,color:C.ink,textAlign:'right',writingDirection:'rtl'},topMark:{width:34,height:34,borderRadius:Radius.md,backgroundColor:C.primary,alignItems:'center',justifyContent:'center'},
-  scroll:{flex:1},page:{width:'100%',maxWidth:860,alignSelf:'center',paddingHorizontal:Spacing.md,paddingTop:Spacing.md,paddingBottom:Spacing.xl,gap:11},
-  hero:{minHeight:0,borderRadius:Radius.lg,paddingHorizontal:16,paddingVertical:14,overflow:'hidden',gap:6,shadowColor:Colors.primary[800],shadowOpacity:.12,shadowRadius:12,shadowOffset:{width:0,height:5},elevation:3},heroTopline:{flexDirection:'row-reverse',justifyContent:'space-between',alignItems:'center',gap:8},independentBadge:{flexDirection:'row-reverse',alignItems:'center',gap:5,paddingHorizontal:8,paddingVertical:4,borderRadius:Radius.full,backgroundColor:'rgba(255,255,255,0.14)'},independentBadgeText:{fontFamily:Typography.fontFamily,fontSize:10,color:Colors.primary[100],writingDirection:'rtl'},heroEyebrow:{fontFamily:Typography.latinFontFamily,fontSize:7,letterSpacing:.8,color:Colors.primary[100]},heroTitle:{fontFamily:Typography.boldFontFamily,fontSize:21,lineHeight:30,color:Colors.onColor,textAlign:'right',writingDirection:'rtl'},heroDescription:{maxWidth:640,fontFamily:Typography.fontFamily,fontSize:11.5,lineHeight:19,color:Colors.primary[100],textAlign:'right',writingDirection:'rtl'},heroBottom:{marginTop:2,paddingTop:7,borderTopWidth:1,borderTopColor:'rgba(255,255,255,0.18)',flexDirection:'row-reverse',justifyContent:'space-between',alignItems:'center',gap:8},heroLanguage:{flexDirection:'row-reverse',alignItems:'center',gap:5},heroLanguageText:{fontFamily:Typography.fontFamily,fontSize:10,color:Colors.onColor,writingDirection:'rtl'},heroLevel:{fontFamily:Typography.latinFontFamily,fontSize:9,color:Colors.primary[100]},heroOrb:{position:'absolute',width:140,height:140,borderRadius:70,borderWidth:1,borderColor:'rgba(255,255,255,0.08)',top:-92,left:-56},
-  statsRow:{flexDirection:'row-reverse',gap:7},statCard:{flex:1,minWidth:0,backgroundColor:C.surface,borderRadius:Radius.md,paddingHorizontal:9,paddingVertical:8,borderWidth:1,borderColor:C.line},statValue:{fontFamily:Typography.latinFontFamily,fontSize:17,fontWeight:'700',color:C.primary,textAlign:'right'},statLabel:{fontFamily:Typography.fontFamily,fontSize:9,color:C.muted,textAlign:'right',writingDirection:'rtl',marginTop:1},miniTrack:{height:3,backgroundColor:C.line,borderRadius:4,overflow:'hidden',marginTop:6},miniFill:{height:'100%',borderRadius:4,backgroundColor:C.primary},miniFillCoral:{backgroundColor:C.accent},miniFillGold:{backgroundColor:C.gold},responseStat:{minHeight:29,flexDirection:'row-reverse',alignItems:'center',gap:6,paddingHorizontal:9,borderRadius:Radius.sm,backgroundColor:C.primarySoft},responseIcon:{width:20,height:20,borderRadius:7,backgroundColor:C.surface,alignItems:'center',justifyContent:'center'},responseText:{flex:1,fontFamily:Typography.fontFamily,fontSize:10,color:C.muted,textAlign:'right',writingDirection:'rtl'},responseValue:{fontFamily:Typography.fontFamily,fontSize:10.5,fontWeight:'700',color:C.primary,textAlign:'right',writingDirection:'rtl'},
-  sectionHeading:{flexDirection:'row-reverse',alignItems:'center',justifyContent:'space-between',marginTop:1},sectionEyebrow:{fontFamily:Typography.latinFontFamily,fontSize:7.5,fontWeight:'700',letterSpacing:.7,color:C.muted,textAlign:'right'},sectionTitle:{fontFamily:Typography.boldFontFamily,fontSize:15,color:C.ink,textAlign:'right',writingDirection:'rtl',marginTop:0},sectionTitleSmall:{fontFamily:Typography.boldFontFamily,fontSize:13,color:C.ink,textAlign:'right',writingDirection:'rtl'},headingIcon:{width:28,height:28,borderRadius:Radius.sm,backgroundColor:C.primarySoft,alignItems:'center',justifyContent:'center'},languageChoices:{flexDirection:'row-reverse',gap:5,paddingVertical:1},languageChoice:{position:'relative',minHeight:33,paddingHorizontal:10,borderRadius:Radius.sm,borderWidth:1,borderColor:C.line,backgroundColor:C.surface,alignItems:'center',justifyContent:'center'},languageChoiceActive:{borderColor:C.primary,backgroundColor:C.primarySoft},languageChoiceText:{fontFamily:Typography.fontFamily,fontSize:11,color:C.text,writingDirection:'rtl'},languageChoiceTextActive:{color:C.primary,fontWeight:'700'},activeDot:{position:'absolute',top:4,right:4,width:4,height:4,borderRadius:2,backgroundColor:C.primary},
-  levelGrid:{flexDirection:'row-reverse',gap:6},levelChoice:{flex:1,minWidth:0,minHeight:56,flexDirection:'row-reverse',alignItems:'center',gap:6,paddingHorizontal:7,paddingVertical:7,borderRadius:Radius.md,borderWidth:1,borderColor:C.line,backgroundColor:C.surface},levelChoiceActive:{borderColor:Colors.primary[300],backgroundColor:C.primarySoft},levelNumber:{width:25,height:25,borderRadius:8,backgroundColor:C.canvas,alignItems:'center',justifyContent:'center'},levelNumberActive:{backgroundColor:C.primary},levelNumberText:{fontFamily:Typography.latinFontFamily,fontSize:8,fontWeight:'700',color:C.muted},levelNumberTextActive:{color:Colors.onColor},levelCopy:{flex:1,minWidth:0,alignItems:'flex-end'},levelName:{fontFamily:Typography.latinFontFamily,fontSize:10,fontWeight:'700',color:C.ink},levelNameActive:{color:C.primary},levelDetail:{fontFamily:Typography.fontFamily,fontSize:8,color:C.muted,textAlign:'right',writingDirection:'rtl',marginTop:1},levelCheck:{width:17,height:17,borderRadius:9,backgroundColor:C.accentSoft,alignItems:'center',justifyContent:'center'},levelCheckText:{fontFamily:Typography.latinFontFamily,fontSize:10,fontWeight:'700',color:C.accentDeep},
-  controlRow:{gap:5},difficultyRow:{flexDirection:'row-reverse',gap:5},difficultyChoice:{flex:1,minHeight:31,borderRadius:Radius.sm,borderWidth:1,borderColor:C.line,backgroundColor:C.surface,alignItems:'center',justifyContent:'center'},difficultyActive:{borderColor:C.primary,backgroundColor:C.primary},difficultyText:{fontFamily:Typography.fontFamily,fontSize:10.5,color:C.text,writingDirection:'rtl'},difficultyTextActive:{color:Colors.onColor,fontWeight:'700'},topicHead:{flexDirection:'row-reverse',alignItems:'center',justifyContent:'space-between'},topicCount:{paddingHorizontal:8,paddingVertical:4,borderRadius:Radius.sm,backgroundColor:C.primarySoft},topicCountText:{fontFamily:Typography.fontFamily,fontSize:9.5,color:C.primary,writingDirection:'rtl'},topicRail:{flexDirection:'row-reverse',gap:7,paddingVertical:1},topicCard:{width:148,minHeight:79,padding:10,borderRadius:Radius.md,borderWidth:1,borderColor:C.line,backgroundColor:C.surface},topicCardActive:{borderColor:C.primary,backgroundColor:C.primarySoft},topicCardLocked:{opacity:.58},topicTop:{flexDirection:'row-reverse',alignItems:'center',justifyContent:'space-between',marginBottom:5},topicOrder:{fontFamily:Typography.latinFontFamily,fontSize:9.5,fontWeight:'700',color:C.muted},topicOrderActive:{color:C.primary},topicStatus:{paddingHorizontal:6,paddingVertical:2,borderRadius:6},topicStatusReady:{backgroundColor:C.accentSoft},topicStatusLocked:{backgroundColor:C.canvas},topicStatusReadyText:{fontFamily:Typography.fontFamily,fontSize:8,color:C.accentDeep,writingDirection:'rtl'},topicStatusLockedText:{fontFamily:Typography.fontFamily,fontSize:8,color:C.muted,writingDirection:'rtl'},topicTitle:{fontFamily:Typography.boldFontFamily,fontSize:12,color:C.ink,textAlign:'right',writingDirection:'rtl'},topicTitleActive:{color:C.primary},topicGoal:{fontFamily:Typography.fontFamily,fontSize:9.5,lineHeight:15,color:C.muted,textAlign:'right',writingDirection:'rtl',marginTop:3},
-  noticeCard:{padding:12,borderRadius:Radius.md,borderWidth:1,borderColor:Colors.warning[300],backgroundColor:C.surface,gap:6},noticeIcon:{width:27,height:27,borderRadius:Radius.sm,backgroundColor:C.amberSoft,alignItems:'center',justifyContent:'center',alignSelf:'flex-end'},noticeTitle:{fontFamily:Typography.boldFontFamily,fontSize:14,color:C.ink,textAlign:'right',writingDirection:'rtl'},noticeCopy:{fontFamily:Typography.fontFamily,fontSize:11.5,lineHeight:19,color:C.text,textAlign:'right',writingDirection:'rtl'},
-  pathSwitcher:{flexDirection:'row-reverse',gap:6},pathChoice:{flex:1,minHeight:36,flexDirection:'row-reverse',alignItems:'center',justifyContent:'center',gap:5,paddingHorizontal:5,borderRadius:Radius.sm,borderWidth:1,borderColor:C.line,backgroundColor:C.surface},pathChoiceQuestion:{borderColor:C.primary,backgroundColor:C.primarySoft},pathChoiceAnswer:{borderColor:C.accent,backgroundColor:C.accentSoft},pathChoiceTalk:{borderColor:C.primary,backgroundColor:C.primarySoft},pathChoiceLocked:{opacity:.55},pathCode:{fontFamily:Typography.latinFontFamily,fontSize:9,fontWeight:'700',color:C.muted},pathCodeActive:{color:C.primary},pathCodeAnswer:{color:C.accentDeep},pathName:{fontFamily:Typography.fontFamily,fontSize:10,color:C.text,writingDirection:'rtl'},pathNameActive:{color:C.primary,fontWeight:'700'},skillSwitcher:{flexDirection:'row-reverse',gap:6},skillChoice:{flex:1,minHeight:38,paddingHorizontal:8,paddingVertical:5,borderRadius:Radius.sm,borderWidth:1,borderColor:C.line,backgroundColor:C.surface,justifyContent:'center'},skillChoiceActive:{borderColor:Colors.primary[300],backgroundColor:C.primarySoft},skillChoiceAnswer:{borderColor:Colors.accent[300],backgroundColor:C.accentSoft},skillChoiceLocked:{opacity:.45},skillTitle:{fontFamily:Typography.boldFontFamily,fontSize:10.5,color:C.text,textAlign:'right',writingDirection:'rtl'},skillTitleActive:{color:C.primary},skillDetail:{fontFamily:Typography.fontFamily,fontSize:8.5,color:C.muted,textAlign:'right',writingDirection:'rtl',marginTop:1},reviewButton:{alignSelf:'flex-end',flexDirection:'row-reverse',alignItems:'center',gap:6,padding:8,borderRadius:Radius.sm,backgroundColor:C.amberSoft},reviewText:{fontFamily:Typography.fontFamily,fontSize:10,color:C.amber,textAlign:'right',writingDirection:'rtl'},
-  exerciseCard:{padding:12,borderRadius:Radius.lg,borderWidth:1,borderColor:C.line,backgroundColor:C.surface,gap:9},exerciseHeader:{flexDirection:'row-reverse',alignItems:'center',gap:8},exerciseIcon:{width:31,height:31,borderRadius:Radius.sm,backgroundColor:C.primarySoft,alignItems:'center',justifyContent:'center'},exerciseIconWarm:{backgroundColor:C.accentSoft},exerciseHeaderCopy:{flex:1,alignItems:'flex-end'},exerciseEyebrow:{fontFamily:Typography.latinFontFamily,fontSize:7,letterSpacing:.5,color:C.muted,textAlign:'right'},exerciseTitle:{fontFamily:Typography.boldFontFamily,fontSize:13,color:C.ink,textAlign:'right',writingDirection:'rtl',marginTop:1},exercisePercent:{fontFamily:Typography.latinFontFamily,fontSize:12,fontWeight:'700',color:C.primary},exerciseMeta:{flexDirection:'row-reverse',alignItems:'center',justifyContent:'space-between',gap:5,paddingBottom:6,borderBottomWidth:1,borderBottomColor:C.line},progressText:{fontFamily:Typography.fontFamily,fontSize:9,color:C.muted,textAlign:'right',writingDirection:'rtl'},linkedIds:{fontFamily:Typography.latinFontFamily,fontSize:7.5,color:C.muted,textAlign:'left'},promptPanel:{padding:10,borderRadius:Radius.md,backgroundColor:C.canvas,gap:6},promptCaption:{fontFamily:Typography.fontFamily,fontSize:8.5,color:C.muted,textAlign:'right',writingDirection:'rtl'},promptFa:{fontFamily:Typography.boldFontFamily,fontSize:16,lineHeight:24,color:C.ink,textAlign:'right',writingDirection:'rtl'},prompt:{fontFamily:Typography.fontFamily,fontSize:14,lineHeight:23,color:C.ink,textAlign:'right',writingDirection:'rtl'},scenarioTitle:{fontFamily:Typography.boldFontFamily,fontSize:14,color:C.primary,textAlign:'right',writingDirection:'rtl'},target:{fontFamily:Typography.latinFontFamily,fontSize:17,lineHeight:26,color:C.ink,textAlign:'left',writingDirection:'ltr'},targetRtl:{fontFamily:Typography.boldFontFamily,fontSize:18,lineHeight:27,color:C.ink,textAlign:'right',writingDirection:'rtl'},audioButton:{alignSelf:'flex-start',flexDirection:'row-reverse',alignItems:'center',gap:4,paddingVertical:5,paddingHorizontal:8,borderRadius:Radius.sm,backgroundColor:C.primarySoft},audioLabel:{fontFamily:Typography.fontFamily,fontSize:9.5,color:C.primary,writingDirection:'rtl'},answerAudioButton:{backgroundColor:C.accentSoft},answerAudioLabel:{color:C.accentDeep},audioRow:{flexDirection:'row-reverse',alignItems:'center',gap:6,flexWrap:'wrap'},audioError:{fontFamily:Typography.fontFamily,fontSize:10,color:Colors.error[600],textAlign:'right',writingDirection:'rtl'},answerSample:{fontFamily:Typography.fontFamily,fontSize:10,color:C.accentDeep,textAlign:'right',writingDirection:'rtl'},fa:{fontFamily:Typography.fontFamily,fontSize:11,lineHeight:18,color:C.muted,textAlign:'right',writingDirection:'rtl'},inputRow:{flexDirection:'row-reverse',alignItems:'center',gap:6},input:{flex:1,minHeight:42,borderRadius:Radius.sm,borderWidth:1,borderColor:C.line,backgroundColor:C.surface,paddingHorizontal:10,fontFamily:Typography.latinFontFamily,fontSize:13,color:C.ink,textAlign:'left',writingDirection:'ltr'},inputRtl:{fontFamily:Typography.fontFamily,fontSize:14,textAlign:'right',writingDirection:'rtl'},options:{gap:5},optionRow:{minHeight:40,flexDirection:'row-reverse',alignItems:'center',gap:5},option:{flex:1,minHeight:40,flexDirection:'row-reverse',alignItems:'center',gap:7,paddingHorizontal:8,paddingVertical:6,borderRadius:Radius.sm,borderWidth:1,borderColor:C.line,backgroundColor:C.surface},optionSelected:{borderColor:Colors.primary[300],backgroundColor:C.primarySoft},optionIndex:{width:21,height:21,borderRadius:7,backgroundColor:C.canvas,alignItems:'center',justifyContent:'center'},optionIndexSelected:{backgroundColor:C.primary},optionIndexText:{fontFamily:Typography.latinFontFamily,fontSize:8,fontWeight:'700',color:C.muted},optionIndexTextSelected:{color:Colors.onColor},optionText:{flex:1,fontFamily:Typography.latinFontFamily,fontSize:12,color:C.ink,textAlign:'left',writingDirection:'ltr'},optionTextRtl:{flex:1,fontFamily:Typography.fontFamily,fontSize:13,color:C.ink,textAlign:'right',writingDirection:'rtl'},optionTextSelected:{fontWeight:'700',color:C.primary},optionAudio:{width:32,height:32,borderRadius:Radius.sm,backgroundColor:C.primarySoft,alignItems:'center',justifyContent:'center'},optionAudioActive:{backgroundColor:C.primary},
-  actions:{flexDirection:'row-reverse',alignItems:'center',justifyContent:'space-between',gap:7},primary:{minHeight:39,paddingHorizontal:12,borderRadius:Radius.sm,backgroundColor:C.primary,flexDirection:'row-reverse',alignItems:'center',justifyContent:'center',gap:6},primaryText:{fontFamily:Typography.fontFamily,fontSize:11.5,color:Colors.onColor,textAlign:'center',writingDirection:'rtl'},disabled:{opacity:.42},hint:{minHeight:35,paddingHorizontal:11,borderRadius:Radius.sm,backgroundColor:C.accentSoft,justifyContent:'center'},hintText:{fontFamily:Typography.fontFamily,fontSize:10.5,color:C.accentDeep,writingDirection:'rtl'},hintCopy:{fontFamily:Typography.fontFamily,fontSize:10.5,lineHeight:18,color:C.muted,textAlign:'right',writingDirection:'rtl'},coachBubble:{gap:7,padding:10,borderRadius:Radius.md,backgroundColor:C.primarySoft},feedback:{gap:6,padding:10,borderRadius:Radius.sm},feedbackOk:{backgroundColor:C.successSoft},feedbackNo:{backgroundColor:C.accentSoft},feedbackText:{fontFamily:Typography.fontFamily,fontSize:11.5,lineHeight:19,color:C.text,textAlign:'right',writingDirection:'rtl'},next:{fontFamily:Typography.fontFamily,fontSize:10.5,color:C.primary,textAlign:'right',writingDirection:'rtl'},reset:{alignSelf:'center',flexDirection:'row-reverse',alignItems:'center',gap:5,padding:7},resetText:{fontFamily:Typography.fontFamily,fontSize:10.5,color:C.primary,writingDirection:'rtl'},footerNote:{flexDirection:'row-reverse',alignItems:'center',justifyContent:'center',gap:5,paddingTop:2},footerNoteText:{fontFamily:Typography.fontFamily,fontSize:9,color:C.muted,textAlign:'right',writingDirection:'rtl'}
+  root: { flex: 1, backgroundColor: C.canvas },
+  topBar: {
+    minHeight: 66,
+    paddingHorizontal: 14,
+    paddingVertical: 8,
+    flexDirection: 'row-reverse',
+    alignItems: 'center',
+    gap: 9,
+    backgroundColor: C.surface,
+    borderBottomWidth: 1,
+    borderBottomColor: C.line,
+  },
+  topTitleWrap: { flex: 1, alignItems: 'flex-end' },
+  topKicker: {
+    fontFamily: Typography.latinFontFamily,
+    fontSize: 7.5,
+    fontWeight: '700',
+    letterSpacing: 1,
+    color: C.muted,
+  },
+  topTitle: {
+    fontFamily: Typography.boldFontFamily,
+    fontSize: 16,
+    color: C.ink,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+  },
+  topMark: {
+    width: 34,
+    height: 34,
+    borderRadius: Radius.md,
+    backgroundColor: C.primary,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  scroll: { flex: 1 },
+  page: {
+    width: '100%',
+    maxWidth: 860,
+    alignSelf: 'center',
+    paddingHorizontal: Spacing.md,
+    paddingTop: Spacing.md,
+    paddingBottom: Spacing.xl,
+    gap: 12,
+  },
+
+  hero: {
+    minHeight: 0,
+    borderRadius: Radius.lg,
+    paddingHorizontal: 16,
+    paddingVertical: 15,
+    overflow: 'hidden',
+    gap: 6,
+    shadowColor: Colors.primary[800],
+    shadowOpacity: 0.12,
+    shadowRadius: 12,
+    shadowOffset: { width: 0, height: 5 },
+    elevation: 3,
+  },
+  heroTopline: {
+    flexDirection: 'row-reverse',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    gap: 8,
+  },
+  heroBadge: {
+    flexDirection: 'row-reverse',
+    alignItems: 'center',
+    gap: 5,
+    paddingHorizontal: 8,
+    paddingVertical: 4,
+    borderRadius: Radius.full,
+    backgroundColor: 'rgba(255,255,255,0.14)',
+  },
+  heroBadgeText: {
+    fontFamily: Typography.fontFamily,
+    fontSize: 10,
+    color: Colors.primary[100],
+    writingDirection: 'rtl',
+  },
+  heroEyebrow: {
+    fontFamily: Typography.latinFontFamily,
+    fontSize: 7,
+    letterSpacing: 0.8,
+    color: Colors.primary[100],
+  },
+  heroTitle: {
+    fontFamily: Typography.boldFontFamily,
+    fontSize: 21,
+    lineHeight: 30,
+    color: Colors.onColor,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+  },
+  heroDescription: {
+    maxWidth: 640,
+    fontFamily: Typography.fontFamily,
+    fontSize: 11.5,
+    lineHeight: 19,
+    color: Colors.primary[100],
+    textAlign: 'right',
+    writingDirection: 'rtl',
+  },
+  heroBottom: {
+    marginTop: 2,
+    paddingTop: 7,
+    borderTopWidth: 1,
+    borderTopColor: 'rgba(255,255,255,0.18)',
+    flexDirection: 'row-reverse',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    gap: 8,
+  },
+  heroLanguage: { flexDirection: 'row-reverse', alignItems: 'center', gap: 5 },
+  heroLanguageText: {
+    fontFamily: Typography.fontFamily,
+    fontSize: 10,
+    color: Colors.onColor,
+    writingDirection: 'rtl',
+  },
+  heroLevel: {
+    fontFamily: Typography.latinFontFamily,
+    fontSize: 9,
+    color: Colors.primary[100],
+  },
+  heroOrb: {
+    position: 'absolute',
+    width: 140,
+    height: 140,
+    borderRadius: 70,
+    borderWidth: 1,
+    borderColor: 'rgba(255,255,255,0.08)',
+    top: -92,
+    left: -56,
+  },
+
+  statsRow: { flexDirection: 'row-reverse', gap: 7 },
+  statCard: {
+    flex: 1,
+    minWidth: 0,
+    backgroundColor: C.surface,
+    borderRadius: Radius.md,
+    paddingHorizontal: 9,
+    paddingVertical: 8,
+    borderWidth: 1,
+    borderColor: C.line,
+  },
+  statValue: {
+    fontFamily: Typography.latinFontFamily,
+    fontSize: 17,
+    fontWeight: '700',
+    color: C.primary,
+    textAlign: 'right',
+  },
+  statLabel: {
+    fontFamily: Typography.fontFamily,
+    fontSize: 9,
+    color: C.muted,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+    marginTop: 1,
+  },
+  miniTrack: {
+    height: 3,
+    backgroundColor: C.line,
+    borderRadius: 4,
+    overflow: 'hidden',
+    marginTop: 6,
+  },
+  miniFill: { height: '100%', borderRadius: 4, backgroundColor: C.primary },
+  miniFillCoral: { backgroundColor: C.accent },
+  miniFillGold: { backgroundColor: C.gold },
+
+  sectionHeading: {
+    flexDirection: 'row-reverse',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    marginTop: 2,
+  },
+  sectionEyebrow: {
+    fontFamily: Typography.latinFontFamily,
+    fontSize: 7.5,
+    fontWeight: '700',
+    letterSpacing: 0.7,
+    color: C.muted,
+    textAlign: 'right',
+  },
+  sectionTitle: {
+    fontFamily: Typography.boldFontFamily,
+    fontSize: 15,
+    color: C.ink,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+  },
+  headingIcon: {
+    width: 28,
+    height: 28,
+    borderRadius: Radius.sm,
+    backgroundColor: C.primarySoft,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+
+  chipRow: { flexDirection: 'row-reverse', gap: 6, paddingVertical: 1 },
+  chip: {
+    position: 'relative',
+    minHeight: 33,
+    paddingHorizontal: 11,
+    borderRadius: Radius.sm,
+    borderWidth: 1,
+    borderColor: C.line,
+    backgroundColor: C.surface,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  chipActive: { borderColor: C.primary, backgroundColor: C.primarySoft },
+  chipText: {
+    fontFamily: Typography.fontFamily,
+    fontSize: 11,
+    color: C.text,
+    writingDirection: 'rtl',
+  },
+  chipTextActive: { color: C.primary, fontWeight: '700' },
+  activeDot: {
+    position: 'absolute',
+    top: 4,
+    right: 4,
+    width: 4,
+    height: 4,
+    borderRadius: 2,
+    backgroundColor: C.primary,
+  },
+
+  loadingCard: {
+    padding: 22,
+    borderRadius: Radius.md,
+    borderWidth: 1,
+    borderColor: C.line,
+    backgroundColor: C.surface,
+    alignItems: 'center',
+  },
+  loadingText: {
+    fontFamily: Typography.fontFamily,
+    fontSize: 11,
+    color: C.muted,
+    writingDirection: 'rtl',
+  },
+
+  levelBlock: { gap: 7 },
+  levelHeader: {
+    flexDirection: 'row-reverse',
+    alignItems: 'center',
+    gap: 7,
+    paddingTop: 3,
+  },
+  levelHeaderBadge: {
+    paddingHorizontal: 8,
+    paddingVertical: 3,
+    borderRadius: Radius.sm,
+    backgroundColor: C.primarySoft,
+  },
+  levelHeaderText: {
+    fontFamily: Typography.latinFontFamily,
+    fontSize: 9,
+    fontWeight: '700',
+    color: C.primary,
+  },
+  levelHeaderTitle: {
+    flex: 1,
+    fontFamily: Typography.boldFontFamily,
+    fontSize: 13,
+    color: C.ink,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+  },
+  levelHeaderCount: {
+    fontFamily: Typography.fontFamily,
+    fontSize: 9.5,
+    color: C.muted,
+    writingDirection: 'rtl',
+  },
+
+  lessonCard: {
+    flexDirection: 'row-reverse',
+    alignItems: 'center',
+    gap: 9,
+    padding: 11,
+    borderRadius: Radius.md,
+    borderWidth: 1,
+    borderColor: C.line,
+    backgroundColor: C.surface,
+  },
+  lessonIndex: {
+    width: 30,
+    height: 30,
+    borderRadius: 10,
+    backgroundColor: C.primarySoft,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  lessonIndexText: {
+    fontFamily: Typography.latinFontFamily,
+    fontSize: 11,
+    fontWeight: '700',
+    color: C.primary,
+  },
+  lessonCopy: { flex: 1, gap: 2, alignItems: 'flex-end' },
+  lessonTitle: {
+    fontFamily: Typography.boldFontFamily,
+    fontSize: 13,
+    color: C.ink,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+  },
+  lessonMeta: {
+    fontFamily: Typography.fontFamily,
+    fontSize: 9.5,
+    color: C.muted,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+  },
+  lessonNew: {
+    fontFamily: Typography.fontFamily,
+    fontSize: 9,
+    color: C.accentDeep,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+  },
+  bestRow: { flexDirection: 'row-reverse', alignItems: 'center', gap: 4 },
+  bestText: {
+    fontFamily: Typography.fontFamily,
+    fontSize: 9,
+    color: C.amber,
+    writingDirection: 'rtl',
+  },
+  lessonGo: {
+    width: 32,
+    height: 32,
+    borderRadius: Radius.sm,
+    backgroundColor: C.primary,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+
+  sessionHeader: { flexDirection: 'row-reverse', alignItems: 'center', gap: 8 },
+  backPill: {
+    flexDirection: 'row-reverse',
+    alignItems: 'center',
+    gap: 3,
+    paddingHorizontal: 9,
+    paddingVertical: 6,
+    borderRadius: Radius.sm,
+    backgroundColor: C.primarySoft,
+  },
+  backPillText: {
+    fontFamily: Typography.fontFamily,
+    fontSize: 10,
+    color: C.primary,
+    writingDirection: 'rtl',
+  },
+  sessionHeaderCopy: { flex: 1, alignItems: 'flex-end' },
+  sessionLesson: {
+    fontFamily: Typography.boldFontFamily,
+    fontSize: 14,
+    color: C.ink,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+  },
+  sessionLevel: {
+    fontFamily: Typography.fontFamily,
+    fontSize: 9.5,
+    color: C.muted,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+  },
+  sessionCounter: {
+    paddingHorizontal: 9,
+    paddingVertical: 5,
+    borderRadius: Radius.sm,
+    backgroundColor: C.surface,
+    borderWidth: 1,
+    borderColor: C.line,
+  },
+  sessionCounterText: {
+    fontFamily: Typography.latinFontFamily,
+    fontSize: 11,
+    fontWeight: '700',
+    color: C.primary,
+  },
+
+  progressTrack: {
+    height: 5,
+    borderRadius: 4,
+    backgroundColor: C.line,
+    overflow: 'hidden',
+  },
+  progressFill: { height: '100%', borderRadius: 4, backgroundColor: C.primary },
+
+  kindRow: { flexDirection: 'row-reverse', alignItems: 'center', gap: 7 },
+  kindChip: {
+    flexDirection: 'row-reverse',
+    alignItems: 'center',
+    gap: 4,
+    paddingHorizontal: 8,
+    paddingVertical: 4,
+    borderRadius: Radius.sm,
+    backgroundColor: C.primarySoft,
+  },
+  kindChipText: {
+    fontFamily: Typography.fontFamily,
+    fontSize: 9.5,
+    color: C.primary,
+    writingDirection: 'rtl',
+  },
+  kindHint: {
+    flex: 1,
+    fontFamily: Typography.fontFamily,
+    fontSize: 9.5,
+    color: C.muted,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+  },
+
+  questionCard: {
+    padding: 13,
+    borderRadius: Radius.lg,
+    borderWidth: 1,
+    borderColor: C.line,
+    backgroundColor: C.surface,
+    gap: 8,
+  },
+  questionTopline: {
+    flexDirection: 'row-reverse',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+  },
+  questionEyebrow: {
+    fontFamily: Typography.latinFontFamily,
+    fontSize: 8,
+    fontWeight: '700',
+    letterSpacing: 0.8,
+    color: C.muted,
+  },
+  questionPrompt: {
+    fontFamily: Typography.boldFontFamily,
+    fontSize: 15.5,
+    lineHeight: 25,
+    color: C.ink,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+  },
+  audioButton: {
+    flexDirection: 'row-reverse',
+    alignItems: 'center',
+    gap: 4,
+    paddingVertical: 5,
+    paddingHorizontal: 9,
+    borderRadius: Radius.sm,
+    backgroundColor: C.primarySoft,
+  },
+  audioLabel: {
+    fontFamily: Typography.fontFamily,
+    fontSize: 9.5,
+    color: C.primary,
+    writingDirection: 'rtl',
+  },
+  audioButtonActive: { backgroundColor: C.primary },
+  hintBox: {
+    padding: 9,
+    borderRadius: Radius.sm,
+    backgroundColor: C.amberSoft,
+  },
+  hintText: {
+    fontFamily: Typography.fontFamily,
+    fontSize: 10,
+    lineHeight: 17,
+    color: C.amber,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+  },
+
+  options: { gap: 7 },
+  option: {
+    minHeight: 47,
+    flexDirection: 'row-reverse',
+    alignItems: 'center',
+    gap: 8,
+    paddingHorizontal: 10,
+    paddingVertical: 8,
+    borderRadius: Radius.md,
+    borderWidth: 1.5,
+    borderColor: C.line,
+    backgroundColor: C.surface,
+  },
+  optionSelected: {
+    borderColor: Colors.primary[300],
+    backgroundColor: C.primarySoft,
+  },
+  optionCorrect: { borderColor: C.success, backgroundColor: C.successSoft },
+  optionWrong: { borderColor: C.accent, backgroundColor: C.accentSoft },
+  optionDim: { opacity: 0.55 },
+  optionIndex: {
+    width: 23,
+    height: 23,
+    borderRadius: 8,
+    backgroundColor: C.canvas,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  optionIndexCorrect: { backgroundColor: C.success },
+  optionIndexWrong: { backgroundColor: C.accent },
+  optionIndexText: {
+    fontFamily: Typography.latinFontFamily,
+    fontSize: 9,
+    fontWeight: '700',
+    color: C.muted,
+  },
+  optionText: {
+    flex: 1,
+    fontFamily: Typography.latinFontFamily,
+    fontSize: 13,
+    color: C.ink,
+    textAlign: 'left',
+    writingDirection: 'ltr',
+  },
+  optionTextRtl: {
+    fontFamily: Typography.boldFontFamily,
+    fontSize: 14,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+  },
+  optionTextStrong: { fontWeight: '700' },
+  optionAudio: {
+    width: 30,
+    height: 30,
+    borderRadius: Radius.sm,
+    backgroundColor: C.primarySoft,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+
+  audioError: {
+    fontFamily: Typography.fontFamily,
+    fontSize: 10,
+    color: Colors.error[600],
+    textAlign: 'right',
+    writingDirection: 'rtl',
+  },
+
+  actions: { flexDirection: 'row-reverse', alignItems: 'center', gap: 7 },
+  hint: {
+    minHeight: 37,
+    paddingHorizontal: 13,
+    borderRadius: Radius.sm,
+    backgroundColor: C.amberSoft,
+    justifyContent: 'center',
+  },
+  disabled: { opacity: 0.42 },
+  primary: {
+    minHeight: 40,
+    paddingHorizontal: 14,
+    borderRadius: Radius.sm,
+    backgroundColor: C.primary,
+    flexDirection: 'row-reverse',
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: 6,
+  },
+  primaryText: {
+    fontFamily: Typography.fontFamily,
+    fontSize: 11.5,
+    color: Colors.onColor,
+    textAlign: 'center',
+    writingDirection: 'rtl',
+  },
+  secondary: {
+    minHeight: 40,
+    paddingHorizontal: 14,
+    borderRadius: Radius.sm,
+    borderWidth: 1,
+    borderColor: C.primary,
+    backgroundColor: C.primarySoft,
+    flexDirection: 'row-reverse',
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  secondaryText: {
+    fontFamily: Typography.fontFamily,
+    fontSize: 11,
+    color: C.primary,
+    textAlign: 'center',
+    writingDirection: 'rtl',
+  },
+  ghost: {
+    minHeight: 38,
+    paddingHorizontal: 14,
+    borderRadius: Radius.sm,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  ghostText: {
+    fontFamily: Typography.fontFamily,
+    fontSize: 11,
+    color: C.muted,
+    writingDirection: 'rtl',
+  },
+
+  feedback: { padding: 12, borderRadius: Radius.md, gap: 6 },
+  feedbackOk: { backgroundColor: C.successSoft },
+  feedbackNo: { backgroundColor: C.accentSoft },
+  feedbackTitleOk: {
+    fontFamily: Typography.boldFontFamily,
+    fontSize: 14,
+    color: C.success,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+  },
+  feedbackTitleNo: {
+    fontFamily: Typography.boldFontFamily,
+    fontSize: 14,
+    color: C.accentDeep,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+  },
+  feedbackText: {
+    fontFamily: Typography.fontFamily,
+    fontSize: 11.5,
+    lineHeight: 19,
+    color: C.text,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+  },
+  feedbackStrong: {
+    fontFamily: Typography.boldFontFamily,
+    fontSize: 12,
+    color: C.ink,
+  },
+  feedbackExplain: {
+    fontFamily: Typography.fontFamily,
+    fontSize: 10.5,
+    lineHeight: 18,
+    color: C.muted,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+  },
+  autoAdvance: {
+    fontFamily: Typography.fontFamily,
+    fontSize: 10,
+    color: C.success,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+  },
+
+  reportHero: {
+    padding: 16,
+    borderRadius: Radius.lg,
+    backgroundColor: C.surface,
+    borderWidth: 1,
+    borderColor: C.line,
+    alignItems: 'center',
+    gap: 5,
+  },
+  reportBadge: {
+    width: 38,
+    height: 38,
+    borderRadius: 14,
+    backgroundColor: C.primary,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  reportTitle: {
+    fontFamily: Typography.boldFontFamily,
+    fontSize: 17,
+    color: C.ink,
+    writingDirection: 'rtl',
+  },
+  reportSubtitle: {
+    fontFamily: Typography.fontFamily,
+    fontSize: 10.5,
+    color: C.muted,
+    writingDirection: 'rtl',
+  },
+  scoreRing: {
+    marginTop: 6,
+    width: 118,
+    height: 118,
+    borderRadius: 59,
+    borderWidth: 6,
+    borderColor: C.primary,
+    alignItems: 'center',
+    justifyContent: 'center',
+    backgroundColor: C.primarySoft,
+  },
+  scorePercent: {
+    fontFamily: Typography.latinFontFamily,
+    fontSize: 30,
+    fontWeight: '700',
+    color: C.primary,
+  },
+  scoreCaption: {
+    fontFamily: Typography.fontFamily,
+    fontSize: 9.5,
+    color: C.muted,
+    writingDirection: 'rtl',
+  },
+  reportRecord: {
+    fontFamily: Typography.boldFontFamily,
+    fontSize: 11,
+    color: C.amber,
+    writingDirection: 'rtl',
+    marginTop: 3,
+  },
+
+  reportGrid: { flexDirection: 'row-reverse', gap: 7 },
+  reportStat: {
+    flex: 1,
+    minWidth: 0,
+    padding: 9,
+    borderRadius: Radius.md,
+    borderWidth: 1,
+    borderColor: C.line,
+    backgroundColor: C.surface,
+    alignItems: 'center',
+    gap: 3,
+  },
+  reportStatValue: {
+    fontFamily: Typography.latinFontFamily,
+    fontSize: 15,
+    fontWeight: '700',
+    color: C.ink,
+  },
+  reportStatLabel: {
+    fontFamily: Typography.fontFamily,
+    fontSize: 8.5,
+    color: C.muted,
+    textAlign: 'center',
+    writingDirection: 'rtl',
+  },
+
+  reviewList: { gap: 6 },
+  reviewItem: {
+    flexDirection: 'row-reverse',
+    gap: 8,
+    padding: 10,
+    borderRadius: Radius.md,
+    borderWidth: 1,
+  },
+  reviewItemOk: { borderColor: C.line, backgroundColor: C.surface },
+  reviewItemNo: {
+    borderColor: Colors.accent[300],
+    backgroundColor: C.accentSoft,
+  },
+  reviewMark: {
+    width: 24,
+    height: 24,
+    borderRadius: 8,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  reviewMarkOk: { backgroundColor: C.success },
+  reviewMarkNo: { backgroundColor: C.accent },
+  reviewCopy: { flex: 1, gap: 2, alignItems: 'flex-end' },
+  reviewPrompt: {
+    fontFamily: Typography.fontFamily,
+    fontSize: 10.5,
+    lineHeight: 17,
+    color: C.ink,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+  },
+  reviewAnswer: {
+    fontFamily: Typography.fontFamily,
+    fontSize: 9.5,
+    color: C.muted,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+  },
+  reviewCorrect: {
+    fontFamily: Typography.boldFontFamily,
+    fontSize: 9.5,
+    color: C.accentDeep,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+  },
+  reviewHint: {
+    fontFamily: Typography.fontFamily,
+    fontSize: 8.5,
+    color: C.amber,
+    writingDirection: 'rtl',
+  },
+
+  reportActions: { gap: 7, marginTop: 3 },
+  footerNote: {
+    flexDirection: 'row-reverse',
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: 5,
+    paddingTop: 3,
+  },
+  footerNoteText: {
+    fontFamily: Typography.fontFamily,
+    fontSize: 9,
+    color: C.muted,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+  },
 });

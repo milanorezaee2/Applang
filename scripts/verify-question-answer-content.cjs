@@ -70,12 +70,56 @@ const esbuild = require('esbuild');
       assert.ok(!api.evaluateQAConversation(turns[0],'goodbye').correct&&!api.evaluateQAConversation(turns[3],'goodbye').correct,`${pair.lessonId}: unrelated dialogue output is rejected`);
     }
   }
+  // Per-lesson academy: every course lesson of every language gets its own
+  // dedicated Q&A built from that lesson's own content — never another
+  // language's or another lesson's material.
+  const lessonBuilt = await esbuild.build({
+    stdin: { contents: "export * from './lib/lessonQa';", resolveDir: process.cwd() },
+    bundle: true, platform: 'node', format: 'cjs', write: false,
+    external: ['expo', 'expo-*', '@expo/*', 'react', 'react-dom', 'react-native', 'react-native-*', '@react-native-async-storage/async-storage'],
+  });
+  const lessonMod = { exports: {} };
+  const dummy = new Proxy(function () {}, { get: () => dummy, apply: () => dummy, construct: () => dummy });
+  const stubRequire = (id) => {
+    if (id === 'react-native') return { Platform: { OS: 'node', select: (spec) => spec.default ?? spec.native ?? spec.web }, NativeModules: {}, Dimensions: { get: () => ({ width: 0, height: 0 }) } };
+    if (id.includes('async-storage')) return { getItem: async () => null, setItem: async () => undefined, default: { getItem: async () => null, setItem: async () => undefined } };
+    if (id === 'expo' || id.startsWith('expo-') || id.startsWith('@expo/') || id.startsWith('react')) return dummy;
+    return require(id);
+  };
+  new Function('module', 'exports', 'require', '__DEV__', lessonBuilt.outputFiles[0].text)(lessonMod, lessonMod.exports, stubRequire, false);
+  const qaApi = lessonMod.exports;
+  assert.deepEqual([...qaApi.QA_LANGUAGES].sort(), ['ar','de','en','es','fr','iq','ru','tr'], 'all eight languages have a per-lesson academy');
+  for (const language of qaApi.QA_LANGUAGES) {
+    const lessons = await qaApi.lessonQaLessons(language);
+    assert.ok(lessons.length >= 10, `${language}: a dedicated Q&A exists for every course lesson (${lessons.length} lessons)`);
+    const lessonIds = new Set();
+    for (const lesson of lessons) {
+      assert.ok(!lessonIds.has(lesson.lessonId), `${language}: ${lesson.lessonId} listed once`);
+      lessonIds.add(lesson.lessonId);
+      assert.ok(lesson.items.length >= 2, `${language}/${lesson.lessonId}: at least two dedicated questions`);
+      const ids = new Set();
+      for (const item of lesson.items) {
+        assert.ok(!ids.has(item.id), `${item.id}: unique item id`);
+        ids.add(item.id);
+        assert.ok(item.id.startsWith(`${language}:${lesson.lessonId}:`), `${item.id}: scoped to this language and this lesson only`);
+        assert.ok(qaApi.QA_ITEM_KINDS.includes(item.kind), `${item.id}: classified question kind`);
+        assert.ok(item.promptFa.trim() && item.explanationFa.trim(), `${item.id}: prompt and explanation exist`);
+        assert.ok(item.choices.length >= 3, `${item.id}: three or more choices`);
+        assert.equal(new Set(item.choices).size, item.choices.length, `${item.id}: distinct choices`);
+        assert.ok(item.correctIndex >= 0 && item.correctIndex < item.choices.length, `${item.id}: keyed answer is one of the choices`);
+      }
+    }
+    const grouped = qaApi.qaLevelsOf(lessons);
+    assert.equal(grouped.reduce((sum, group) => sum + group.lessons.length, 0), lessons.length, `${language}: level grouping keeps every lesson`);
+    assert.deepEqual(grouped.map(group => group.levelId), [...new Set(lessons.map(lesson => lesson.levelId))], `${language}: lessons stay in course level order`);
+  }
   const page=require('node:fs').readFileSync('app/question-answer.tsx','utf8');
-  assert.ok(page.includes('مسیر پرسیدن')&&page.includes('مسیر پاسخ‌دادن')&&page.includes('QA_LEVELS')&&page.includes('QA_DIFFICULTIES'));
-  assert.ok(page.includes('prerequisitesComplete')&&page.includes('qaAverageResponseMs')&&page.includes('playQAAudio'));
-  assert.ok(page.includes('playAudio(activity.prompt)')&&page.includes('playAudio(option)')&&page.includes('playAudio(draft)'), 'questions, answer options, and learner-written responses are all playable');
+  assert.ok(page.includes('lessonQaLessons')&&page.includes('qaLevelsOf')&&page.includes('startSession(lesson)'), 'the academy lists every lesson with its own dedicated session');
+  assert.ok(page.includes('QA_AUTO_ADVANCE_MS')&&page.includes('setTimeout(goNext, QA_AUTO_ADVANCE_MS)'), 'a correct answer automatically advances to the next question');
+  assert.ok(page.includes('کارنامه')&&page.includes('مرور اشتباه‌ها')&&page.includes('buildQaReport')&&page.includes('saveQaReport'), 'the session ends with a report card of every event and a missed-answers review');
+  assert.ok(page.includes('qaAverageResponseMs')&&page.includes('playQAAudio'));
+  assert.ok(page.includes('playAudio(item.audioText')&&page.includes('playAudio(choice)'), 'questions and answer options are all playable');
   assert.ok(['playResponsiveSpeech','playRussianSpeech','playTurkishSpeech','playStarterSpeech','playArabicSpeech','playIraqiSpeech'].every(name=>page.includes(name)), 'speech routes through the native audio service for all eight languages');
   assert.ok(page.includes('warmQAAudio')&&page.includes('stopQAAudio')&&!page.includes('Speech.speak('), 'the academy warms and cleans up shared speech instead of bypassing it');
-  assert.ok(page.includes('missedActivity')&&page.includes('مرور جبرانی'), 'the compact UI keeps the remedial-review path available; linked pair integrity is verified above');
-  console.log('Question-answer curriculum PASS: six ordered CEFR maps; complete 12-topic Pre-A1 content and linked question/answer, practice, conversation, and progress for all 8 languages.');
+  console.log('Question-answer curriculum PASS: six ordered CEFR maps; complete 12-topic Pre-A1 foundation; per-lesson dedicated Q&A (scoped to one language and one lesson) for all 8 languages; auto-advance and session report card wired.');
 })().catch(error => { console.error(error); process.exitCode = 1; });
