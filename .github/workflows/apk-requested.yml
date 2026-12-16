@@ -1,5 +1,6 @@
 name: Build requested APKs
 
+# rev 123: APK delivery stays on the release draft only — the private Actions-artifact fallback (upload-artifact) is removed so the repo's own `validate:apk-filenames` gate (no Actions artifact storage) passes
 # rev 122: peer conversation behaviour — role-split turns, enforced mission gate with a lesson scaffold, separated coverage/pronunciation/interaction scoring, real Iraqi course at every level, solo-room escape (layout unchanged)
 # rev 119: chat composer media tray, copy/edit menu, keyboard-safe message list
 # rev 120: flavour gate reports the exact failing check (annotation) and survives missing aapt
@@ -398,17 +399,6 @@ jobs:
           set -euo pipefail
           test -s "$APK_NAME" && test -s "$APK_NAME.sha256"
           gh release upload "milo-requested-$RELEASE_SEQUENCE" "$APK_NAME" "$APK_NAME.sha256" --repo "$GITHUB_REPOSITORY"
-      - &private-apk-artifact
-        name: Upload verified APK as a private Actions artifact
-        if: ${{ github.event_name == 'workflow_dispatch' && !inputs.publish_release }}
-        uses: actions/upload-artifact@v4
-        with:
-          name: private-${{ env.APK_NAME }}
-          path: |
-            ${{ env.APK_NAME }}
-            ${{ env.APK_NAME }}.sha256
-          if-no-files-found: error
-          retention-days: 30
 
   # -------------------------------------------------- learner WITH login
   learner-login:
@@ -443,7 +433,6 @@ jobs:
       - *build
       - *verify
       - *upload
-      - *private-apk-artifact
 
   # --------------------------------- two-language (en, ru) learner WITH login
   learner-login-two:
@@ -477,7 +466,6 @@ jobs:
       - *build
       - *verify
       - *upload
-      - *private-apk-artifact
 
   # ----------------------------------------------- learner WITHOUT login
   learner-nologin:
@@ -510,7 +498,6 @@ jobs:
       - *build
       - *verify
       - *upload
-      - *private-apk-artifact
 
   # ------------------------------------ six-language learner WITHOUT login
   learner-five-nologin:
@@ -543,7 +530,6 @@ jobs:
       - *build
       - *verify
       - *upload
-      - *private-apk-artifact
 
   learner-english-nologin:
     needs: release-number
@@ -576,7 +562,6 @@ jobs:
       - *build
       - *verify
       - *upload
-      - *private-apk-artifact
 
   # --------------------------------------------------- admin panel (web)
   admin-web:
@@ -609,16 +594,6 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           RELEASE_SEQUENCE: ${{ needs.release-number.outputs.sequence }}
         run: gh release upload "milo-requested-$RELEASE_SEQUENCE" AdminApp-web.zip AdminApp-web.zip.sha256 --repo "$GITHUB_REPOSITORY"
-      - name: Upload admin web export as a private Actions artifact
-        if: ${{ github.event_name == 'workflow_dispatch' && !inputs.publish_release }}
-        uses: actions/upload-artifact@v4
-        with:
-          name: private-AdminApp-web
-          path: |
-            AdminApp-web.zip
-            AdminApp-web.zip.sha256
-          if-no-files-found: error
-          retention-days: 30
 
   # Validate the distributed binaries, not the Gradle inputs or an emulator-only rebuild.
   verify-upgrades:
