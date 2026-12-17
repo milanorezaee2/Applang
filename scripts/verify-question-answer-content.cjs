@@ -112,6 +112,14 @@ const esbuild = require('esbuild');
     const grouped = qaApi.qaLevelsOf(lessons);
     assert.equal(grouped.reduce((sum, group) => sum + group.lessons.length, 0), lessons.length, `${language}: level grouping keeps every lesson`);
     assert.deepEqual(grouped.map(group => group.levelId), [...new Set(lessons.map(lesson => lesson.levelId))], `${language}: lessons stay in course level order`);
+    // The shipped catalogue is prebuilt data (lib/lessonQaData/<lang>.ts); it must
+    // never drift from the course content it was generated from.
+    const fresh = await qaApi.rebuildLessonQaLessons(language);
+    assert.deepEqual(
+      JSON.parse(JSON.stringify(lessons)),
+      JSON.parse(JSON.stringify(fresh)),
+      `${language}: shipped Q&A catalogue matches a fresh rebuild (re-run scripts/generate-lesson-qa-data.cjs)`,
+    );
   }
   const page=require('node:fs').readFileSync('app/question-answer.tsx','utf8');
   assert.ok(page.includes('lessonQaLessons')&&page.includes('qaLevelsOf')&&page.includes('startSession(lesson)'), 'the academy lists every lesson with its own dedicated session');

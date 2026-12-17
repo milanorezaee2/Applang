@@ -319,14 +319,52 @@ async function loadCourse(language: QaLanguage): Promise<CourseBundle> {
 
 const lessonCache = new Map<QaLanguage, Promise<LessonQa[]>>();
 
-/** Every course lesson of this language, in course order, with its own dedicated Q&A items. */
+/**
+ * Every course lesson of this language, in course order, with its own dedicated Q&A items.
+ *
+ * The catalogue ships prebuilt (scripts/generate-lesson-qa-data.cjs writes
+ * lib/lessonQaData/<lang>.ts): building it at runtime cost tens of seconds of
+ * unbroken JavaScript on slower phones — the academy screen and the whole app
+ * froze while it ran. The runtime path is now a plain data lookup.
+ */
 export function lessonQaLessons(language: QaLanguage): Promise<LessonQa[]> {
   let cached = lessonCache.get(language);
   if (!cached) {
-    cached = buildLessons(language);
+    cached = loadPrebuilt(language);
     lessonCache.set(language, cached);
   }
   return cached;
+}
+
+// Static imports keep Metro's bundler able to see every catalogue.
+function loadPrebuilt(language: QaLanguage): Promise<LessonQa[]> {
+  switch (language) {
+    case 'en':
+      return import('./lessonQaData/en').then((mod) => mod.default);
+    case 'ru':
+      return import('./lessonQaData/ru').then((mod) => mod.default);
+    case 'tr':
+      return import('./lessonQaData/tr').then((mod) => mod.default);
+    case 'ar':
+      return import('./lessonQaData/ar').then((mod) => mod.default);
+    case 'iq':
+      return import('./lessonQaData/iq').then((mod) => mod.default);
+    case 'de':
+      return import('./lessonQaData/de').then((mod) => mod.default);
+    case 'fr':
+      return import('./lessonQaData/fr').then((mod) => mod.default);
+    case 'es':
+      return import('./lessonQaData/es').then((mod) => mod.default);
+  }
+}
+
+/**
+ * Freshly rebuilt catalogue straight from the course content. Used by
+ * scripts/generate-lesson-qa-data.cjs and asserted equal to the shipped
+ * prebuilt data by verify-question-answer-content, so the two never drift.
+ */
+export function rebuildLessonQaLessons(language: QaLanguage): Promise<LessonQa[]> {
+  return buildLessons(language);
 }
 
 async function buildLessons(language: QaLanguage): Promise<LessonQa[]> {

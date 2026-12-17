@@ -101,6 +101,17 @@ export const normalizeTurkish=text=>text;
   for (const l of ALL) if (!p.languages.includes(l)) {
     for (const suffix of ['', '-beginner']) map.set(`lib/content/frequency/${l}${suffix}.json`,write('empty-frequency','export default [];\n'));
   }
+  // The Q&A academy's prebuilt catalogues follow their course's distribution
+  // boundary exactly: whatever the course catalogue stub is for this build, the
+  // academy ships the same emptiness (no lessons for an excluded course).
+  const qaStub = 'export default [];\n';
+  if (p.admin) map.set('lib/lessonQaData/en.ts', write('qa-data-en', qaStub));
+  for (const l of ['ru','tr','ar','iq']) {
+    if (!p.languages.includes(l)) map.set(`lib/lessonQaData/${l}.ts`, write(`qa-data-${l}`, qaStub));
+  }
+  if (!p.languages.some(l => ['de','fr','es'].includes(l))) {
+    for (const l of ['de','fr','es']) map.set(`lib/lessonQaData/${l}.ts`, write(`qa-data-${l}`, qaStub));
+  }
   const coverage = JSON.parse(fs.readFileSync(path.join(ROOT,'lib/content/packCoverage.generated.json'),'utf8'));
   const selectedCoverage = Object.fromEntries(Object.entries(coverage).filter(([l])=>p.languages.includes(l)));
   alias('lib/content/packCoverage.generated.json','pack-coverage',`export default ${JSON.stringify(selectedCoverage)};\n`);
