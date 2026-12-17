@@ -176,7 +176,7 @@ export default function QuestionAnswerCenter() {
 
   useEffect(() => {
     setLessons(null);
-    void lessonQaLessons(language).then(setLessons);
+    void lessonQaLessons(language).then(setLessons).catch(() => setLessons([]));
     void loadQaReports().then(setReports);
   }, [language]);
 

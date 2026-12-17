@@ -126,7 +126,7 @@ export default function RussianHome() {
                 <Text style={styles.panelTitle}>سطح روسی خودت را انتخاب کن</Text>
                 <Text style={styles.panelHint}>از هر سطحی که درس دارد شروع کن.</Text>
               </View>
-              <Pressable accessibilityRole="button" style={styles.libraryLink} onPress={() => router.push('/learn/ru/library' as never)}>
+              <Pressable accessibilityRole="button" style={styles.libraryLink} onPress={() => open('/learn/ru/library')}>
                 <Text style={styles.libraryLinkText}>کتابخانه</Text>
                 <ChevronLeft size={16} color={HomeColors.accent} />
               </Pressable>
@@ -269,7 +269,7 @@ export default function RussianHome() {
           {plan.length ? <View style={{ marginBottom: 12 }}>
             <DailyPlanCard
               steps={plan}
-              onOpen={step => router.push((step.id === 'lesson' ? (nextLesson ? `/learn/ru/lesson?id=${nextLesson.id}` : '/learn/ru/library') : step.route) as never)}
+              onOpen={step => open((step.id === 'lesson' ? (nextLesson ? `/learn/ru/lesson?id=${nextLesson.id}` : '/learn/ru/library') : step.route))}
             />
           </View> : null}
 
@@ -284,12 +284,12 @@ export default function RussianHome() {
                 description="یک معنا در چند صورت: خبری، پرسشی، امری، تعجبی و نردبان ادب"
                 accessibilityLabel="باز کردن جمله‌سازی روسی"
                 accessibilityHint="تمرین چرخش نوع جمله، قالب‌سازی و پنج پلهٔ ادب؛ جدا از مرحله‌های درس"
-                onPress={() => router.push('/learn/ru/sentences' as never)}
+                onPress={() => open('/learn/ru/sentences')}
               />
-              <HomeQuickAction icon={RefreshCw} iconColor={HomeColors.sage} backgroundColor={HomeColors.sageSoft} title="مرور جمله‌های روسی" description="کارت‌های زمان‌بندی‌شدهٔ روسی" onPress={() => router.push('/learn/ru/review' as never)} />
-              <HomeQuickAction icon={Award} iconColor="#D97706" backgroundColor="#FEF3C7" title="آزمون و مسیر تکمیلی" description="آزمون پایان سطح و تمرین روزانهٔ هر سطح" onPress={() => router.push('/learn/ru/studio' as never)} />
-              <HomeQuickAction icon={MessagesSquare} iconColor={HomeColors.sage} backgroundColor={HomeColors.sageSoft} title="گفت‌وگوهای پایان درس" description="هر درس یک گفت‌وگو؛ با تکمیل درس باز می‌شود" accessibilityLabel="باز کردن گفت‌وگوهای پایان درس‌های روسی" accessibilityHint="گفت‌وگوی هر درس؛ فقط درس‌های تکمیل‌شده باز می‌شوند" onPress={() => router.push('/learn/ru/dialogues' as never)} />
-              <HomeQuickAction icon={ClipboardCheck} iconColor="#D97706" backgroundColor="#FEF3C7" title="سنجش واقعی" description="ارزیابی کامل هر درس؛ بهترین نتیجه و تعداد تلاش" accessibilityLabel="باز کردن سنجش واقعی درس‌های روسی" accessibilityHint="سنجش کامل هر درس تکمیل‌شده؛ بهترین نتیجه و تعداد تلاش ذخیره می‌شود" onPress={() => router.push('/learn/ru/assessments' as never)} />
+              <HomeQuickAction icon={RefreshCw} iconColor={HomeColors.sage} backgroundColor={HomeColors.sageSoft} title="مرور جمله‌های روسی" description="کارت‌های زمان‌بندی‌شدهٔ روسی" onPress={() => open('/learn/ru/review')} />
+              <HomeQuickAction icon={Award} iconColor="#D97706" backgroundColor="#FEF3C7" title="آزمون و مسیر تکمیلی" description="آزمون پایان سطح و تمرین روزانهٔ هر سطح" onPress={() => open('/learn/ru/studio')} />
+              <HomeQuickAction icon={MessagesSquare} iconColor={HomeColors.sage} backgroundColor={HomeColors.sageSoft} title="گفت‌وگوهای پایان درس" description="هر درس یک گفت‌وگو؛ با تکمیل درس باز می‌شود" accessibilityLabel="باز کردن گفت‌وگوهای پایان درس‌های روسی" accessibilityHint="گفت‌وگوی هر درس؛ فقط درس‌های تکمیل‌شده باز می‌شوند" onPress={() => open('/learn/ru/dialogues')} />
+              <HomeQuickAction icon={ClipboardCheck} iconColor="#D97706" backgroundColor="#FEF3C7" title="سنجش واقعی" description="ارزیابی کامل هر درس؛ بهترین نتیجه و تعداد تلاش" accessibilityLabel="باز کردن سنجش واقعی درس‌های روسی" accessibilityHint="سنجش کامل هر درس تکمیل‌شده؛ بهترین نتیجه و تعداد تلاش ذخیره می‌شود" onPress={() => open('/learn/ru/assessments')} />
               <HomeQuickAction
                 icon={Volume2}
                 iconColor={HomeColors.accent}
@@ -297,7 +297,7 @@ export default function RussianHome() {
                 title="کارگاه تلفظ روسی"
                 description="تکیه، واکه‌ها و آهنگ جمله"
                 accessibilityLabel="باز کردن کارگاه تلفظ روسی"
-                onPress={() => router.push('/learn/ru/pronunciation' as never)}
+                onPress={() => open('/learn/ru/pronunciation')}
               />
               <HomeQuickAction
                 icon={BookOpen}
@@ -306,7 +306,7 @@ export default function RussianHome() {
                 title="کارگاه دستور زبان"
                 description="الگوها و نکته‌های دستور زبان روسی"
                 accessibilityLabel="باز کردن کارگاه دستور زبان روسی"
-                onPress={() => router.push('/learn/ru/grammar' as never)}
+                onPress={() => open('/learn/ru/grammar')}
               />
               <HomeQuickAction
                 icon={RefreshCw}
@@ -315,7 +315,7 @@ export default function RussianHome() {
                 title="اتاق تمرین افعال"
                 description="شنیدن و گفتن فعل‌ها در جمله"
                 accessibilityLabel="باز کردن اتاق تمرین افعال روسی"
-                onPress={() => router.push('/learn/ru/verbs' as never)}
+                onPress={() => open('/learn/ru/verbs')}
               />
               <HomeQuickAction
                 icon={Plane}
@@ -324,11 +324,11 @@ export default function RussianHome() {
                 title="روسی در سفر"
                 description="عبارت‌های کاربردی برای موقعیت‌های سفر"
                 accessibilityLabel="باز کردن راهنمای روسی در سفر"
-                onPress={() => router.push('/learn/ru/travel' as never)}
+                onPress={() => open('/learn/ru/travel')}
               />
 
-                            <HomeQuickAction icon={CircleHelp} iconColor="#2F6958" backgroundColor="#EAF2EC" title="آکادمی پرسش‌وپاسخ" description="تمرین مستقل ساخت سؤال و پاسخ به روسی" accessibilityLabel="باز کردن آکادمی پرسش‌وپاسخ روسی" onPress={() => router.push({pathname:'/question-answer',params:{language:'ru'}} as never)} />
-<HomeQuickAction icon={MessageCircle} iconColor={HomeColors.accent} backgroundColor={HomeColors.accentSoft} title="کتابخانهٔ درس‌های روسی" description="سطح و درس روسی را انتخاب کن" onPress={() => router.push('/learn/ru/library' as never)} />
+                            <HomeQuickAction icon={CircleHelp} iconColor="#2F6958" backgroundColor="#EAF2EC" title="آکادمی پرسش‌وپاسخ" description="تمرین مستقل ساخت سؤال و پاسخ به روسی" accessibilityLabel="باز کردن آکادمی پرسش‌وپاسخ روسی" onPress={() => open('/question-answer?language=ru')} />
+<HomeQuickAction icon={MessageCircle} iconColor={HomeColors.accent} backgroundColor={HomeColors.accentSoft} title="کتابخانهٔ درس‌های روسی" description="سطح و درس روسی را انتخاب کن" onPress={() => open('/learn/ru/library')} />
             </View>
           </View>
 

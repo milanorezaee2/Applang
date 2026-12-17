@@ -9,6 +9,8 @@ import { useCallback, useEffect, useState } from 'react';
 import { Alert, Pressable, ScrollView, View, useWindowDimensions } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useFocusEffect, useRouter } from 'expo-router';
+import { useOpeningNavigation } from '@/lib/useOpeningNavigation';
+import OpeningOverlay from '@/components/OpeningOverlay';
 import {
   CircleHelp,
 
@@ -51,6 +53,7 @@ import { EnglishLevelRail, EnglishProgressTrack, displayEnglishModuleLabel } fro
 
 export default function LearningHome() {
   const router = useRouter();
+  const { opening, open } = useOpeningNavigation();
   const { width } = useWindowDimensions();
   const compact = width < 640;
   const [showRoadmap, setShowRoadmap] = useState(false);
@@ -78,8 +81,8 @@ export default function LearningHome() {
   const levelCounts = snapshot?.levels ?? {};
   const levelProgress = levelCounts[currentLevel.id]?.percent ?? 0;
 
-  const openLevel = (levelId: number) => router.push({ pathname: '/lang/library', params: { level: String(levelId) } } as never);
-  const openCurrentLesson = () => router.push({ pathname: '/course/lesson', params: { id: currentLesson.id } } as never);
+  const openLevel = (levelId: number) => open(`/lang/library?level=${levelId}`);
+  const openCurrentLesson = () => open(`/course/lesson?id=${encodeURIComponent(currentLesson.id)}`);
 
 
   return (
@@ -105,7 +108,7 @@ export default function LearningHome() {
                 <Text style={styles.panelTitle}>سطح خودت را انتخاب کن</Text>
                 <Text style={styles.panelHint}>از هر سطحی که درس دارد شروع کن.</Text>
               </View>
-              <Pressable accessibilityRole="button" style={styles.libraryLink} onPress={() => router.push('/lang/library' as never)}>
+              <Pressable accessibilityRole="button" style={styles.libraryLink} onPress={() => open('/lang/library')}>
                 <Text style={styles.libraryLinkText}>کتابخانه</Text>
                 <ChevronLeft size={16} color={HomeColors.accent} />
               </Pressable>
@@ -187,7 +190,7 @@ export default function LearningHome() {
           {plan.length ? <View style={{ marginBottom: 12 }}>
             <DailyPlanCard
               steps={plan}
-              onOpen={step => router.push((step.id === 'lesson' ? `/course/lesson?id=${currentLesson.id}` : step.route) as never)}
+              onOpen={step => open((step.id === 'lesson' ? `/course/lesson?id=${currentLesson.id}` : step.route))}
             />
           </View> : null}
 
@@ -239,10 +242,10 @@ export default function LearningHome() {
                 description="یک معنا در چند صورت: خبری، پرسشی، امری، تعجبی و نردبان ادب"
                 accessibilityLabel="باز کردن جمله‌سازی انگلیسی"
                 accessibilityHint="تمرین چرخش نوع جمله، قالب‌سازی و پنج پلهٔ ادب؛ جدا از مرحله‌های درس"
-                onPress={() => router.push('/lang/sentences' as never)}
+                onPress={() => open('/lang/sentences')}
               />
-              <HomeQuickAction icon={Flame} iconColor="#D97706" backgroundColor="#FEF3C7" title="آزمون و مسیر تکمیلی" description="مرور کامل هر سطح، آزمون و تمرین روزانه" onPress={() => router.push('/learn/en/studio' as never)} />
-              <HomeQuickAction icon={RefreshCw} iconColor={HomeColors.sage} backgroundColor={HomeColors.sageSoft} title="مرور جمله‌ها" description="کارت‌های زمان‌بندی‌شدهٔ تو" onPress={() => router.push('/review' as never)} />
+              <HomeQuickAction icon={Flame} iconColor="#D97706" backgroundColor="#FEF3C7" title="آزمون و مسیر تکمیلی" description="مرور کامل هر سطح، آزمون و تمرین روزانه" onPress={() => open('/learn/en/studio')} />
+              <HomeQuickAction icon={RefreshCw} iconColor={HomeColors.sage} backgroundColor={HomeColors.sageSoft} title="مرور جمله‌ها" description="کارت‌های زمان‌بندی‌شدهٔ تو" onPress={() => open('/review')} />
               <HomeQuickAction
                             icon={Sparkles}
                             iconColor={HomeColors.accent}
@@ -250,7 +253,7 @@ export default function LearningHome() {
                             title="واژه‌های شاخص"
                             description="تمرین واژه‌ها با بلدم/نیاز به مرور، و فهرست کامل هر درس"
                             accessibilityLabel="باز کردن واژه‌های شاخص انگلیسی"
-                            onPress={() => router.push('/learn/en/vocabulary' as never)}
+                            onPress={() => open('/learn/en/vocabulary')}
                           />
               <HomeQuickAction
                             icon={Volume2}
@@ -260,7 +263,7 @@ export default function LearningHome() {
                             description="صداها، تکیه و آهنگ جمله"
                             accessibilityLabel="باز کردن کارگاه تلفظ انگلیسی"
                             accessibilityHint="تمرین صداهای انگلیسی، تکیه و آهنگ جمله؛ بدون ضبط میکروفن"
-                            onPress={() => router.push('/learn/en/pronunciation' as never)}
+                            onPress={() => open('/learn/en/pronunciation')}
                           />
               <HomeQuickAction
                             icon={Podcast}
@@ -270,9 +273,9 @@ export default function LearningHome() {
                             description="هر درس یک اپیزود"
                             accessibilityLabel="باز کردن پادکست انگلیسی"
                             accessibilityHint="هر درس یک اپیزود شنیداری با متن و ترجمهٔ هم‌زمان"
-                            onPress={() => router.push('/lang/podcast' as never)}
+                            onPress={() => open('/lang/podcast')}
                           />
-                            <HomeQuickAction icon={CircleHelp} iconColor="#2F6958" backgroundColor="#EAF2EC" title="آکادمی پرسش‌وپاسخ" description="یادگیری مستقل سؤال‌سازی و پاسخ‌گویی" accessibilityLabel="باز کردن آکادمی پرسش‌وپاسخ انگلیسی" onPress={() => router.push({pathname:'/question-answer',params:{language:'en'}} as never)} />
+                            <HomeQuickAction icon={CircleHelp} iconColor="#2F6958" backgroundColor="#EAF2EC" title="آکادمی پرسش‌وپاسخ" description="یادگیری مستقل سؤال‌سازی و پاسخ‌گویی" accessibilityLabel="باز کردن آکادمی پرسش‌وپاسخ انگلیسی" onPress={() => open('/question-answer?language=en')} />
 <HomeQuickAction
                             icon={MessageCircle}
                             iconColor={HomeColors.accent}
@@ -280,7 +283,7 @@ export default function LearningHome() {
                             title="کتابخانهٔ درس‌های انگلیسی"
                             description="سطح و درس انگلیسی را انتخاب کن"
                             accessibilityLabel="باز کردن کتابخانهٔ درس‌های انگلیسی"
-                            onPress={() => router.push('/lang/library' as never)}
+                            onPress={() => open('/lang/library')}
                           />
               <HomeQuickAction
                             icon={MessagesSquare}
@@ -290,7 +293,7 @@ export default function LearningHome() {
                             description="هر درس یک گفت‌وگو؛ با تکمیل درس باز می‌شود"
                             accessibilityLabel="باز کردن گفت‌وگوهای پایان درس‌های انگلیسی"
                             accessibilityHint="گفت‌وگوی هر درس؛ فقط درس‌های تکمیل‌شده باز می‌شوند"
-                            onPress={() => router.push('/lang/dialogues' as never)}
+                            onPress={() => open('/lang/dialogues')}
                           />
               <HomeQuickAction
                             icon={ClipboardCheck}
@@ -300,9 +303,9 @@ export default function LearningHome() {
                             description="ارزیابی کامل هر درس؛ بهترین نتیجه و تعداد تلاش"
                             accessibilityLabel="باز کردن سنجش واقعی درس‌های انگلیسی"
                             accessibilityHint="سنجش کامل هر درس تکمیل‌شده؛ بهترین نتیجه و تعداد تلاش ذخیره می‌شود"
-                            onPress={() => router.push('/lang/assessments' as never)}
+                            onPress={() => open('/lang/assessments')}
                           />
-              <HomeQuickAction icon={Download} iconColor={HomeColors.sage} backgroundColor={HomeColors.sageSoft} title="پشتیبان پیشرفت" description="ذخیره و بازیابی پیشرفت" accessibilityLabel="پشتیبان‌گیری محلی از پیشرفت انگلیسی" onPress={() => router.push('/lang/backup' as never)} />
+              <HomeQuickAction icon={Download} iconColor={HomeColors.sage} backgroundColor={HomeColors.sageSoft} title="پشتیبان پیشرفت" description="ذخیره و بازیابی پیشرفت" accessibilityLabel="پشتیبان‌گیری محلی از پیشرفت انگلیسی" onPress={() => open('/lang/backup')} />
             </View>
           </View>
 
@@ -310,6 +313,7 @@ export default function LearningHome() {
         </View>
       </ScrollView>
       <AppBottomNav />
+      <OpeningOverlay visible={opening} />
     </View>
   );
 }

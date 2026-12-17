@@ -9,6 +9,8 @@ import { LocalizedText as Text } from '@/components/LocalizedText';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, View } from 'react-native';
 import { useFocusEffect, useLocalSearchParams, useRouter } from 'expo-router';
+import { useOpeningNavigation } from '@/lib/useOpeningNavigation';
+import OpeningOverlay from '@/components/OpeningOverlay';
 import { LinearGradient } from 'expo-linear-gradient';
 import {
   BookOpen,
@@ -55,6 +57,7 @@ export default function EnglishLessonList() {
   const [expandedGroup, setExpandedGroup] = useState(0);
   const { level } = useLocalSearchParams<{ level?: string }>();
   const router = useRouter();
+  const { opening, open: openRoute } = useOpeningNavigation();
   const { data: snapshot, failed, retry } = useCourseSnapshot('en');
   const progress = snapshot?.progress ?? null, study = snapshot?.study ?? null;
   const error = failed || snapshot?.unreadable ? 'بخشی از سابقه خوانده نشد؛ داده‌های ذخیره‌شده تغییر نکرده‌اند.' : '';
@@ -102,9 +105,9 @@ export default function EnglishLessonList() {
   const counts = snapshot?.levels ?? {};
   const allWords = new Set(SENTENCE_LESSONS.flatMap(item => item.sentences.flatMap(sentence => sentence.vocabulary.map(word => word.word))));
 
-  const openLevel = (levelId: CourseLevelId) => router.push({ pathname: '/lang/library', params: { level: String(levelId) } } as never);
+  const openLevel = (levelId: CourseLevelId) => openRoute(`/lang/library?level=${levelId}`);
   const startSelectedLevel = () => {
-    if (levelStartLesson) router.push({ pathname: '/course/lesson', params: { id: levelStartLesson.id } } as never);
+    if (levelStartLesson) openRoute(`/course/lesson?id=${encodeURIComponent(levelStartLesson.id)}`);
   };
 
   return (
@@ -302,7 +305,7 @@ export default function EnglishLessonList() {
                                 accessibilityRole="button"
                                 accessibilityLabel={`${item.order}. ${item.title}${item.contentKind === 'vocabulary-practice' ? '، مرور واژگان از مثال‌های مستقل' : ''}`}
                                 style={({ pressed }) => [styles.lessonCard, pressed && styles.pressed]}
-                                onPress={() => router.push({ pathname: '/course/lesson', params: { id: item.id } } as never)}
+                                onPress={() => openRoute(`/course/lesson?id=${encodeURIComponent(item.id)}`)}
                               >
                                 <View style={[styles.lessonOrder, isComplete && styles.lessonOrderComplete]}>
                                   {isComplete ? <Check size={16} color="#FFFFFF" strokeWidth={3} /> : <Text style={styles.lessonOrderText}>{toPersianDigits(item.order)}</Text>}
@@ -352,7 +355,7 @@ export default function EnglishLessonList() {
                   <Pressable
                     accessibilityRole="button"
                     style={styles.licenseButton}
-                    onPress={() => router.push({ pathname: '/lang/final-assessment', params: { level: 'A2' } } as never)}
+                    onPress={() => openRoute('/lang/final-assessment?level=A2')}
                   >
                     <Text style={styles.licenseButtonText}>سنجش پایانی تمرینی A2 (۲۴ پرسش تازه)</Text>
                     <Play size={14} color={Palette.primary} fill={Palette.primary} />
@@ -373,6 +376,7 @@ export default function EnglishLessonList() {
         </View>
       </ScrollView>
       <AppBottomNav />
+      <OpeningOverlay visible={opening} />
     </View>
   );
 }

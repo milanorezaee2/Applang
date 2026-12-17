@@ -85,10 +85,30 @@ const authOptions = {
   storage: Platform.OS === 'web' ? webSafeStorage : createChatServiceAuthStorage(),
 };
 
+// Every Supabase call gets a hard deadline: on a stalled connection (no VPN, blocked host) an
+// unbounded fetch kept auth locks and screen work waiting for half a minute — the old "cards open
+// late" problem. A timed-out request now fails fast and local data keeps the app usable.
+const SUPABASE_FETCH_TIMEOUT_MS = 8000;
+const timedFetch: typeof fetch = (input, init) => {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), SUPABASE_FETCH_TIMEOUT_MS);
+  const external = init?.signal;
+  const onAbort = () => controller.abort();
+  if (external) {
+    if (external.aborted) controller.abort();
+    else external.addEventListener('abort', onAbort);
+  }
+  return fetch(input, { ...init, signal: controller.signal }).finally(() => {
+    clearTimeout(timer);
+    if (external) external.removeEventListener('abort', onAbort);
+  });
+};
+
 function createSafeClient() {
   try {
     return createClient(supabaseUrl, supabaseAnonKey, {
       auth: authOptions,
+      global: { fetch: timedFetch },
     });
   } catch (error) {
     console.error(
@@ -97,6 +117,7 @@ function createSafeClient() {
     );
     return createClient(FALLBACK_URL, FALLBACK_KEY, {
       auth: authOptions,
+      global: { fetch: timedFetch },
     });
   }
 }

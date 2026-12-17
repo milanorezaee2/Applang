@@ -7,6 +7,8 @@ import { useCallback, useEffect, useState } from 'react';
 import { Alert, Pressable, ScrollView, StyleSheet, View, useWindowDimensions } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useFocusEffect, useRouter } from 'expo-router';
+import { useOpeningNavigation } from '@/lib/useOpeningNavigation';
+import OpeningOverlay from '@/components/OpeningOverlay';
 import {
   CircleHelp,
 
@@ -68,6 +70,7 @@ const iraqiOverrides = StyleSheet.create({
 
 export default function IraqiHomeScreen() {
   const router = useRouter();
+  const { opening, open } = useOpeningNavigation();
   const { width } = useWindowDimensions();
   const compact = width < 640;
   const [showRoadmap, setShowRoadmap] = useState(false);
@@ -114,10 +117,10 @@ export default function IraqiHomeScreen() {
   const levelProgress = levelCounts[currentLevel.id]?.percent ?? levelMetrics.percent;
 
   const openLevel = (levelId: IraqiLevelId) =>
-    router.push({ pathname: '/learn/iq/library', params: { level: String(levelId) } } as never);
+    open(`/learn/iq/library?level=${levelId}`);
   const openCurrentLesson = () => {
     if (currentLesson) {
-      router.push({ pathname: '/learn/iq/lesson', params: { id: currentLesson.id } } as never);
+      open(`/learn/iq/lesson?id=${encodeURIComponent(currentLesson.id)}`);
     }
   };
 
@@ -153,7 +156,7 @@ export default function IraqiHomeScreen() {
               <Pressable
                 accessibilityRole="button"
                 style={styles.libraryLink}
-                onPress={() => router.push('/learn/iq/library' as never)}
+                onPress={() => open('/learn/iq/library')}
               >
                 <Text style={styles.libraryLinkText}>کتابخانه</Text>
                 <ChevronLeft size={16} color={HomeColors.accent} />
@@ -311,10 +314,10 @@ export default function IraqiHomeScreen() {
               <DailyPlanCard
                 steps={plan}
                 onOpen={step =>
-                  router.push(
-                    (step.id === 'lesson' && currentLesson
+                  open(
+                    step.id === 'lesson' && currentLesson
                       ? `/learn/iq/lesson?id=${currentLesson.id}`
-                      : step.route) as never,
+                      : step.route,
                   )
                 }
               />
@@ -382,16 +385,16 @@ export default function IraqiHomeScreen() {
                 description="یک معنا در چند صورت: خبری، پرسشی، امری، تعجبی و نردبان ادب"
                 accessibilityLabel="باز کردن جمله‌سازی عراقی"
                 accessibilityHint="تمرین چرخش نوع جمله، قالب‌سازی و پنج پلهٔ ادب؛ جدا از مرحله‌های درس"
-                onPress={() => router.push('/learn/iq/sentences' as never)}
+                onPress={() => open('/learn/iq/sentences')}
               />
-                            <HomeQuickAction icon={CircleHelp} iconColor="#2F6958" backgroundColor="#EAF2EC" title="آکادمی پرسش‌وپاسخ" description="تمرین مستقل سؤال‌سازی و پاسخ‌گویی عراقی" accessibilityLabel="باز کردن آکادمی پرسش‌وپاسخ عراقی" onPress={() => router.push({pathname:'/question-answer',params:{language:'iq'}} as never)} />
+                            <HomeQuickAction icon={CircleHelp} iconColor="#2F6958" backgroundColor="#EAF2EC" title="آکادمی پرسش‌وپاسخ" description="تمرین مستقل سؤال‌سازی و پاسخ‌گویی عراقی" accessibilityLabel="باز کردن آکادمی پرسش‌وپاسخ عراقی" onPress={() => open('/question-answer?language=iq')} />
 <HomeQuickAction
                               icon={BookOpen}
                               iconColor="#D97706"
                               backgroundColor="#FEF3C7"
                               title="کتابخانهٔ درس‌ها"
                               description="فهرست کامل سطوح Pre-A1 تا C1"
-                              onPress={() => router.push('/learn/iq/library' as never)}
+                              onPress={() => open('/learn/iq/library')}
                             />
               <HomeQuickAction
                               icon={RefreshCw}
@@ -399,7 +402,7 @@ export default function IraqiHomeScreen() {
                               backgroundColor={HomeColors.sageSoft}
                               title="مرور جمله‌ها"
                               description="کارت‌های زمان‌بندی‌شدهٔ تو"
-                              onPress={() => router.push('/learn/iq/review' as never)}
+                              onPress={() => open('/learn/iq/review')}
                             />
               <HomeQuickAction
                             icon={Volume2}
@@ -409,7 +412,7 @@ export default function IraqiHomeScreen() {
                             description="مخارج حروف بغدادی و آهنگ جملهٔ عراقی"
                             accessibilityLabel="باز کردن کارگاه تلفظ عراقی"
                             accessibilityHint="تمرین مخارج حروف بغدادی و آهنگ جملهٔ عراقی؛ بدون ضبط میکروفن"
-                            onPress={() => router.push('/learn/iq/pronunciation' as never)}
+                            onPress={() => open('/learn/iq/pronunciation')}
                           />
               <HomeQuickAction
                             icon={Award}
@@ -418,7 +421,7 @@ export default function IraqiHomeScreen() {
                             title="آزمون و مسیر تکمیلی"
                             description="آزمون پایان سطح و تمرین روزانهٔ هر سطح"
                             accessibilityLabel="باز کردن آزمون و مسیر تکمیلی عراقی"
-                            onPress={() => router.push('/learn/iq/studio' as never)}
+                            onPress={() => open('/learn/iq/studio')}
                           />
               <HomeQuickAction
                             icon={MessagesSquare}
@@ -428,7 +431,7 @@ export default function IraqiHomeScreen() {
                             description="هر درس یک گفت‌وگو؛ با تکمیل درس باز می‌شود"
                             accessibilityLabel="باز کردن گفت‌وگوهای پایان درس‌های عراقی"
                             accessibilityHint="گفت‌وگوی هر درس؛ فقط درس‌های تکمیل‌شده باز می‌شوند"
-                            onPress={() => router.push('/learn/iq/dialogues' as never)}
+                            onPress={() => open('/learn/iq/dialogues')}
                           />
               <HomeQuickAction
                             icon={ClipboardCheck}
@@ -438,7 +441,7 @@ export default function IraqiHomeScreen() {
                             description="ارزیابی کامل هر درس؛ بهترین نتیجه و تعداد تلاش"
                             accessibilityLabel="باز کردن سنجش واقعی درس‌های عراقی"
                             accessibilityHint="سنجش کامل هر درس تکمیل‌شده؛ بهترین نتیجه و تعداد تلاش ذخیره می‌شود"
-                            onPress={() => router.push('/learn/iq/assessments' as never)}
+                            onPress={() => open('/learn/iq/assessments')}
                           />
               <HomeQuickAction
                 iconNode={<ProfileIcon size={34} />}
@@ -446,7 +449,7 @@ export default function IraqiHomeScreen() {
                 title="پروفایل و تنظیمات"
                 description="حساب، پیشرفت و تنظیمات برنامه"
                 accessibilityLabel="پروفایل و تنظیمات"
-                onPress={() => router.push('/profile' as never)}
+                onPress={() => open('/profile')}
               />
               <HomeQuickAction
                 icon={MessageCircle}
@@ -455,7 +458,7 @@ export default function IraqiHomeScreen() {
                 title="گفت‌وگوی آزاد عراقی"
                 description="تمرین مکالمهٔ مستقل به لهجهٔ بغدادی"
                 accessibilityLabel="باز کردن گفت‌وگوی آزاد عراقی"
-                onPress={() => router.push('/conversations?language=iq' as never)}
+                onPress={() => open('/conversations?language=iq')}
               />
               <HomeQuickAction
                 icon={Compass}
@@ -464,7 +467,7 @@ export default function IraqiHomeScreen() {
                 title="اتاق گفت‌وگوی درس"
                 description="تمرین مستقیم گفت‌وگوی درس جاری"
                 accessibilityLabel="باز کردن اتاق گفت‌وگوی درس عراقی"
-                onPress={() => router.push('/dialogue-room/iq' as never)}
+                onPress={() => open('/dialogue-room/iq')}
               />
 
             </View>
@@ -474,6 +477,7 @@ export default function IraqiHomeScreen() {
         </View>
       </ScrollView>
       <IraqiBottomNav />
+      <OpeningOverlay visible={opening} />
     </View>
   );
 }

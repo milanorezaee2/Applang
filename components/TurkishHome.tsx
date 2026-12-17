@@ -127,7 +127,7 @@ export default function TurkishHome() {
                 <Text style={styles.panelTitle}>سطح ترکی خودت را انتخاب کن</Text>
                 <Text style={styles.panelHint}>از هر سطحی که درس دارد شروع کن.</Text>
               </View>
-              <Pressable accessibilityRole="button" style={styles.libraryLink} onPress={() => router.push('/learn/tr/library' as never)}>
+              <Pressable accessibilityRole="button" style={styles.libraryLink} onPress={() => open('/learn/tr/library')}>
                 <Text style={styles.libraryLinkText}>کتابخانه</Text>
                 <ChevronLeft size={16} color={HomeColors.accent} />
               </Pressable>
@@ -239,7 +239,7 @@ export default function TurkishHome() {
           {plan.length ? <View style={{ marginBottom: 12 }}>
             <DailyPlanCard
               steps={plan}
-              onOpen={step => router.push((step.id === 'lesson' ? `/learn/tr/lesson${resumeLesson ? `?id=${resumeLesson.id}` : ''}` : step.route) as never)}
+              onOpen={step => open((step.id === 'lesson' ? `/learn/tr/lesson${resumeLesson ? `?id=${resumeLesson.id}` : ''}` : step.route))}
             />
           </View> : null}
 
@@ -288,19 +288,19 @@ export default function TurkishHome() {
                 description="یک معنا در چند صورت: خبری، پرسشی، امری، تعجبی و نردبان ادب"
                 accessibilityLabel="باز کردن جمله‌سازی ترکی"
                 accessibilityHint="تمرین چرخش نوع جمله، قالب‌سازی و پنج پلهٔ ادب؛ جدا از مرحله‌های درس"
-                onPress={() => router.push('/learn/tr/sentences' as never)}
+                onPress={() => open('/learn/tr/sentences')}
               />
-              <HomeQuickAction icon={RefreshCw} iconColor={HomeColors.sage} backgroundColor={HomeColors.sageSoft} title="مرور جمله‌های ترکی" description="کارت‌های زمان‌بندی‌شدهٔ ترکی استانبولی" onPress={() => router.push('/learn/tr/review' as never)} />
-              <HomeQuickAction icon={Sparkles} iconColor={HomeColors.accent} backgroundColor={HomeColors.accentSoft} title="واژه‌های شاخص" description="تمرین واژه‌ها با بلدم/نیاز به مرور، و فهرست کامل هر درس" accessibilityLabel="باز کردن واژه‌های شاخص ترکی" onPress={() => router.push('/learn/tr/vocabulary' as never)} />
-              <HomeQuickAction icon={Award} iconColor="#D97706" backgroundColor="#FEF3C7" title="آزمون و مسیر تکمیلی" description="آزمون پایان سطح و تمرین روزانهٔ هر سطح" onPress={() => router.push('/learn/tr/studio' as never)} />
-              <HomeQuickAction icon={MessagesSquare} iconColor={HomeColors.sage} backgroundColor={HomeColors.sageSoft} title="گفت‌وگوهای پایان درس" description="هر درس یک گفت‌وگو؛ با تکمیل درس باز می‌شود" accessibilityLabel="باز کردن گفت‌وگوهای پایان درس‌های ترکی" accessibilityHint="گفت‌وگوی هر درس؛ فقط درس‌های تکمیل‌شده باز می‌شوند" onPress={() => router.push('/learn/tr/dialogues' as never)} />
-              <HomeQuickAction icon={ClipboardCheck} iconColor="#D97706" backgroundColor="#FEF3C7" title="سنجش واقعی" description="ارزیابی کامل هر درس؛ بهترین نتیجه و تعداد تلاش" accessibilityLabel="باز کردن سنجش واقعی درس‌های ترکی" accessibilityHint="سنجش کامل هر درس تکمیل‌شده؛ بهترین نتیجه و تعداد تلاش ذخیره می‌شود" onPress={() => router.push('/learn/tr/assessments' as never)} />
-              <HomeQuickAction icon={Volume2} iconColor={HomeColors.accent} backgroundColor={HomeColors.accentSoft} title="کارگاه تلفظ ترکی" description="واکه‌ها، حروف ویژه و آهنگ گفتار ترکی استانبولی" accessibilityLabel="باز کردن کارگاه تلفظ ترکی" onPress={() => router.push('/learn/tr/pronunciation' as never)} />
-              <HomeQuickAction icon={Compass} iconColor={HomeColors.sage} backgroundColor={HomeColors.sageSoft} title="تعیین سطح ترکی" description="پیدا کردن نقطهٔ شروع مناسب برای مسیر یادگیری" accessibilityLabel="باز کردن آزمون تعیین سطح ترکی" onPress={() => router.push('/learn/tr/placement' as never)} />
-              <HomeQuickAction icon={MessageCircle} iconColor={HomeColors.accent} backgroundColor={HomeColors.accentSoft} title="گفت‌وگوی آزاد ترکی" description="تمرین مکالمه با زبان‌آموزان و اتاق گفت‌وگو" accessibilityLabel="باز کردن گفت‌وگوهای ترکی" onPress={() => router.push('/conversations?language=tr' as never)} />
+              <HomeQuickAction icon={RefreshCw} iconColor={HomeColors.sage} backgroundColor={HomeColors.sageSoft} title="مرور جمله‌های ترکی" description="کارت‌های زمان‌بندی‌شدهٔ ترکی استانبولی" onPress={() => open('/learn/tr/review')} />
+              <HomeQuickAction icon={Sparkles} iconColor={HomeColors.accent} backgroundColor={HomeColors.accentSoft} title="واژه‌های شاخص" description="تمرین واژه‌ها با بلدم/نیاز به مرور، و فهرست کامل هر درس" accessibilityLabel="باز کردن واژه‌های شاخص ترکی" onPress={() => open('/learn/tr/vocabulary')} />
+              <HomeQuickAction icon={Award} iconColor="#D97706" backgroundColor="#FEF3C7" title="آزمون و مسیر تکمیلی" description="آزمون پایان سطح و تمرین روزانهٔ هر سطح" onPress={() => open('/learn/tr/studio')} />
+              <HomeQuickAction icon={MessagesSquare} iconColor={HomeColors.sage} backgroundColor={HomeColors.sageSoft} title="گفت‌وگوهای پایان درس" description="هر درس یک گفت‌وگو؛ با تکمیل درس باز می‌شود" accessibilityLabel="باز کردن گفت‌وگوهای پایان درس‌های ترکی" accessibilityHint="گفت‌وگوی هر درس؛ فقط درس‌های تکمیل‌شده باز می‌شوند" onPress={() => open('/learn/tr/dialogues')} />
+              <HomeQuickAction icon={ClipboardCheck} iconColor="#D97706" backgroundColor="#FEF3C7" title="سنجش واقعی" description="ارزیابی کامل هر درس؛ بهترین نتیجه و تعداد تلاش" accessibilityLabel="باز کردن سنجش واقعی درس‌های ترکی" accessibilityHint="سنجش کامل هر درس تکمیل‌شده؛ بهترین نتیجه و تعداد تلاش ذخیره می‌شود" onPress={() => open('/learn/tr/assessments')} />
+              <HomeQuickAction icon={Volume2} iconColor={HomeColors.accent} backgroundColor={HomeColors.accentSoft} title="کارگاه تلفظ ترکی" description="واکه‌ها، حروف ویژه و آهنگ گفتار ترکی استانبولی" accessibilityLabel="باز کردن کارگاه تلفظ ترکی" onPress={() => open('/learn/tr/pronunciation')} />
+              <HomeQuickAction icon={Compass} iconColor={HomeColors.sage} backgroundColor={HomeColors.sageSoft} title="تعیین سطح ترکی" description="پیدا کردن نقطهٔ شروع مناسب برای مسیر یادگیری" accessibilityLabel="باز کردن آزمون تعیین سطح ترکی" onPress={() => open('/learn/tr/placement')} />
+              <HomeQuickAction icon={MessageCircle} iconColor={HomeColors.accent} backgroundColor={HomeColors.accentSoft} title="گفت‌وگوی آزاد ترکی" description="تمرین مکالمه با زبان‌آموزان و اتاق گفت‌وگو" accessibilityLabel="باز کردن گفت‌وگوهای ترکی" onPress={() => open('/conversations?language=tr')} />
 
-                            <HomeQuickAction icon={CircleHelp} iconColor="#2F6958" backgroundColor="#EAF2EC" title="آکادمی پرسش‌وپاسخ" description="تمرین مستقل سؤال‌سازی و پاسخ‌گویی ترکی" accessibilityLabel="باز کردن آکادمی پرسش‌وپاسخ ترکی" onPress={() => router.push({pathname:'/question-answer',params:{language:'tr'}} as never)} />
-<HomeQuickAction icon={MessageCircle} iconColor={HomeColors.accent} backgroundColor={HomeColors.accentSoft} title="کتابخانهٔ درس‌های ترکی" description="سطح و درس ترکی استانبولی را انتخاب کن" onPress={() => router.push('/learn/tr/library' as never)} />
+                            <HomeQuickAction icon={CircleHelp} iconColor="#2F6958" backgroundColor="#EAF2EC" title="آکادمی پرسش‌وپاسخ" description="تمرین مستقل سؤال‌سازی و پاسخ‌گویی ترکی" accessibilityLabel="باز کردن آکادمی پرسش‌وپاسخ ترکی" onPress={() => open('/question-answer?language=tr')} />
+<HomeQuickAction icon={MessageCircle} iconColor={HomeColors.accent} backgroundColor={HomeColors.accentSoft} title="کتابخانهٔ درس‌های ترکی" description="سطح و درس ترکی استانبولی را انتخاب کن" onPress={() => open('/learn/tr/library')} />
             </View>
           </View>
 

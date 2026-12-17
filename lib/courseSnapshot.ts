@@ -7,6 +7,7 @@ import type { StudyState } from './englishStudyState';
 import { courseTallies, type PositionMap, type ProgressLesson } from './levelProgress';
 import { shuffleChecks } from './shuffleChecks';
 import { loadChunkMap } from './lessonChunks';
+import { onLearningChange } from './learningChanges';
 import type { CourseProgress } from './courseProgress';
 
 type Positions = { sessions: PositionMap; unreadable: boolean; study?: StudyState; checks?: Record<string, number> };
@@ -98,9 +99,69 @@ async function sourceFor(id: LanguageId): Promise<Source> {
   return { answerKey: id => shuffleChecks(id, expandedChoiceChecks({ ...c.lessons.find(l => l.id === id)!, checks: starterDisplayChecks(c.lessons.find(l => l.id === id)!) })).map(q => q.correctIndex), lessons: c.lessons, levels: c.levels, read: c.progress.getCourseProgress, stages: ENGLISH_ENGINE_STEPS.length, positions: c.sessions.loadStarterPositions };
 }
 
-export async function loadCourseSnapshot(id: LanguageId) {
+/**
+ * Opening a card used to rebuild every level's tallies, saved spots and evidence from scratch on
+ * each navigation, so every card felt dead for seconds on a phone. The build is now cached per
+ * language and refreshed only when the stored progress actually changed; warming the enabled
+ * languages in the background means the first tap usually meets a finished snapshot.
+ */
+const sourceCache = new Map<LanguageId, Promise<Source>>();
+const snapshotCache = new Map<LanguageId, Promise<{ stamp: string; snapshot: CourseSnapshot }>>();
+let invalidationBound = false;
+function bindSnapshotInvalidation() {
+  if (invalidationBound) return;
+  invalidationBound = true;
+  onLearningChange(() => snapshotCache.clear());
+}
+
+function sourceForCached(id: LanguageId): Promise<Source> {
+  let cached = sourceCache.get(id);
+  if (!cached) {
+    cached = sourceFor(id);
+    sourceCache.set(id, cached);
+    cached.catch(() => sourceCache.delete(id));
+  }
+  return cached;
+}
+
+/** A cheap progress read stands in for "did anything change?" — full rebuilds only on a real change. */
+function progressStamp(progress: CourseProgress): string {
+  return [
+    progress.updatedAt,
+    progress.currentLessonId ?? '',
+    progress.completedLessonIds.length,
+    progress.reviewCards.length,
+    Object.keys(progress.lessonResets ?? {}).length,
+  ].join('|');
+}
+
+export async function loadCourseSnapshot(id: LanguageId): Promise<CourseSnapshot> {
+  bindSnapshotInvalidation();
+  const source = await sourceForCached(id);
+  const stamp = progressStamp(await source.read());
+  const cached = snapshotCache.get(id);
+  if (cached) {
+    const hit = await cached.catch(() => null);
+    if (hit && hit.stamp === stamp) return hit.snapshot;
+  }
+  const built = buildCourseSnapshot(id).then(snapshot => ({ stamp, snapshot }));
+  snapshotCache.set(id, built);
+  built.catch(() => snapshotCache.delete(id));
+  return built.then(entry => entry.snapshot);
+}
+
+/** Builds every enabled language's snapshot slowly in the background, one at a time. */
+export function warmCourseSnapshots(gapMs = 1200): () => void {
+  const ids = (['en', 'ru', 'tr', 'de', 'fr', 'es', 'ar', 'iq'] as LanguageId[]).filter(isLanguageEnabled);
+  const timers = ids.map((id, index) => setTimeout(() => {
+    void loadCourseSnapshot(id).catch(() => undefined);
+  }, index * gapMs));
+  return () => timers.forEach(clearTimeout);
+}
+
+async function buildCourseSnapshot(id: LanguageId) {
   if (MANAGEMENT_BUILD || !isLanguageEnabled(id)) throw new Error('Course is not included in this distribution');
-  const source = await sourceFor(id);
+  const source = await sourceForCached(id);
   const [progress, positions, chunks] = await Promise.all([
     source.read(), source.positions().catch((): Positions => ({ sessions: {}, unreadable: true })),
     id === 'en' ? loadChunkMap().catch(() => null) : {} as Record<string, number[]>,
@@ -117,4 +178,4 @@ export async function loadCourseSnapshot(id: LanguageId) {
     unreadable: positions.unreadable || chunks === null,
     ...courseTallies(lessons, progress.completedLessonIds, sessions, source.stages, currentChunks, positions.checks), levelDefinitions: levels };
 }
-export type CourseSnapshot = Awaited<ReturnType<typeof loadCourseSnapshot>>;
+export type CourseSnapshot = Awaited<ReturnType<typeof buildCourseSnapshot>>;

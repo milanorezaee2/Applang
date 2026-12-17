@@ -7,6 +7,8 @@ import { useCallback, useEffect, useState } from 'react';
 import { Alert, Pressable, ScrollView, StyleSheet, View, useWindowDimensions } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useFocusEffect, useRouter } from 'expo-router';
+import { useOpeningNavigation } from '@/lib/useOpeningNavigation';
+import OpeningOverlay from '@/components/OpeningOverlay';
 import {
   CircleHelp,
 
@@ -68,6 +70,7 @@ const arabicOverrides = StyleSheet.create({
 
 export default function ArabicHomeScreen() {
   const router = useRouter();
+  const { opening, open } = useOpeningNavigation();
   const { width } = useWindowDimensions();
   const compact = width < 640;
   const [showRoadmap, setShowRoadmap] = useState(false);
@@ -114,10 +117,10 @@ export default function ArabicHomeScreen() {
   const levelProgress = levelCounts[currentLevel.id]?.percent ?? levelMetrics.percent;
 
   const openLevel = (levelId: ArabicLevelId) =>
-    router.push({ pathname: '/learn/ar/library', params: { level: String(levelId) } } as never);
+    open(`/learn/ar/library?level=${levelId}`);
   const openCurrentLesson = () => {
     if (currentLesson) {
-      router.push({ pathname: '/learn/ar/lesson', params: { id: currentLesson.id } } as never);
+      open(`/learn/ar/lesson?id=${encodeURIComponent(currentLesson.id)}`);
     }
   };
 
@@ -153,7 +156,7 @@ export default function ArabicHomeScreen() {
               <Pressable
                 accessibilityRole="button"
                 style={styles.libraryLink}
-                onPress={() => router.push('/learn/ar/library' as never)}
+                onPress={() => open('/learn/ar/library')}
               >
                 <Text style={styles.libraryLinkText}>کتابخانه</Text>
                 <ChevronLeft size={16} color={HomeColors.accent} />
@@ -311,10 +314,10 @@ export default function ArabicHomeScreen() {
               <DailyPlanCard
                 steps={plan}
                 onOpen={step =>
-                  router.push(
-                    (step.id === 'lesson' && currentLesson
+                  open(
+                    step.id === 'lesson' && currentLesson
                       ? `/learn/ar/lesson?id=${currentLesson.id}`
-                      : step.route) as never,
+                      : step.route,
                   )
                 }
               />
@@ -382,16 +385,16 @@ export default function ArabicHomeScreen() {
                 description="یک معنا در چند صورت: خبری، پرسشی، امری، تعجبی و نردبان ادب"
                 accessibilityLabel="باز کردن جمله‌سازی عربی"
                 accessibilityHint="تمرین چرخش نوع جمله، قالب‌سازی و پنج پلهٔ ادب؛ جدا از مرحله‌های درس"
-                onPress={() => router.push('/learn/ar/sentences' as never)}
+                onPress={() => open('/learn/ar/sentences')}
               />
-                            <HomeQuickAction icon={CircleHelp} iconColor="#2F6958" backgroundColor="#EAF2EC" title="آکادمی پرسش‌وپاسخ" description="تمرین مستقل سؤال‌سازی و پاسخ‌گویی عربی" accessibilityLabel="باز کردن آکادمی پرسش‌وپاسخ عربی" onPress={() => router.push({pathname:'/question-answer',params:{language:'ar'}} as never)} />
+                            <HomeQuickAction icon={CircleHelp} iconColor="#2F6958" backgroundColor="#EAF2EC" title="آکادمی پرسش‌وپاسخ" description="تمرین مستقل سؤال‌سازی و پاسخ‌گویی عربی" accessibilityLabel="باز کردن آکادمی پرسش‌وپاسخ عربی" onPress={() => open('/question-answer?language=ar')} />
 <HomeQuickAction
                               icon={BookOpen}
                               iconColor="#D97706"
                               backgroundColor="#FEF3C7"
                               title="کتابخانهٔ درس‌ها"
                               description="فهرست کامل سطوح Pre-A1 تا C1"
-                              onPress={() => router.push('/learn/ar/library' as never)}
+                              onPress={() => open('/learn/ar/library')}
                             />
               <HomeQuickAction
                               icon={RefreshCw}
@@ -399,7 +402,7 @@ export default function ArabicHomeScreen() {
                               backgroundColor={HomeColors.sageSoft}
                               title="مرور جمله‌ها"
                               description="کارت‌های زمان‌بندی‌شدهٔ تو"
-                              onPress={() => router.push('/learn/ar/review' as never)}
+                              onPress={() => open('/learn/ar/review')}
                             />
               <HomeQuickAction
                             icon={Volume2}
@@ -409,7 +412,7 @@ export default function ArabicHomeScreen() {
                             description="مخارج حروف، حرکات و آهنگ جمله"
                             accessibilityLabel="باز کردن کارگاه تلفظ عربی"
                             accessibilityHint="تمرین مخارج حروف، حرکات و آهنگ جمله؛ بدون ضبط میکروفن"
-                            onPress={() => router.push('/learn/ar/pronunciation' as never)}
+                            onPress={() => open('/learn/ar/pronunciation')}
                           />
               <HomeQuickAction
                             icon={Award}
@@ -418,7 +421,7 @@ export default function ArabicHomeScreen() {
                             title="آزمون و مسیر تکمیلی"
                             description="آزمون پایان سطح و تمرین روزانهٔ هر سطح"
                             accessibilityLabel="باز کردن آزمون و مسیر تکمیلی عربی"
-                            onPress={() => router.push('/learn/ar/studio' as never)}
+                            onPress={() => open('/learn/ar/studio')}
                           />
               <HomeQuickAction
                             icon={MessagesSquare}
@@ -428,7 +431,7 @@ export default function ArabicHomeScreen() {
                             description="هر درس یک گفت‌وگو؛ با تکمیل درس باز می‌شود"
                             accessibilityLabel="باز کردن گفت‌وگوهای پایان درس‌های عربی"
                             accessibilityHint="گفت‌وگوی هر درس؛ فقط درس‌های تکمیل‌شده باز می‌شوند"
-                            onPress={() => router.push('/learn/ar/dialogues' as never)}
+                            onPress={() => open('/learn/ar/dialogues')}
                           />
               <HomeQuickAction
                             icon={ClipboardCheck}
@@ -438,7 +441,7 @@ export default function ArabicHomeScreen() {
                             description="ارزیابی کامل هر درس؛ بهترین نتیجه و تعداد تلاش"
                             accessibilityLabel="باز کردن سنجش واقعی درس‌های عربی"
                             accessibilityHint="سنجش کامل هر درس تکمیل‌شده؛ بهترین نتیجه و تعداد تلاش ذخیره می‌شود"
-                            onPress={() => router.push('/learn/ar/assessments' as never)}
+                            onPress={() => open('/learn/ar/assessments')}
                           />
               <HomeQuickAction
                 iconNode={<ProfileIcon size={34} />}
@@ -446,7 +449,7 @@ export default function ArabicHomeScreen() {
                 title="پروفایل و تنظیمات"
                 description="حساب، پیشرفت و تنظیمات برنامه"
                 accessibilityLabel="پروفایل و تنظیمات"
-                onPress={() => router.push('/profile' as never)}
+                onPress={() => open('/profile')}
               />
               <HomeQuickAction
                 icon={MessageCircle}
@@ -455,7 +458,7 @@ export default function ArabicHomeScreen() {
                 title="گفت‌وگوی آزاد عربی"
                 description="تمرین مکالمهٔ مستقل به عربی اماراتی"
                 accessibilityLabel="باز کردن گفت‌وگوی آزاد عربی اماراتی"
-                onPress={() => router.push('/conversations?language=ar' as never)}
+                onPress={() => open('/conversations?language=ar')}
               />
               <HomeQuickAction
                 icon={Compass}
@@ -464,7 +467,7 @@ export default function ArabicHomeScreen() {
                 title="اتاق گفت‌وگوی درس"
                 description="تمرین مستقیم گفت‌وگوی درس جاری"
                 accessibilityLabel="باز کردن اتاق گفت‌وگوی درس عربی"
-                onPress={() => router.push('/dialogue-room/ar' as never)}
+                onPress={() => open('/dialogue-room/ar')}
               />
 
             </View>
@@ -474,6 +477,7 @@ export default function ArabicHomeScreen() {
         </View>
       </ScrollView>
       <ArabicBottomNav />
+      <OpeningOverlay visible={opening} />
     </View>
   );
 }

@@ -308,6 +308,8 @@ async function loadCourse(language: QaLanguage): Promise<CourseBundle> {
     import('./languages/starterEditorial'),
   ]);
   const course = NEW_COURSES[language as 'de' | 'fr' | 'es'];
+  // Narrow distributions ship an empty starter catalogue; show no lessons instead of crashing.
+  if (!course) return { lessons: [], levels: [] };
   return {
     lessons: course.lessons as unknown as readonly QaSourceLesson[],
     levels: course.levels,

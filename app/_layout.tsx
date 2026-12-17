@@ -116,6 +116,18 @@ export default function RootLayout() {
     Lalezar: Beiruti_500Medium,
   });
 
+  // Opening any card used to start that screen's course snapshot from zero — dozens of storage
+  // reads and hundreds of lesson tallies — while the tap waited, which made every card feel dead.
+  // Warm the enabled languages' snapshots quietly after the intro so a tap meets finished data.
+  useEffect(() => {
+    if (!introComplete) return;
+    let stop: (() => void) | undefined;
+    const timer = setTimeout(() => {
+      void import('@/lib/courseSnapshot').then(mod => { stop = mod.warmCourseSnapshots(); }).catch(() => undefined);
+    }, 2500);
+    return () => { clearTimeout(timer); stop?.(); };
+  }, [introComplete]);
+
   // Learner builds ship without chat alerts: any worker left over from an
   // older install is stopped and pending system notifications are cleared.
   // The admin app keeps its opt-in alert worker.
