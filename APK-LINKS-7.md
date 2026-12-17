@@ -1,5 +1,8 @@
 # Milo APKs — build #7 (versionCode 250 / 1.0.250) ✅
 
+> ⚠️ این بیلد با **[build #8 (versionCode 251)](APK-LINKS-8.md)** جایگزین شده است؛ نسخهٔ جدید
+> مشکل قفلِ باز شدنِ کارت‌های «آکادمی پرسش‌وپاسخ» را رفع می‌کند.
+
 Release page: https://github.com/milanorezaee2/Applang/releases/tag/milo-requested-7
 
 این بیلد از شاخۀ `arena/f544a973-applang` مخزن `milanorezaee2/Applang` با workflow_dispatch
