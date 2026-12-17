@@ -1,5 +1,6 @@
 # APK links — Build #9 (build #9 = freeze fix — Q&A catalogues ship prebuilt)
 
+**Superseded — see `APK-LINKS-10.md` (build #10 = versionCode 253, «واژگان در عمل» added).**
 **Superseded — see `APK-LINKS-10.md`.**
 
 - Release: https://github.com/milanorezaee2/Applang/releases/tag/milo-requested-12
