@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { Pressable, ScrollView, StyleSheet, View } from 'react-native';
+import { FlatList, Pressable, ScrollView, StyleSheet, View } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import {
@@ -148,6 +148,18 @@ type SessionState = {
   reviewMode: boolean;
 };
 
+type QaLevelGroup = {
+  levelId: number;
+  levelTitle: string;
+  levelCefr: string;
+  lessons: LessonQa[];
+};
+
+/** Flattened rows for the virtualized lessons list (level headers interleaved with lesson cards). */
+type QaListRow =
+  | { type: 'header'; group: QaLevelGroup }
+  | { type: 'lesson'; group: QaLevelGroup; lesson: LessonQa };
+
 export default function QuestionAnswerCenter() {
   const router = useRouter();
   const params = useLocalSearchParams<{ language?: string; lesson?: string }>();
@@ -213,6 +225,16 @@ export default function QuestionAnswerCenter() {
       })),
     [groups],
   );
+  // Virtualized rows: only the visible slice of the 200-300 lesson cards is
+  // ever materialized, so opening the academy stays instant on slow devices.
+  const rows = useMemo<QaListRow[]>(() => {
+    const out: QaListRow[] = [];
+    for (const group of visibleGroups) {
+      out.push({ type: 'header', group });
+      for (const lesson of group.lessons) out.push({ type: 'lesson', group, lesson });
+    }
+    return out;
+  }, [visibleGroups]);
 
   function playAudio(text?: string) {
     if (!text?.trim()) return;
@@ -349,11 +371,23 @@ export default function QuestionAnswerCenter() {
       </View>
 
       {view === 'lessons' ? (
-        <ScrollView
+        <FlatList
           style={styles.scroll}
           contentContainerStyle={styles.page}
           showsVerticalScrollIndicator={false}
-        >
+          data={rows}
+          keyExtractor={(row) =>
+            row.type === 'header'
+              ? `level-${row.group.levelId}`
+              : row.lesson.lessonId
+          }
+          initialNumToRender={8}
+          maxToRenderPerBatch={8}
+          windowSize={7}
+          removeClippedSubviews
+          ItemSeparatorComponent={() => <View style={styles.rowGap} />}
+          ListHeaderComponent={
+            <>
           <LinearGradient
             colors={[C.primaryDeep, Colors.primary[600], C.primary]}
             start={{ x: 1, y: 0 }}
@@ -555,82 +589,85 @@ export default function QuestionAnswerCenter() {
                 در حال آماده‌سازی پرسش‌های درس‌ها…
               </Text>
             </View>
-          ) : (
-            visibleGroups.map((group) => (
-              <View key={group.levelId} style={styles.levelBlock}>
-                <View style={styles.levelHeader}>
-                  <View style={styles.levelHeaderBadge}>
-                    <Text style={styles.levelHeaderText}>
-                      {group.levelCefr || `L${group.levelId + 1}`}
-                    </Text>
-                  </View>
-                  <Text style={styles.levelHeaderTitle}>
-                    {group.levelTitle}
-                  </Text>
-                  <Text style={styles.levelHeaderCount}>
-                    {group.lessons.length} درس
+          ) : null}
+          </>
+        }
+        renderItem={({ item }: { item: QaListRow }) => {
+          if (item.type === 'header') {
+            const group = item.group;
+            return (
+              <View style={styles.levelHeader}>
+                <View style={styles.levelHeaderBadge}>
+                  <Text style={styles.levelHeaderText}>
+                    {group.levelCefr || `L${group.levelId + 1}`}
                   </Text>
                 </View>
-                {group.lessons.map((lesson) => {
-                  const bestScore = qaLessonBestPercent(
-                    reports ?? { version: 1, reports: [] },
-                    language,
-                    lesson.lessonId,
-                  );
-                  const attempts = qaLessonAttempts(
-                    reports ?? { version: 1, reports: [] },
-                    language,
-                    lesson.lessonId,
-                  );
-                  return (
-                    <Pressable
-                      key={lesson.lessonId}
-                      accessibilityRole="button"
-                      accessibilityLabel={`شروع پرسش‌وپاسخ ${lesson.title}`}
-                      onPress={() => startSession(lesson)}
-                      style={styles.lessonCard}
-                    >
-                      <View style={styles.lessonIndex}>
-                        <Text style={styles.lessonIndexText}>
-                          {lesson.indexInLevel}
-                        </Text>
-                      </View>
-                      <View style={styles.lessonCopy}>
-                        <Text style={styles.lessonTitle}>{lesson.title}</Text>
-                        <Text style={styles.lessonMeta}>
-                          {lesson.items.length} پرسش اختصاصی
-                          {attempts ? ` · ${attempts} جلسه` : ''}
-                        </Text>
-                        {bestScore !== null ? (
-                          <View style={styles.bestRow}>
-                            <Trophy size={11} color={C.amber} />
-                            <Text style={styles.bestText}>
-                              بهترین امتیاز: {bestScore}٪
-                            </Text>
-                          </View>
-                        ) : (
-                          <Text style={styles.lessonNew}>
-                            هنوز انجام نشده — اولین جلسه را شروع کن
-                          </Text>
-                        )}
-                      </View>
-                      <View style={styles.lessonGo}>
-                        <Play size={15} color={Colors.onColor} />
-                      </View>
-                    </Pressable>
-                  );
-                })}
+                <Text style={styles.levelHeaderTitle}>
+                  {group.levelTitle}
+                </Text>
+                <Text style={styles.levelHeaderCount}>
+                  {group.lessons.length} درس
+                </Text>
               </View>
-            ))
-          )}
-
+            );
+          }
+          const lesson = item.lesson;
+          const bestScore = qaLessonBestPercent(
+            reports ?? { version: 1, reports: [] },
+            language,
+            lesson.lessonId,
+          );
+          const attempts = qaLessonAttempts(
+            reports ?? { version: 1, reports: [] },
+            language,
+            lesson.lessonId,
+          );
+          return (
+            <Pressable
+              accessibilityRole="button"
+              accessibilityLabel={`شروع پرسش‌وپاسخ ${lesson.title}`}
+              onPress={() => startSession(lesson)}
+              style={styles.lessonCard}
+            >
+              <View style={styles.lessonIndex}>
+                <Text style={styles.lessonIndexText}>
+                  {lesson.indexInLevel}
+                </Text>
+              </View>
+              <View style={styles.lessonCopy}>
+                <Text style={styles.lessonTitle}>{lesson.title}</Text>
+                <Text style={styles.lessonMeta}>
+                  {lesson.items.length} پرسش اختصاصی
+                  {attempts ? ` · ${attempts} جلسه` : ''}
+                </Text>
+                {bestScore !== null ? (
+                  <View style={styles.bestRow}>
+                    <Trophy size={11} color={C.amber} />
+                    <Text style={styles.bestText}>
+                      بهترین امتیاز: {bestScore}٪
+                    </Text>
+                  </View>
+                ) : (
+                  <Text style={styles.lessonNew}>
+                    هنوز انجام نشده — اولین جلسه را شروع کن
+                  </Text>
+                )}
+              </View>
+              <View style={styles.lessonGo}>
+                <Play size={15} color={Colors.onColor} />
+              </View>
+            </Pressable>
+          );
+        }}
+        ListFooterComponent={
           <View style={styles.footerNote}>
             <BookOpenCheck size={13} color={C.muted} />
             <Text style={styles.footerNoteText}>
               پرسش‌های هر درس فقط از متن همان درس و به همان زبان ساخته می‌شوند.
             </Text>
           </View>
-        </ScrollView>
+        }
+      />
       ) : view === 'session' && session && item ? (
         <ScrollView
           style={styles.scroll}
@@ -1250,6 +1287,7 @@ const styles = StyleSheet.create({
   },
 
   levelBlock: { gap: 7 },
+  rowGap: { height: 7 },
   levelHeader: {
     flexDirection: 'row-reverse',
     alignItems: 'center',

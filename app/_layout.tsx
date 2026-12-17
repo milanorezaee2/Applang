@@ -122,10 +122,30 @@ export default function RootLayout() {
   useEffect(() => {
     if (!introComplete) return;
     let stop: (() => void) | undefined;
+    let qaTimer: ReturnType<typeof setTimeout> | undefined;
     const timer = setTimeout(() => {
       void import('@/lib/courseSnapshot').then(mod => { stop = mod.warmCourseSnapshots(); }).catch(() => undefined);
+      // The Q&A academy builds its per-lesson question catalogue lazily; prebuild the
+      // languages here so tapping «آکادمی پرسش‌وپاسخ» meets a finished list instantly.
+      void import('@/lib/lessonQa')
+        .then(mod => {
+          const langs = ['en', 'ru', 'tr', 'ar', 'iq', 'de', 'fr', 'es'] as const;
+          let index = 0;
+          const step = () => {
+            if (index >= langs.length) return;
+            const lang = langs[index++];
+            void mod
+              .lessonQaLessons(lang)
+              .catch(() => undefined)
+              .finally(() => {
+                qaTimer = setTimeout(step, 900);
+              });
+          };
+          step();
+        })
+        .catch(() => undefined);
     }, 2500);
-    return () => { clearTimeout(timer); stop?.(); };
+    return () => { clearTimeout(timer); if (qaTimer) clearTimeout(qaTimer); stop?.(); };
   }, [introComplete]);
 
   // Learner builds ship without chat alerts: any worker left over from an
