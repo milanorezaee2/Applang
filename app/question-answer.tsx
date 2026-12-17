@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { FlatList, Pressable, ScrollView, StyleSheet, View } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
-import { useLocalSearchParams, useRouter } from 'expo-router';
+import { useLocalSearchParams } from 'expo-router';
 import {
   BookOpenCheck,
   CheckCircle2,
@@ -161,7 +161,6 @@ type QaListRow =
   | { type: 'lesson'; group: QaLevelGroup; lesson: LessonQa };
 
 export default function QuestionAnswerCenter() {
-  const router = useRouter();
   const params = useLocalSearchParams<{ language?: string; lesson?: string }>();
   const language: QaLanguage = (QA_LANGUAGES as readonly string[]).includes(
     typeof params.language === 'string' ? params.language : '',
@@ -480,48 +479,6 @@ export default function QuestionAnswerCenter() {
               </View>
             </View>
           </View>
-
-          <View style={styles.sectionHeading}>
-            <View>
-              <Text style={styles.sectionEyebrow}>PRACTICE LANGUAGE</Text>
-              <Text style={styles.sectionTitle}>زبان تمرین</Text>
-            </View>
-            <View style={styles.headingIcon}>
-              <Globe size={17} color={C.primary} />
-            </View>
-          </View>
-          <ScrollView
-            horizontal
-            showsHorizontalScrollIndicator={false}
-            contentContainerStyle={styles.chipRow}
-          >
-            {QA_LANGUAGES.map((item) => (
-              <Pressable
-                key={item}
-                accessibilityRole="button"
-                accessibilityLabel={`تمرین پرسش‌وپاسخ ${QA_LANGUAGE_NAMES_FA[item]}`}
-                accessibilityState={{ selected: language === item }}
-                onPress={() => {
-                  if (language !== item)
-                    router.replace({
-                      pathname: '/question-answer',
-                      params: { language: item },
-                    } as never);
-                }}
-                style={[styles.chip, language === item && styles.chipActive]}
-              >
-                <Text
-                  style={[
-                    styles.chipText,
-                    language === item && styles.chipTextActive,
-                  ]}
-                >
-                  {QA_LANGUAGE_NATIVE[item]}
-                </Text>
-                {language === item ? <View style={styles.activeDot} /> : null}
-              </Pressable>
-            ))}
-          </ScrollView>
 
           <View style={styles.sectionHeading}>
             <View>

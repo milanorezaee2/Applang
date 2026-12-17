@@ -26,7 +26,6 @@ import {
   RotateCcw,
   Award,
   Blocks,
-  Plane,
   Volume2,
 } from 'lucide-react-native';
 import { RussianBottomNav } from '@/components/RussianBottomNav';
@@ -316,15 +315,6 @@ export default function RussianHome() {
                 description="شنیدن و گفتن فعل‌ها در جمله"
                 accessibilityLabel="باز کردن اتاق تمرین افعال روسی"
                 onPress={() => open('/learn/ru/verbs')}
-              />
-              <HomeQuickAction
-                icon={Plane}
-                iconColor={HomeColors.accent}
-                backgroundColor={HomeColors.accentSoft}
-                title="روسی در سفر"
-                description="عبارت‌های کاربردی برای موقعیت‌های سفر"
-                accessibilityLabel="باز کردن راهنمای روسی در سفر"
-                onPress={() => open('/learn/ru/travel')}
               />
 
                             <HomeQuickAction icon={CircleHelp} iconColor="#2F6958" backgroundColor="#EAF2EC" title="آکادمی پرسش‌وپاسخ" description="تمرین مستقل ساخت سؤال و پاسخ به روسی" accessibilityLabel="باز کردن آکادمی پرسش‌وپاسخ روسی" onPress={() => open('/question-answer?language=ru')} />
