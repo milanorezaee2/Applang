@@ -131,9 +131,10 @@ function routeExists(route) {
   // ---------- 1. structural parity --------------------------------------
   for (const home of HOMES) {
     const cards = cardsOf(home.file, home.home);
-    const expectedCards = home.id === 'ru' ? 10 : 11;
+    const expectedCards = (home.id === 'ru' ? 10 : home.id === 'en' ? 12 : 11);
     ok(cards.renderedCount === expectedCards, `${home.id}: exactly ${expectedCards} quick-action cards (found ${cards.renderedCount})`);
     if (home.id === 'ru') ok(!cards.some(card => /\/learn\/ru\/travel$/.test(card.route)), 'ru: the «روسی در سفر» shortcut card is gone — removed on request, travel content untouched');
+    if (home.id === 'en') ok(cards.some(card => /\/vocabulary-in-use$/.test(card.route)), 'en: the «واژگان در عمل» shortcut card opens the Vocabulary in Use course');
     for (const card of cards) ok(routeExists(card.route), `${home.id}: quick action opens a real route (${card.route})`);
     for (const card of CARDS) {
       const found = cards.filter(item => card.match(item.route));

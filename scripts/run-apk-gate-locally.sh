@@ -42,6 +42,7 @@ checks=(
   "Conversation rooms preview|npm run validate:conversation-rooms-preview"
   "Restart/reset|npm run validate:restart-reset"
   "Shortcut parity|npm run validate:shortcut-parity"
+  "Vocabulary in Use|npm run validate:vocabulary-in-use"
   "Chat media|npm run validate:chat-media"
   "Chat notifications|npm run validate:chat-notifications"
   "Chat recorder release|npm run validate:chat-recorder-release"

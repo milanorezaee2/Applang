@@ -1,0 +1,343 @@
+import { useMemo, useState } from 'react';
+import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { useLocalSearchParams, useRouter } from 'expo-router';
+import { CheckCircle2, ChevronLeft, RotateCcw, XCircle } from 'lucide-react-native';
+import { LearningHomeColors as HomeColors } from '@/components/LearningHomeStyles';
+import { findViuUnit } from '@/lib/vocabularyInUse';
+import { buildUnitPractice } from '@/lib/vocabularyInUse/practice';
+
+type Tab = 'words' | 'practice' | 'key';
+
+export default function ViuUnitScreen() {
+  const router = useRouter();
+  const params = useLocalSearchParams<{ unitId?: string }>();
+  const found = findViuUnit(typeof params.unitId === 'string' ? params.unitId : '');
+  const [tab, setTab] = useState<Tab>('words');
+  const [step, setStep] = useState(0);
+  const [picked, setPicked] = useState<number | null>(null);
+  const [score, setScore] = useState(0);
+  const [round, setRound] = useState(0);
+  const questions = useMemo(
+    () => (found ? buildUnitPractice(found.unit) : []),
+    [found, round],
+  );
+  if (!found) {
+    return (
+      <View style={styles.page}>
+        <Text style={styles.missing}>این واحد پیدا نشد.</Text>
+      </View>
+    );
+  }
+  const { unit } = found;
+  const question = questions[step];
+  const finished = tab === 'practice' && step >= questions.length;
+
+  const restart = () => {
+    setStep(0);
+    setPicked(null);
+    setScore(0);
+    setRound((value) => value + 1);
+    setTab('practice');
+  };
+
+  return (
+    <View style={styles.page}>
+      <View style={styles.header}>
+        <Pressable
+          accessibilityRole="button"
+          accessibilityLabel="بازگشت"
+          onPress={() => router.back()}
+          style={styles.back}
+        >
+          <ChevronLeft size={22} color={HomeColors.accent} />
+        </Pressable>
+        <View style={styles.headerText}>
+          <Text style={styles.title}>واحد {unit.number} · {unit.title}</Text>
+          <Text style={styles.subtitle}>{unit.titleEn}</Text>
+        </View>
+      </View>
+      <View style={styles.tabs}>
+        {([['words', 'واژه‌ها'], ['practice', 'تمرین'], ['key', 'کلید']] as const).map(([id, label]) => (
+          <Pressable
+            key={id}
+            accessibilityRole="button"
+            accessibilityState={{ selected: tab === id }}
+            onPress={() => setTab(id)}
+            style={[styles.tab, tab === id && styles.tabActive]}
+          >
+            <Text style={[styles.tabText, tab === id && styles.tabTextActive]}>{label}</Text>
+          </Pressable>
+        ))}
+      </View>
+      <ScrollView contentContainerStyle={styles.body}>
+        {tab === 'words' &&
+          unit.words.map((word) => (
+            <View key={word.en} style={styles.wordCard}>
+              <Text style={styles.wordEn}>{word.en}</Text>
+              <Text style={styles.wordFa}>{word.fa}</Text>
+              <Text style={styles.wordExample}>{word.example}</Text>
+              <Text style={styles.wordExampleFa}>{word.exampleFa}</Text>
+            </View>
+          ))}
+        {tab === 'practice' && !finished && question && (
+          <View style={styles.questionCard}>
+            <Text style={styles.questionCount}>
+              پرسش {step + 1} از {questions.length}
+            </Text>
+            <Text
+              style={question.kind === 'blank' ? styles.questionBlank : styles.questionPrompt}
+            >
+              {question.prompt}
+            </Text>
+            {question.support ? <Text style={styles.questionSupport}>{question.support}</Text> : null}
+            {question.options.map((option, index) => {
+              const state =
+                picked === null
+                  ? 'idle'
+                  : index === question.correctIndex
+                    ? 'correct'
+                    : index === picked
+                      ? 'wrong'
+                      : 'idle';
+              return (
+                <Pressable
+                  key={option}
+                  accessibilityRole="button"
+                  disabled={picked !== null}
+                  onPress={() => {
+                    setPicked(index);
+                    if (index === question.correctIndex) setScore((value) => value + 1);
+                  }}
+                  style={[
+                    styles.option,
+                    state === 'correct' && styles.optionCorrect,
+                    state === 'wrong' && styles.optionWrong,
+                  ]}
+                >
+                  <Text
+                    style={[
+                      styles.optionText,
+                      state === 'correct' && styles.optionTextStrong,
+                      state === 'wrong' && styles.optionTextStrong,
+                    ]}
+                  >
+                    {option}
+                  </Text>
+                  {state === 'correct' ? <CheckCircle2 size={18} color="#059669" /> : null}
+                  {state === 'wrong' ? <XCircle size={18} color="#DC2626" /> : null}
+                </Pressable>
+              );
+            })}
+            {picked !== null && (
+              <Pressable
+                accessibilityRole="button"
+                onPress={() => {
+                  setStep((value) => value + 1);
+                  setPicked(null);
+                }}
+                style={styles.nextButton}
+              >
+                <Text style={styles.nextText}>{step + 1 === questions.length ? 'پایان' : 'پرسش بعدی'}</Text>
+              </Pressable>
+            )}
+          </View>
+        )}
+        {tab === 'practice' && finished && (
+          <View style={styles.doneCard}>
+            <Text style={styles.doneTitle}>آفرین!</Text>
+            <Text style={styles.doneScore}>
+              {score} از {questions.length} پاسخ درست
+            </Text>
+            <Pressable accessibilityRole="button" onPress={restart} style={styles.nextButton}>
+              <RotateCcw size={16} color="#FFFFFF" />
+              <Text style={styles.nextText}>تمرین دوباره</Text>
+            </Pressable>
+          </View>
+        )}
+        {tab === 'key' &&
+          questions.map((item, index) => (
+            <View key={item.id} style={styles.keyRow}>
+              <Text style={styles.keyNumber}>{index + 1}</Text>
+              <View style={styles.keyTexts}>
+                <Text style={styles.keyPrompt}>{item.prompt}</Text>
+                <Text style={styles.keyAnswer}>{item.answer}</Text>
+              </View>
+            </View>
+          ))}
+      </ScrollView>
+    </View>
+  );
+}
+
+const styles = StyleSheet.create({
+  page: { flex: 1, backgroundColor: '#F8FAFC' },
+  header: {
+    flexDirection: 'row-reverse',
+    alignItems: 'center',
+    gap: 10,
+    paddingHorizontal: 16,
+    paddingTop: 18,
+    paddingBottom: 12,
+    backgroundColor: '#FFFFFF',
+    borderBottomWidth: 1,
+    borderBottomColor: '#E5E7EB',
+  },
+  back: { padding: 6 },
+  headerText: { flex: 1 },
+  title: { fontSize: 17, fontWeight: '800', color: '#111827', textAlign: 'right' },
+  subtitle: { fontSize: 12, color: '#6B7280', textAlign: 'right', writingDirection: 'ltr', marginTop: 2 },
+  missing: { textAlign: 'center', marginTop: 40, color: '#6B7280' },
+  tabs: {
+    flexDirection: 'row-reverse',
+    gap: 8,
+    paddingHorizontal: 16,
+    paddingVertical: 10,
+    backgroundColor: '#FFFFFF',
+    borderBottomWidth: 1,
+    borderBottomColor: '#E5E7EB',
+  },
+  tab: {
+    flex: 1,
+    paddingVertical: 8,
+    borderRadius: 12,
+    alignItems: 'center',
+    backgroundColor: '#F1F5F9',
+  },
+  tabActive: { backgroundColor: HomeColors.accent },
+  tabText: { color: '#475569', fontWeight: '700', fontSize: 13 },
+  tabTextActive: { color: '#FFFFFF' },
+  body: { padding: 16, gap: 10 },
+  wordCard: {
+    backgroundColor: '#FFFFFF',
+    borderRadius: 16,
+    padding: 14,
+    borderWidth: 1,
+    borderColor: '#E5E7EB',
+    gap: 6,
+  },
+  wordEn: {
+    fontSize: 18,
+    fontWeight: '800',
+    color: HomeColors.accent,
+    textAlign: 'left',
+    writingDirection: 'ltr',
+  },
+  wordFa: { fontSize: 15, fontWeight: '700', color: '#111827', textAlign: 'right', writingDirection: 'rtl' },
+  wordExample: {
+    fontSize: 13,
+    color: '#374151',
+    textAlign: 'left',
+    writingDirection: 'ltr',
+    backgroundColor: '#F8FAFC',
+    borderRadius: 10,
+    padding: 8,
+  },
+  wordExampleFa: {
+    fontSize: 13,
+    color: '#6B7280',
+    textAlign: 'right',
+    writingDirection: 'rtl',
+    lineHeight: 22,
+  },
+  questionCard: {
+    backgroundColor: '#FFFFFF',
+    borderRadius: 16,
+    padding: 14,
+    borderWidth: 1,
+    borderColor: '#E5E7EB',
+    gap: 10,
+  },
+  questionCount: { color: '#9CA3AF', fontSize: 12, textAlign: 'right' },
+  questionPrompt: {
+    fontSize: 16,
+    fontWeight: '800',
+    color: '#111827',
+    textAlign: 'right',
+    writingDirection: 'rtl',
+  },
+  questionBlank: {
+    fontSize: 16,
+    fontWeight: '800',
+    color: '#111827',
+    textAlign: 'left',
+    writingDirection: 'ltr',
+  },
+  questionSupport: {
+    fontSize: 13,
+    color: '#6B7280',
+    textAlign: 'right',
+    writingDirection: 'rtl',
+    lineHeight: 22,
+  },
+  option: {
+    flexDirection: 'row-reverse',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    paddingVertical: 12,
+    paddingHorizontal: 12,
+    borderRadius: 12,
+    borderWidth: 1,
+    borderColor: '#E5E7EB',
+    backgroundColor: '#F8FAFC',
+  },
+  optionCorrect: { borderColor: '#059669', backgroundColor: '#ECFDF5' },
+  optionWrong: { borderColor: '#DC2626', backgroundColor: '#FEF2F2' },
+  optionText: { fontSize: 14, color: '#374151', flex: 1, textAlign: 'right' },
+  optionTextStrong: { fontWeight: '800' },
+  nextButton: {
+    flexDirection: 'row-reverse',
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: 8,
+    backgroundColor: HomeColors.accent,
+    borderRadius: 12,
+    paddingVertical: 12,
+  },
+  nextText: { color: '#FFFFFF', fontWeight: '800', fontSize: 14 },
+  doneCard: {
+    backgroundColor: '#FFFFFF',
+    borderRadius: 16,
+    padding: 18,
+    borderWidth: 1,
+    borderColor: '#E5E7EB',
+    gap: 10,
+    alignItems: 'center',
+  },
+  doneTitle: { fontSize: 20, fontWeight: '800', color: '#059669' },
+  doneScore: { fontSize: 14, color: '#374151' },
+  keyRow: {
+    flexDirection: 'row-reverse',
+    gap: 10,
+    backgroundColor: '#FFFFFF',
+    borderRadius: 12,
+    padding: 12,
+    borderWidth: 1,
+    borderColor: '#E5E7EB',
+    alignItems: 'flex-start',
+  },
+  keyNumber: {
+    width: 24,
+    height: 24,
+    borderRadius: 12,
+    backgroundColor: HomeColors.accentSoft,
+    color: HomeColors.accent,
+    fontWeight: '800',
+    fontSize: 12,
+    textAlign: 'center',
+    lineHeight: 24,
+  },
+  keyTexts: { flex: 1, gap: 4 },
+  keyPrompt: {
+    fontSize: 13,
+    color: '#374151',
+    textAlign: 'right',
+    writingDirection: 'rtl',
+  },
+  keyAnswer: {
+    fontSize: 13,
+    fontWeight: '800',
+    color: HomeColors.accent,
+    textAlign: 'left',
+    writingDirection: 'ltr',
+  },
+});

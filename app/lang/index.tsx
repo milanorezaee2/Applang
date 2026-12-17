@@ -244,6 +244,15 @@ export default function LearningHome() {
                 accessibilityHint="تمرین چرخش نوع جمله، قالب‌سازی و پنج پلهٔ ادب؛ جدا از مرحله‌های درس"
                 onPress={() => open('/lang/sentences')}
               />
+              <HomeQuickAction
+                            icon={BookOpen}
+                            iconColor={HomeColors.accent}
+                            backgroundColor={HomeColors.accentSoft}
+                            title="واژگان در عمل"
+                            description="آموزش واژگان انگلیسی مثل کتاب Vocabulary in Use: واژه در بافت، تمرین و کلید"
+                            accessibilityLabel="باز کردن واژگان در عمل انگلیسی"
+                            onPress={() => open('/vocabulary-in-use')}
+                          />
               <HomeQuickAction icon={Flame} iconColor="#D97706" backgroundColor="#FEF3C7" title="آزمون و مسیر تکمیلی" description="مرور کامل هر سطح، آزمون و تمرین روزانه" onPress={() => open('/learn/en/studio')} />
               <HomeQuickAction icon={RefreshCw} iconColor={HomeColors.sage} backgroundColor={HomeColors.sageSoft} title="مرور جمله‌ها" description="کارت‌های زمان‌بندی‌شدهٔ تو" onPress={() => open('/review')} />
               <HomeQuickAction
