@@ -1,5 +1,8 @@
 # Milo APKs — build #6 (versionCode 249 / 1.0.249) ✅
 
+> ⚠️ این بیلد با **[build #7 (versionCode 250)](APK-LINKS-7.md)** جایگزین شده است؛ نسخهٔ جدید
+> مشکل تأخیرِ باز شدن کارت‌ها را رفع می‌کند.
+
 Release page: https://github.com/milanorezaee2/Applang/releases/tag/milo-requested-6
 
 این بیلد از شاخۀ `arena/f544a973-applang` مخزن `milanorezaee2/Applang` با workflow_dispatch
