@@ -75,7 +75,7 @@ function labCardOf(file, home) {
   for (const match of grid.matchAll(/<HomeQuickAction\b[\s\S]*?\/>/g)) {
     const chunk = match[0];
     if (!/title="جمله‌سازی"/.test(chunk)) continue;
-    const literal = /router\.push\('([^']+)'/.exec(chunk)?.[1];
+    const literal = /(?:router\.push|open)\('([^']+)'/.exec(chunk)?.[1];
     const templated = /open\(`\$\{course\.home\}([^`]*)`\)/.exec(chunk)?.[1];
     const route = literal ?? (templated !== undefined ? `${home}${templated}` : null);
     found.push({ route, chunk });

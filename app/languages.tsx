@@ -177,7 +177,7 @@ export default function LanguagesHome() {
   const openSupport = () => {
     if (!registered || openingSupport) return;
     setOpeningSupport(true);
-    open('/feedback');
+    router.push('/feedback' as never);
     setOpeningSupport(false);
   };
 
@@ -266,7 +266,7 @@ export default function LanguagesHome() {
                 accessibilityRole="button"
                 accessibilityLabel={registered ? 'پروفایل و تنظیمات (ثبت‌نام شده)' : 'پروفایل و تنظیمات'}
                 style={({ pressed }) => [styles.headerButton, styles.profileButton, registered && styles.profileButtonRegistered, pressed && styles.pressed]}
-                onPress={() => open('/profile')}
+                onPress={() => router.push('/profile' as never)}
               >
                 <ProfileIcon size={26} registered={registered} />
               </Pressable>
@@ -392,7 +392,7 @@ export default function LanguagesHome() {
             accessibilityRole="button"
             accessibilityLabel="راهنمای استفاده از اپ"
             accessibilityHint="شروع سریع و آموزش امکانات؛ بدون نیاز به ورود"
-            onPress={() => open('/help')}
+            onPress={() => router.push('/help' as never)}
             style={({ pressed }) => [styles.guideLink, pressed && styles.pressed]}
           >
             <CircleHelp size={18} color={palette.forest} strokeWidth={1.9} />

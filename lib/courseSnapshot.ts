@@ -136,6 +136,7 @@ function progressStamp(progress: CourseProgress): string {
 }
 
 export async function loadCourseSnapshot(id: LanguageId): Promise<CourseSnapshot> {
+  if (MANAGEMENT_BUILD || !isLanguageEnabled(id)) throw new Error('Course is not included in this distribution');
   bindSnapshotInvalidation();
   const source = await sourceForCached(id);
   const stamp = progressStamp(await source.read());
