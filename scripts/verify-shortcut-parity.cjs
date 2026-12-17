@@ -5,7 +5,9 @@ const esbuild = require('esbuild');
 
 /**
  * «میان‌برهای تو» must offer eleven useful cards in every shipped language, and each
- * language-specific card must open a real route or content from that course.
+ * language-specific card must open a real route or content from that course. The one
+ * authorised exception: the Russian home offers ten, its «روسی در سفر» quick-action card
+ * having been removed on the user's explicit request (the travel page itself stays).
  *
  * Two halves:
  *  1. structural — every home screen declares the six cards, and every route they
@@ -129,7 +131,9 @@ function routeExists(route) {
   // ---------- 1. structural parity --------------------------------------
   for (const home of HOMES) {
     const cards = cardsOf(home.file, home.home);
-    ok(cards.renderedCount === 11, `${home.id}: exactly eleven quick-action cards (found ${cards.renderedCount})`);
+    const expectedCards = home.id === 'ru' ? 10 : 11;
+    ok(cards.renderedCount === expectedCards, `${home.id}: exactly ${expectedCards} quick-action cards (found ${cards.renderedCount})`);
+    if (home.id === 'ru') ok(!cards.some(card => /\/learn\/ru\/travel$/.test(card.route)), 'ru: the «روسی در سفر» shortcut card is gone — removed on request, travel content untouched');
     for (const card of cards) ok(routeExists(card.route), `${home.id}: quick action opens a real route (${card.route})`);
     for (const card of CARDS) {
       const found = cards.filter(item => card.match(item.route));
