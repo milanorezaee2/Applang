@@ -1,5 +1,6 @@
 # Milo APKs — build #8 (versionCode 251 / 1.0.251) ✅
 
+**Superseded — see `APK-LINKS-9.md` (build #9 = versionCode 252, Q&A freeze fixed).**
 Release page: https://github.com/milanorezaee2/Applang/releases/tag/milo-requested-10
 
 این بیلد از شاخۀ `arena/f544a973-applang` مخزن `milanorezaee2/Applang` با workflow_dispatch
