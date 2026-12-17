@@ -147,7 +147,7 @@ concurrency:
 
 jobs:
   release-number:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     permissions:
       contents: write
       actions: read
@@ -166,8 +166,14 @@ jobs:
           TAG_PREFIX: milo-requested-
         run: |
           set -euo pipefail
+          echo "== diagnostics =="
+          bash --version | head -1 || true
+          command -v bash gh jq sed || true
+          gh --version | head -1 || true
+          jq --version || true
+          echo "== end diagnostics =="
           refs=$(gh api "repos/$GITHUB_REPOSITORY/git/matching-refs/tags/$TAG_PREFIX")
-          releases=$(gh api --paginate --slurp "repos/$GITHUB_REPOSITORY/releases?per_page=100")
+          releases=$(gh api --paginate "repos/$GITHUB_REPOSITORY/releases?per_page=100" | jq -s 'add // []')
           if [[ -n "$RETRY_ID" ]]; then
             [[ "$RETRY_ID" =~ ^[1-9][0-9]*$ ]]
             info=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RETRY_ID")
@@ -175,11 +181,18 @@ jobs:
             (( sequence > 0 && sequence < GITHUB_RUN_NUMBER ))
           else
             sequence=$GITHUB_RUN_NUMBER
-            max_tag=$(jq -n --argjson refs "$refs" --argjson releases "$releases" --arg prefix "$TAG_PREFIX" '
-              [
-                ($refs[]?.ref // empty | capture("^refs/tags/" + $prefix + "(?<n>[0-9]+)$").n | tonumber),
-                ($releases[][]?.tag_name // empty | capture("^" + $prefix + "(?<n>[0-9]+)$").n | tonumber)
-              ] | max // 0')
+          # Pass the JSON payloads through files, never through argv: the releases
+          # list has grown past Linux's per-argument limit (E2BIG -> exit 126
+          # "Argument list too long"), which made this step fail before any query ran.
+          refs_file=$(mktemp)
+          releases_file=$(mktemp)
+          printf '%s' "$refs" > "$refs_file"
+          printf '%s' "$releases" > "$releases_file"
+          max_tag=$(jq -n --slurpfile refs "$refs_file" --slurpfile releases "$releases_file" --arg prefix "$TAG_PREFIX" '
+            [
+              ($refs[0][]?.ref // empty | capture("^refs/tags/" + $prefix + "(?<n>[0-9]+)$").n | tonumber),
+              ($releases[0][]?.tag_name // empty | capture("^" + $prefix + "(?<n>[0-9]+)$").n | tonumber)
+            ] | max // 0')
             if (( sequence <= max_tag )); then sequence=$((max_tag + 1)); fi
           fi
           jq -e --argjson n "$sequence" 'all(.[] | .ref | capture("^refs/tags/milo-requested-(?<n>[0-9]+)$").n | tonumber; . < $n)' <<< "$refs" >/dev/null
@@ -187,7 +200,7 @@ jobs:
           # one number pool shared by the release workflows, starting at 248 and
           # never below max(published versionCode) + 1, so in-place upgrades from
           # builds with higher installed codes (e.g. 247) keep working.
-          max_published=$(jq '[.[][] | select(.draft | not) | (.body // "") | scan("versionCode: ([0-9]+)") | .[0] | tonumber] | max // 0' <<< "$releases")
+          max_published=$(jq '[.[] | select(.draft | not) | (.body // "") | scan("versionCode: ([0-9]+)") | .[0] | tonumber] | max // 0' <<< "$releases")
           [[ "$max_published" =~ ^[0-9]+$ ]] || max_published=0
           version_code=$((max_published + 1))
           if (( version_code < 248 )); then version_code=248; fi
@@ -215,7 +228,7 @@ jobs:
   # ------------------------------------------------------------------ admin
   admin:
     needs: release-number
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 90
     env:
       CI: '1'
@@ -417,7 +430,7 @@ jobs:
     # Branch pushes (where workflow_dispatch is unavailable) build all three
     # requested flavours; manual runs still opt in explicitly.
     if: ${{ github.event_name == 'push' || inputs.learner_login }}
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 90
     env:
       CI: '1'
@@ -449,7 +462,7 @@ jobs:
   learner-login-two:
     needs: release-number
     if: ${{ github.event_name == 'push' || inputs.learner_login }}
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 90
     env:
       CI: '1'
@@ -481,7 +494,7 @@ jobs:
   # ----------------------------------------------- learner WITHOUT login
   learner-nologin:
     needs: release-number
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 90
     env:
       CI: '1'
@@ -513,7 +526,7 @@ jobs:
   # ------------------------------------ six-language learner WITHOUT login
   learner-five-nologin:
     needs: release-number
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 90
     env:
       CI: '1'
@@ -544,7 +557,7 @@ jobs:
 
   learner-english-nologin:
     needs: release-number
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 90
     env:
       CI: '1'
@@ -577,7 +590,7 @@ jobs:
   # --------------------------------------------------- admin panel (web)
   admin-web:
     needs: release-number
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 40
     env:
       CI: '1'
@@ -610,7 +623,7 @@ jobs:
   verify-upgrades:
     needs: [release-number, admin, learner-login, learner-login-two, learner-nologin, learner-five-nologin, learner-english-nologin]
     if: ${{ always() && needs.admin.result == 'success' && needs.learner-nologin.result == 'success' && needs.learner-five-nologin.result == 'success' && needs.learner-english-nologin.result == 'success' && (needs.learner-login.result == 'success' || needs.learner-login.result == 'skipped') && (needs.learner-login-two.result == 'success' || needs.learner-login-two.result == 'skipped') }}
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 35
     permissions:
       contents: write
@@ -674,7 +687,7 @@ jobs:
   publish:
     needs: [release-number, admin, admin-web, learner-login, learner-login-two, learner-nologin, learner-five-nologin, learner-english-nologin, verify-upgrades]
     if: ${{ (github.event_name == 'push' || inputs.publish_release) && always() && needs.verify-upgrades.result == 'success' && needs.admin-web.result == 'success' }}
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
     env:
       RELEASE_SEQUENCE: ${{ needs.release-number.outputs.sequence }}
