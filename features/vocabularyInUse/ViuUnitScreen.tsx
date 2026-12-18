@@ -7,18 +7,26 @@ import { findViuUnit } from '@/lib/vocabularyInUse';
 import { buildUnitPractice } from '@/lib/vocabularyInUse/practice';
 import { autoRead } from '@/lib/autoRead';
 import { playStarterSpeech, warmStarterSpeech } from '@/lib/starterSpeech';
+import { speakPersian } from '@/lib/persianSpeech';
 import { narrationRate } from '@/lib/narration';
 
 type Tab = 'words' | 'practice' | 'key';
+type Speed = 'slow' | 'normal' | 'fast';
 
 const NARRATOR_LOCALE = 'en-US';
+const SPEED_FACTOR: Record<Speed, number> = { slow: 0.75, normal: 1, fast: 1.3 };
+const SPEED_LABELS: ReadonlyArray<readonly [Speed, string]> = [
+  ['slow', 'آهسته'],
+  ['normal', 'معمولی'],
+  ['fast', 'سریع'],
+];
 
-function speakText(text: string, pace: 'word' | 'sentence'): Promise<void> {
+function speakText(text: string, pace: 'word' | 'sentence', factor = 1): Promise<void> {
   return new Promise<void>((resolve) => {
     playStarterSpeech(
       NARRATOR_LOCALE,
       text,
-      narrationRate('en', pace),
+      narrationRate('en', pace) * factor,
       () => resolve(),
       () => resolve(),
       () => resolve(),
@@ -43,10 +51,17 @@ export default function ViuUnitScreen() {
   );
   const [active, setActive] = useState<number | null>(null);
   const [narrating, setNarrating] = useState(false);
+  const [speed, setSpeed] = useState<Speed>('normal');
+  const speedRef = useRef<Speed>('normal');
   const cancelRef = useRef<null | (() => void)>(null);
+  const practiceCancelRef = useRef<null | (() => void)>(null);
   const scrollRef = useRef<ScrollView>(null);
   const offsetsRef = useRef<number[]>([]);
   const startedRef = useRef(false);
+
+  useEffect(() => {
+    speedRef.current = speed;
+  }, [speed]);
 
   function narrateFrom(start: number) {
     cancelRef.current?.();
@@ -58,9 +73,9 @@ export default function ViuUnitScreen() {
       words.length - start,
       async (i) => {
         const word = words[start + i];
-        await speakText(word.en, 'word');
+        await speakText(word.en, 'word', SPEED_FACTOR[speedRef.current]);
         await wait(350);
-        await speakText(word.example, 'sentence');
+        await speakText(word.example, 'sentence', SPEED_FACTOR[speedRef.current]);
         if (start + i === words.length - 1) setNarrating(false);
       },
       (i) => {
@@ -99,6 +114,25 @@ export default function ViuUnitScreen() {
       cancelRef.current = null;
     };
   }, [tab, found]);
+  useEffect(() => {
+    const q = questions[step];
+    if (tab !== 'practice' || picked !== null || !q) return undefined;
+    const parts: Array<() => void | Promise<void>> = [];
+    if (q.spokenFa) {
+      parts.push(() => speakPersian(q.spokenFa as string, 0.92 * SPEED_FACTOR[speedRef.current]));
+    }
+    if (q.spokenEn) {
+      parts.push(() => speakText(q.spokenEn as string, 'sentence', SPEED_FACTOR[speedRef.current]));
+    }
+    if (parts.length === 0) return undefined;
+    const cancel = autoRead(parts.length, (i) => parts[i](), undefined, 450);
+    practiceCancelRef.current = cancel;
+    return () => {
+      cancel();
+      practiceCancelRef.current = null;
+    };
+  }, [tab, step, picked, questions, round]);
+
   if (!found) {
     return (
       <View style={styles.page}>
@@ -166,6 +200,22 @@ export default function ViuUnitScreen() {
                   : 'با ورود به واحد، واژه‌ها و جمله‌ها خودکار خوانده می‌شوند'}
               </Text>
             </View>
+            <View style={styles.speedRow}>
+              <Text style={styles.speedTitle}>سرعتِ پخش</Text>
+              {SPEED_LABELS.map(([id, label]) => (
+                <Pressable
+                  key={id}
+                  accessibilityRole="button"
+                  accessibilityState={{ selected: speed === id }}
+                  onPress={() => setSpeed(id)}
+                  style={[styles.speedChip, speed === id && styles.speedChipActive]}
+                >
+                  <Text style={[styles.speedChipText, speed === id && styles.speedChipTextActive]}>
+                    {label}
+                  </Text>
+                </Pressable>
+              ))}
+            </View>
             {unit.words.map((word, index) => (
               <Pressable
                 key={word.en}
@@ -186,7 +236,24 @@ export default function ViuUnitScreen() {
           </>
         )}
         {tab === 'practice' && !finished && question && (
-          <View style={styles.questionCard}>
+          <>
+            <View style={styles.speedRow}>
+              <Text style={styles.speedTitle}>سرعتِ پخش</Text>
+              {SPEED_LABELS.map(([id, label]) => (
+                <Pressable
+                  key={id}
+                  accessibilityRole="button"
+                  accessibilityState={{ selected: speed === id }}
+                  onPress={() => setSpeed(id)}
+                  style={[styles.speedChip, speed === id && styles.speedChipActive]}
+                >
+                  <Text style={[styles.speedChipText, speed === id && styles.speedChipTextActive]}>
+                    {label}
+                  </Text>
+                </Pressable>
+              ))}
+            </View>
+            <View style={styles.questionCard}>
             <Text style={styles.questionCount}>
               پرسش {step + 1} از {questions.length}
             </Text>
@@ -246,7 +313,8 @@ export default function ViuUnitScreen() {
                 <Text style={styles.nextText}>{step + 1 === questions.length ? 'پایان' : 'پرسش بعدی'}</Text>
               </Pressable>
             )}
-          </View>
+            </View>
+          </>
         )}
         {tab === 'practice' && finished && (
           <View style={styles.doneCard}>
@@ -350,6 +418,24 @@ const styles = StyleSheet.create({
     gap: 6,
   },
   wordCardActive: { borderColor: HomeColors.accent, borderWidth: 2 },
+  speedRow: {
+    flexDirection: 'row-reverse',
+    alignItems: 'center',
+    gap: 6,
+    flexWrap: 'wrap',
+  },
+  speedTitle: { color: '#64748B', fontSize: 11, fontWeight: '700' },
+  speedChip: {
+    paddingVertical: 5,
+    paddingHorizontal: 10,
+    borderRadius: 10,
+    backgroundColor: '#F1F5F9',
+    borderWidth: 1,
+    borderColor: '#E2E8F0',
+  },
+  speedChipActive: { backgroundColor: HomeColors.accent, borderColor: HomeColors.accent },
+  speedChipText: { color: '#475569', fontSize: 11, fontWeight: '700' },
+  speedChipTextActive: { color: '#FFFFFF' },
   wordEn: {
     fontSize: 18,
     fontWeight: '800',

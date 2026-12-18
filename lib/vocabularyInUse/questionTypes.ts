@@ -6,4 +6,6 @@ export type ViuQuestion = {
   options: string[];
   correctIndex: number;
   answer: string;
+  spokenFa?: string;
+  spokenEn?: string;
 };

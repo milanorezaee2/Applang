@@ -63,6 +63,8 @@ export function buildUnitPractice(unit: ViuUnit, questionCount = 6): ViuQuestion
       options,
       correctIndex: options.indexOf(word.fa),
       answer: word.fa,
+      spokenFa: 'معنیِ این واژه چیست؟',
+      spokenEn: word.en,
     });
   }
   const reverseWords = shuffled(
@@ -82,6 +84,7 @@ export function buildUnitPractice(unit: ViuUnit, questionCount = 6): ViuQuestion
       options,
       correctIndex: options.indexOf(word.en),
       answer: word.en,
+      spokenFa: `کدام واژه یعنی «${word.fa}»؟`,
     });
   }
   const blankCandidates = shuffled(words, random);
@@ -101,6 +104,8 @@ export function buildUnitPractice(unit: ViuUnit, questionCount = 6): ViuQuestion
       options,
       correctIndex: options.indexOf(word.en),
       answer: word.en,
+      spokenFa: word.exampleFa,
+      spokenEn: masked.replace('___', ', '),
     });
   }
   return questions.slice(0, questionCount);

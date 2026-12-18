@@ -103,6 +103,8 @@ ok(unitScreen.includes('buildUnitPractice'), 'the practice tab runs the generate
 ok(unitScreen.includes('autoRead') && unitScreen.includes('playStarterSpeech'), 'the unit screen narrates through the shared auto-read engine');
 ok(unitScreen.includes('speakText(word.en') && unitScreen.includes('speakText(word.example'), 'the narrator reads each word and then its example sentence');
 ok(unitScreen.includes('پخش خودکار'), 'the auto-narration control is labelled «پخش خودکار»');
+ok(unitScreen.includes('speakPersian') && unitScreen.includes('q.spokenFa') && unitScreen.includes('q.spokenEn'), 'the practice tab reads each question aloud (Persian prompt, then the English part)');
+ok(unitScreen.includes('SPEED_FACTOR') && unitScreen.includes('سرعتِ پخش'), 'playback speed is adjustable (slow / normal / fast)');
 const levelScreen = fs.readFileSync('features/vocabularyInUse/ViuLevelScreen.tsx', 'utf8');
 ok(levelScreen.includes('به‌زودی') || fs.readFileSync('lib/vocabularyInUse/index.ts', 'utf8').includes('ready: false'), 'unready levels are announced honestly');
 
