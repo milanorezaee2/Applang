@@ -100,6 +100,9 @@ ok(home.includes('واژگان در عمل'), 'the card is labelled «واژگا
 const unitScreen = fs.readFileSync('features/vocabularyInUse/ViuUnitScreen.tsx', 'utf8');
 for (const label of ['واژه‌ها', 'تمرین', 'کلید']) ok(unitScreen.includes(label), `unit screen has the «${label}» tab like the book's pages`);
 ok(unitScreen.includes('buildUnitPractice'), 'the practice tab runs the generated questions');
+ok(unitScreen.includes('autoRead') && unitScreen.includes('playStarterSpeech'), 'the unit screen narrates through the shared auto-read engine');
+ok(unitScreen.includes('speakText(word.en') && unitScreen.includes('speakText(word.example'), 'the narrator reads each word and then its example sentence');
+ok(unitScreen.includes('پخش خودکار'), 'the auto-narration control is labelled «پخش خودکار»');
 const levelScreen = fs.readFileSync('features/vocabularyInUse/ViuLevelScreen.tsx', 'utf8');
 ok(levelScreen.includes('به‌زودی') || fs.readFileSync('lib/vocabularyInUse/index.ts', 'utf8').includes('ready: false'), 'unready levels are announced honestly');
 

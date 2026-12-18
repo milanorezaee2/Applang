@@ -1,12 +1,32 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { useLocalSearchParams, useRouter } from 'expo-router';
-import { CheckCircle2, ChevronLeft, RotateCcw, XCircle } from 'lucide-react-native';
+import { CheckCircle2, ChevronLeft, Pause, Play, RotateCcw, XCircle } from 'lucide-react-native';
 import { LearningHomeColors as HomeColors } from '@/components/LearningHomeStyles';
 import { findViuUnit } from '@/lib/vocabularyInUse';
 import { buildUnitPractice } from '@/lib/vocabularyInUse/practice';
+import { autoRead } from '@/lib/autoRead';
+import { playStarterSpeech, warmStarterSpeech } from '@/lib/starterSpeech';
+import { narrationRate } from '@/lib/narration';
 
 type Tab = 'words' | 'practice' | 'key';
+
+const NARRATOR_LOCALE = 'en-US';
+
+function speakText(text: string, pace: 'word' | 'sentence'): Promise<void> {
+  return new Promise<void>((resolve) => {
+    playStarterSpeech(
+      NARRATOR_LOCALE,
+      text,
+      narrationRate('en', pace),
+      () => resolve(),
+      () => resolve(),
+      () => resolve(),
+    );
+  });
+}
+
+const wait = (ms: number) => new Promise<void>((resolve) => setTimeout(resolve, ms));
 
 export default function ViuUnitScreen() {
   const router = useRouter();
@@ -21,6 +41,64 @@ export default function ViuUnitScreen() {
     () => (found ? buildUnitPractice(found.unit) : []),
     [found, round],
   );
+  const [active, setActive] = useState<number | null>(null);
+  const [narrating, setNarrating] = useState(false);
+  const cancelRef = useRef<null | (() => void)>(null);
+  const scrollRef = useRef<ScrollView>(null);
+  const offsetsRef = useRef<number[]>([]);
+  const startedRef = useRef(false);
+
+  function narrateFrom(start: number) {
+    cancelRef.current?.();
+    cancelRef.current = null;
+    const words = found?.unit.words ?? [];
+    if (start >= words.length) return;
+    setNarrating(true);
+    const cancel = autoRead(
+      words.length - start,
+      async (i) => {
+        const word = words[start + i];
+        await speakText(word.en, 'word');
+        await wait(350);
+        await speakText(word.example, 'sentence');
+        if (start + i === words.length - 1) setNarrating(false);
+      },
+      (i) => {
+        const index = start + i;
+        setActive(index);
+        const y = offsetsRef.current[index];
+        if (typeof y === 'number') {
+          scrollRef.current?.scrollTo({ y: Math.max(0, y - 12), animated: true });
+        }
+      },
+      850,
+      () => {
+        setNarrating(false);
+        setActive(null);
+      },
+    );
+    cancelRef.current = () => {
+      setNarrating(false);
+      cancel();
+    };
+  }
+
+  useEffect(() => {
+    if (tab !== 'words') {
+      cancelRef.current?.();
+      cancelRef.current = null;
+      return undefined;
+    }
+    warmStarterSpeech(NARRATOR_LOCALE);
+    if (!startedRef.current && found) {
+      startedRef.current = true;
+      narrateFrom(0);
+    }
+    return () => {
+      cancelRef.current?.();
+      cancelRef.current = null;
+    };
+  }, [tab, found]);
   if (!found) {
     return (
       <View style={styles.page}>
@@ -70,15 +148,43 @@ export default function ViuUnitScreen() {
         ))}
       </View>
       <ScrollView contentContainerStyle={styles.body}>
-        {tab === 'words' &&
-          unit.words.map((word) => (
-            <View key={word.en} style={styles.wordCard}>
-              <Text style={styles.wordEn}>{word.en}</Text>
-              <Text style={styles.wordFa}>{word.fa}</Text>
-              <Text style={styles.wordExample}>{word.example}</Text>
-              <Text style={styles.wordExampleFa}>{word.exampleFa}</Text>
+        {tab === 'words' && (
+          <>
+            <View style={styles.narratorBar}>
+              <Pressable
+                accessibilityRole="button"
+                accessibilityLabel={narrating ? 'توقف نریتور' : 'پخش خودکار نریتور'}
+                onPress={() => (narrating ? cancelRef.current?.() : narrateFrom(0))}
+                style={styles.narratorButton}
+              >
+                {narrating ? <Pause size={16} color="#FFFFFF" /> : <Play size={16} color="#FFFFFF" />}
+                <Text style={styles.narratorButtonText}>{narrating ? 'توقف' : 'پخش خودکار'}</Text>
+              </Pressable>
+              <Text style={styles.narratorStatus}>
+                {narrating
+                  ? 'نریتور هر واژه و سپس جمله‌اش را می‌خواند…'
+                  : 'با ورود به واحد، واژه‌ها و جمله‌ها خودکار خوانده می‌شوند'}
+              </Text>
             </View>
-          ))}
+            {unit.words.map((word, index) => (
+              <Pressable
+                key={word.en}
+                accessibilityRole="button"
+                accessibilityLabel={`شنیدن ${word.en}`}
+                onPress={() => narrateFrom(index)}
+                onLayout={(event) => {
+                  offsetsRef.current[index] = event.nativeEvent.layout.y;
+                }}
+                style={[styles.wordCard, active === index && styles.wordCardActive]}
+              >
+                <Text style={styles.wordEn}>{word.en}</Text>
+                <Text style={styles.wordFa}>{word.fa}</Text>
+                <Text style={styles.wordExample}>{word.example}</Text>
+                <Text style={styles.wordExampleFa}>{word.exampleFa}</Text>
+              </Pressable>
+            ))}
+          </>
+        )}
         {tab === 'practice' && !finished && question && (
           <View style={styles.questionCard}>
             <Text style={styles.questionCount}>
@@ -207,6 +313,34 @@ const styles = StyleSheet.create({
   tabText: { color: '#475569', fontWeight: '700', fontSize: 13 },
   tabTextActive: { color: '#FFFFFF' },
   body: { padding: 16, gap: 10 },
+  narratorBar: {
+    flexDirection: 'row-reverse',
+    alignItems: 'center',
+    gap: 10,
+    backgroundColor: '#EEF2FF',
+    borderRadius: 16,
+    padding: 12,
+    borderWidth: 1,
+    borderColor: '#C7D2FE',
+  },
+  narratorButton: {
+    flexDirection: 'row-reverse',
+    alignItems: 'center',
+    gap: 6,
+    backgroundColor: HomeColors.accent,
+    borderRadius: 12,
+    paddingVertical: 8,
+    paddingHorizontal: 12,
+  },
+  narratorButtonText: { color: '#FFFFFF', fontWeight: '800', fontSize: 12 },
+  narratorStatus: {
+    flex: 1,
+    color: '#3730A3',
+    fontSize: 11,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+    lineHeight: 18,
+  },
   wordCard: {
     backgroundColor: '#FFFFFF',
     borderRadius: 16,
@@ -215,6 +349,7 @@ const styles = StyleSheet.create({
     borderColor: '#E5E7EB',
     gap: 6,
   },
+  wordCardActive: { borderColor: HomeColors.accent, borderWidth: 2 },
   wordEn: {
     fontSize: 18,
     fontWeight: '800',
