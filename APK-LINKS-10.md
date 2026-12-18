@@ -1,5 +1,6 @@
 # APK links — Build #10 (build #10 = «واژگان در عمل» — English Vocabulary in Use)
 
+**Superseded — see `APK-LINKS-11.md` (build #11 = versionCode 254, «واژگان در عمل» from Pre-A1 + narrator + speed).**
 **Superseded — see `APK-LINKS-11.md`.**
 
 - Release: https://github.com/milanorezaee2/Applang/releases/tag/milo-requested-13
