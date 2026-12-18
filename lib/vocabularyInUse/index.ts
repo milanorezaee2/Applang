@@ -3,6 +3,9 @@
 // structure and receive their unit content next.
 
 import type { ViuLevel, ViuLevelId, ViuSection, ViuUnit } from './types';
+import { PRE_A1_SECTIONS } from './starterUnits';
+import { A1_SECTIONS } from './beginnerUnits';
+import { A1_PLUS_SECTIONS } from './beginnerPlusUnits';
 import { ELEMENTARY_SECTIONS_A } from './elementaryUnitsA';
 import { ELEMENTARY_SECTIONS_B } from './elementaryUnitsB';
 import { ELEMENTARY_SECTIONS_C } from './elementaryUnitsC';
@@ -16,6 +19,33 @@ export const ELEMENTARY_SECTIONS: ViuSection[] = [
 const outline = (id: string, title: string): ViuSection => ({ id, title, units: [] });
 
 export const VOCABULARY_LEVELS: ViuLevel[] = [
+  {
+    id: 'pre-a1',
+    cefr: 'Pre-A1',
+    title: 'مقدماتی',
+    titleEn: 'Starter',
+    description: '۲۴ واحدِ نخستین واژه‌ها — شروع از صفر، با همان قالبِ واژه در بافت + تمرین + کلید',
+    ready: true,
+    sections: PRE_A1_SECTIONS,
+  },
+  {
+    id: 'a1',
+    cefr: 'A1',
+    title: 'مبتدی',
+    titleEn: 'Beginner',
+    description: '۲۸ واحد واژه‌های ضروریِ روزمره برای زبان‌آموزِ مبتدی — همان قالب',
+    ready: true,
+    sections: A1_SECTIONS,
+  },
+  {
+    id: 'a1-plus',
+    cefr: 'A1+',
+    title: 'مبتدی پیشرفته',
+    titleEn: 'Beginner Plus',
+    description: '۳۲ واحد برای گامِ بعدِ مبتدی: توصیف دقیق‌تر، فعل‌های عبارتی و ساخت‌واژه',
+    ready: true,
+    sections: A1_PLUS_SECTIONS,
+  },
   {
     id: 'elementary',
     cefr: 'A2',

@@ -32,9 +32,9 @@ const api = mod.exports;
 const { buildUnitPractice } = practiceMod.exports;
 
 // ---------- 1. level registry ----------
-ok(api.VOCABULARY_LEVELS.length === 4, 'four levels like the book (A2, B1, B2, C1-C2)');
+ok(api.VOCABULARY_LEVELS.length === 7, "seven levels: starter Pre-A1/A1/A1+ above the book's four (A2, B1, B2, C1-C2)");
 const ids = api.VOCABULARY_LEVELS.map((level) => level.id);
-assert.deepEqual(ids, ['elementary', 'pre-intermediate', 'upper-intermediate', 'advanced']);
+assert.deepEqual(ids, ['pre-a1', 'a1', 'a1-plus', 'elementary', 'pre-intermediate', 'upper-intermediate', 'advanced']);
 checks += 1;
 const elementary = api.findViuLevel('elementary');
 ok(!!elementary && elementary.ready, 'Elementary is marked ready');
@@ -43,40 +43,46 @@ for (const level of api.VOCABULARY_LEVELS) {
   ok(level.cefr.length > 0 && level.title.length > 0, `${level.id}: labelled`);
   for (const section of level.sections) ok(section.title.length > 0, `${level.id}/${section.id}: section titled`);
 }
-ok(api.VOCABULARY_LEVELS.filter((level) => !level.ready).length === 3, 'the three higher levels are honestly marked «به‌زودی»');
+ok(api.VOCABULARY_LEVELS.filter((level) => !level.ready).length === 3, 'the three higher book levels are honestly marked «به‌زودی»');
+ok(api.VOCABULARY_LEVELS.filter((level) => level.ready).length === 4, 'four levels ship with content: Pre-A1, A1, A1+, A2');
 
-// ---------- 2. Elementary content ----------
-const units = api.unitsOfLevel(elementary);
-ok(units.length === 60, `Elementary has 60 units (found ${units.length})`);
-const numbers = units.map((unit) => unit.number);
-assert.deepEqual([...numbers].sort((a, b) => a - b), Array.from({ length: 60 }, (_, i) => i + 1));
-checks += 1;
-ok(new Set(units.map((unit) => unit.id)).size === 60, 'unit ids are unique');
-for (const unit of units) {
-  ok(unit.title.length > 0 && unit.titleEn.length > 0, `${unit.id}: titled`);
-  ok(unit.words.length >= 6, `${unit.id}: at least six words (found ${unit.words.length})`);
-  const headwords = new Set();
-  for (const word of unit.words) {
-    ok(word.en.length > 0 && word.fa.length > 0, `${unit.id}: word and meaning filled`);
-    ok(word.example.length > 0 && word.exampleFa.length > 0, `${unit.id}/${word.en}: example and translation filled`);
-    ok(word.example.toLowerCase().includes(word.en.toLowerCase()), `${unit.id}/${word.en}: the example shows the word in context`);
-    ok(!headwords.has(word.en.toLowerCase()), `${unit.id}: no duplicate headword ${word.en}`);
-    headwords.add(word.en.toLowerCase());
+// ---------- 2. ready level content ----------
+const expectedUnits = { 'pre-a1': 24, a1: 28, 'a1-plus': 32, elementary: 60 };
+for (const level of api.VOCABULARY_LEVELS.filter((item) => item.ready)) {
+  const units = api.unitsOfLevel(level);
+  ok(units.length === expectedUnits[level.id], `${level.id}: has ${expectedUnits[level.id]} units (found ${units.length})`);
+  const numbers = units.map((unit) => unit.number);
+  assert.deepEqual([...numbers].sort((a, b) => a - b), Array.from({ length: units.length }, (_, i) => i + 1));
+  checks += 1;
+  ok(new Set(units.map((unit) => unit.id)).size === units.length, `${level.id}: unit ids are unique`);
+  for (const unit of units) {
+    ok(unit.title.length > 0 && unit.titleEn.length > 0, `${unit.id}: titled`);
+    ok(unit.words.length >= 6, `${unit.id}: at least six words (found ${unit.words.length})`);
+    const headwords = new Set();
+    for (const word of unit.words) {
+      ok(word.en.length > 0 && word.fa.length > 0, `${unit.id}: word and meaning filled`);
+      ok(word.example.length > 0 && word.exampleFa.length > 0, `${unit.id}/${word.en}: example and translation filled`);
+      ok(word.example.toLowerCase().includes(word.en.toLowerCase()), `${unit.id}/${word.en}: the example shows the word in context`);
+      ok(!headwords.has(word.en.toLowerCase()), `${unit.id}: no duplicate headword ${word.en}`);
+      headwords.add(word.en.toLowerCase());
+    }
   }
 }
 
 // ---------- 3. generated practice ----------
-for (const unit of units) {
-  const questions = buildUnitPractice(unit);
-  ok(questions.length >= 5, `${unit.id}: practice builds at least five questions (${questions.length})`);
-  ok(new Set(questions.map((question) => question.id)).size === questions.length, `${unit.id}: question ids unique`);
-  for (const question of questions) {
-    ok(question.options.length >= 3 && question.options.length <= 4, `${unit.id}: question has 3-4 options`);
-    ok(new Set(question.options).size === question.options.length, `${unit.id}: options distinct`);
-    ok(question.correctIndex >= 0 && question.correctIndex < question.options.length, `${unit.id}: valid correct index`);
-    ok(question.answer === question.options[question.correctIndex], `${unit.id}: key agrees with the study page`);
-    if (question.kind === 'meaning') ok(unit.words.some((word) => word.fa === question.answer), `${unit.id}: meaning answer comes from the unit`);
-    if (question.kind === 'word' || question.kind === 'blank') ok(unit.words.some((word) => word.en === question.answer), `${unit.id}: word answer comes from the unit`);
+for (const level of api.VOCABULARY_LEVELS.filter((item) => item.ready)) {
+  for (const unit of api.unitsOfLevel(level)) {
+    const questions = buildUnitPractice(unit);
+    ok(questions.length >= 5, `${unit.id}: practice builds at least five questions (${questions.length})`);
+    ok(new Set(questions.map((question) => question.id)).size === questions.length, `${unit.id}: question ids unique`);
+    for (const question of questions) {
+      ok(question.options.length >= 3 && question.options.length <= 4, `${unit.id}: question has 3-4 options`);
+      ok(new Set(question.options).size === question.options.length, `${unit.id}: options distinct`);
+      ok(question.correctIndex >= 0 && question.correctIndex < question.options.length, `${unit.id}: valid correct index`);
+      ok(question.answer === question.options[question.correctIndex], `${unit.id}: key agrees with the study page`);
+      if (question.kind === 'meaning') ok(unit.words.some((word) => word.fa === question.answer), `${unit.id}: meaning answer comes from the unit`);
+      if (question.kind === 'word' || question.kind === 'blank') ok(unit.words.some((word) => word.en === question.answer), `${unit.id}: word answer comes from the unit`);
+    }
   }
 }
 
@@ -97,4 +103,5 @@ ok(unitScreen.includes('buildUnitPractice'), 'the practice tab runs the generate
 const levelScreen = fs.readFileSync('features/vocabularyInUse/ViuLevelScreen.tsx', 'utf8');
 ok(levelScreen.includes('به‌زودی') || fs.readFileSync('lib/vocabularyInUse/index.ts', 'utf8').includes('ready: false'), 'unready levels are announced honestly');
 
-console.log(`Vocabulary in Use PASS: ${checks} checks — 4 levels, 60 Elementary units (${units.reduce((sum, unit) => sum + unit.words.length, 0)} words), generated practice agrees with the key, app wiring complete.`);
+const readyWords = api.VOCABULARY_LEVELS.filter((level) => level.ready).reduce((sum, level) => sum + api.unitsOfLevel(level).reduce((inner, unit) => inner + unit.words.length, 0), 0);
+console.log(`Vocabulary in Use PASS: ${checks} checks — 7 levels (Pre-A1/A1/A1+ complete + Elementary), ${readyWords} words, generated practice agrees with the key, app wiring complete.`);

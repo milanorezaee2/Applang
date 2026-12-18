@@ -24,6 +24,9 @@ export type ViuSection = {
 };
 
 export type ViuLevelId =
+  | 'pre-a1'
+  | 'a1'
+  | 'a1-plus'
   | 'elementary'
   | 'pre-intermediate'
   | 'upper-intermediate'
