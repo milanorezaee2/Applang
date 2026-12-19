@@ -7,7 +7,7 @@ import { Typography } from '@/lib/theme';
 import { findViuUnit } from '@/lib/vocabularyInUse';
 import { buildUnitPractice } from '@/lib/vocabularyInUse/practice';
 import { autoRead } from '@/lib/autoRead';
-import { playStarterSpeech, warmStarterSpeech } from '@/lib/starterSpeech';
+import { playResponsiveSpeech, stopResponsiveSpeech, warmSpeech } from '@/lib/responsiveSpeech';
 import { speakPersian } from '@/lib/persianSpeech';
 import { narrationRate } from '@/lib/narration';
 
@@ -23,15 +23,17 @@ const SPEED_LABELS: ReadonlyArray<readonly [Speed, string]> = [
 ];
 
 function speakText(text: string, pace: 'word' | 'sentence', factor = 1): Promise<void> {
+  // The exact English engine the QA screen uses: resolves only when the phrase
+  // is really finished (or failed) — never mid-speech — so narration never
+  // truncates the current word. autoRead caps a hung engine at 16 s.
   return new Promise<void>((resolve) => {
-    playStarterSpeech(
-      NARRATOR_LOCALE,
+    playResponsiveSpeech({
       text,
-      narrationRate('en', pace) * factor,
-      () => resolve(),
-      () => resolve(),
-      () => resolve(),
-    );
+      locale: NARRATOR_LOCALE,
+      rate: narrationRate('en', pace) * factor,
+      onError: () => resolve(),
+      onDone: () => resolve(),
+    });
   });
 }
 
@@ -97,6 +99,7 @@ export default function ViuUnitScreen() {
     cancelRef.current = () => {
       setNarrating(false);
       cancel();
+      void stopResponsiveSpeech();
     };
   }
 
@@ -106,7 +109,7 @@ export default function ViuUnitScreen() {
       cancelRef.current = null;
       return undefined;
     }
-    warmStarterSpeech(NARRATOR_LOCALE);
+    warmSpeech(NARRATOR_LOCALE);
     if (!startedRef.current && found) {
       startedRef.current = true;
       narrateFrom(0);
@@ -131,6 +134,7 @@ export default function ViuUnitScreen() {
     practiceCancelRef.current = cancel;
     return () => {
       cancel();
+      void stopResponsiveSpeech();
       practiceCancelRef.current = null;
     };
   }, [tab, step, picked, questions, round]);

@@ -100,12 +100,13 @@ ok(home.includes('واژگان در عمل'), 'the card is labelled «واژگا
 const unitScreen = fs.readFileSync('features/vocabularyInUse/ViuUnitScreen.tsx', 'utf8');
 for (const label of ['واژه‌ها', 'تمرین', 'کلید']) ok(unitScreen.includes(label), `unit screen has the «${label}» tab like the book's pages`);
 ok(unitScreen.includes('buildUnitPractice'), 'the practice tab runs the generated questions');
-ok(unitScreen.includes('autoRead') && unitScreen.includes('playStarterSpeech'), 'the unit screen narrates through the shared auto-read engine');
+ok(unitScreen.includes('autoRead') && unitScreen.includes('playResponsiveSpeech'), 'the unit screen narrates through the shared auto-read engine and the QA voice engine');
 ok(unitScreen.includes('speakText(word.en') && unitScreen.includes('speakText(word.example'), 'the narrator reads each word and then its example sentence');
 ok(unitScreen.includes('پخش خودکار'), 'the auto-narration control is labelled «پخش خودکار»');
 ok(unitScreen.includes('speakPersian') && unitScreen.includes('q.spokenFa') && unitScreen.includes('q.spokenEn'), 'the practice tab reads each question aloud (Persian prompt, then the English part)');
 ok(unitScreen.includes('SPEED_FACTOR') && unitScreen.includes('سرعتِ پخش'), 'playback speed is adjustable (slow / normal / fast)');
 ok(unitScreen.includes('useMemo(() => findViuUnit'), 'the unit lookup is memoised so re-renders never cancel the narrator');
+ok(unitScreen.includes('playResponsiveSpeech') && !unitScreen.includes('onVoiceFallback'), 'the narrator uses the QA English voice engine and never resolves mid-speech');
 for (const file of ['features/vocabularyInUse/VocabularyInUseScreen.tsx', 'features/vocabularyInUse/ViuLevelScreen.tsx', 'features/vocabularyInUse/ViuUnitScreen.tsx']) {
   const screen = fs.readFileSync(file, 'utf8');
   ok(screen.includes('Typography.') && screen.includes('fontFamily'), `${file}: uses the app's shared Beiruti/Times typography`);
