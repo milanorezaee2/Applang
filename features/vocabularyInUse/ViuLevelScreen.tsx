@@ -2,6 +2,7 @@ import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import { ChevronLeft, ChevronRight, Layers } from 'lucide-react-native';
 import { LearningHomeColors as HomeColors } from '@/components/LearningHomeStyles';
+import { Typography } from '@/lib/theme';
 import { findViuLevel, totalUnits } from '@/lib/vocabularyInUse';
 
 export default function ViuLevelScreen() {
@@ -93,12 +94,12 @@ const styles = StyleSheet.create({
   },
   back: { padding: 6 },
   headerText: { flex: 1 },
-  title: { fontSize: 19, fontWeight: '800', color: '#111827', textAlign: 'right' },
-  subtitle: { fontSize: 12, color: '#6B7280', textAlign: 'right', writingDirection: 'ltr', marginTop: 2 },
+  title: { fontFamily: Typography.boldFontFamily, fontWeight: '400', fontSize: 19, color: '#111827', textAlign: 'right' },
+  subtitle: { fontFamily: Typography.latinFontFamily, fontSize: 12, color: '#6B7280', textAlign: 'right', writingDirection: 'ltr', marginTop: 2 },
   headerIcon: { padding: 6 },
-  missing: { textAlign: 'center', marginTop: 40, color: '#6B7280' },
+  missing: { fontFamily: Typography.fontFamily, textAlign: 'center', marginTop: 40, color: '#6B7280' },
   body: { padding: 16, gap: 12 },
-  count: { color: '#4B5563', fontSize: 13, textAlign: 'right', writingDirection: 'rtl' },
+  count: { fontFamily: Typography.fontFamily, color: '#4B5563', fontSize: 13, textAlign: 'right', writingDirection: 'rtl' },
   soonCard: {
     backgroundColor: '#FFFBEB',
     borderRadius: 16,
@@ -107,8 +108,8 @@ const styles = StyleSheet.create({
     borderColor: '#FDE68A',
     gap: 6,
   },
-  soonTitle: { fontWeight: '800', color: '#92400E', textAlign: 'right', fontSize: 14 },
-  soonText: { color: '#92400E', fontSize: 13, lineHeight: 22, textAlign: 'right', writingDirection: 'rtl' },
+  soonTitle: { fontFamily: Typography.boldFontFamily, fontWeight: '400', color: '#92400E', textAlign: 'right', fontSize: 14 },
+  soonText: { fontFamily: Typography.fontFamily, color: '#92400E', fontSize: 13, lineHeight: 22, textAlign: 'right', writingDirection: 'rtl' },
   section: {
     backgroundColor: '#FFFFFF',
     borderRadius: 16,
@@ -118,13 +119,14 @@ const styles = StyleSheet.create({
     gap: 6,
   },
   sectionTitle: {
-    fontWeight: '800',
+    fontFamily: Typography.boldFontFamily,
+    fontWeight: '400',
     color: HomeColors.accent,
     textAlign: 'right',
     fontSize: 14,
     marginBottom: 2,
   },
-  sectionEmpty: { color: '#9CA3AF', fontSize: 12, textAlign: 'right', writingDirection: 'rtl' },
+  sectionEmpty: { fontFamily: Typography.fontFamily, color: '#9CA3AF', fontSize: 12, textAlign: 'right', writingDirection: 'rtl' },
   unitRow: {
     flexDirection: 'row-reverse',
     alignItems: 'center',
@@ -143,8 +145,8 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
   },
-  unitNumberText: { color: HomeColors.accent, fontWeight: '800', fontSize: 12 },
+  unitNumberText: { fontFamily: Typography.numberFontFamily, color: HomeColors.accent, fontSize: 12 },
   unitTexts: { flex: 1 },
-  unitTitle: { color: '#111827', fontWeight: '700', fontSize: 14, textAlign: 'right' },
-  unitTitleEn: { color: '#6B7280', fontSize: 11, textAlign: 'right', writingDirection: 'ltr' },
+  unitTitle: { fontFamily: Typography.boldFontFamily, fontWeight: '400', color: '#111827', fontSize: 14, textAlign: 'right' },
+  unitTitleEn: { fontFamily: Typography.latinFontFamily, color: '#6B7280', fontSize: 11, textAlign: 'right', writingDirection: 'ltr' },
 });

@@ -2,6 +2,7 @@ import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { useRouter } from 'expo-router';
 import { BookOpen, ChevronLeft, GraduationCap } from 'lucide-react-native';
 import { LearningHomeColors as HomeColors } from '@/components/LearningHomeStyles';
+import { Typography } from '@/lib/theme';
 import { VOCABULARY_LEVELS, totalUnits } from '@/lib/vocabularyInUse';
 
 export default function VocabularyInUseScreen() {
@@ -78,8 +79,8 @@ const styles = StyleSheet.create({
   },
   back: { padding: 6 },
   headerText: { flex: 1 },
-  title: { fontSize: 20, fontWeight: '800', color: '#111827', textAlign: 'right' },
-  subtitle: { fontSize: 13, color: '#6B7280', textAlign: 'right', writingDirection: 'ltr', marginTop: 2 },
+  title: { fontFamily: Typography.boldFontFamily, fontWeight: '400', fontSize: 20, color: '#111827', textAlign: 'right' },
+  subtitle: { fontFamily: Typography.latinFontFamily, fontSize: 13, color: '#6B7280', textAlign: 'right', writingDirection: 'ltr', marginTop: 2 },
   headerIcon: { padding: 6 },
   body: { padding: 16, gap: 12 },
   introCard: {
@@ -89,7 +90,7 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderColor: '#C7D2FE',
   },
-  introText: { color: '#3730A3', fontSize: 13, lineHeight: 22, textAlign: 'right', writingDirection: 'rtl' },
+  introText: { fontFamily: Typography.fontFamily, color: '#3730A3', fontSize: 13, lineHeight: 22, textAlign: 'right', writingDirection: 'rtl' },
   levelCard: {
     backgroundColor: '#FFFFFF',
     borderRadius: 16,
@@ -106,11 +107,11 @@ const styles = StyleSheet.create({
     paddingHorizontal: 10,
     paddingVertical: 4,
   },
-  cefrText: { color: HomeColors.accent, fontWeight: '800', fontSize: 12 },
+  cefrText: { fontFamily: Typography.latinFontFamily, color: HomeColors.accent, fontWeight: '800', fontSize: 12 },
   levelTitles: { flex: 1 },
-  levelTitle: { fontSize: 16, fontWeight: '800', color: '#111827', textAlign: 'right' },
-  levelTitleEn: { fontSize: 12, color: '#6B7280', textAlign: 'right', writingDirection: 'ltr' },
-  levelDescription: { color: '#4B5563', fontSize: 13, lineHeight: 22, textAlign: 'right', writingDirection: 'rtl' },
+  levelTitle: { fontFamily: Typography.boldFontFamily, fontWeight: '400', fontSize: 16, color: '#111827', textAlign: 'right' },
+  levelTitleEn: { fontFamily: Typography.latinFontFamily, fontSize: 12, color: '#6B7280', textAlign: 'right', writingDirection: 'ltr' },
+  levelDescription: { fontFamily: Typography.fontFamily, color: '#4B5563', fontSize: 13, lineHeight: 22, textAlign: 'right', writingDirection: 'rtl' },
   levelFooter: { flexDirection: 'row-reverse' },
-  levelStatus: { color: HomeColors.accent, fontWeight: '700', fontSize: 12 },
+  levelStatus: { fontFamily: Typography.mediumFontFamily, color: HomeColors.accent, fontSize: 12 },
 });

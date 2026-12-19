@@ -3,6 +3,7 @@ import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import { CheckCircle2, ChevronLeft, Pause, Play, RotateCcw, XCircle } from 'lucide-react-native';
 import { LearningHomeColors as HomeColors } from '@/components/LearningHomeStyles';
+import { Typography } from '@/lib/theme';
 import { findViuUnit } from '@/lib/vocabularyInUse';
 import { buildUnitPractice } from '@/lib/vocabularyInUse/practice';
 import { autoRead } from '@/lib/autoRead';
@@ -39,7 +40,8 @@ const wait = (ms: number) => new Promise<void>((resolve) => setTimeout(resolve, 
 export default function ViuUnitScreen() {
   const router = useRouter();
   const params = useLocalSearchParams<{ unitId?: string }>();
-  const found = findViuUnit(typeof params.unitId === 'string' ? params.unitId : '');
+  const unitId = typeof params.unitId === 'string' ? params.unitId : '';
+  const found = useMemo(() => findViuUnit(unitId), [unitId]);
   const [tab, setTab] = useState<Tab>('words');
   const [step, setStep] = useState(0);
   const [picked, setPicked] = useState<number | null>(null);
@@ -358,9 +360,9 @@ const styles = StyleSheet.create({
   },
   back: { padding: 6 },
   headerText: { flex: 1 },
-  title: { fontSize: 17, fontWeight: '800', color: '#111827', textAlign: 'right' },
-  subtitle: { fontSize: 12, color: '#6B7280', textAlign: 'right', writingDirection: 'ltr', marginTop: 2 },
-  missing: { textAlign: 'center', marginTop: 40, color: '#6B7280' },
+  title: { fontFamily: Typography.boldFontFamily, fontWeight: '400', fontSize: 17, color: '#111827', textAlign: 'right' },
+  subtitle: { fontFamily: Typography.latinFontFamily, fontSize: 12, color: '#6B7280', textAlign: 'right', writingDirection: 'ltr', marginTop: 2 },
+  missing: { fontFamily: Typography.fontFamily, textAlign: 'center', marginTop: 40, color: '#6B7280' },
   tabs: {
     flexDirection: 'row-reverse',
     gap: 8,
@@ -378,7 +380,7 @@ const styles = StyleSheet.create({
     backgroundColor: '#F1F5F9',
   },
   tabActive: { backgroundColor: HomeColors.accent },
-  tabText: { color: '#475569', fontWeight: '700', fontSize: 13 },
+  tabText: { fontFamily: Typography.mediumFontFamily, color: '#475569', fontSize: 13 },
   tabTextActive: { color: '#FFFFFF' },
   body: { padding: 16, gap: 10 },
   narratorBar: {
@@ -400,31 +402,23 @@ const styles = StyleSheet.create({
     paddingVertical: 8,
     paddingHorizontal: 12,
   },
-  narratorButtonText: { color: '#FFFFFF', fontWeight: '800', fontSize: 12 },
+  narratorButtonText: { fontFamily: Typography.mediumFontFamily, color: '#FFFFFF', fontSize: 12 },
   narratorStatus: {
     flex: 1,
+    fontFamily: Typography.fontFamily,
     color: '#3730A3',
     fontSize: 11,
     textAlign: 'right',
     writingDirection: 'rtl',
     lineHeight: 18,
   },
-  wordCard: {
-    backgroundColor: '#FFFFFF',
-    borderRadius: 16,
-    padding: 14,
-    borderWidth: 1,
-    borderColor: '#E5E7EB',
-    gap: 6,
-  },
-  wordCardActive: { borderColor: HomeColors.accent, borderWidth: 2 },
   speedRow: {
     flexDirection: 'row-reverse',
     alignItems: 'center',
     gap: 6,
     flexWrap: 'wrap',
   },
-  speedTitle: { color: '#64748B', fontSize: 11, fontWeight: '700' },
+  speedTitle: { fontFamily: Typography.mediumFontFamily, color: '#64748B', fontSize: 11 },
   speedChip: {
     paddingVertical: 5,
     paddingHorizontal: 10,
@@ -434,17 +428,28 @@ const styles = StyleSheet.create({
     borderColor: '#E2E8F0',
   },
   speedChipActive: { backgroundColor: HomeColors.accent, borderColor: HomeColors.accent },
-  speedChipText: { color: '#475569', fontSize: 11, fontWeight: '700' },
+  speedChipText: { fontFamily: Typography.mediumFontFamily, color: '#475569', fontSize: 11 },
   speedChipTextActive: { color: '#FFFFFF' },
+  wordCard: {
+    backgroundColor: '#FFFFFF',
+    borderRadius: 16,
+    padding: 14,
+    borderWidth: 1,
+    borderColor: '#E5E7EB',
+    gap: 6,
+  },
+  wordCardActive: { borderColor: HomeColors.accent, borderWidth: 2 },
   wordEn: {
+    fontFamily: Typography.latinFontFamily,
     fontSize: 18,
     fontWeight: '800',
     color: HomeColors.accent,
     textAlign: 'left',
     writingDirection: 'ltr',
   },
-  wordFa: { fontSize: 15, fontWeight: '700', color: '#111827', textAlign: 'right', writingDirection: 'rtl' },
+  wordFa: { fontFamily: Typography.boldFontFamily, fontWeight: '400', fontSize: 15, color: '#111827', textAlign: 'right', writingDirection: 'rtl' },
   wordExample: {
+    fontFamily: Typography.latinFontFamily,
     fontSize: 13,
     color: '#374151',
     textAlign: 'left',
@@ -454,6 +459,7 @@ const styles = StyleSheet.create({
     padding: 8,
   },
   wordExampleFa: {
+    fontFamily: Typography.fontFamily,
     fontSize: 13,
     color: '#6B7280',
     textAlign: 'right',
@@ -468,15 +474,17 @@ const styles = StyleSheet.create({
     borderColor: '#E5E7EB',
     gap: 10,
   },
-  questionCount: { color: '#9CA3AF', fontSize: 12, textAlign: 'right' },
+  questionCount: { fontFamily: Typography.mediumFontFamily, color: '#9CA3AF', fontSize: 12, textAlign: 'right' },
   questionPrompt: {
+    fontFamily: Typography.boldFontFamily,
+    fontWeight: '400',
     fontSize: 16,
-    fontWeight: '800',
     color: '#111827',
     textAlign: 'right',
     writingDirection: 'rtl',
   },
   questionBlank: {
+    fontFamily: Typography.latinFontFamily,
     fontSize: 16,
     fontWeight: '800',
     color: '#111827',
@@ -484,6 +492,7 @@ const styles = StyleSheet.create({
     writingDirection: 'ltr',
   },
   questionSupport: {
+    fontFamily: Typography.fontFamily,
     fontSize: 13,
     color: '#6B7280',
     textAlign: 'right',
@@ -503,8 +512,8 @@ const styles = StyleSheet.create({
   },
   optionCorrect: { borderColor: '#059669', backgroundColor: '#ECFDF5' },
   optionWrong: { borderColor: '#DC2626', backgroundColor: '#FEF2F2' },
-  optionText: { fontSize: 14, color: '#374151', flex: 1, textAlign: 'right' },
-  optionTextStrong: { fontWeight: '800' },
+  optionText: { fontFamily: Typography.mediumFontFamily, fontSize: 14, color: '#374151', flex: 1, textAlign: 'right' },
+  optionTextStrong: { fontFamily: Typography.boldFontFamily, fontWeight: '400' },
   nextButton: {
     flexDirection: 'row-reverse',
     alignItems: 'center',
@@ -514,7 +523,7 @@ const styles = StyleSheet.create({
     borderRadius: 12,
     paddingVertical: 12,
   },
-  nextText: { color: '#FFFFFF', fontWeight: '800', fontSize: 14 },
+  nextText: { fontFamily: Typography.mediumFontFamily, color: '#FFFFFF', fontSize: 14 },
   doneCard: {
     backgroundColor: '#FFFFFF',
     borderRadius: 16,
@@ -524,8 +533,8 @@ const styles = StyleSheet.create({
     gap: 10,
     alignItems: 'center',
   },
-  doneTitle: { fontSize: 20, fontWeight: '800', color: '#059669' },
-  doneScore: { fontSize: 14, color: '#374151' },
+  doneTitle: { fontFamily: Typography.boldFontFamily, fontWeight: '400', fontSize: 20, color: '#059669' },
+  doneScore: { fontFamily: Typography.fontFamily, fontSize: 14, color: '#374151' },
   keyRow: {
     flexDirection: 'row-reverse',
     gap: 10,
@@ -542,21 +551,22 @@ const styles = StyleSheet.create({
     borderRadius: 12,
     backgroundColor: HomeColors.accentSoft,
     color: HomeColors.accent,
-    fontWeight: '800',
+    fontFamily: Typography.numberFontFamily,
     fontSize: 12,
     textAlign: 'center',
     lineHeight: 24,
   },
   keyTexts: { flex: 1, gap: 4 },
   keyPrompt: {
+    fontFamily: Typography.fontFamily,
     fontSize: 13,
     color: '#374151',
     textAlign: 'right',
     writingDirection: 'rtl',
   },
   keyAnswer: {
+    fontFamily: Typography.fontFamily,
     fontSize: 13,
-    fontWeight: '800',
     color: HomeColors.accent,
     textAlign: 'left',
     writingDirection: 'ltr',

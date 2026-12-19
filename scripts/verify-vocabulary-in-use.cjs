@@ -105,6 +105,11 @@ ok(unitScreen.includes('speakText(word.en') && unitScreen.includes('speakText(wo
 ok(unitScreen.includes('پخش خودکار'), 'the auto-narration control is labelled «پخش خودکار»');
 ok(unitScreen.includes('speakPersian') && unitScreen.includes('q.spokenFa') && unitScreen.includes('q.spokenEn'), 'the practice tab reads each question aloud (Persian prompt, then the English part)');
 ok(unitScreen.includes('SPEED_FACTOR') && unitScreen.includes('سرعتِ پخش'), 'playback speed is adjustable (slow / normal / fast)');
+ok(unitScreen.includes('useMemo(() => findViuUnit'), 'the unit lookup is memoised so re-renders never cancel the narrator');
+for (const file of ['features/vocabularyInUse/VocabularyInUseScreen.tsx', 'features/vocabularyInUse/ViuLevelScreen.tsx', 'features/vocabularyInUse/ViuUnitScreen.tsx']) {
+  const screen = fs.readFileSync(file, 'utf8');
+  ok(screen.includes('Typography.') && screen.includes('fontFamily'), `${file}: uses the app's shared Beiruti/Times typography`);
+}
 const levelScreen = fs.readFileSync('features/vocabularyInUse/ViuLevelScreen.tsx', 'utf8');
 ok(levelScreen.includes('به‌زودی') || fs.readFileSync('lib/vocabularyInUse/index.ts', 'utf8').includes('ready: false'), 'unready levels are announced honestly');
 
