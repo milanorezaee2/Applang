@@ -1,5 +1,6 @@
 # APK links — Build #11 (build #11 = «واژگان در عمل» complete + narrator + speed control)
 
+**Superseded — see `APK-LINKS-12.md` (build #12 = versionCode 255, narrator fixes + app typography).**
 **Superseded — see `APK-LINKS-12.md`.**
 
 - Release: https://github.com/milanorezaee2/Applang/releases/tag/milo-requested-14
